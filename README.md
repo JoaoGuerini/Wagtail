@@ -46,14 +46,14 @@ Plataforma mobile-first com fluxos separados de **Tutor** e **Cuidador** para se
 | [01-visao/rfp.md](01-visao/rfp.md) | Pedido do cliente (Matheus), necessidades e escopo | M1 | Concluído |
 | [01-visao/pm-canvas.md](01-visao/pm-canvas.md) e [pm-canvas.html](01-visao/pm-canvas.html) | Project Model Canvas (13 blocos e versão interativa) | M1 | Concluído |
 | [01-visao/glossario.md](01-visao/glossario.md) | Termos do domínio alinhados ao banco | M1 | Concluído |
-| [02-processo/README.md](02-processo/README.md) e [fluxo-processo.svg](02-processo/fluxo-processo.svg) | Processo Kanban no GitLab e fluxo de trabalho | M1–M3 | Concluído |
+| [02-processo/README.md](02-processo/README.md), [tickets.md](02-processo/tickets.md) e [fluxo-processo.svg](02-processo/fluxo-processo.svg) | Processo Kanban no GitLab e catálogo de `319` tickets ativos (M1–M3) |
 | [02-processo/bpmn/README.md](02-processo/bpmn/README.md) | Processo atual (*as-is*) em BPMN e SVG | M1 | Concluído |
 | [02-processo/metricas/README.md](02-processo/metricas/README.md) | Métricas Kanban de M1 e M2 (M3 pendente de fechamento) | M1–M3 | Em andamento |
 | [03-requisitos/README.md](03-requisitos/README.md) | Índice de requisitos e descoberta (Personas, Empatia, Experiência, Jornadas) | M1 | Concluído |
-| [03-requisitos/requisitos-funcionais.md](03-requisitos/requisitos-funcionais.md) | `RF-01` a `RF-53` e regras de negócio `RN-01` a `RN-10` | M1–M3 | Concluído |
-| [03-requisitos/requisitos-nao-funcionais.md](03-requisitos/requisitos-nao-funcionais.md) | `RNF-01` a `RNF-05` e critérios de verificação | M1–M3 | Concluído |
-| [03-requisitos/historias-de-usuario.md](03-requisitos/historias-de-usuario.md) e [backlog.md](03-requisitos/backlog.md) | Histórias com critérios de aceite e backlog priorizado | M1–M3 | Concluído |
-| [04-prototipo/README.md](04-prototipo/README.md) e [site-map.md](04-prototipo/site-map.md) | Protótipo Figma (`ML3 - FLUXO - SD`), paleta e Site Map | M2–M3 | Concluído |
+| [03-requisitos/requisitos-funcionais.md](03-requisitos/requisitos-funcionais.md) | `RF-01` a `RF-61` (`52` ativos, `RF-34` adaptado, `8` removidos) e `RN-01`–`RN-10` | M1–M3 | Concluído |
+| [03-requisitos/requisitos-nao-funcionais.md](03-requisitos/requisitos-nao-funcionais.md) | `RNF-01` a `RNF-06` (`5` ativos + `RNF-06` removido na `ADR 0001`) | M1–M3 | Concluído |
+| [03-requisitos/historias-de-usuario.md](03-requisitos/historias-de-usuario.md) e [backlog.md](03-requisitos/backlog.md) | Catálogo integral de `135` histórias (`US-001`–`US-135`) e backlog | M1–M3 | Concluído |
+| [04-prototipo/README.md](04-prototipo/README.md), [catalogo-telas.md](04-prototipo/catalogo-telas.md) e [site-map.md](04-prototipo/site-map.md) | Protótipo Figma (`ML3 - FLUXO - SD`), `16 PT / 80 TP` e Site Map | M2–M3 | Concluído |
 | [04-prototipo/ifml/README.md](04-prototipo/ifml/README.md) | Modelos IFML (busca/solicitação e cadastro de pet) | M2 | Concluído |
 | [04-prototipo/wireframes/README.md](04-prototipo/wireframes/README.md) | Wireframes por perfil ([pub](04-prototipo/wireframes/pub/README.md), [tutor](04-prototipo/wireframes/tutor/README.md), [cuidador](04-prototipo/wireframes/cuidador/README.md)) | M2–M3 | Concluído |
 | [05-modelagem/README.md](05-modelagem/README.md) | Índice da modelagem UML e comportamental | M2–M3 | Concluído |
@@ -83,9 +83,9 @@ Wagtail/
 ├── CHANGELOG.md               histórico da documentação por milestone
 ├── CONTRIBUTING.md            fluxo Kanban, branches e critério de pronto
 ├── 01-visao/                  RFP, PM Canvas (MD/HTML) e glossário
-├── 02-processo/               Kanban, BPMN as-is e métricas (M1, M2 e M3)
-├── 03-requisitos/             RF, RNF, RN, US, backlog e Discovery (personas, empatia, experiência, jornadas)
-├── 04-prototipo/              Site Map, IFML e wireframes (pub, tutor, cuidador)
+├── 02-processo/               Kanban, catálogo de 319 tickets, BPMN as-is e métricas (M1, M2 e M3)
+├── 03-requisitos/             RF (61), RNF (6), RN (10), 135 US, backlog e Discovery
+├── 04-prototipo/              Catálogo PT/TP (96 itens), Site Map, IFML e wireframes
 ├── 05-modelagem/              UML (casos de uso, classes, atividades, estados, sequência) e OCL
 ├── 06-banco-de-dados/         schema.sql (54 tabelas / 21 triggers), dicionário e modelo conceitual
 ├── 07-rastreabilidade/        matriz completa, lacunas e malha de rastreabilidade
@@ -111,7 +111,7 @@ Wagtail/
 | `UC07` | Avaliar tutor e pet | Cuidador |
 | `UC08` | Assinar termos de responsabilidade | Tutor e Cuidador |
 
-> **Convenção de IDs:** Requisitos funcionais usam `RF-01`–`RF-53`, não funcionais `RNF-01`–`RNF-05`, regras de negócio `RN-01`–`RN-10`, histórias `US-001` em diante, invariantes OCL `INV-01`–`INV-08` e telas do Figma seguem os códigos da página `ML3 - FLUXO - SD` (`A*`, `T*`, `P*`, `B*`, `CH*`, `REQ*`, `SV*`, `AV*`, `C*`, `CO*`, `SELO*`, `RET01`, `SEC*`, `BLK*`).
+> **Convenção de IDs:** Requisitos funcionais `RF-01`–`RF-61` (`52` ativos, `RF-34` adaptado, `8` removidos), não funcionais `RNF-01`–`RNF-06` (`5` ativos + `RNF-06` removido), regras de negócio `RN-01`–`RN-10`, histórias `US-001`–`US-135`, protótipos `PT-01`–`PT-16` / `TP-001`–`TP-080`, entregas M3 `DC-01`–`DC-04` / `DI-001`–`DI-018`, invariantes OCL `INV-01`–`INV-08` e telas do Figma (`ML3 - FLUXO - SD`: `A*`, `T*`, `P*`, `B*`, `CH*`, `REQ*`, `SV*`, `AV*`, `C*`, `CO*`, `SELO*`, `RET01`, `SEC*`, `BLK*`). Ver contagem completa em [02-processo/tickets.md](02-processo/tickets.md).
 
 ## Project Model Canvas (Visão Rápida)
 

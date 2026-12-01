@@ -12,7 +12,7 @@ Telas: `A01` a `A13`, `A06_ERR` (CPF inválido), `A07_ERR` (senha não confere) 
 |:---:|:---:|:---:|:---:|
 | ![Boas-vindas](../../../img/prototipo/01_boas_vindas.png) | ![Escolha do perfil](../../../img/prototipo/02_escolha_perfil.png) | ![Cadastro CPF](../../../img/prototipo/03_cadastro_cpf.png) | ![Login](../../../img/prototipo/04_login.png) |
 
-## 02 · Hubs do Tutor, Conta, Notificações e Privacidade (`RF-48`, `RF-50`, `RF-53`) — 20 telas
+## 02 · Hubs do Tutor, Conta, Notificações e Privacidade (`RF-08` a `RF-12`, `RF-48`, `RF-50`, `RF-53`) — 20 telas
 
 Telas: `T01` (Início Tutor), `T02` (Agenda/Pedidos), `T03` (Mensagens), `T_CONTA`, `T_NOTIF`, `T_NOTIF_PREF`, `T_NOTIF_ESS` (aviso de notificação essencial), `T_FOTO`, `T_DADOS1/2`, `T_DADOS_EDIT`, `T_END`, `T_ACESSOS` (quem acessou meu endereço), `T_SENHA1/2`, `T_DEV1/2` (aparelhos conectados), `T_SAIR`, `T_EXCL1/2` (exclusão LGPD).
 
@@ -28,7 +28,7 @@ Telas: `P01` (grade de pets), `P02` (detalhes do pet), `P03` a `P10` (cadastro e
 |:---:|:---:|:---:|
 | ![Meus Pets](../../../img/prototipo/07_meus_pets.png) | ![Detalhes do Pet](../../../img/prototipo/08_detalhes_pet.png) | ![Revisão do Cadastro](../../../img/prototipo/09_cadastro_pet_revisao.png) |
 
-## 04 · Busca, Localização, Filtros e Perfil do Cuidador (`RF-10`, `RF-11`, `RF-24`, `RF-29`, `RF-33`, `RF-38`) — 18 telas
+## 04 · Busca, Localização, Filtros e Perfil do Cuidador (`RF-13`, `RF-20` a `RF-24`, `RF-29`, `RF-33`, `RF-38`, `RNF-03`) — 18 telas
 
 Telas: `B00`/`B00b` (serviços), `B01` (período), `B02`/`B02b`/`B02c` (GPS, endereço de referência e permissão negada), `B03`/`B03_SELO` (listagem por distância e selo), `B04` (raio), `B05`/`B06` (filtros e resultados compatíveis), `B07`/`B07b` (perfil público), `B08` (explicação do selo), `B09` (avaliações), `B_EMPTY`, `B_PICK_PET` e `MAP01`.
 

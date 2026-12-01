@@ -1,80 +1,125 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" width="980" height="390" role="img" aria-label="Diagrama de rastreabilidade de requisitos do projeto Wagtail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" role="img" aria-label="Mapa de Rastreabilidade de Requisitos do Wagtail">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
-    </marker>
     <style>
-      .title { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
-      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
-      .hdr { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
-      .item { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
-      .meta { font: 400 10.5px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .bg { fill: #FAFAFA; }
+      .title { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #1F2A1C; }
+      .subtitle { font: 400 13px 'Segoe UI', Arial, sans-serif; fill: #556052; }
+      .colTitle { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #3D6B35; }
+      .box { fill: #FFFFFF; stroke: #9CB192; stroke-width: 1.5; rx: 8; }
+      .boxCore { fill: #EEF4EC; stroke: #3D6B35; stroke-width: 1.6; rx: 8; }
+      .boxWarn { fill: #FFF4EC; stroke: #C96A2B; stroke-width: 1.5; rx: 8; stroke-dasharray: 5 3; }
+      .boxTitle { font: 700 12px 'Segoe UI', Arial, sans-serif; fill: #1F2A1C; }
+      .boxMeta { font: 400 11px 'Segoe UI', Arial, sans-serif; fill: #4E5A4C; }
+      .line { stroke: #9CB192; stroke-width: 1.5; fill: none; }
+      .lineCore { stroke: #3D6B35; stroke-width: 1.8; fill: none; }
+      .lineDash { stroke: #C96A2B; stroke-width: 1.4; stroke-dasharray: 4 3; fill: none; }
     </style>
   </defs>
+  <rect class="bg" width="1120" height="620"/>
+  <text class="title" x="32" y="38">Wagtail — Malha de Requisitos (61 RF + 6 RNF + 135 US + 10 RN)</text>
+  <text class="subtitle" x="32" y="59">Conciliação completa M1–M3 (319 tickets ativos): 52 RF e 5 RNF ativos + RF-34 adaptado + 8 RF e RNF-06 removidos (ADR 0001)</text>
 
-  <rect width="980" height="390" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
-  <text x="26" y="34" class="title">Rastreabilidade de Requisitos — Wagtail (Petsitter de Bairro)</text>
-  <text x="26" y="54" class="sub">Cadeia de derivação: Necessidades (RFP) → Atores → Casos de Uso → Requisitos e Regras → Histórias de Usuário → Telas e Banco</text>
+  <text class="colTitle" x="32" y="92">1. REQUISITOS (67 WI · 135 US)</text>
+  <text class="colTitle" x="395" y="92">2. CASOS DE USO E DOMÍNIO</text>
+  <text class="colTitle" x="760" y="92">3. PROTÓTIPO (16 PT / 80 TP) E BANCO</text>
 
-  <!-- Col 1: Atores -->
-  <rect x="24" y="76" width="165" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
-  <rect x="24" y="76" width="165" height="32" rx="10" fill="#3c0576" />
-  <rect x="24" y="96" width="165" height="12" fill="#3c0576" />
-  <text x="106" y="97" text-anchor="middle" class="hdr">Atores</text>
-  <text x="38" y="132" class="item">• Tutor (roxo)</text>
-  <text x="38" y="152" class="meta">Pets, busca, pedido, termo</text>
-  <text x="38" y="186" class="item">• Cuidador (verde)</text>
-  <text x="38" y="206" class="meta">Oferta, agenda, selo, retorno</text>
-  <text x="38" y="240" class="item">• Visitante</text>
-  <text x="38" y="260" class="meta">Onboarding e cadastro CPF</text>
-  <text x="38" y="294" class="item">• Staff (Interno)</text>
-  <text x="38" y="314" class="meta">Selo, denúncias, disputas</text>
+  <rect class="box" x="32" y="106" width="315" height="66"/>
+  <text class="boxTitle" x="46" y="128">RF-01 a RF-13 · Conta e Acesso (26 US)</text>
+  <text class="boxMeta" x="46" y="146">Cadastro, CPF, multi-perfil (ADR 0002), endereço</text>
+  <text class="boxMeta" x="46" y="161">PT-01, PT-02, PT-13, PT-14 (TP-001..010, 061..066)</text>
 
-  <!-- Col 2: Casos de Uso -->
-  <rect x="218" y="76" width="215" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
-  <rect x="218" y="76" width="215" height="32" rx="10" fill="#5b21b6" />
-  <rect x="218" y="96" width="215" height="12" fill="#5b21b6" />
-  <text x="325" y="97" text-anchor="middle" class="hdr">Casos de Uso (UC01–UC08)</text>
-  <text x="232" y="132" class="item">UC01 · Cadastrar pet</text>
-  <text x="232" y="158" class="item">UC02 · Buscar cuidadores</text>
-  <text x="232" y="184" class="item">UC03 · Solicitar serviço via chat</text>
-  <text x="232" y="210" class="item">UC04 · Avaliar cuidador</text>
-  <text x="232" y="236" class="item">UC05 · Configurar perfil/agenda</text>
-  <text x="232" y="262" class="item">UC06 · Gerenciar solicitações</text>
-  <text x="232" y="288" class="item">UC07 · Avaliar tutor e pet</text>
-  <text x="232" y="314" class="item">UC08 · Assinar termos</text>
-  <text x="232" y="342" class="meta">+ Fluxos de Conta, Segurança e LGPD</text>
+  <rect class="box" x="32" y="182" width="315" height="66"/>
+  <text class="boxTitle" x="46" y="204">RF-14 a RF-19 · Meus Pets (12 US)</text>
+  <text class="boxMeta" x="46" y="222">Wizard em 7 passos, ficha médica, óbito arquivado</text>
+  <text class="boxMeta" x="46" y="237">PT-09 e PT-10 (TP-041 a TP-050)</text>
 
-  <!-- Col 3: Requisitos & Regras -->
-  <rect x="462" y="76" width="235" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
-  <rect x="462" y="76" width="235" height="32" rx="10" fill="#0f766e" />
-  <rect x="462" y="96" width="235" height="12" fill="#0f766e" />
-  <text x="579" y="97" text-anchor="middle" class="hdr">Requisitos e Regras</text>
-  <text x="476" y="132" class="item">RF-01 a RF-09 · Conta e CPF</text>
-  <text x="476" y="158" class="item">RF-10 a RF-24 · Local e Busca</text>
-  <text x="476" y="184" class="item">RF-25 a RF-34 · Oferta e Selo</text>
-  <text x="476" y="210" class="item">RF-35 a RF-42 · Chat e Termos</text>
-  <text x="476" y="236" class="item">RF-43 a RF-49 · Retorno e Aval.</text>
-  <text x="476" y="262" class="item">RF-50 a RF-53 · Notif. e LGPD</text>
-  <text x="476" y="294" class="item">RNF-01 a RNF-05 · Qualidade</text>
-  <text x="476" y="320" class="item">RN-01 a RN-10 · Regras de Negócio</text>
-  <text x="476" y="344" class="meta">(RF-54–61 pagamentos removidos)</text>
+  <rect class="boxCore" x="32" y="258" width="315" height="66"/>
+  <text class="boxTitle" x="46" y="280">RF-20 a RF-24 e RNF-03 · Descoberta (12 US)</text>
+  <text class="boxMeta" x="46" y="298">Período, GPS/referência, compatibilidade, perfil público</text>
+  <text class="boxMeta" x="46" y="313">PT-14 e PT-15 (TP-067 a TP-075)</text>
 
-  <!-- Col 4: Histórias, Telas e Banco -->
-  <rect x="726" y="76" width="230" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
-  <rect x="726" y="76" width="230" height="32" rx="10" fill="#1f3029" />
-  <rect x="726" y="96" width="230" height="12" fill="#1f3029" />
-  <text x="841" y="97" text-anchor="middle" class="hdr">US · Protótipo · Banco</text>
-  <text x="740" y="132" class="item">Histórias de Usuário (US)</text>
-  <text x="740" y="150" class="meta">Critérios Dado / Quando / Então</text>
-  <text x="740" y="186" class="item">Figma ML3 - FLUXO - SD</text>
-  <text x="740" y="204" class="meta">159 telas em 9 seções (393×852)</text>
-  <text x="740" y="240" class="item">Modelagem UML e OCL</text>
-  <text x="740" y="258" class="meta">6 domínios · estados · sequência</text>
-  <text x="740" y="294" class="item">MySQL (schema.sql)</text>
-  <text x="740" y="312" class="meta">54 tabelas · 99 FKs · 21 triggers</text>
+  <rect class="boxCore" x="32" y="334" width="315" height="66"/>
+  <text class="boxTitle" x="46" y="356">RF-25..33, RF-35..42, RNF-04 · Oferta e Negoc.</text>
+  <text class="boxMeta" x="46" y="374">Agenda, chat tempo real, termos bilaterais (33 US)</text>
+  <text class="boxMeta" x="46" y="389">PT-03..07, PT-16 (TP-011..017, 024..035, 080)</text>
 
-  <line x1="189" y1="218" x2="216" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="433" y1="218" x2="460" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="697" y1="218" x2="724" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <rect class="box" x="32" y="410" width="315" height="66"/>
+  <text class="boxTitle" x="46" y="432">RF-28..29, RF-43..53, RNF-01/02/05 · Conf. e LGPD</text>
+  <text class="boxMeta" x="46" y="450">Selo, avaliações, denúncia, bloqueio (28 US)</text>
+  <text class="boxMeta" x="46" y="465">PT-05, PT-11, PT-12, PT-16 (TP-021..023, 051..060)</text>
+
+  <rect class="boxWarn" x="32" y="486" width="315" height="68"/>
+  <text class="boxTitle" x="46" y="508">RF-34 (Adapt.) + RF-54..61, RNF-06 (Removidos)</text>
+  <text class="boxMeta" x="46" y="526">ADR 0001: pagamento in-app retirado (20 US)</text>
+  <text class="boxMeta" x="46" y="541">TP-018 adaptado; TP-019, 020 e PT-08 arquivados</text>
+
+  <rect class="box" x="395" y="106" width="315" height="66"/>
+  <text class="boxTitle" x="409" y="128">Identidade e Multi-Perfil (RN-01, RN-02)</text>
+  <text class="boxMeta" x="409" y="146">users, user_roles, user_sessions, banned_cpfs</text>
+  <text class="boxMeta" x="409" y="161">Triggers de papel caregiver e bloqueio de CPF</text>
+
+  <rect class="box" x="395" y="182" width="315" height="66"/>
+  <text class="boxTitle" x="409" y="204">UC01 · Cadastrar Pet</text>
+  <text class="boxMeta" x="409" y="222">pets, pet_allergies, pet_medications, vaccinations</text>
+  <text class="boxMeta" x="409" y="237">Snapshot JSON preservado em service_pets</text>
+
+  <rect class="boxCore" x="395" y="258" width="315" height="66"/>
+  <text class="boxTitle" x="409" y="280">UC02 e UC05 · Busca e Oferta do Cuidador</text>
+  <text class="boxMeta" x="409" y="298">caregiver_profiles, species, availability_days/slots</text>
+  <text class="boxMeta" x="409" y="313">compat_block_attempts (RN-04)</text>
+
+  <rect class="boxCore" x="395" y="334" width="315" height="66"/>
+  <text class="boxTitle" x="409" y="356">UC03, UC06 e UC08 · Chat, Solicitação e Termos</text>
+  <text class="boxMeta" x="409" y="374">services, chat_conversations, messages, terms</text>
+  <text class="boxMeta" x="409" y="389">Aceite bilateral obrigatório antes de confirmed (RN-05)</text>
+
+  <rect class="box" x="395" y="410" width="315" height="66"/>
+  <text class="boxTitle" x="409" y="432">UC04 e UC07 · Selo, Avaliações e LGPD</text>
+  <text class="boxMeta" x="409" y="450">badge_requests, reviews, reports, data_deletion_requests</text>
+  <text class="boxMeta" x="409" y="465">address_access_logs imutável (RN-09)</text>
+
+  <rect class="boxWarn" x="395" y="486" width="315" height="68"/>
+  <text class="boxTitle" x="409" y="508">UC09, UC10 e UC11 · Pagamentos (Arquivados)</text>
+  <text class="boxMeta" x="409" y="526">Substituídos por valor de referência combinado no chat</text>
+  <text class="boxMeta" x="409" y="541">Sem tabelas financeiras no schema.sql v5</text>
+
+  <rect class="box" x="760" y="106" width="328" height="90"/>
+  <text class="boxTitle" x="774" y="128">Telas Públicas e Conta (Seções 01 e 02)</text>
+  <text class="boxMeta" x="774" y="147">A01–A12, REC01–04, BLK01–06</text>
+  <text class="boxMeta" x="774" y="164">T_CONTA, T_NOTIF, T_DADOS, T_END, T_EXCL</text>
+  <text class="boxMeta" x="774" y="181">Rastreabilidade: PT-01, PT-02, PT-13 (15 tickets)</text>
+
+  <rect class="box" x="760" y="208" width="328" height="90"/>
+  <text class="boxTitle" x="774" y="230">Telas de Pets e Busca (Seções 03 e 04)</text>
+  <text class="boxMeta" x="774" y="249">P01–P11, PD01–04, BUS01–BUS11, PER01–PER06</text>
+  <text class="boxMeta" x="774" y="266">Rastreabilidade: PT-09, PT-10, PT-14, PT-15</text>
+  <text class="boxMeta" x="774" y="283">Schema: pets, user_addresses, caregiver_profiles</text>
+
+  <rect class="boxCore" x="760" y="310" width="328" height="106"/>
+  <text class="boxTitle" x="774" y="332">Contratação, Chat e Oferta (Seções 05, 07, 08)</text>
+  <text class="boxMeta" x="774" y="351">REQ01–06, SV01t–08t, C01–C11, SELO01–06</text>
+  <text class="boxMeta" x="774" y="368">159 telas em ML3 - FLUXO - SD (103 tutor + 56 cuidador)</text>
+  <text class="boxMeta" x="774" y="385">Schema: 54 tabelas e 21 triggers MySQL (ADR 0003)</text>
+  <text class="boxMeta" x="774" y="402">Entregas M3: DC-01 a DC-04 / DI-001 a DI-018</text>
+
+  <rect class="box" x="760" y="428" width="328" height="126"/>
+  <text class="boxTitle" x="774" y="450">Confiança, Denúncias e Rastreabilidade (Seções 06 e 09)</text>
+  <text class="boxMeta" x="774" y="469">AV01–06, SEC_DEN01–03, SEC_BLK01–03, SEC_ADDR01–02</text>
+  <text class="boxMeta" x="774" y="486">OCL + Triggers de auditoria e reputação (RN-06 a RN-10)</text>
+  <text class="boxMeta" x="774" y="504">Documentação M3: 21 itens ativos (DI-015 ausente,</text>
+  <text class="boxMeta" x="774" y="520">DI-019 removida). Total global: 319 tickets ativos.</text>
+
+  <path class="line" d="M347,139 L395,139"/>
+  <path class="line" d="M347,215 L395,215"/>
+  <path class="lineCore" d="M347,291 L395,291"/>
+  <path class="lineCore" d="M347,367 L395,367"/>
+  <path class="line" d="M347,443 L395,443"/>
+  <path class="lineDash" d="M347,520 L395,520"/>
+
+  <path class="line" d="M710,139 L760,145"/>
+  <path class="line" d="M710,215 L760,245"/>
+  <path class="lineCore" d="M710,291 L760,275"/>
+  <path class="lineCore" d="M710,367 L760,360"/>
+  <path class="line" d="M710,443 L760,475"/>
+  <path class="lineDash" d="M710,520 L738,520 L738,385 L760,385"/>
 </svg>

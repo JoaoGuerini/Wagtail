@@ -22,6 +22,7 @@ Do abrir o aplicativo até o pedido confirmado, com pagamento combinado diretame
 
 ## Catálogo de Telas por Perfil
 
+* [Catálogo completo de tickets de protótipo (PT-01 a PT-16 / TP-001 a TP-080)](../catalogo-telas.md)
 * [Telas Públicas e Onboarding (16 telas — seção 01)](pub/README.md)
 * [Telas do Tutor e Segurança (seções 02 a 06 e 09)](tutor/README.md)
 * [Telas do Cuidador (seções 07 e 08)](cuidador/README.md)

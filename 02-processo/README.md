@@ -47,6 +47,7 @@ Este documento descreve o processo de trabalho adotado pela equipe do **Wagtail*
 
 ## Artefatos relacionados
 
+* [Catálogo consolidado de tickets (M1, M2 e M3 — 319 itens ativos)](tickets.md) — Conferência completa de `RF`/`RNF`, `US`, `PT`/`TP` e `DC`/`DI` por responsável e milestone.
 * [Processo atual (*as-is*) em BPMN](bpmn/README.md) — Como tutores e cuidadores combinam o serviço hoje sem a plataforma.
 * [Métricas do Kanban (M1, M2 e M3)](metricas/README.md) — Indicadores coletados no GitLab e painéis FSQA/FSLab.
 * [Como contribuir e fluxo no repositório](../CONTRIBUTING.md)

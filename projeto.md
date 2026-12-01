@@ -273,8 +273,9 @@ A negociação ocorre em chat interno criptografado, onde o tutor formaliza a so
 | **RF-05** | Conta e Acesso | **Logout e gestão de sessões:** permitir sair da conta, consultar aparelhos conectados e revogar sessões ativas. | Essencial |
 | **RF-06** | Conta e Acesso | **Boas-vindas e onboarding:** apresentar telas introdutórias explicando os papéis de Tutor e Cuidador antes do cadastro. | Importante |
 | **RF-07** | Conta e Acesso | **Validação e unicidade de CPF:** exigir CPF válido e único no cadastro (armazenado criptografado e por `cpf_hash`), impedindo reingresso de CPFs banidos (`banned_cpfs`). | Essencial |
-| **RF-08 / RF-09** | Conta e Acesso | **Gestão de conta e exclusão LGPD:** permitir visualizar/editar dados pessoais, foto/avatar e solicitar exclusão da conta e dos dados pessoais (`data_deletion_requests`). | Importante |
-| **RF-10 / RF-11 / RF-13** | Localização | **Localização e endereço de referência:** cadastrar endereço de referência com coordenadas (`user_addresses`), buscar por posição atual (GPS) ou referência escolhida e manter o endereço exato oculto até confirmação do serviço. | Essencial |
+| **RF-08 / RF-09 / RF-10 / RF-11** | Conta e Acesso | **Gestão de conta:** permitir visualizar/editar dados pessoais (`users`), foto/avatar (`avatar_url`) e trocar a senha autenticado com verificação de força. | Importante |
+| **RF-12** | Conta e Acesso | **Exclusão de conta (LGPD):** permitir solicitar exclusão da conta e dos dados pessoais informando impactos e gravando pedido formal em `data_deletion_requests`. | Importante |
+| **RF-13** | Conta e Acesso | **Endereço de referência:** cadastrar e atualizar endereço de referência com coordenadas (`user_addresses`) mantendo o endereço exato oculto até confirmação do serviço. | Essencial |
 | **RF-14** | Meus Pets | **Cadastrar pet:** registrar pet em fluxo guiado de 7 passos (foto, nome, nascimento exato/estimado, espécie, raça, porte, temperamento, alergias e medicações). | Essencial |
 | **RF-15** | Meus Pets | **Listar pets:** exibir os pets cadastrados pelo tutor em grade com resumo de espécie, idade e alertas médicos. | Essencial |
 | **RF-16** | Meus Pets | **Detalhes do pet:** apresentar ficha completa com temperamento, alergias e necessidades médicas. | Essencial |
@@ -291,7 +292,7 @@ A negociação ocorre em chat interno criptografado, onde o tutor formaliza a so
 | **RF-30** | Oferta de Serviço | **Editar e pausar perfil:** atualizar biografia/configurações e pausar temporariamente o recebimento de novos pedidos (`is_active`, `pause_ends_at`). | Importante |
 | **RF-31** | Oferta de Serviço | **Espécies atendidas:** definir quais espécies o cuidador aceita e descrever experiência específica (`caregiver_species`). | Essencial |
 | **RF-32** | Oferta de Serviço | **Granularidade e bloqueios de agenda:** definir granularidade (`hour`, `day`, `week`), mínimo de unidades e bloqueios pontuais de indisponibilidade (`caregiver_unavailability`). | Importante |
-| **RF-33 / RF-34** | Oferta de Serviço | **Tipos de serviço e busca/entrega:** oferecer hospedagem, passeio e visita (`service_types`) e indicar disponibilidade de busca e entrega do pet (`offers_pickup_delivery`, `pickup_mode`). | Essencial |
+| **RF-33 / RF-34** | Negociação / Pagamentos | **Tipos de serviço e busca/entrega (`RF-34` adaptado — `ADR 0001`):** oferecer hospedagem, creche, passeio e visita (`service_types`) e indicar disponibilidade/valor de referência de busca e entrega (`offers_pickup_delivery`, `pickup_mode`) combinados no chat, sem cobrança in-app. *(Nota: os antigos `RF-54` a `RF-61` de pagamentos in-app foram removidos na `ADR 0001`; ver [tickets](02-processo/tickets.md)).* | Essencial |
 | **RF-35** | Negociação | **Chat interno em tempo real:** trocar mensagens de texto criptografadas e fotos (`conversations`, `messages`) com histórico, tratamento de falha offline e sem expor telefone pessoal. | Essencial |
 | **RF-36** | Negociação | **Solicitação formal de serviço:** montar, revisar e enviar proposta de serviço vinculada ao chat com pet(s), período, serviço, busca/entrega e valor estimado (`services`, `service_pets`). | Essencial |
 | **RF-37** | Negociação | **Aceite ou recusa da solicitação:** permitir ao cuidador aceitar o pedido ou recusar informando motivo (`schedule_full`, `pet_incompatible`, `other`). | Essencial |
@@ -315,8 +316,9 @@ A negociação ocorre em chat interno criptografado, onde o tutor formaliza a so
 | **RNF-01** | Usabilidade mobile-first | Interface projetada para smartphones (`393×852`), com alvos de toque adequados, passos guiados para cadastros longos e feedback claro de validação e estados vazios (`US-098`, `US-099`). |
 | **RNF-02** | Identidade visual por papel | Diferenciação visual inequívoca entre papéis na mesma estrutura de componentes: roxo (`#3C0576`) para Tutor, verde (`#1F3029`) para Cuidador e amarelo/neutros (`#FFD85E`) para área comum (`US-100`, `US-101`). |
 | **RNF-03** | Geolocalização resiliente | A busca por proximidade deve utilizar GPS quando autorizado e aplicar fallback automático para o endereço de referência cadastrado quando a permissão for negada, informando qual referência está ativa (`US-132`, `US-133`). |
-| **RNF-04** | Integridade e auditoria no banco | Regras críticas (imutabilidade de termos e logs de endereço, faixa de notas 1–5, escopo de tags, bloqueio de desativação de notificações essenciais e histórico de status de serviços) devem ser garantidas por triggers e chaves no SGBD MySQL (`petssiter.sql`). |
-| **RNF-05** | Privacidade e conformidade LGPD | Senhas armazenadas em hash; CPF, endereço completo e mensagens criptografados (`BLOB`/`VARBINARY`); registro de aceite de termos com IP e suporte a solicitação de exclusão de dados (`US-102`, `US-103`, Lei nº 13.709/2018). |
+| **RNF-04** | Chat em tempo real | Entrega e atualização em tempo real das mensagens entre tutor e cuidador (`conversations`, `messages`), com status de recebimento e leitura (`US-134`, `US-135`). |
+| **RNF-05** | Privacidade e conformidade LGPD | Senhas armazenadas em hash; CPF, endereço completo e mensagens criptografados (`BLOB`/`VARBINARY`); registro de aceite de termos com IP, suporte a solicitação de exclusão de dados (`US-102`, `US-103`, Lei nº 13.709/2018) e integridade/auditoria garantidas no MySQL por 21 triggers (`06-banco-de-dados/schema.sql`, `ADR 0003`). |
+| ~~**RNF-06**~~ | Segurança de pagamento *(Removido — `ADR 0001`)* | Tokenização e conformidade PCI-DSS para cartão (`US-068`, `US-069`), **removido** após a retirada de pagamentos internos na Milestone 3. |
 
 ## Regras de Negócio
 
@@ -335,20 +337,22 @@ A negociação ocorre em chat interno criptografado, onde o tutor formaliza a so
 
 ## Rastreabilidade
 
-| ÁREA DO SITE MAP | PERFIL | REQUISITOS | HISTÓRIAS DE USUÁRIO (EXEMPLOS) | SEÇÃO NO PROTÓTIPO (`ML3 - FLUXO - SD`) | TABELAS PRINCIPAIS (`petssiter.sql`) |
+> Consolidação integral dos **319 tickets ativos** (`61 RF` + `6 RNF` + `135 US` + `16 PT` + `80 TP` + `4 DC` + `17 DI`) em [02-processo/tickets.md](02-processo/tickets.md), [04-prototipo/catalogo-telas.md](04-prototipo/catalogo-telas.md) e [07-rastreabilidade/matriz.md](07-rastreabilidade/matriz.md).
+
+| ÁREA DO SITE MAP | PERFIL | REQUISITOS | HISTÓRIAS DE USUÁRIO (EXEMPLOS) | SEÇÃO NO PROTÓTIPO (`ML3 - FLUXO - SD`) | TABELAS PRINCIPAIS (`06-banco-de-dados/schema.sql`) |
 |:---|:---|:---|:---|:---|:---|
 | Entrada e Acesso | Visitante / Ambos | RF-01 a RF-07 | US-001 a US-014 | `01 · Boas-vindas, Cadastro e Login` | `users`, `user_roles`, `user_sessions`, `verification_codes`, `user_term_acceptances` |
-| Conta, Notificações e LGPD | Ambos | RF-08, RF-09, RF-50, RF-53 | US-096, US-097, US-130, US-131 | `02 · Hubs do Tutor, Conta, Notificações e Privacidade` | `user_addresses`, `address_access_logs`, `notifications`, `notification_preferences`, `data_deletion_requests` |
-| Meus Pets | Tutor | RF-14 a RF-19 | US-071, US-074, US-075, US-078, US-079 | `03 · Meus Pets` | `pets`, `species`, `pet_allergies`, `pet_medications`, `pet_temperaments` |
-| Busca e Perfil do Cuidador | Tutor | RF-10, RF-11, RF-20 a RF-24, RF-29 | US-023, US-037, US-038, US-124, US-125, US-132, US-133 | `04 · Busca, Localização, Filtros e Perfil` | `caregiver_profiles`, `caregiver_services`, `search_alerts`, `favorite_caregivers` |
-| Chat e Solicitação | Ambos | RF-35 a RF-39 | US-039 a US-049 | `05 · Chat Interno e Solicitação de Serviço` | `conversations`, `messages`, `services`, `service_pets`, `compat_block_attempts` |
-| Ciclo de Vida, Termos e Avaliação | Tutor e Cuidador | RF-40 a RF-47 | US-050, US-051, US-052, US-053 | `06 · Ciclo Tutor (5 Fases)` e `07 · Ciclo Cuidador (5 Fases)` | `service_status_history`, `service_term_acceptances`, `service_pet_reports`, `caregiver_reviews`, `tutor_reviews`, `pet_reviews` |
-| Oferta, Agenda e Selo | Cuidador | RF-25 a RF-34, RF-49 | US-015 a US-036, US-094 | `08 · Hubs do Cuidador, Agenda, Oferta e Selo` | `caregiver_weekly_availability`, `caregiver_unavailability`, `caregiver_species`, `caregiver_sizes`, `badge_requests` |
-| Segurança e Moderação | Ambos / Staff | RF-51, RF-52, RF-53 | US-126 a US-129 | `09 · Segurança, Denúncia, Bloqueio e LGPD` | `reports`, `report_evidence`, `user_blocks`, `account_blocks`, `banned_cpfs`, `disputes` |
+| Conta, Notificações e LGPD | Ambos | RF-08 a RF-12, RF-48, RF-50, RF-53 | US-096, US-097, US-104 a US-113, US-130, US-131 | `02 · Hubs do Tutor, Conta, Notificações e Privacidade` | `user_addresses`, `address_access_logs`, `notifications`, `notification_preferences`, `data_deletion_requests` |
+| Meus Pets | Tutor | RF-14 a RF-19 | US-070 a US-081 | `03 · Meus Pets` | `pets`, `species`, `pet_allergies`, `pet_medications`, `pet_temperaments` |
+| Busca e Perfil do Cuidador | Tutor | RF-13, RF-20 a RF-24, RF-29, RNF-03 | US-037, US-038, US-114 a US-125, US-132, US-133 | `04 · Busca, Localização, Filtros e Perfil` | `caregiver_profiles`, `caregiver_services`, `search_alerts`, `favorite_caregivers` |
+| Chat e Solicitação | Ambos | RF-35 a RF-39, RNF-04 | US-039 a US-049, US-134, US-135 | `05 · Chat Interno e Solicitação de Serviço` | `conversations`, `messages`, `services`, `service_pets`, `compat_block_attempts` |
+| Ciclo de Vida, Termos e Avaliação | Tutor e Cuidador | RF-40 a RF-47 | US-050 a US-055, US-082 a US-091 | `06 · Ciclo Tutor (5 Fases)` e `07 · Ciclo Cuidador (5 Fases)` | `service_status_history`, `service_term_acceptances`, `service_pet_reports`, `caregiver_reviews`, `tutor_reviews`, `pet_reviews` |
+| Oferta, Agenda e Selo | Cuidador | RF-25 a RF-34, RF-49 | US-015 a US-030, US-035, US-036, US-094, US-095 | `08 · Hubs do Cuidador, Agenda, Oferta e Selo` | `caregiver_weekly_availability`, `caregiver_unavailability`, `caregiver_species`, `caregiver_sizes`, `badge_requests` |
+| Segurança e Moderação | Ambos / Staff | RF-51, RF-52, RF-53, RNF-05 | US-102, US-103, US-126 a US-131 | `09 · Segurança, Denúncia, Bloqueio e LGPD` | `reports`, `report_evidence`, `user_blocks`, `account_blocks`, `banned_cpfs`, `disputes` |
 
 ## User Stories
 
-Principais histórias de usuário representativas do fluxo do **Wagtail** (de um backlog consolidado com mais de 100 histórias ativas após remoção do épico de pagamentos):
+Principais histórias de usuário representativas do fluxo do **Wagtail** — catálogo integral com todas as **135 histórias** (`US-001` a `US-135`, sendo `115` ativas, `2` adaptadas em `US-029`/`US-030` e `18` removidas pela `ADR 0001` em `US-031`–`US-034` e `US-056`–`US-069`) publicado em [03-requisitos/historias-de-usuario.md](03-requisitos/historias-de-usuario.md):
 
 * **US-001 (RF-01 / RF-07) — Criar conta com CPF:** Como visitante, quero me cadastrar com nome, contato, CPF válido e senha para acessar a plataforma com segurança.
   * *Critério de aceite:* Dado um CPF não cadastrado e não presente em `banned_cpfs`, quando concluo os 3 passos e aceito os termos de uso, então minha conta é criada com CPF criptografado e aceite registrado em `user_term_acceptances`.
@@ -424,7 +428,7 @@ A página **`ML3 - FLUXO - SD`** consolida **159 telas** em 9 seções já adapt
 |:---:|:---:|:---:|
 | ![Meus Pets](img/prototipo/07_meus_pets.png) | ![Detalhes do Pet](img/prototipo/08_detalhes_pet.png) | ![Revisão do Cadastro](img/prototipo/09_cadastro_pet_revisao.png) |
 
-### 04 · Busca, Filtros e Perfil do Cuidador (`RF-10`, `RF-11`, `RF-24`, `RF-29`, `RF-33`, `RF-38` · 18 telas)
+### 04 · Busca, Filtros e Perfil do Cuidador (`RF-13`, `RF-20` a `RF-24`, `RF-29`, `RF-33`, `RF-38`, `RNF-03` · 18 telas)
 
 | Cuidadores Disponíveis (`B03`) | Perfil com Selo (`B07b`) |
 |:---:|:---:|

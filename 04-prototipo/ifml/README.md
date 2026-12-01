@@ -12,7 +12,7 @@ Modela o percurso desde a definição de parâmetros de busca (com GPS ou fallba
 
 ![Modelo IFML — Busca para Solicitação](../../img/ifml_busca_solicitacao.png)
 
-* **Requisitos associados:** `RF-10`, `RF-11`, `RF-20` a `RF-24`, `RF-35`, `RF-36`, `RF-38`, `RNF-03`.
+* **Requisitos associados:** `RF-13`, `RF-20` a `RF-24`, `RF-35`, `RF-36`, `RF-38`, `RNF-03`, `RNF-04`.
 * **Tabelas envolvidas:** `caregiver_profiles`, `caregiver_services`, `search_alerts`, `conversations`, `messages`, `services`, `service_pets`, `compat_block_attempts`.
 
 ---

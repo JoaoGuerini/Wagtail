@@ -1,54 +1,39 @@
-# Backlog Priorizado — Wagtail (Petsitter de Bairro)
+# Backlog Priorizado e Épicos do Wagtail
 
-Fábrica de Software I · CST em ADS · IFRO Campus Vilhena · 2026/2.
+Visão consolidada do backlog oficial da **Milestone 1** (**67 work items**: `61 RF` + `6 RNF`; **135 issues**: `US-001` a `US-135`), conciliada com as decisões arquiteturais da **Milestone 3** (`ADR 0001` e `ADR 0002`). Ver detalhes em [Catálogo de Tickets](../02-processo/tickets.md).
 
-Backlog consolidado por épico, prioridade e milestone, já atualizado com a decisão de remoção do fluxo de pagamentos dentro do aplicativo ([ADR 0001](../adr/0001-remocao-pagamentos-no-aplicativo.md)).
+## Estrutura por Épicos (Tickets M1)
 
-## 1. Épicos ativos
+| Épico | Work Items (`RF` / `RNF`) | Histórias (`US`) | Qtd. Ativa M3 | Status na Milestone 3 |
+|:---|:---|:---|---:|:---|
+| **1. Conta e Acesso** | `RF-01` a `RF-13` (13) | `US-001`–`US-014`, `US-104`–`US-115` (26) | 13 WI / 26 US | Ativo (`RF-02`/`US-004` evoluíram para conta única `ADR 0002`) |
+| **2. Meus Pets** | `RF-14` a `RF-19` (6) | `US-070`–`US-081` (12) | 6 WI / 12 US | Ativo integralmente |
+| **3. Descoberta** | `RF-20` a `RF-24`, `RNF-03` (6) | `US-116`–`US-125`, `US-132`–`US-133` (12) | 6 WI / 12 US | Ativo integralmente |
+| **4. Oferta de Serviço** | `RF-25` a `RF-27`, `RF-30` a `RF-32` (6) | `US-015`–`US-026` (12) | 6 WI / 12 US | Ativo integralmente |
+| **5. Confiança** | `RF-28`, `RF-29`, `RF-43` a `RF-47` (7) | `US-035`–`US-038`, `US-082`–`US-091` (14) | 7 WI / 14 US | Ativo integralmente |
+| **6. Negociação** | `RF-33`, `RF-35` a `RF-42`, `RNF-04` (10) | `US-027`–`US-028`, `US-039`–`US-055`, `US-134`–`US-135` (21) | 10 WI / 21 US | Ativo integralmente |
+| **7. Acompanhamento** | `RF-48` a `RF-50` (3) | `US-092`–`US-097` (6) | 3 WI / 6 US | Ativo integralmente |
+| **8. Experiência** | `RNF-01`, `RNF-02` (2) | `US-098`–`US-101` (4) | 2 WI / 4 US | Ativo integralmente |
+| **9. Conformidade** | `RF-51` a `RF-53`, `RNF-05`, ~~`RNF-06`~~ (5) | `US-102`–`US-103`, `US-126`–`US-131`, ~~`US-068`–`US-069`~~ (10) | 4 WI / 8 US | Ativo exceto `RNF-06` (`US-068`, `US-069`) removido na `ADR 0001` |
+| **10. Pagamentos (`ADR 0001`)** | `RF-34` *(Adaptado)*, ~~`RF-54` a `RF-61`~~ (9) | `US-029`–`US-030` *(Adapt.)*, ~~`US-031`–`US-034`, `US-056`–`US-067`~~ (18) | 1 WI adaptado / 2 US | `RF-34` adaptado para referência; `RF-54` a `RF-61` removidos |
+| **Total M1** | **67 WI (`61 RF + 6 RNF`)** | **135 US (`US-001` a `US-135`)** | **58 WI / 117 US ativas** | `9 WI` + `18 US` removidos na `ADR 0001` |
 
-| Épico | Requisitos | Casos de uso | Prioridade | Marco principal | Status |
-|---|---|---|---|---|---|
-| **Conta, Acesso, CPF e Papéis** | `RF-01` a `RF-09` | — *(onboarding / conta)* | Essencial | M1 (especificação) / M2 (protótipo) / M3 (SQL) | Consolidado |
-| **Localização e Endereço de Referência** | `RF-10`, `RF-11`, `RF-13`, `RNF-03` | `UC02` | Essencial | M1 / M2 / M3 | Consolidado |
-| **Gestão de Pets (Meus Pets)** | `RF-14` a `RF-19` | `UC01` | Essencial / Importante / Desejável | M1 / M2 / M3 | Consolidado |
-| **Busca Geolocalizada e Compatibilidade** | `RF-20` a `RF-24` | `UC02` | Essencial | M1 / M2 / M3 | Consolidado |
-| **Oferta, Agenda e Filtros do Cuidador** | `RF-25` a `RF-27`, `RF-30` a `RF-34`, `RF-49` | `UC05` | Essencial / Importante | M1 / M2 / M3 | Consolidado |
-| **Selo Profissional e Confiança** | `RF-28`, `RF-29` | `UC02`, `UC05` | Importante | M2 / M3 | Consolidado |
-| **Chat Interno e Solicitação Formal** | `RF-35` a `RF-39` | `UC03`, `UC06` | Essencial | M1 / M2 / M3 | Consolidado |
-| **Termos de Responsabilidade e Confirmação** | `RF-40` a `RF-42` | `UC08` | Essencial | M2 / M3 | Consolidado |
-| **Retorno sobre o Pet e Avaliação Mútua** | `RF-43` a `RF-47` | `UC04`, `UC06`, `UC07` | Essencial / Importante | M2 / M3 | Consolidado |
-| **Painéis, Notificações, Segurança e LGPD** | `RF-48`, `RF-50` a `RF-53`, `RNF-05` | — *(transversal)* | Essencial / Importante | M1 / M2 / M3 | Consolidado |
+## Distribuição de Responsabilidade no Backlog (M1)
 
----
+| Integrante | Requisitos (`RF` + `RNF`) | Histórias (`US`) | Total M1 |
+|:---|---:|---:|---:|
+| **Amara** | 17 (`RF-01`–`07`, `RF-25`–`27`, `RF-30`–`34`, `RF-54`, `RF-61`) | 34 (`US-001`–`US-034`) | **51** |
+| **Erick** | 17 (`RF-28`–`29`, `RF-35`–`42`, `RF-55`–`60`, `RNF-06`) | 35 (`US-035`–`US-069`) | **52** |
+| **João G.** | 17 (`RF-14`–`19`, `RF-43`–`50`, `RNF-01`, `RNF-02`, `RNF-05`) | 34 (`US-070`–`US-103`) | **51** |
+| **Mariana** | 16 (`RF-08`–`13`, `RF-20`–`24`, `RF-51`–`53`, `RNF-03`, `RNF-04`) | 32 (`US-104`–`US-135`) | **48** |
+| **Total** | **67** | **135** | **202** |
 
-## 2. Distribuição por Milestone
+## Marcos de Execução e Evolução do Escopo
 
-| Milestone | Foco no Backlog | Situação |
-|---|---|---|
-| **Milestone 1 (15/09/2026)** | Elicitação do minimundo, definição dos épicos, `RF-01`–`RF-53`, `RNF-01`–`RNF-05`, histórias de usuário, personas, jornadas, PM Canvas e métricas iniciais. | Concluído |
-| **Milestone 2 (20/10/2026)** | Evolução de `RN-02` (conta única com múltiplos papéis), Site Map, 30 componentes reutilizáveis, wireframes/protótipo no Figma, IFML, UML (Casos de Uso, Classes, Atividades, Sequência) e modelo lógico inicial. | Concluído |
-| **Milestone 3 (08/12/2026)** | Remoção definitiva do épico de pagamentos no app, consolidação das **159 telas** em `ML3 - FLUXO - SD`, refinamento final do banco (`54 tabelas` e `21 triggers` em `schema.sql`), rastreabilidade completa e documentação final. | Em andamento |
-
----
-
-## 3. Itens removidos do escopo (Milestone 1 → Milestone 3)
-
-Os itens abaixo pertenciam ao épico original de **Pagamentos no App** e foram formalmente retirados do escopo vigente:
-
-| ID Original | Item removido | Substituição no fluxo atual |
-|---|---|---|
-| `RF-54` | Forma de pagamento do tutor | Pagamento combinado diretamente entre tutor e cuidador no chat interno (`RN-03`). |
-| `RF-55` | Pagamento do serviço | Valor de referência exibido no resumo da solicitação (`services.total_amount_cents`), sem transação no app. |
-| `RF-56` | Repasse ao cuidador | Removido (sem intermediação financeira pela plataforma). |
-| `RF-57` | Comprovante financeiro | Removido. |
-| `RF-58` | Estorno / reembolso | Removido. |
-| `RF-59` | Cobrança extra (`extra_charges` / `service_fee_changes`) | Removido (tabelas excluídas do `schema.sql` final). |
-| `RF-60` | Histórico financeiro | Removido. |
-| `RF-61` | Dados de recebimento do cuidador (`payout_accounts`) | Removido. |
-
-## Veja também
-
-* [Requisitos Funcionais](requisitos-funcionais.md)
-* [Histórias de Usuário](historias-de-usuario.md)
-* [ADR 0001 — Remoção de pagamentos no aplicativo](../adr/0001-remocao-pagamentos-no-aplicativo.md)
-* [Entregas por milestone](../09-entregas/milestone-3.md)
+1. **Milestone 1 (22/06 a 15/09/2026) — Concepção e Requisitos:** PM Canvas, RFP, `67` work items (`RF-01`–`RF-61` e `RNF-01`–`RNF-06`), `135` histórias de usuário (`US-001`–`US-135`), backlog e BPMN *as-is*.
+2. **Milestone 2 (15/09 a 20/10/2026) — Prototipação e Modelagem Inicial:** `16` work items (`PT-01`–`PT-16`), `80` telas/tickets (`TP-001`–`TP-080`), wireframes iniciais, Site Map, UML e `schema_v2` (incluiu telas de pagamento depois descontinuadas).
+3. **Milestone 3 (21/10 a 08/12/2026) — Consolidação sem Pagamento in-app:**
+   * Remoção de `RF-54` a `RF-61` e `RNF-06` (`18 US`, `7 TP` e `UC09`–`UC11`) conforme [ADR 0001](../adr/0001-remocao-pagamentos-no-aplicativo.md).
+   * Adaptação de `RF-34` (`US-029`, `US-030`, `TP-018`) apenas como referência combinada no chat.
+   * Evolução de `RF-02`/`US-004` para conta única multi-perfil (`user_roles`) conforme [ADR 0002](../adr/0002-conta-unica-com-multiplos-papeis.md).
+   * Consolidação do protótipo único (`ML3 - FLUXO - SD` — 159 telas), banco MySQL v5 (`54 tabelas`, `21 triggers`) e entrega final `DC-01` a `DC-04` (`DI-001` a `DI-018`).

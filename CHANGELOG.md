@@ -8,7 +8,8 @@ Registro das entregas e evoluções da documentação do **Wagtail — Petsitter
 * **Remoção do processamento de pagamentos no app (`ADR 0001`):** remoção definitiva de `RF-54`–`RF-61` e das tabelas financeiras, mantendo valores de referência e orientando o acerto direto pelo chat.
 * **Banco de dados final (`v5`):** consolidação de [06-banco-de-dados/schema.sql](06-banco-de-dados/schema.sql) e [06-banco-de-dados/dicionario-de-dados.md](06-banco-de-dados/dicionario-de-dados.md) com **54 tabelas**, **398 colunas**, **99 FKs** e **21 triggers**, além do [modelo-conceitual.svg](06-banco-de-dados/modelo-conceitual.svg).
 * **Modelagem OCL, Rastreabilidade e Qualidade:** formalização de invariantes OCL (`INV-01`–`INV-08`), registro de divergências M2 → M3, matriz de rastreabilidade ponta a ponta, catálogo transparente de lacunas (`L-01`–`L-07`), monitorias e retrospectiva SWEBOK.
-* **Pendente para encerramento (08/12 e 15/12/2026):** métricas finais da M3, reexportação visual dos PNGs de EER (`L-02`), registro da monitoria presencial e retrospectiva pós-banca.
+* **Sincronização Integral dos Tickets (M1–M3):** consolidação dos **319 tickets ativos** (`87` work items + `232` issues) em [02-processo/tickets.md](02-processo/tickets.md), catálogo integral das **135 histórias de usuário** (`US-001`–`US-135`, resolvendo `L-06`), catálogo dos **80 tickets de protótipo** ([04-prototipo/catalogo-telas.md](04-prototipo/catalogo-telas.md)) e mapeamento completo de `DC-01`–`DC-04` / `DI-001`–`DI-018` (`DI-015` ausente e `DI-019` removida).
+* **Pendente para encerramento (08/12 e 15/12/2026):** métricas finais da M3, detalhamento dedicado de `DI-005` (índices v3), slides finais (`DI-018`), reexportação visual dos PNGs de EER (`L-02`), registro da monitoria presencial e retrospectiva pós-banca.
 
 ## [Milestone 2 — Prototipação, UML e Banco Inicial] (15/09 a 20/10/2026 · Concluído)
 

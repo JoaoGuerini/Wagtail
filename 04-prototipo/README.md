@@ -14,6 +14,7 @@ A cor identifica imediatamente em qual papel o usuário está atuando dentro do 
 
 ## Documentação de Telas
 
+* [Catálogo de telas e tickets de protótipo (PT-01 a PT-16 / TP-001 a TP-080)](catalogo-telas.md)
 * [Visão geral dos wireframes, Site Map e componentes](wireframes/README.md)
 * [Telas públicas, boas-vindas, cadastro e login](wireframes/pub/README.md)
 * [Fluxo do Tutor (103 telas — seções 01 a 06 e 09)](wireframes/tutor/README.md)

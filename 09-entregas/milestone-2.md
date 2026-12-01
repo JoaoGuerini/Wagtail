@@ -9,7 +9,7 @@ Checklist de verificação dos artefatos de prototipação, interação, modelag
 | Feito | Entrega | Artefato | Critério verificado |
 |---|---|---|---|
 | [x] | Site Map e Componentes | [site-map.md](../04-prototipo/site-map.md), [site_map.png](../img/wireframes/site_map.png), [componentes.png](../img/wireframes/componentes.png) | Navegação por papel (roxo/verde/amarelo) e 30 componentes reutilizáveis |
-| [x] | Wireframes e Protótipo | [04-prototipo/README.md](../04-prototipo/README.md), [pub](../04-prototipo/wireframes/pub/README.md), [tutor](../04-prototipo/wireframes/tutor/README.md), [cuidador](../04-prototipo/wireframes/cuidador/README.md) | Fluxos separados de entrada, Tutor e Cuidador no Figma |
+| [x] | Wireframes e Protótipo | [04-prototipo/README.md](../04-prototipo/README.md), [catalogo-telas.md](../04-prototipo/catalogo-telas.md), [pub](../04-prototipo/wireframes/pub/README.md), [tutor](../04-prototipo/wireframes/tutor/README.md), [cuidador](../04-prototipo/wireframes/cuidador/README.md) | `16` work items (`PT-01`–`PT-16`) e `80` tickets (`TP-001`–`TP-080` — `96` itens M2) no Figma |
 | [x] | Modelos IFML | [04-prototipo/ifml/README.md](../04-prototipo/ifml/README.md) | Fluxos críticos de busca/solicitação e cadastro do pet |
 | [x] | Casos de Uso | [05-modelagem/casos-de-uso/README.md](../05-modelagem/casos-de-uso/README.md) | `UC01` a `UC08` especificados com diagrama geral |
 | [x] | Diagrama de Classes (6 domínios) | [05-modelagem/classes/README.md](../05-modelagem/classes/README.md), [HTML](../05-modelagem/classes/diagrama-uml-classes.html), [PDF](../05-modelagem/classes/diagrama-uml-classes.pdf) | Visão geral e módulos detalhados em SVG/PNG |

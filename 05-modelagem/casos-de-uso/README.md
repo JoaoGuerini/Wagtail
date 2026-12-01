@@ -22,7 +22,7 @@ Este documento descreve as interações dos atores com a plataforma **Wagtail**.
 | ID | Caso de Uso | Ator(es) | Relacionamentos | Requisitos Associados |
 |:---|:---|:---|:---|:---|
 | **UC01** | Cadastrar pet | Tutor | — | RF-14 a RF-19 |
-| **UC02** | Buscar cuidadores | Tutor | `«include»` Filtrar por compatibilidade | RF-10, RF-11, RF-20 a RF-24, RF-29, RF-31, RF-33 |
+| **UC02** | Buscar cuidadores | Tutor | `«include»` Filtrar por compatibilidade | RF-13, RF-20 a RF-24, RF-29, RF-31, RF-33, RNF-03 |
 | **UC03** | Solicitar serviço via chat | Tutor | `«extend»` Cancelar solicitação | RF-35, RF-36, RF-38, RF-39 |
 | **UC04** | Avaliar prestação de serviço | Tutor | — | RF-43, RF-46 |
 | **UC05** | Configurar perfil e agenda | Cuidador | — | RF-25 a RF-32, RF-34, RF-49 |
@@ -114,3 +114,9 @@ Este documento descreve as interações dos atores com a plataforma **Wagtail**.
   1. Cada parte abre o termo de responsabilidade composto pelas seções de `terms_sections` e realiza a leitura integral até o final (`read_completed_at`).
   2. Confirma o aceite; o sistema grava um registro imutável em `service_term_acceptances` (com `party`, `terms_version_id`, `accepted_at` e `ip_address`), validado pelas triggers `trg_check_service_term_acceptance`, `trg_term_acceptances_no_update` e `trg_term_acceptances_no_delete`.
   3. Quando ambos (`tutor` e `caregiver`) tiverem aceitado, o serviço avança automaticamente de `accepted` para `confirmed`, liberando a consulta controlada ao endereço (auditada em `address_access_logs`) e a combinação do pagamento no chat.
+
+---
+
+### Casos de Uso Arquivados na Milestone 3 (`UC09` a `UC11` — `ADR 0001`)
+
+Os tickets originais da Milestone 1 citavam `UC09` (`RF-54 · Forma de pagamento do tutor`), `UC10` (`RF-55 · Pagamento do serviço`) e `UC11` (`RF-56 · Repasse ao cuidador`). Com a aprovação da [ADR 0001](../../adr/0001-remocao-pagamentos-no-aplicativo.md), esses três casos de uso financeiros foram arquivados e não integram o modelo UML vigente (`UC01` a `UC08`).

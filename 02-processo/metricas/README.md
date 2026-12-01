@@ -65,12 +65,24 @@ Kanban no GitLab no intervalo de 15/09 a 20/10/2026 (123 dias desde a criação 
 
 ---
 
-## Milestone 3 (21/10 a 08/12/2026) — *Pendente*
+## Milestone 3 (21/10 a 08/12/2026) — *Pendente de fechamento*
 
-> **Status:** Em elaboração. O fechamento da **Milestone 3** está previsto para **08/12/2026**. Os números finais do GitLab (Throughput, Lead Time, Cycle Time, WIP e eventual export CSV das issues da M3) serão registrados aqui após o encerramento do marco, sem estimativas ou dados fabricados.
+> **Status:** Em elaboração. O fechamento da **Milestone 3** está previsto para **08/12/2026**. Os números finais de execução do GitLab (Throughput, Lead Time, Cycle Time, WIP e eventual export CSV das issues da M3) serão registrados aqui após o encerramento do marco, sem estimativas ou dados fabricados.
+
+### Resumo dos tickets planejados nos três painéis (`319` itens ativos)
+
+Para rastreabilidade entre os quadros planejados pela equipe e as entregas consolidadas em [tickets.md](../tickets.md):
+
+| Painel / Milestone | Work Items | Issues | Total Ativo | Observação |
+|---|---:|---:|---:|:---|
+| **Milestone 1** (Requisitos e US) | 67 (`61 RF + 6 RNF`) | 135 (`US-001` a `US-135`) | **202** | Inclui `8 RF + 1 RNF + 18 US` removidos depois na `ADR 0001` |
+| **Milestone 2** (Protótipos) | 16 (`PT-01` a `PT-16`) | 80 (`TP-001` a `TP-080`) | **96** | Inclui `7` telas financeiras removidas na `ADR 0001` |
+| **Milestone 3** (Documentação) | 4 (`DC-01` a `DC-04`) | 17 (`DI-001` a `DI-014`, `DI-016` a `DI-018`) | **21** | `DI-015` ausente; `DI-019` oculta/removida |
+| **Total planejado** | **87** | **232** | **319** | Detalhamento completo em [tickets.md](../tickets.md) |
 
 ## Veja também
 
+* [Catálogo consolidado de tickets (319 itens ativos)](../tickets.md)
 * [Processo de desenvolvimento (Kanban)](../README.md)
 * [Retrospectiva final e aprendizados](../../08-qualidade/retrospectiva-final.md)
 * [Entregas M1](../../09-entregas/milestone-1.md) · [M2](../../09-entregas/milestone-2.md) · [M3](../../09-entregas/milestone-3.md)

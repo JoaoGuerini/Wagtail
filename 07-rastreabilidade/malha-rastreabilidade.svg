@@ -1,89 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 320" width="980" height="320" role="img" aria-label="Malha de rastreabilidade completa do Wagtail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" role="img" aria-label="Malha de Rastreabilidade do Wagtail">
   <defs>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
-    </marker>
     <style>
-      .title { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
-      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
-      .node-title { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
-      .node-body { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
-      .node-count { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #3c0576; }
-      .note { font: 400 11px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .bg { fill: #FAFAFA; }
+      .title { font: 700 20px 'Segoe UI', Arial, sans-serif; fill: #1F2A1C; }
+      .subtitle { font: 400 13px 'Segoe UI', Arial, sans-serif; fill: #556052; }
+      .card { fill: #FFFFFF; stroke: #9CB192; stroke-width: 1.6; rx: 10; }
+      .cardGreen { fill: #EEF4EC; stroke: #3D6B35; stroke-width: 1.8; rx: 10; }
+      .cardWarn { fill: #FFF4EC; stroke: #C96A2B; stroke-width: 1.5; rx: 10; }
+      .h { font: 700 14px 'Segoe UI', Arial, sans-serif; fill: #1F2A1C; }
+      .b { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #465244; }
+      .k { font: 700 22px 'Segoe UI', Arial, sans-serif; fill: #3D6B35; }
+      .arrow { stroke: #3D6B35; stroke-width: 2; fill: none; }
     </style>
   </defs>
+  <rect class="bg" width="1120" height="560"/>
+  <text class="title" x="32" y="38">Wagtail — Malha Completa de Rastreabilidade (319 Tickets Ativos · M1 a M3)</text>
+  <text class="subtitle" x="32" y="60">Sincronização integral entre Tickets (M1/M2/M3), Requisitos, Histórias, Protótipo, Modelagem UML e Banco MySQL v5</text>
 
-  <rect width="980" height="320" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
-  <text x="26" y="34" class="title">Malha de Rastreabilidade — Wagtail (Petsitter de Bairro)</text>
-  <text x="26" y="54" class="sub">Elo completo entre visão de negócio, requisitos, protótipo Figma, modelagem UML/OCL e esquema físico MySQL</text>
+  <rect class="card" x="32" y="88" width="244" height="145"/>
+  <text class="k" x="48" y="122">61 RF + 6 RNF</text>
+  <text class="h" x="48" y="148">Milestone 1 · Requisitos</text>
+  <text class="b" x="48" y="170">135 Histórias (US-001 a US-135)</text>
+  <text class="b" x="48" y="188">57 ativos + RF-34 adaptado</text>
+  <text class="b" x="48" y="206">8 RF + RNF-06 removidos (ADR 0001)</text>
 
-  <!-- Node 1 -->
-  <rect x="24" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#3c0576" stroke-width="1.5" />
-  <rect x="24" y="84" width="135" height="30" rx="8" fill="#3c0576" />
-  <rect x="24" y="104" width="135" height="10" fill="#3c0576" />
-  <text x="91" y="104" text-anchor="middle" class="node-title">1. Visão &amp; Atores</text>
-  <text x="91" y="146" text-anchor="middle" class="node-count">4</text>
-  <text x="91" y="168" text-anchor="middle" class="node-body">Perfis</text>
-  <text x="91" y="186" text-anchor="middle" class="note">Tutor, Cuidador,</text>
-  <text x="91" y="201" text-anchor="middle" class="note">Visitante, Staff</text>
+  <rect class="cardGreen" x="304" y="88" width="244" height="145"/>
+  <text class="k" x="320" y="122">16 PT + 80 TP</text>
+  <text class="h" x="320" y="148">Milestone 2 · Protótipo</text>
+  <text class="b" x="320" y="170">159 telas em ML3 - FLUXO - SD</text>
+  <text class="b" x="320" y="188">72 TP ativos + TP-018 adaptado</text>
+  <text class="b" x="320" y="206">7 TP financeiros arquivados</text>
 
-  <!-- Node 2 -->
-  <rect x="184" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#5b21b6" stroke-width="1.5" />
-  <rect x="184" y="84" width="135" height="30" rx="8" fill="#5b21b6" />
-  <rect x="184" y="104" width="135" height="10" fill="#5b21b6" />
-  <text x="251" y="104" text-anchor="middle" class="node-title">2. Requisitos</text>
-  <text x="251" y="146" text-anchor="middle" class="node-count">53 + 5 + 10</text>
-  <text x="251" y="168" text-anchor="middle" class="node-body">RF · RNF · RN</text>
-  <text x="251" y="186" text-anchor="middle" class="note">Escopo ativo</text>
-  <text x="251" y="201" text-anchor="middle" class="note">(sem pagamentos)</text>
+  <rect class="cardGreen" x="576" y="88" width="244" height="145"/>
+  <text class="k" x="592" y="122">8 UC · 4 UML · OCL</text>
+  <text class="h" x="592" y="148">Modelagem Conceitual</text>
+  <text class="b" x="592" y="170">UC01–UC08 (UC09–UC11 arquiv.)</text>
+  <text class="b" x="592" y="188">Classes, Sequência, Atividades</text>
+  <text class="b" x="592" y="206">DI-006 a DI-010 (DI-009 adapt.)</text>
 
-  <!-- Node 3 -->
-  <rect x="344" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" />
-  <rect x="344" y="84" width="135" height="30" rx="8" fill="#0f766e" />
-  <rect x="344" y="104" width="135" height="10" fill="#0f766e" />
-  <text x="411" y="104" text-anchor="middle" class="node-title">3. Casos de Uso</text>
-  <text x="411" y="146" text-anchor="middle" class="node-count">8</text>
-  <text x="411" y="168" text-anchor="middle" class="node-body">UC01 – UC08</text>
-  <text x="411" y="186" text-anchor="middle" class="note">+ Lacuna L-01</text>
-  <text x="411" y="201" text-anchor="middle" class="note">(Conta / Staff)</text>
+  <rect class="card" x="848" y="88" width="240" height="145"/>
+  <text class="k" x="864" y="122">54 Tab. · 21 Trig.</text>
+  <text class="h" x="864" y="148">Banco MySQL v5 (schema.sql)</text>
+  <text class="b" x="864" y="170">DER + Relacional + Dicionário</text>
+  <text class="b" x="864" y="188">ADR 0003 integridade em triggers</text>
+  <text class="b" x="864" y="206">DI-001 a DI-005 (DC-01)</text>
 
-  <!-- Node 4 -->
-  <rect x="504" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
-  <rect x="504" y="84" width="135" height="30" rx="8" fill="#b45309" />
-  <rect x="504" y="104" width="135" height="10" fill="#b45309" />
-  <text x="571" y="104" text-anchor="middle" class="node-title">4. Protótipo</text>
-  <text x="571" y="146" text-anchor="middle" class="node-count">159</text>
-  <text x="571" y="168" text-anchor="middle" class="node-body">Telas Figma</text>
-  <text x="571" y="186" text-anchor="middle" class="note">ML3 - FLUXO - SD</text>
-  <text x="571" y="201" text-anchor="middle" class="note">9 seções + IFML</text>
+  <path class="arrow" d="M276,160 L304,160"/>
+  <path class="arrow" d="M548,160 L576,160"/>
+  <path class="arrow" d="M820,160 L848,160"/>
 
-  <!-- Node 5 -->
-  <rect x="664" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
-  <rect x="664" y="84" width="135" height="30" rx="8" fill="#1d4ed8" />
-  <rect x="664" y="104" width="135" height="10" fill="#1d4ed8" />
-  <text x="731" y="104" text-anchor="middle" class="node-title">5. UML &amp; OCL</text>
-  <text x="731" y="146" text-anchor="middle" class="node-count">6 + 8</text>
-  <text x="731" y="168" text-anchor="middle" class="node-body">Domínios / INV</text>
-  <text x="731" y="186" text-anchor="middle" class="note">Classes, Estados,</text>
-  <text x="731" y="201" text-anchor="middle" class="note">Atividades, Seq.</text>
+  <rect class="cardGreen" x="32" y="272" width="516" height="122"/>
+  <text class="h" x="48" y="300">Milestone 3 · Documentação e Entregas Finais (4 DC + 17 DI ativos = 21 itens)</text>
+  <text class="b" x="48" y="324">• DC-01 (Amara · 10 pts): DI-001 a DI-005 — DER, Modelo Relacional, Dicionário, Triggers e Índices</text>
+  <text class="b" x="48" y="344">• DC-02 (Erick · 20 pts): DI-006 a DI-010 — UML completa (DI-009 adaptado sem pagamento)</text>
+  <text class="b" x="48" y="364">• DC-03 (João G. · 40 pts p.1): DI-011 a DI-014 — README, RF/RNF, Guia de Uso e Wireframes</text>
+  <text class="b" x="48" y="384">• DC-04 (Mariana · 40 pts p.2 + 15 pts): DI-016 a DI-018 — Site Map, Glossário e Slides M3</text>
 
-  <!-- Node 6 -->
-  <rect x="824" y="84" width="132" height="142" rx="8" fill="#ffffff" stroke="#1f3029" stroke-width="1.5" />
-  <rect x="824" y="84" width="132" height="30" rx="8" fill="#1f3029" />
-  <rect x="824" y="104" width="132" height="10" fill="#1f3029" />
-  <text x="890" y="104" text-anchor="middle" class="node-title">6. Banco MySQL</text>
-  <text x="890" y="146" text-anchor="middle" class="node-count">54 / 21</text>
-  <text x="890" y="168" text-anchor="middle" class="node-body">Tabelas / Triggers</text>
-  <text x="890" y="186" text-anchor="middle" class="note">99 FKs · 398 col.</text>
-  <text x="890" y="201" text-anchor="middle" class="note">schema.sql (v5)</text>
+  <rect class="cardWarn" x="576" y="272" width="512" height="122"/>
+  <text class="h" x="592" y="300">Auditoria de Escopo e Divergências Conciliadas (M1–M3)</text>
+  <text class="b" x="592" y="324">• Contagem real verificada: 319 itens ativos (87 work items + 232 issues)</text>
+  <text class="b" x="592" y="344">• DI-015 ausente na numeração e DI-019 (Nota do cliente) removida/oculta no painel</text>
+  <text class="b" x="592" y="364">• L-06 (catálogo integral de 135 US) resolvida; L-01 a L-05 e L-07 acompanhadas</text>
+  <text class="b" x="592" y="384">• Rascunhos antigos ("Daniele", 63 tabelas) normalizados em divergencias-m2.md</text>
 
-  <line x1="159" y1="155" x2="182" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="319" y1="155" x2="342" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="479" y1="155" x2="502" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="639" y1="155" x2="662" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-  <line x1="799" y1="155" x2="822" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
-
-  <rect x="24" y="246" width="932" height="54" rx="8" fill="#fefce8" stroke="#fde047" />
-  <text x="40" y="268" class="node-body">Auditoria de lacunas aberta em 07-rastreabilidade/lacunas.md:</text>
-  <text x="40" y="286" class="note">L-01 (UCs de Conta/Staff) · L-02 (PNGs EER 56→54 tabelas) · L-03 (Sequências extras) · L-04 (Estados extras) · L-05 (Métricas M3) · L-06 (US completas) · L-07 (LICENSE)</text>
+  <rect class="card" x="32" y="422" width="1056" height="106"/>
+  <text class="h" x="48" y="450">Resumo Geral de Tickets por Integrante (319 itens ativos = 202 M1 + 96 M2 + 21 M3)</text>
+  <text class="b" x="48" y="476">Amara: 81 itens (22 WI + 59 issues) · Erick: 82 itens (22 WI + 60 issues) · João G.: 80 itens (22 WI + 58 issues) · Mariana: 76 itens (21 WI + 55 issues)</text>
+  <text class="b" x="48" y="500">Fonte única na Milestone 3: 02-processo/tickets.md · 03-requisitos/historias-de-usuario.md · 04-prototipo/catalogo-telas.md · 06-banco-de-dados/schema.sql</text>
 </svg>
