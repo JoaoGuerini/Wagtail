@@ -1,12 +1,12 @@
 {
  "file_key": "wsRPSWLGJeuN1d69uD3qlr",
- "page_id": "2725:4",
- "page_name": "ML3 - FLUXO",
+ "page_id": "2787:363",
+ "page_name": "ML3 - FLUXO - SD",
  "exported_at": "2026-12-01",
- "note": "Metadados da página ML3 - FLUXO (get_metadata do Figma MCP): seções, telas (frames 393x852 ou 372x852) e textos de cada tela.",
+ "note": "Metadados da página ML3 - FLUXO - SD (fluxo final, sem pagamento): seções, telas e textos de cada tela.",
  "sections": [
   {
-   "id": "2731:4",
+   "id": "2787:364",
    "name": "01 · Boas-vindas, Cadastro e Login (RF-01 a RF-07)",
    "title": "01 · Boas-vindas, Cadastro e Login",
    "subtitle": "RF-01 a RF-07 · Onboarding, escolha de perfil, CPF, login e recuperação de senha",
@@ -14,7 +14,7 @@
    "h": 1972.0,
    "frames": [
     {
-     "id": "2731:7",
+     "id": "2787:367",
      "name": "A01 · Boas-vindas (1 de 3)",
      "x": 60.0,
      "y": 140.0,
@@ -28,7 +28,7 @@
      ]
     },
     {
-     "id": "2731:29",
+     "id": "2787:391",
      "name": "A02 · O que faz o tutor (2 de 3)",
      "x": 505.0,
      "y": 140.0,
@@ -43,7 +43,7 @@
      ]
     },
     {
-     "id": "2731:52",
+     "id": "2787:417",
      "name": "A03 · O que faz o cuidador (3 de 3)",
      "x": 950.0,
      "y": 140.0,
@@ -58,7 +58,7 @@
      ]
     },
     {
-     "id": "2731:75",
+     "id": "2787:443",
      "name": "A04 · Escolha do perfil",
      "x": 1395.0,
      "y": 140.0,
@@ -73,7 +73,7 @@
      ]
     },
     {
-     "id": "2731:101",
+     "id": "2787:464",
      "name": "A05 · Cadastro Passo 1 (dados)",
      "x": 1840.0,
      "y": 140.0,
@@ -93,7 +93,7 @@
      ]
     },
     {
-     "id": "2731:134",
+     "id": "2787:500",
      "name": "A06 · Cadastro Passo 2 (CPF)",
      "x": 2285.0,
      "y": 140.0,
@@ -111,7 +111,7 @@
      ]
     },
     {
-     "id": "2731:164",
+     "id": "2787:533",
      "name": "A07 · Cadastro Passo 3 (senha)",
      "x": 2730.0,
      "y": 140.0,
@@ -131,7 +131,7 @@
      ]
     },
     {
-     "id": "2731:204",
+     "id": "2787:576",
      "name": "A08 · Conta criada com sucesso",
      "x": 3175.0,
      "y": 140.0,
@@ -149,7 +149,7 @@
      ]
     },
     {
-     "id": "2731:232",
+     "id": "2787:609",
      "name": "A09 · Login (Entrar)",
      "x": 60.0,
      "y": 1060.0,
@@ -167,7 +167,7 @@
      ]
     },
     {
-     "id": "2731:263",
+     "id": "2787:639",
      "name": "A10 · Esqueci a senha",
      "x": 505.0,
      "y": 1060.0,
@@ -185,7 +185,7 @@
      ]
     },
     {
-     "id": "2731:287",
+     "id": "2787:665",
      "name": "A11 · Link de redefinição enviado",
      "x": 950.0,
      "y": 1060.0,
@@ -203,7 +203,7 @@
      ]
     },
     {
-     "id": "2731:314",
+     "id": "2787:694",
      "name": "A12 · Definir nova senha",
      "x": 1395.0,
      "y": 1060.0,
@@ -222,7 +222,7 @@
      ]
     },
     {
-     "id": "2731:349",
+     "id": "2787:730",
      "name": "A13 · Senha redefinida",
      "x": 1840.0,
      "y": 1060.0,
@@ -237,7 +237,7 @@
      ]
     },
     {
-     "id": "2747:367",
+     "id": "2787:750",
      "name": "A06_ERR · CPF Inválido (Exceção)",
      "x": 2285.0,
      "y": 1060.0,
@@ -256,7 +256,7 @@
      ]
     },
     {
-     "id": "2747:401",
+     "id": "2787:786",
      "name": "A07_ERR · Senha Não Confere (Exceção)",
      "x": 2730.0,
      "y": 1060.0,
@@ -277,7 +277,7 @@
      ]
     },
     {
-     "id": "2747:445",
+     "id": "2787:830",
      "name": "A08c · Conta de Cuidador Criada",
      "x": 3175.0,
      "y": 1060.0,
@@ -292,7 +292,7 @@
       "1. Definir valores por serviço",
       "2. Marcar dias e horários livres",
       "3. Escolher espécies e filtros de aceite",
-      "4. Cadastrar chave Pix para repasses",
+      "4. Combinar o pagamento direto no chat",
       "Configurar meu perfil de cuidador",
       "link · Ir para agenda"
      ]
@@ -300,15 +300,15 @@
    ]
   },
   {
-   "id": "2732:94",
-   "name": "02 · Hubs do Tutor, Conta, Notificações e Privacidade (RF-48, RF-50, RF-53, RNF-06)",
-   "title": "02 · Hubs do Tutor, Conta, Notificações e Privacidade",
-   "subtitle": "RF-48, RF-50, RF-53, RNF-06 · Tela inicial, Meus pedidos, Mensagens, Minha Conta e auditoria LGPD",
+   "id": "2787:1751",
+   "name": "02 · Hubs do Tutor, Conta, Notificações e Privacidade (RF-48, RF-50, RF-53)",
+   "title": "02 · Hubs do Tutor, Conta, Notificações e Privacidade (RF-48, RF-50, RF-53)",
+   "subtitle": "RF-48, RF-50, RF-53 · Tela inicial, Meus pedidos, Mensagens, Minha Conta e auditoria LGPD",
    "w": 3628.0,
    "h": 2892.0,
    "frames": [
     {
-     "id": "2732:97",
+     "id": "2787:1754",
      "name": "T01 · Início Tutor (RF-48)",
      "x": 60.0,
      "y": 140.0,
@@ -342,7 +342,7 @@
      ]
     },
     {
-     "id": "2732:176",
+     "id": "2787:1835",
      "name": "T02 · Agenda · Meus Pedidos (Tutor)",
      "x": 505.0,
      "y": 140.0,
@@ -355,27 +355,27 @@
       "Hospedagem do Rex · Marina",
       "Aceitar termos ›",
       "10 a 15 set · O cuidador já aceitou",
-      "Cobrança extra · Marina",
-      "R$ 80,00 · Decidir ›",
-      "Dano no sofá · Aguardando sua resposta",
+      "Rex · Confirmar conclusão",
+      "Confirmar ›",
+      "Marina concluiu · Confirmar devolução",
       "ATIVOS E PRÓXIMOS",
       "Rex · Em andamento",
       "Dia 3 de 5 ›",
       "10 a 15 set · Devolução 15/09 às 17:00",
       "Rex · Confirmado",
-      "Pagar R$ 430 ›",
-      "Termos aceitos · Aguardando pagamento",
+      "Combinar no chat ›",
+      "Termos aceitos · Combinar no chat",
       "Pedido pendente · Marina",
       "Aguardando ›",
       "Enviado em 08/09 · Pode cancelar sem custo",
       "HISTÓRICO E OCORRÊNCIAS",
       "Concluído · Avaliar",
-      "Estorno",
-      "Em disputa"
+      "Cancelado",
+      "Suporte"
      ]
     },
     {
-     "id": "2732:236",
+     "id": "2787:1896",
      "name": "T03 · Mensagens · Conversas (Tutor)",
      "x": 950.0,
      "y": 140.0,
@@ -400,7 +400,7 @@
      ]
     },
     {
-     "id": "2732:283",
+     "id": "2787:1941",
      "name": "T_CONTA · Minha Conta e Privacidade (Tutor)",
      "x": 1395.0,
      "y": 140.0,
@@ -411,14 +411,11 @@
       "AM",
       "Alana Moraes",
       "Trocar foto de perfil ›",
-      "CONTA E PAGAMENTO",
+      "MINHA CONTA",
       "Meus dados pessoais",
       "›",
       "Endereço de referência",
       "Vilhena, RO ›",
-      "Formas de pagamento (Cartão salvo)",
-      "Visa 4471 ›",
-      "Cadastrar novo cartão / Pix",
       "Notificações e preferências",
       "SEGURANÇA E LGPD",
       "Quem acessou meu endereço (RF-53)",
@@ -430,7 +427,7 @@
      ]
     },
     {
-     "id": "2732:342",
+     "id": "2787:2012",
      "name": "T_NOTIF · Central de Notificações (Tutor)",
      "x": 1840.0,
      "y": 140.0,
@@ -465,7 +462,7 @@
      ]
     },
     {
-     "id": "2732:402",
+     "id": "2787:2076",
      "name": "T_NOTIF_PREF · Preferências de Notificação",
      "x": 2285.0,
      "y": 140.0,
@@ -487,7 +484,7 @@
      ]
     },
     {
-     "id": "2732:448",
+     "id": "2787:2121",
      "name": "T_NOTIF_ESS · Aviso Essencial",
      "x": 2730.0,
      "y": 140.0,
@@ -512,7 +509,7 @@
      ]
     },
     {
-     "id": "2732:505",
+     "id": "2787:2174",
      "name": "T_FOTO · Foto de Perfil / Avatar",
      "x": 3175.0,
      "y": 140.0,
@@ -529,7 +526,7 @@
      ]
     },
     {
-     "id": "2732:562",
+     "id": "2787:2230",
      "name": "T_DADOS1 · Meus Dados Pessoais",
      "x": 60.0,
      "y": 1060.0,
@@ -555,7 +552,7 @@
      ]
     },
     {
-     "id": "2732:610",
+     "id": "2787:2282",
      "name": "T_DADOS2 · Dados Atualizados",
      "x": 505.0,
      "y": 1060.0,
@@ -582,7 +579,7 @@
      ]
     },
     {
-     "id": "2732:659",
+     "id": "2787:2334",
      "name": "T_END · Editar Endereço de Referência",
      "x": 950.0,
      "y": 1060.0,
@@ -614,50 +611,9 @@
      ]
     },
     {
-     "id": "2732:720",
-     "name": "T_PAG_SAVED · Meus Dados de Pagamento (RNF-06)",
-     "x": 1395.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Meus dados de pagamento",
-      "FORMAS DE PAGAMENTO",
-      "Visa •••• •••• •••• 4471",
-      "Padrão",
-      "Mostramos apenas bandeira e últimos dígitos. O número completo não fica salvo na plataforma."
-     ]
-    },
-    {
-     "id": "2732:739",
-     "name": "T_PAG_ADD · Cadastrar Forma de Pagamento",
-     "x": 1840.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Ajuda",
-      "Cadastre uma vez só",
-      "Depois é só escolher na",
-      "Número do cartão",
-      "5432 1098 7654 4417",
-      "Validade",
-      "09/29",
-      "CVV",
-      "•••",
-      "Nome impresso no cartão",
-      "AMARA L E CARDOSO",
-      "A gente guarda pouco",
-      "Fica salvo só bandeira e",
-      "Pagar só na hora"
-     ]
-    },
-    {
-     "id": "2732:783",
+     "id": "2787:2459",
      "name": "T_ACESSOS · Quem Acessou Meu Endereço (RF-53)",
-     "x": 2285.0,
+     "x": 1395.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -676,9 +632,9 @@
      ]
     },
     {
-     "id": "2732:812",
+     "id": "2787:2491",
      "name": "T_SENHA1 · Trocar Senha (Verificar E-mail)",
-     "x": 2730.0,
+     "x": 1840.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -692,9 +648,9 @@
      ]
     },
     {
-     "id": "2732:839",
+     "id": "2787:2520",
      "name": "T_SENHA2 · Senha Alterada com Sucesso",
-     "x": 3175.0,
+     "x": 2285.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -707,10 +663,10 @@
      ]
     },
     {
-     "id": "2732:863",
+     "id": "2787:2546",
      "name": "T_DEV1 · Aparelhos Conectados",
-     "x": 60.0,
-     "y": 1980.0,
+     "x": 2730.0,
+     "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -734,10 +690,10 @@
      ]
     },
     {
-     "id": "2732:905",
+     "id": "2787:2588",
      "name": "T_DEV2 · Confirmar Encerrar Sessões",
-     "x": 505.0,
-     "y": 1980.0,
+     "x": 3175.0,
+     "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -761,9 +717,9 @@
      ]
     },
     {
-     "id": "2732:952",
+     "id": "2787:2637",
      "name": "T_SAIR · Confirmar Saída da Conta",
-     "x": 950.0,
+     "x": 60.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -788,9 +744,9 @@
      ]
     },
     {
-     "id": "2732:1003",
+     "id": "2787:2693",
      "name": "T_EXCL1 · Confirmar Exclusão de Conta",
-     "x": 1395.0,
+     "x": 505.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -803,9 +759,9 @@
      ]
     },
     {
-     "id": "2732:1024",
+     "id": "2787:2717",
      "name": "T_EXCL2 · Conta Excluída com Sucesso",
-     "x": 1840.0,
+     "x": 950.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -817,9 +773,9 @@
      ]
     },
     {
-     "id": "2747:469",
+     "id": "2787:2740",
      "name": "T_DADOS_EDIT · Editar Meus Dados",
-     "x": 2285.0,
+     "x": 1395.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -842,7 +798,7 @@
    ]
   },
   {
-   "id": "2733:131",
+   "id": "2787:2773",
    "name": "03 · Meus Pets — Cadastro, Edição, Remoção e Óbito (RF-14 a RF-19)",
    "title": "03 · Meus Pets — Cadastro, Edição, Remoção e Óbito",
    "subtitle": "RF-14 a RF-19 · Lista de pets, detalhes, wizard 7 passos, edição com aviso no chat e memorial",
@@ -850,7 +806,7 @@
    "h": 2892.0,
    "frames": [
     {
-     "id": "2733:134",
+     "id": "2787:2776",
      "name": "P01 · Meus Pets (Lista)",
      "x": 60.0,
      "y": 140.0,
@@ -877,7 +833,7 @@
      ]
     },
     {
-     "id": "2733:192",
+     "id": "2787:2835",
      "name": "P02 · Detalhes do Pet (RF-16)",
      "x": 505.0,
      "y": 140.0,
@@ -913,7 +869,7 @@
      ]
     },
     {
-     "id": "2733:293",
+     "id": "2787:2940",
      "name": "P03 · Cadastrar Pet · Passo 1 (Foto e Nome)",
      "x": 950.0,
      "y": 140.0,
@@ -930,7 +886,7 @@
      ]
     },
     {
-     "id": "2733:328",
+     "id": "2787:2975",
      "name": "P04 · Cadastrar Pet · Passo 2 (Idade e Espécie)",
      "x": 1395.0,
      "y": 140.0,
@@ -949,7 +905,7 @@
      ]
     },
     {
-     "id": "2733:374",
+     "id": "2787:3017",
      "name": "P05 · Cadastrar Pet · Passo 3 (Raça e Porte)",
      "x": 1840.0,
      "y": 140.0,
@@ -968,7 +924,7 @@
      ]
     },
     {
-     "id": "2733:418",
+     "id": "2787:3053",
      "name": "P06 · Cadastrar Pet · Passo 4 (Temperamento)",
      "x": 2285.0,
      "y": 140.0,
@@ -988,7 +944,7 @@
      ]
     },
     {
-     "id": "2733:468",
+     "id": "2787:3093",
      "name": "P07 · Cadastrar Pet · Passo 5 (Alergias)",
      "x": 2730.0,
      "y": 140.0,
@@ -1010,7 +966,7 @@
      ]
     },
     {
-     "id": "2733:537",
+     "id": "2787:3139",
      "name": "P08 · Cadastrar Pet · Passo 6 (Medicações)",
      "x": 3175.0,
      "y": 140.0,
@@ -1030,7 +986,7 @@
      ]
     },
     {
-     "id": "2733:593",
+     "id": "2787:3179",
      "name": "P09 · Cadastrar Pet · Passo 7 (Revisão)",
      "x": 60.0,
      "y": 1060.0,
@@ -1062,7 +1018,7 @@
      ]
     },
     {
-     "id": "2733:656",
+     "id": "2787:3242",
      "name": "P10 · Pet Cadastrado com Sucesso",
      "x": 505.0,
      "y": 1060.0,
@@ -1078,7 +1034,7 @@
      ]
     },
     {
-     "id": "2733:677",
+     "id": "2787:3265",
      "name": "P11 · Editar Pet · Passo 1",
      "x": 950.0,
      "y": 1060.0,
@@ -1095,7 +1051,7 @@
      ]
     },
     {
-     "id": "2733:715",
+     "id": "2787:3304",
      "name": "P11_REV · Editar Pet · Revisão",
      "x": 1395.0,
      "y": 1060.0,
@@ -1126,7 +1082,7 @@
      ]
     },
     {
-     "id": "2733:784",
+     "id": "2787:3374",
      "name": "P12 · Pet Atualizado com Sucesso",
      "x": 1840.0,
      "y": 1060.0,
@@ -1141,7 +1097,7 @@
      ]
     },
     {
-     "id": "2733:802",
+     "id": "2787:3394",
      "name": "P12_CHAT · Aviso Automático no Chat",
      "x": 2285.0,
      "y": 1060.0,
@@ -1161,7 +1117,7 @@
      ]
     },
     {
-     "id": "2733:841",
+     "id": "2787:3434",
      "name": "P13 · Escolher Remover ou Declarar Óbito",
      "x": 2730.0,
      "y": 1060.0,
@@ -1184,7 +1140,7 @@
      ]
     },
     {
-     "id": "2733:898",
+     "id": "2787:3493",
      "name": "P14 · Confirmar Remoção de Cadastro",
      "x": 3175.0,
      "y": 1060.0,
@@ -1208,7 +1164,7 @@
      ]
     },
     {
-     "id": "2733:954",
+     "id": "2787:3551",
      "name": "P15 · Pet Removido da Lista",
      "x": 60.0,
      "y": 1980.0,
@@ -1228,7 +1184,7 @@
      ]
     },
     {
-     "id": "2733:1002",
+     "id": "2787:3600",
      "name": "P16 · Declarar Óbito (Confirmação)",
      "x": 505.0,
      "y": 1980.0,
@@ -1251,7 +1207,7 @@
      ]
     },
     {
-     "id": "2733:1057",
+     "id": "2787:3657",
      "name": "P17 · Memorial do Pet (Óbito Declarado)",
      "x": 950.0,
      "y": 1980.0,
@@ -1275,7 +1231,7 @@
    ]
   },
   {
-   "id": "2731:371",
+   "id": "2787:855",
    "name": "04 · Busca, Localização, Filtros e Perfil do Cuidador (RF-10, RF-11, RF-24, RF-29, RF-33, RF-38)",
    "title": "04 · Busca, Localização, Filtros e Perfil do Cuidador",
    "subtitle": "RF-10, RF-11, RF-24, RF-29, RF-33, RF-38 · Período, raio, compatibilidade, avaliações e selo",
@@ -1283,7 +1239,7 @@
    "h": 2892.0,
    "frames": [
     {
-     "id": "2731:374",
+     "id": "2787:858",
      "name": "B00 · Escolher tipo de serviço",
      "x": 60.0,
      "y": 140.0,
@@ -1309,7 +1265,7 @@
      ]
     },
     {
-     "id": "2731:426",
+     "id": "2787:900",
      "name": "B00b · O que cada serviço inclui",
      "x": 505.0,
      "y": 140.0,
@@ -1330,7 +1286,7 @@
      ]
     },
     {
-     "id": "2731:456",
+     "id": "2787:933",
      "name": "B01 · Período da busca",
      "x": 950.0,
      "y": 140.0,
@@ -1352,7 +1308,7 @@
      ]
     },
     {
-     "id": "2731:504",
+     "id": "2787:983",
      "name": "B02 · Localização atual",
      "x": 1395.0,
      "y": 140.0,
@@ -1375,7 +1331,7 @@
      ]
     },
     {
-     "id": "2731:568",
+     "id": "2787:1048",
      "name": "B02b · Escolher endereço de referência",
      "x": 1840.0,
      "y": 140.0,
@@ -1395,7 +1351,7 @@
      ]
     },
     {
-     "id": "2731:626",
+     "id": "2787:1105",
      "name": "B02c · Permissão de localização negada",
      "x": 2285.0,
      "y": 140.0,
@@ -1417,7 +1373,7 @@
      ]
     },
     {
-     "id": "2731:679",
+     "id": "2787:1159",
      "name": "B03 · Cuidadores disponíveis",
      "x": 2730.0,
      "y": 140.0,
@@ -1448,7 +1404,7 @@
      ]
     },
     {
-     "id": "2731:760",
+     "id": "2787:1243",
      "name": "B03_SELO · Resultados com selo certificado",
      "x": 3175.0,
      "y": 140.0,
@@ -1475,7 +1431,7 @@
      ]
     },
     {
-     "id": "2731:811",
+     "id": "2787:1301",
      "name": "B04 · Buscar por raio",
      "x": 60.0,
      "y": 1060.0,
@@ -1492,7 +1448,7 @@
      ]
     },
     {
-     "id": "2731:845",
+     "id": "2787:1336",
      "name": "B05 · Filtros de compatibilidade",
      "x": 505.0,
      "y": 1060.0,
@@ -1519,7 +1475,7 @@
      ]
     },
     {
-     "id": "2731:900",
+     "id": "2787:1395",
      "name": "B06 · Resultados compatíveis",
      "x": 950.0,
      "y": 1060.0,
@@ -1547,7 +1503,7 @@
      ]
     },
     {
-     "id": "2731:972",
+     "id": "2787:1467",
      "name": "B07 · Perfil completo · Priya R. (RF-24)",
      "x": 1395.0,
      "y": 1060.0,
@@ -1577,7 +1533,7 @@
      ]
     },
     {
-     "id": "2731:1019",
+     "id": "2787:1520",
      "name": "B07b · Perfil com selo · Marina Rocha",
      "x": 1840.0,
      "y": 1060.0,
@@ -1600,7 +1556,7 @@
      ]
     },
     {
-     "id": "2731:1044",
+     "id": "2787:1554",
      "name": "B08 · Explicação do selo profissional",
      "x": 2285.0,
      "y": 1060.0,
@@ -1625,7 +1581,7 @@
      ]
     },
     {
-     "id": "2731:1087",
+     "id": "2787:1599",
      "name": "B09 · Todas as avaliações",
      "x": 2730.0,
      "y": 1060.0,
@@ -1651,7 +1607,7 @@
      ]
     },
     {
-     "id": "2747:504",
+     "id": "2787:1636",
      "name": "B_EMPTY · Nenhum Cuidador Compatível",
      "x": 3175.0,
      "y": 1060.0,
@@ -1675,7 +1631,7 @@
      ]
     },
     {
-     "id": "2747:546",
+     "id": "2787:1681",
      "name": "B_PICK_PET · Selecionar Pet na Busca",
      "x": 60.0,
      "y": 1980.0,
@@ -1699,7 +1655,7 @@
      ]
     },
     {
-     "id": "2747:582",
+     "id": "2787:1723",
      "name": "MAP01 · Visualizar Localização no Mapa",
      "x": 505.0,
      "y": 1980.0,
@@ -1717,7 +1673,7 @@
    ]
   },
   {
-   "id": "2733:1114",
+   "id": "2787:3714",
    "name": "05 · Chat Interno e Solicitação de Serviço (RF-35, RF-36, RF-38, RF-39)",
    "title": "05 · Chat Interno e Solicitação de Serviço",
    "subtitle": "RF-35, RF-36, RF-38, RF-39 · Conversas protegidas, montar/revisar solicitação, compatibilidade e recusa/cancelamento",
@@ -1725,7 +1681,7 @@
    "h": 1972.0,
    "frames": [
     {
-     "id": "2733:1117",
+     "id": "2787:3717",
      "name": "CH01 · Chat com Marina Rocha (RF-35)",
      "x": 60.0,
      "y": 140.0,
@@ -1746,11 +1702,14 @@
       "Escreva uma mensagem...",
       "↑",
       "+ Solicitar",
-      "⋯"
+      "⋯",
+      "titulo",
+      "texto",
+      "hora"
      ]
     },
     {
-     "id": "2733:1150",
+     "id": "2787:3758",
      "name": "CH02 · Chat Durante o Passeio",
      "x": 505.0,
      "y": 140.0,
@@ -1773,7 +1732,7 @@
      ]
     },
     {
-     "id": "2733:1193",
+     "id": "2787:3805",
      "name": "CH03 · Chat Conta Encerrada (Somente Leitura)",
      "x": 950.0,
      "y": 140.0,
@@ -1792,7 +1751,7 @@
      ]
     },
     {
-     "id": "2733:1220",
+     "id": "2787:3833",
      "name": "REQ01 · Solicitar Serviço (RF-36)",
      "x": 1395.0,
      "y": 140.0,
@@ -1818,7 +1777,7 @@
      ]
     },
     {
-     "id": "2733:1263",
+     "id": "2787:3879",
      "name": "REQ02 · Pet Incompatível (RF-38)",
      "x": 1840.0,
      "y": 140.0,
@@ -1845,7 +1804,7 @@
      ]
     },
     {
-     "id": "2733:1306",
+     "id": "2787:3924",
      "name": "REQ02b · Detalhe da Restrição (RF-38)",
      "x": 2285.0,
      "y": 140.0,
@@ -1865,7 +1824,7 @@
      ]
     },
     {
-     "id": "2733:1335",
+     "id": "2787:3955",
      "name": "REQ03 · Revisar Solicitação (US-043)",
      "x": 2730.0,
      "y": 140.0,
@@ -1887,7 +1846,7 @@
      ]
     },
     {
-     "id": "2733:1370",
+     "id": "2787:3996",
      "name": "REQ04 · Solicitação Enviada no Chat",
      "x": 3175.0,
      "y": 140.0,
@@ -1914,7 +1873,7 @@
      ]
     },
     {
-     "id": "2733:1409",
+     "id": "2787:4037",
      "name": "REQ_CANCEL · Cancelar Solicitação (RF-39)",
      "x": 60.0,
      "y": 1060.0,
@@ -1931,7 +1890,7 @@
      ]
     },
     {
-     "id": "2733:1430",
+     "id": "2787:4060",
      "name": "REQ_RECUSAR · Recusar com Motivo (RF-37)",
      "x": 505.0,
      "y": 1060.0,
@@ -1953,7 +1912,7 @@
      ]
     },
     {
-     "id": "2747:609",
+     "id": "2787:4094",
      "name": "CH_OFFLINE · Chat Sem Conexão (Exceção)",
      "x": 950.0,
      "y": 1060.0,
@@ -1976,7 +1935,7 @@
      ]
     },
     {
-     "id": "2747:642",
+     "id": "2787:4129",
      "name": "REQ_EDIT · Corrigir Solicitação (US-043)",
      "x": 1395.0,
      "y": 1060.0,
@@ -2003,15 +1962,15 @@
    ]
   },
   {
-   "id": "2733:1820",
-   "name": "06 · Ciclo de Vida do Serviço — Tutor (Roxo · 6 Fases · RF-36 a RF-60)",
-   "title": "06 · Ciclo de Vida do Serviço — Tutor (Roxo)",
-   "subtitle": "RF-36 a RF-60 · Pedido, termos com duplo aceite, pagamento em retenção, conclusão, avaliação, disputa, cobrança extra e estorno",
+   "id": "2787:4639",
+   "name": "06 · Ciclo de Vida do Serviço — Tutor (Roxo · 5 Fases · Pagamento no Chat)",
+   "title": "06 · Ciclo de Vida do Serviço — Tutor (Roxo · 5 Fases · Pagamento no Chat)",
+   "subtitle": "5 Fases · Pedido, termos com duplo aceite, combinado no chat, execução e avaliação",
    "w": 3628.0,
-   "h": 4732.0,
+   "h": 2892.0,
    "frames": [
     {
-     "id": "2733:1823",
+     "id": "2787:4642",
      "name": "SV01t · Tutor · Pedido pendente",
      "x": 60.0,
      "y": 140.0,
@@ -2022,7 +1981,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 1 DE 6 · PEDIDO",
+      "ETAPA 1 DE 5 · PEDIDO",
       "Pendente",
       "Enviada em 08/09 às 09:12. A Marina ainda não respondeu. Você pode cancelar sem custo enquanto ela não confirmar.",
       "RESUMO",
@@ -2047,7 +2006,7 @@
      ]
     },
     {
-     "id": "2733:1882",
+     "id": "2787:4708",
      "name": "SV02t · Tutor · Pedido recusado",
      "x": 505.0,
      "y": 140.0,
@@ -2076,7 +2035,7 @@
      ]
     },
     {
-     "id": "2733:1925",
+     "id": "2787:4755",
      "name": "SV03t · Tutor · Pedido cancelado",
      "x": 950.0,
      "y": 140.0,
@@ -2105,7 +2064,7 @@
      ]
     },
     {
-     "id": "2733:1968",
+     "id": "2787:4802",
      "name": "SV04t · Tutor · Aceita, falta seu aceite",
      "x": 1395.0,
      "y": 140.0,
@@ -2116,7 +2075,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 2 DE 6 · TERMOS",
+      "ETAPA 2 DE 5 · TERMOS",
       "Aceita · falta o seu aceite",
       "A Marina aceitou o pedido. Leia e aceite os termos para confirmar o serviço.",
       "ACEITE DOS TERMOS",
@@ -2139,7 +2098,7 @@
      ]
     },
     {
-     "id": "2733:2029",
+     "id": "2787:4867",
      "name": "SV06t · Tutor · Termos, leitura incompleta",
      "x": 1840.0,
      "y": 140.0,
@@ -2150,24 +2109,24 @@
       "Ajuda",
       "Termos de responsabilidade",
       "Hospedagem do Rex · 10 a 15 de setembro",
-      "ETAPA 2 DE 6 · TERMOS",
+      "ETAPA 2 DE 5 · TERMOS",
       "LEITURA DOS TERMOS",
       "3 de 4 partes lidas",
       "PARTES DOS TERMOS",
       "Responsabilidades do tutor",
       "lido",
       "Responsabilidades do cuidador",
-      "Cancelamento e estorno",
-      "Cobranças extras",
+      "Cancelamento e avisos",
+      "Combinado no chat",
       "falta ler",
       "Aceite bloqueado",
-      "Role até “Cobranças extras” para liberar o aceite. Levamos você ao ponto que falta.",
+      "Role até “Combinado no chat” para liberar o aceite. Levamos você ao ponto que falta.",
       "Aceitar os termos",
       "Ir para onde parei"
      ]
     },
     {
-     "id": "2733:2079",
+     "id": "2787:4919",
      "name": "TERM_OK · Termos lidos até o fim",
      "x": 2285.0,
      "y": 140.0,
@@ -2185,7 +2144,7 @@
      ]
     },
     {
-     "id": "2733:2103",
+     "id": "2787:4945",
      "name": "SV07t · Tutor · Termos aceitos, consulta",
      "x": 2730.0,
      "y": 140.0,
@@ -2196,7 +2155,7 @@
       "Ajuda",
       "Termos aceitos",
       "Hospedagem do Rex",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
       "ACEITES REGISTRADOS",
       "Você (Carlos)",
       "08/09 às 14:20",
@@ -2204,11 +2163,11 @@
       "08/09 às 14:02",
       "O QUE OS TERMOS COBREM",
       "Cancelamento",
-      "Antes da execução, com estorno",
-      "Danos",
-      "Cobrança extra com aceite do tutor",
-      "Disputa",
-      "Repasse suspenso na análise",
+      "Antes da execução, sem taxa",
+      "Pagamento",
+      "Combinado diretamente no chat",
+      "Suporte",
+      "Mediação pelo suporte Wagtail",
       "Rodapé do documento",
       "Cada aceite guarda data e hora e não pode ser alterado.",
       "Fechar",
@@ -2216,8 +2175,8 @@
      ]
     },
     {
-     "id": "2733:2153",
-     "name": "SV08t · Tutor · Confirmado, aguarda pagamento",
+     "id": "2787:4998",
+     "name": "SV08t · Tutor · Confirmado, combinar no chat",
      "x": 3175.0,
      "y": 140.0,
      "w": 393.0,
@@ -2227,15 +2186,15 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
       "Confirmado",
-      "Os dois aceitaram os termos em 08/09 às 14:20. Pague para garantir as datas.",
-      "VALORES",
+      "Os dois aceitaram os termos em 08/09 às 14:20. Combine o pagamento direto no chat.",
+      "VALORES DE REFERÊNCIA",
       "Serviço · 5 diárias × R$ 80",
       "R$ 400,00",
       "Taxa de busca e entrega",
       "R$ 30,00",
-      "Total do pedido",
+      "Valor combinado",
       "R$ 430,00",
       "RESUMO",
       "Pet",
@@ -2244,15 +2203,16 @@
       "10 a 15 de setembro",
       "Busca e entrega",
       "Marina busca e devolve",
-      "Pagamento pendente",
-      "O serviço só acontece com o pagamento confirmado.",
-      "Pagar R$ 430,00",
+      "Pagamento combinado no chat",
+      "A Wagtail não processa pagamentos. Combine forma e prazo direto no chat com a Marina.",
+      "Combinar pagamento no chat",
       "Compartilhar resumo",
-      "Ver termos ›"
+      "Ver termos ›",
+      "Avançar: Iniciar serviço →"
      ]
     },
     {
-     "id": "2733:2212",
+     "id": "2787:5065",
      "name": "SV09t · Tutor · Nova taxa busca/entrega",
      "x": 60.0,
      "y": 1060.0,
@@ -2263,7 +2223,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
       "Nova taxa de busca e entrega",
       "A Marina alterou a taxa de R$ 30,00 para R$ 40,00. O novo valor só vale se você confirmar.",
       "NOVO VALOR",
@@ -2275,13 +2235,13 @@
       "Novo total",
       "R$ 440,00",
       "Prefere levar o Rex?",
-      "Você pode levar e buscar por conta própria e pagar só o serviço, R$ 400,00.",
-      "Confirmar novo valor",
+      "Você pode levar e buscar por conta própria e combinar só o serviço, R$ 400,00.",
+      "Confirmar e ir ao chat",
       "Levar e buscar eu mesmo"
      ]
     },
     {
-     "id": "2733:2263",
+     "id": "2787:5120",
      "name": "SV10t · Tutor · Sem busca e entrega",
      "x": 505.0,
      "y": 1060.0,
@@ -2292,7 +2252,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
       "Confirmado · sem busca e entrega",
       "Você vai levar e buscar o Rex. A taxa não entra no valor.",
       "VALORES",
@@ -2308,110 +2268,24 @@
       "10 a 15 de setembro",
       "Eu levo e busco",
       "Mudou de ideia?",
-      "Ative a busca e entrega antes de pagar e a taxa volta ao total.",
-      "Pagar R$ 400,00",
+      "Ative a busca e entrega antes do início e a taxa volta ao valor de referência.",
+      "Combinar pagamento no chat",
       "Ativar busca e entrega"
      ]
     },
     {
-     "id": "2733:2322",
-     "name": "PAY01 · Pagamento do serviço (RF-55)",
+     "id": "2787:5339",
+     "name": "SV13t · Tutor · Em andamento",
      "x": 950.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
-      "‹ Voltar",
-      "Pagamento",
-      "FORMA DE PAGAMENTO",
-      "Visa •••• 4471",
-      "Padrão",
-      "Hospedagem — Rex",
-      "Total",
-      "R$ 280,00",
-      "Pagar R$ 280,00"
-     ]
-    },
-    {
-     "id": "2733:2349",
-     "name": "SV11t · Tutor · Pagamento recusado",
-     "x": 1395.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
       "‹",
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 4 DE 6 · PAGAMENTO",
-      "Pagamento recusado",
-      "O cartão final 4821 foi recusado pelo emissor. O serviço continua confirmado, com pagamento pendente.",
-      "Motivo informado pelo provedor",
-      "“Limite do cartão insuficiente.”",
-      "VALORES",
-      "Serviço · 5 diárias × R$ 80",
-      "R$ 400,00",
-      "Taxa de busca e entrega",
-      "R$ 30,00",
-      "Total do pedido",
-      "R$ 430,00",
-      "Outras formas",
-      "Você pode tentar outro cartão ou pagar com Pix.",
-      "Tentar outra forma de pagamento",
-      "Pagar com Pix"
-     ]
-    },
-    {
-     "id": "2733:2402",
-     "name": "SV12t · Tutor · Pago, em retenção",
-     "x": 1840.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 4 DE 6 · PAGAMENTO",
-      "Pago · em retenção",
-      "Pagamento de R$ 430,00 confirmado em 08/09 às 14:31, cartão final 4821. O valor fica retido até a conclusão.",
-      "VALORES",
-      "Serviço · 5 diárias × R$ 80",
-      "R$ 400,00",
-      "Taxa de busca e entrega",
-      "R$ 30,00",
-      "Total pago",
-      "R$ 430,00",
-      "Comprovante disponível",
-      "Transação PX-48213, acessível pelo detalhe do serviço.",
-      "RESUMO",
-      "Pet",
-      "Rex · cão dócil, 3 anos",
-      "Período",
-      "10 a 15 de setembro",
-      "Busca e entrega",
-      "Marina busca e devolve",
-      "Ver comprovante",
-      "Abrir conversa",
-      "Ver termos ›",
-      "Avançar: Iniciar serviço →"
-     ]
-    },
-    {
-     "id": "2733:2461",
-     "name": "SV13t · Tutor · Em andamento",
-     "x": 2285.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 5 DE 6 · EXECUÇÃO",
+      "ETAPA 4 DE 5 · EXECUÇÃO",
       "Em andamento",
       "Rex está com a Marina desde 10/09 às 08:00. Devolução prevista em 15/09.",
       "ACOMPANHAMENTO",
@@ -2429,17 +2303,17 @@
       "10 a 15 de setembro",
       "Busca e entrega",
       "Marina busca e devolve",
-      "Valor retido",
-      "R$ 430,00 seguem retidos até a conclusão.",
+      "Valor de referência",
+      "R$ 430,00 — pagamento combinado diretamente no chat.",
       "Conversar com a Marina",
-      "Ver comprovante",
+      "Ver termos aceitos",
       "Avançar: Devolução →"
      ]
     },
     {
-     "id": "2733:2527",
+     "id": "2787:5412",
      "name": "SV14t · Tutor · Confirmar conclusão",
-     "x": 2730.0,
+     "x": 1395.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -2448,7 +2322,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 5 DE 6 · EXECUÇÃO",
+      "ETAPA 4 DE 5 · EXECUÇÃO",
       "Aguardando sua confirmação",
       "A Marina marcou o serviço como concluído em 15/09 às 17:10. Confirme que recebeu o Rex.",
       "CONCLUSÃO",
@@ -2458,7 +2332,7 @@
       "Você",
       "Pendente",
       "Algum problema?",
-      "Abra uma disputa antes de confirmar. O repasse fica suspenso durante a análise.",
+      "Fale com o suporte Wagtail se algo fugiu do combinado durante o serviço.",
       "RESUMO",
       "Pet",
       "Rex · cão dócil, 3 anos",
@@ -2467,13 +2341,13 @@
       "Busca e entrega",
       "Marina busca e devolve",
       "Confirmar conclusão",
-      "Abrir disputa"
+      "Falar com o suporte"
      ]
     },
     {
-     "id": "2733:2588",
+     "id": "2787:5477",
      "name": "SV15t · Tutor · Concluído, avaliar",
-     "x": 3175.0,
+     "x": 1840.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -2482,7 +2356,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
+      "ETAPA 5 DE 5 · CONCLUSÃO",
       "Concluído",
       "Serviço concluído em 15/09 às 17:12. Conte como foi para ajudar outros tutores.",
       "AVALIAÇÃO",
@@ -2490,22 +2364,22 @@
       "Pendente",
       "Retorno da Marina",
       "Recebido · com foto",
-      "PAGAMENTO",
-      "Total pago",
+      "COMBINADO",
+      "Valor de referência",
       "R$ 430,00",
-      "Transação",
-      "PX-48213",
+      "Pagamento",
+      "Combinado no chat",
       "Avaliação única",
       "Depois de enviada, a avaliação não pode ser alterada.",
       "Avaliar a Marina",
-      "Ver comprovante"
+      "Ver conversa no chat"
      ]
     },
     {
-     "id": "2733:2640",
+     "id": "2787:5533",
      "name": "AV01 · Avaliar o cuidador (RF-43)",
-     "x": 60.0,
-     "y": 1980.0,
+     "x": 2285.0,
+     "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -2528,10 +2402,10 @@
      ]
     },
     {
-     "id": "2733:2735",
+     "id": "2787:5600",
      "name": "AV02 · Avaliação enviada",
-     "x": 505.0,
-     "y": 1980.0,
+     "x": 2730.0,
+     "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -2544,10 +2418,10 @@
      ]
     },
     {
-     "id": "2733:2775",
+     "id": "2787:5643",
      "name": "SV16t · Tutor · Concluído e avaliado",
-     "x": 950.0,
-     "y": 1980.0,
+     "x": 3175.0,
+     "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -2555,7 +2429,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
+      "ETAPA 5 DE 5 · CONCLUSÃO",
       "Concluído e avaliado",
       "Você avaliou a Marina em 15/09 às 17:24. A avaliação não pode ser alterada.",
       "SUA AVALIAÇÃO",
@@ -2563,289 +2437,24 @@
       "★★★★★",
       "Comentário",
       "“Cuidou muito bem do Rex.”",
-      "COMPROVANTE",
-      "Total pago",
+      "RESUMO DO SERVIÇO",
+      "Valor de referência",
       "R$ 430,00",
-      "Pago em",
+      "Combinado em",
       "08/09 às 14:31",
-      "Transação",
-      "PX-48213",
+      "Pagamento",
+      "Combinado no chat",
       "Já avaliado",
       "Cada serviço tem uma única avaliação. A sua está registrada.",
-      "Compartilhar comprovante",
+      "Compartilhar resumo",
       "Nova solicitação"
      ]
     },
     {
-     "id": "2733:2830",
-     "name": "SV17t · Tutor · Em disputa, repasse suspenso",
-     "x": 1395.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Em disputa",
-      "Você abriu uma disputa em 15/09. O repasse à Marina fica suspenso até a análise.",
-      "Seu relato",
-      "“O Rex voltou com o pelo sujo e sem a ração combinada.”",
-      "ANÁLISE DA DISPUTA",
-      "✓",
-      "Disputa aberta",
-      "15/09 às 17:30",
-      "Análise da Wagtail",
-      "Prazo a definir",
-      "Decisão",
-      "Você será avisado",
-      "Acompanhar disputa",
-      "Falar com o suporte"
-     ]
-    },
-    {
-     "id": "2733:2885",
-     "name": "SV18t · Tutor · Cobrança extra, decidir",
-     "x": 1840.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança extra",
-      "A Marina registrou uma cobrança depois do serviço. Aceite ou recuse.",
-      "COBRANÇA EXTRA",
-      "Motivo",
-      "Dano · sofá",
-      "Descrição",
-      "“Mordeu a almofada do sofá.”",
-      "Valor",
-      "R$ 80,00",
-      "Sem o seu aceite",
-      "A cobrança não é processada e vira uma disputa. O termo aceito dá respaldo ao pedido.",
-      "Aceitar cobrança de R$ 80,00",
-      "Recusar e explicar o motivo"
-     ]
-    },
-    {
-     "id": "2733:2933",
-     "name": "SV19t · Tutor · Cobrança extra aceita",
-     "x": 2285.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança aceita",
-      "Você aceitou em 15/09 às 18:02. R$ 80,00 entram na liquidação do serviço.",
-      "LIQUIDAÇÃO",
-      "Serviço + taxa",
-      "R$ 430,00",
-      "Cobrança extra",
-      "R$ 80,00",
-      "Total",
-      "R$ 510,00",
-      "Comprovante atualizado",
-      "O comprovante passa a incluir a cobrança extra.",
-      "Ver comprovante",
-      "Abrir conversa"
-     ]
-    },
-    {
-     "id": "2733:2981",
-     "name": "COB02 · Recusar cobrança com motivo",
-     "x": 2730.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Recusar cobrança",
-      "Motivo da recusa",
-      "Meu pet não teve acesso a essa área da casa.",
-      "Confirmar recusa"
-     ]
-    },
-    {
-     "id": "2733:2999",
-     "name": "SV20t · Tutor · Cobrança recusada, disputa",
-     "x": 3175.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança recusada",
-      "Você recusou. A cobrança não será processada e uma disputa foi aberta com o seu relato.",
-      "Seu motivo",
-      "“Não reconheço esse dano.”",
-      "ANÁLISE DA DISPUTA",
-      "✓",
-      "Disputa aberta",
-      "15/09 às 17:30",
-      "Análise da Wagtail",
-      "Prazo a definir",
-      "Decisão",
-      "Você será avisado",
-      "Acompanhar disputa",
-      "Falar com o suporte"
-     ]
-    },
-    {
-     "id": "2733:3054",
-     "name": "SV21t · Tutor · Cancelado, estorno em andamento",
-     "x": 60.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "Cancelado · estorno em andamento",
-      "Marina cancelou o serviço em 09/09 às 18:20, antes da execução. O estorno de R$ 430,00 foi solicitado.",
-      "ESTORNO",
-      "✓",
-      "Cancelamento registrado",
-      "09/09 às 18:20",
-      "Estorno solicitado ao provedor",
-      "09/09 às 18:21",
-      "Valor de volta no cartão final 4821",
-      "Previsão: a definir",
-      "Nenhuma ação necessária",
-      "Você acompanha o status por aqui até o dinheiro voltar.",
-      "Buscar outro cuidador",
-      "Ver comprovante",
-      "Avançar: Estornado →"
-     ]
-    },
-    {
-     "id": "2733:3101",
-     "name": "SV22t · Tutor · Estornado",
-     "x": 505.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · com Marina",
-      "Estornado",
-      "R$ 430,00 voltaram para o cartão final 4821 em 12/09.",
-      "ESTORNO",
-      "✓",
-      "Cancelamento registrado",
-      "09/09 às 18:20",
-      "Estorno solicitado",
-      "09/09 às 18:21",
-      "Valor devolvido",
-      "12/09 às 10:05",
-      "Comprovante estornado",
-      "O comprovante fica marcado como estornado.",
-      "Nova solicitação",
-      "Ver comprovante"
-     ]
-    },
-    {
-     "id": "2733:3148",
-     "name": "SV24t · Tutor · Comprovante pago",
-     "x": 950.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Comprovante",
-      "Hospedagem do Rex · transação PX-48213",
-      "Pago",
-      "Transação concluída em 08/09 às 14:31.",
-      "COMPROVANTE",
-      "Serviço",
-      "Hospedagem do Rex",
-      "Período",
-      "10 a 15 de setembro",
-      "Valor do serviço",
-      "R$ 400,00",
-      "Taxa de busca e entrega",
-      "R$ 30,00",
-      "Total pago",
-      "R$ 430,00",
-      "Partes",
-      "Carlos → Marina",
-      "Transação",
-      "PX-48213",
-      "Compartilhar comprovante",
-      "Fechar"
-     ]
-    },
-    {
-     "id": "2733:3194",
-     "name": "SV26t · Tutor · Comprovante estornado",
-     "x": 1395.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Comprovante",
-      "Hospedagem do Rex · transação PX-48213",
-      "Estornado",
-      "Pagamento devolvido em 12/09 ao cartão final 4821.",
-      "COMPROVANTE",
-      "Serviço",
-      "Hospedagem do Rex",
-      "Período",
-      "10 a 15 de setembro",
-      "Valor do serviço",
-      "R$ 400,00",
-      "Taxa de busca e entrega",
-      "R$ 30,00",
-      "Total",
-      "R$ 430,00",
-      "Situação",
-      "Transação",
-      "PX-48213",
-      "Compartilhar comprovante",
-      "Fechar"
-     ]
-    },
-    {
-     "id": "2733:3240",
-     "name": "COMP_PDF · Comprovante gerado (PDF)",
-     "x": 1840.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Arquivo gerado",
-      "PDF com todos os dados da transação, pronto para envio.",
-      "↓"
-     ]
-    },
-    {
-     "id": "2733:3256",
+     "id": "2787:6167",
      "name": "SHARE_RES · Resumo compartilhável",
-     "x": 2285.0,
-     "y": 2900.0,
+     "x": 60.0,
+     "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -2856,29 +2465,10 @@
      ]
     },
     {
-     "id": "2748:363",
-     "name": "PAY_PIX · Pagamento via Pix (RF-55)",
-     "x": 2730.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Pagar com Pix",
-      "Hospedagem do Rex · 10 a 15 de setembro",
-      "Total a pagar: R$ 430,00",
-      "Valor fica retido na Wagtail até a conclusão (RN09).",
-      "PIX COPIA E COLA",
-      "00020126580014BR.GOV.BCB.PIX0136wagtail-pagamentos-430",
-      "Confirmar pagamento Pix",
-      "link · Voltar cartão"
-     ]
-    },
-    {
-     "id": "2748:393",
+     "id": "2787:6218",
      "name": "TERM_FULL · Texto Completo dos Termos Aceitos",
-     "x": 3175.0,
-     "y": 2900.0,
+     "x": 505.0,
+     "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -2890,69 +2480,26 @@
       "2. Responsabilidades do cuidador",
       "Seguir a rotina informada, manter ambiente seguro e enviar atualizações.",
       "3. Cancelamento e emergências",
-      "Cancelamento antes da execução gera estorno. Emergências acionam o tutor.",
-      "4. Cobranças extras e disputa",
-      "Danos só são cobrados mediante aceite do tutor ou análise da Wagtail.",
+      "Cancelamento antes da execução libera a agenda. Emergências acionam o tutor.",
+      "4. Pagamento combinado no chat",
+      "O valor de referência é definido pelo cuidador e o pagamento é combinado diretamente no chat.",
       "Aceito por Carlos em 08/09 às 14:20",
       "Aceito por Marina em 08/09 às 14:02",
       "Fechar"
-     ]
-    },
-    {
-     "id": "2748:419",
-     "name": "DISP01 · Abrir Disputa (Tutor)",
-     "x": 60.0,
-     "y": 3820.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Abrir disputa",
-      "O repasse fica suspenso até a análise da Wagtail.",
-      "MOTIVO PRINCIPAL",
-      "✓ Cuidado inadequado / rotina não seguida",
-      "○ Atraso na devolução do pet",
-      "○ Cobrança indevida",
-      "DESCRIÇÃO DO OCORRIDO",
-      "O Rex voltou com o pelo sujo e sem a ração combinada para o retorno.",
-      "Evidências anexadas (opcional)",
-      "📷 foto-retorno-rex.jpg · anexada",
-      "Enviar disputa"
-     ]
-    },
-    {
-     "id": "2748:445",
-     "name": "DISP02 · Acompanhar Disputa",
-     "x": 505.0,
-     "y": 3820.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Disputa #DSP-2094",
-      "Hospedagem do Rex · com Marina",
-      "● Em análise pela equipe Wagtail",
-      "O valor de R$ 430,00 permanece retido com segurança.",
-      "✓ Disputa aberta · 15/09 às 17:30",
-      "● Análise das versões e evidências · Em andamento",
-      "○ Decisão sobre repasse ou estorno · Pendente",
-      "“O Rex voltou com o pelo sujo e sem a ração combinada.”",
-      "Falar com o suporte",
-      "link · Voltar serviço"
      ]
     }
    ]
   },
   {
-   "id": "2733:3272",
-   "name": "07 · Ciclo de Vida do Serviço — Cuidador (Verde · 6 Fases · RF-37 a RF-60)",
-   "title": "07 · Ciclo de Vida do Serviço — Cuidador (Verde)",
-   "subtitle": "RF-37 a RF-60 · Resposta ao pedido, termos, garantia de valor, retorno sobre o pet, avaliação de tutor e pet, repasse e cobrança extra",
+   "id": "2787:6302",
+   "name": "07 · Ciclo de Vida do Serviço — Cuidador (Verde · 5 Fases · Pagamento no Chat)",
+   "title": "07 · Ciclo de Vida do Serviço — Cuidador (Verde · 5 Fases · Pagamento no Chat)",
+   "subtitle": "5 Fases · Resposta ao pedido, termos, combinado no chat, execução e avaliações",
    "w": 3628.0,
-   "h": 2892.0,
+   "h": 1972.0,
    "frames": [
     {
-     "id": "2733:3275",
+     "id": "2787:6305",
      "name": "SV01c · Cuidador · Pedido pendente",
      "x": 60.0,
      "y": 140.0,
@@ -2963,7 +2510,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 1 DE 6 · PEDIDO",
+      "ETAPA 1 DE 5 · PEDIDO",
       "Pendente · aguardando você",
       "Carlos enviou em 08/09 às 09:12. Responda para fechar ou liberar essas datas na sua agenda.",
       "RESUMO",
@@ -2987,7 +2534,7 @@
      ]
     },
     {
-     "id": "2733:3334",
+     "id": "2787:6368",
      "name": "SV02c · Cuidador · Pedido recusado",
      "x": 505.0,
      "y": 140.0,
@@ -3016,7 +2563,7 @@
      ]
     },
     {
-     "id": "2733:3377",
+     "id": "2787:6415",
      "name": "SV05c · Cuidador · Aceita, falta seu aceite",
      "x": 950.0,
      "y": 140.0,
@@ -3027,7 +2574,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 2 DE 6 · TERMOS",
+      "ETAPA 2 DE 5 · TERMOS",
       "Aceita · falta o seu aceite",
       "Carlos já aceitou os termos. Aceite para confirmar o serviço.",
       "ACEITE DOS TERMOS",
@@ -3050,7 +2597,7 @@
      ]
     },
     {
-     "id": "2733:3438",
+     "id": "2787:6480",
      "name": "SV06c · Cuidador · Termos, leitura incompleta",
      "x": 1395.0,
      "y": 140.0,
@@ -3061,24 +2608,24 @@
       "Ajuda",
       "Termos de responsabilidade",
       "Hospedagem do Rex · 10 a 15 de setembro",
-      "ETAPA 2 DE 6 · TERMOS",
+      "ETAPA 2 DE 5 · TERMOS",
       "LEITURA DOS TERMOS",
       "3 de 4 partes lidas",
       "PARTES DOS TERMOS",
       "Responsabilidades do tutor",
       "lido",
       "Responsabilidades do cuidador",
-      "Cancelamento e estorno",
-      "Cobranças extras",
+      "Cancelamento e avisos",
+      "Combinado no chat",
       "falta ler",
       "Aceite bloqueado",
-      "Role até “Cobranças extras” para liberar o aceite. Levamos você ao ponto que falta.",
+      "Role até “Combinado no chat” para liberar o aceite. Levamos você ao ponto que falta.",
       "Aceitar os termos",
       "Ir para onde parei"
      ]
     },
     {
-     "id": "2733:3488",
+     "id": "2787:6532",
      "name": "SV07c · Cuidador · Termos aceitos, consulta",
      "x": 1840.0,
      "y": 140.0,
@@ -3089,7 +2636,7 @@
       "Ajuda",
       "Termos aceitos",
       "Hospedagem do Rex",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
       "ACEITES REGISTRADOS",
       "Você (Marina)",
       "08/09 às 14:02",
@@ -3097,11 +2644,11 @@
       "08/09 às 14:20",
       "O QUE OS TERMOS COBREM",
       "Cancelamento",
-      "Antes da execução, com estorno",
-      "Danos",
-      "Cobrança extra com aceite do tutor",
-      "Disputa",
-      "Repasse suspenso na análise",
+      "Antes da execução, sem taxa",
+      "Pagamento",
+      "Combinado diretamente no chat",
+      "Suporte",
+      "Mediação pelo suporte Wagtail",
       "Rodapé do documento",
       "Cada aceite guarda data e hora e não pode ser alterado.",
       "Fechar",
@@ -3109,8 +2656,8 @@
      ]
     },
     {
-     "id": "2733:3538",
-     "name": "SV08c · Cuidador · Confirmado, pag. pendente",
+     "id": "2787:6585",
+     "name": "SV08c · Cuidador · Confirmado, combinar no chat",
      "x": 2285.0,
      "y": 140.0,
      "w": 393.0,
@@ -3120,15 +2667,15 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 3 DE 6 · CONFIRMAÇÃO",
-      "Confirmado · pagamento pendente",
-      "Os dois aceitaram os termos. O Carlos ainda não pagou.",
-      "VALORES",
+      "ETAPA 3 DE 5 · CONFIRMAÇÃO",
+      "Confirmado · combinar no chat",
+      "Os dois aceitaram os termos. Combine o pagamento direto no chat com o Carlos.",
+      "VALORES DE REFERÊNCIA",
       "Serviço · 5 diárias × R$ 80",
       "R$ 400,00",
       "Taxa de busca e entrega",
       "R$ 30,00",
-      "Total do pedido",
+      "Valor combinado",
       "R$ 430,00",
       "RESUMO",
       "Pet",
@@ -3137,15 +2684,16 @@
       "10 a 15 de setembro",
       "Busca e entrega",
       "Carlos pede busca e devolução",
-      "Sem pagamento confirmado",
-      "Atenda só com o pagamento confirmado, ou aceite a pendência por sua conta.",
-      "Aceitar pendência de pagamento",
-      "Conversar com o Carlos"
+      "Pagamento direto entre vocês",
+      "A Wagtail não processa pagamentos. Combine forma e momento pelo chat interno.",
+      "Iniciar serviço",
+      "Conversar com o Carlos",
+      "Ver termos ›"
      ]
     },
     {
-     "id": "2733:3597",
-     "name": "SV12c · Cuidador · Pago, valor garantido",
+     "id": "2787:6717",
+     "name": "SV13c · Cuidador · Em andamento",
      "x": 2730.0,
      "y": 140.0,
      "w": 393.0,
@@ -3155,44 +2703,7 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 4 DE 6 · PAGAMENTO",
-      "Pago · valor garantido",
-      "O Carlos pagou. O valor está retido e será repassado quando o serviço for concluído.",
-      "REPASSE PREVISTO",
-      "Serviço · 5 diárias × R$ 80",
-      "R$ 400,00",
-      "Taxa de busca e entrega",
-      "R$ 30,00",
-      "Taxas da plataforma",
-      "a definir",
-      "Você recebe",
-      "Liberação prevista",
-      "Liberada depois da conclusão do serviço. Prazo a definir com o cliente.",
-      "RESUMO",
-      "Pet",
-      "Rex · cão dócil, 3 anos",
-      "Período",
-      "10 a 15 de setembro",
-      "Busca e entrega",
-      "Carlos pede busca e devolução",
-      "Abrir conversa",
-      "Ver termos aceitos",
-      "Avançar: Iniciar serviço →"
-     ]
-    },
-    {
-     "id": "2733:3659",
-     "name": "SV13c · Cuidador · Em andamento",
-     "x": 3175.0,
-     "y": 140.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 5 DE 6 · EXECUÇÃO",
+      "ETAPA 4 DE 5 · EXECUÇÃO",
       "Em andamento",
       "Rex está com você desde 10/09 às 08:00. Devolução prevista em 15/09.",
       "ACOMPANHAMENTO",
@@ -3210,17 +2721,17 @@
       "10 a 15 de setembro",
       "Busca e entrega",
       "Carlos pede busca e devolução",
-      "Repasse após a conclusão",
-      "Os dois registram a conclusão para o repasse ser solicitado.",
+      "Conclusão em dois passos",
+      "Os dois registram a conclusão ao fim da hospedagem para liberar as avaliações.",
       "Concluir em 15/09",
       "Conversar com o Carlos"
      ]
     },
     {
-     "id": "2733:3725",
+     "id": "2787:6787",
      "name": "SV14c · Cuidador · Aguardando tutor concluir",
-     "x": 60.0,
-     "y": 1060.0,
+     "x": 3175.0,
+     "y": 140.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -3228,17 +2739,17 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 5 DE 6 · EXECUÇÃO",
+      "ETAPA 4 DE 5 · EXECUÇÃO",
       "Aguardando o tutor",
-      "Você registrou a conclusão. O repasse é solicitado quando o Carlos confirmar.",
+      "Você registrou a conclusão. As avaliações ficam liberadas quando o Carlos confirmar.",
       "CONCLUSÃO",
       "✓",
       "Você",
       "Registrou a conclusão em 15/09 às 17:10",
       "Carlos",
       "Pendente",
-      "Repasse previsto",
-      "Valor líquido a definir, depois da confirmação dos dois lados.",
+      "Pagamento combinado",
+      "R$ 430,00 combinados diretamente com o Carlos pelo chat.",
       "RESUMO",
       "Pet",
       "Rex · cão dócil, 3 anos",
@@ -3252,9 +2763,9 @@
      ]
     },
     {
-     "id": "2733:3786",
+     "id": "2787:6855",
      "name": "RET01 · Enviar Retorno sobre o Rex (RF-47)",
-     "x": 505.0,
+     "x": 60.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -3274,9 +2785,9 @@
      ]
     },
     {
-     "id": "2733:3815",
-     "name": "SV15c · Cuidador · Concluído, repasse solicitado",
-     "x": 950.0,
+     "id": "2787:6886",
+     "name": "SV15c · Cuidador · Concluído, avaliar",
+     "x": 505.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -3285,15 +2796,16 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Concluído · repasse solicitado",
-      "Repasse solicitado em 15/09 às 17:12. Previsão de recebimento: a definir.",
-      "REPASSE",
-      "Valor bruto",
+      "ETAPA 5 DE 5 · CONCLUSÃO",
+      "Concluído · avaliar",
+      "Serviço concluído em 15/09 às 17:12. Agora você pode avaliar o tutor e o pet.",
+      "VALOR DE REFERÊNCIA",
+      "Serviço + busca",
       "R$ 430,00",
-      "Taxas da plataforma",
-      "a definir",
-      "Líquido",
+      "Taxa no app",
+      "Sem taxa",
+      "Pagamento",
+      "Combinado no chat",
       "AVALIAÇÃO",
       "Tutor e pet",
       "Pendente",
@@ -3306,9 +2818,9 @@
      ]
     },
     {
-     "id": "2733:3871",
+     "id": "2787:6946",
      "name": "AV03 · Avaliar o tutor (Passo 1 de 2 · RF-44)",
-     "x": 1395.0,
+     "x": 950.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -3332,9 +2844,9 @@
      ]
     },
     {
-     "id": "2733:3964",
+     "id": "2787:7017",
      "name": "AV04 · Avaliar o pet (Passo 2 de 2 · RF-44/45)",
-     "x": 1840.0,
+     "x": 1395.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -3361,9 +2873,9 @@
      ]
     },
     {
-     "id": "2733:4072",
+     "id": "2787:7097",
      "name": "AV05 · Avaliações enviadas (Cuidador)",
-     "x": 2285.0,
+     "x": 1840.0,
      "y": 1060.0,
      "w": 393.0,
      "h": 852.0,
@@ -3378,8 +2890,41 @@
      ]
     },
     {
-     "id": "2733:4128",
-     "name": "SV16c · Cuidador · Repasse concluído",
+     "id": "2787:7156",
+     "name": "SV16c · Cuidador · Concluído e avaliado",
+     "x": 2285.0,
+     "y": 1060.0,
+     "w": 393.0,
+     "h": 852.0,
+     "texts": [
+      "‹",
+      "Conversar",
+      "Hospedagem do Rex",
+      "10 a 15 de setembro · tutor Carlos",
+      "ETAPA 5 DE 5 · CONCLUSÃO",
+      "Concluído e avaliado",
+      "Serviço encerrado e avaliações registradas em 15/09.",
+      "VALOR DE REFERÊNCIA",
+      "Serviço + busca",
+      "R$ 430,00",
+      "Taxa no app",
+      "Sem taxa",
+      "Pagamento",
+      "Combinado no chat",
+      "SUA AVALIAÇÃO DO TUTOR",
+      "Tutor",
+      "★★★★☆",
+      "Comportamento do pet",
+      "★★★★★",
+      "Retorno enviado",
+      "O Carlos recebeu seu retorno com foto.",
+      "Voltar para a agenda",
+      "Conversar com o Carlos"
+     ]
+    },
+    {
+     "id": "2787:7466",
+     "name": "SV21c · Cuidador · Cancelado antes da execução",
      "x": 2730.0,
      "y": 1060.0,
      "w": 393.0,
@@ -3389,174 +2934,10 @@
       "Conversar",
       "Hospedagem do Rex",
       "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Repasse concluído",
-      "O repasse caiu na sua conta em 17/09.",
-      "REPASSE",
-      "Valor bruto",
-      "R$ 430,00",
-      "Taxas da plataforma",
-      "a definir",
-      "Líquido recebido",
-      "SUA AVALIAÇÃO DO TUTOR",
-      "Tutor",
-      "★★★★☆",
-      "Comportamento do pet",
-      "★★★★★",
-      "Retorno enviado",
-      "O Carlos recebeu seu retorno com foto.",
-      "Ver histórico financeiro",
-      "Compartilhar comprovante",
-      "Cobrança extra +"
-     ]
-    },
-    {
-     "id": "2733:4184",
-     "name": "SV17c · Cuidador · Repasse suspenso (disputa)",
-     "x": 3175.0,
-     "y": 1060.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Repasse suspenso",
-      "Carlos abriu uma disputa em 15/09. O valor do repasse fica retido até a análise.",
-      "Relato do tutor",
-      "“O Rex voltou com o pelo sujo e sem a ração combinada.”",
-      "ANÁLISE DA DISPUTA",
-      "✓",
-      "Disputa aberta",
-      "15/09 às 17:30",
-      "Análise da Wagtail",
-      "Prazo a definir",
-      "Decisão",
-      "Você será avisado",
-      "Enviar minha versão",
-      "Ver termos aceitos"
-     ]
-    },
-    {
-     "id": "2733:4239",
-     "name": "COB01 · Registrar cobrança extra (RF-59)",
-     "x": 60.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Registrar cobrança",
-      "Descrição do dano",
-      "Sofá arranhado durante a hospedagem",
-      "Valor",
-      "R$ 150,00",
-      "Enviar cobrança extra"
-     ]
-    },
-    {
-     "id": "2733:4261",
-     "name": "SV18c · Cuidador · Cobrança extra enviada",
-     "x": 505.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança extra enviada",
-      "Aguardando o Carlos aceitar ou recusar.",
-      "COBRANÇA EXTRA",
-      "Motivo",
-      "Dano · sofá",
-      "Descrição",
-      "“Mordeu a almofada do sofá.”",
-      "Valor",
-      "R$ 80,00",
-      "Sem aceite não há cobrança",
-      "Se o tutor recusar, a cobrança não é processada e uma disputa é aberta.",
-      "Conversar com o Carlos",
-      "Cancelar cobrança",
-      "Simular: Tutor aceitou →"
-     ]
-    },
-    {
-     "id": "2733:4309",
-     "name": "SV19c · Cuidador · Cobrança aceita",
-     "x": 950.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança aceita pelo tutor",
-      "R$ 80,00 entram na liquidação. O repasse sai com o valor atualizado.",
-      "REPASSE ATUALIZADO",
-      "Serviço + taxa",
-      "R$ 430,00",
-      "Cobrança extra",
-      "R$ 80,00",
-      "Taxas da plataforma",
-      "a definir",
-      "Líquido",
-      "Ver repasse",
-      "Abrir conversa"
-     ]
-    },
-    {
-     "id": "2733:4355",
-     "name": "SV20c · Cuidador · Cobrança recusada, disputa",
-     "x": 1395.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "ETAPA 6 DE 6 · CONCLUSÃO",
-      "Cobrança recusada pelo tutor",
-      "A cobrança não é processada. Uma disputa foi aberta para análise.",
-      "Motivo do tutor",
-      "“Não reconheço esse dano.”",
-      "ANÁLISE DA DISPUTA",
-      "✓",
-      "Disputa aberta",
-      "15/09 às 17:30",
-      "Análise da Wagtail",
-      "Prazo a definir",
-      "Decisão",
-      "Você será avisado",
-      "Enviar fotos e descrição",
-      "Ver termos aceitos"
-     ]
-    },
-    {
-     "id": "2733:4410",
-     "name": "SV21c · Cuidador · Cancelado antes da execução",
-     "x": 1840.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
       "Cancelado",
       "Você cancelou o serviço em 09/09 às 18:20, antes da execução. As datas voltaram a ficar livres.",
-      "Nada a repassar",
-      "O valor retido será estornado ao tutor.",
+      "Serviço cancelado",
+      "Nenhuma cobrança foi realizada pela plataforma. Alinhe qualquer detalhe pelo chat.",
       "Período liberado",
       "10 a 15 de setembro estão livres na sua agenda.",
       "RESUMO",
@@ -3567,97 +2948,21 @@
       "Busca e entrega",
       "Carlos pede busca e devolução",
       "Voltar para a agenda",
-      "Ver conversa",
-      "Avançar: Estornado →"
-     ]
-    },
-    {
-     "id": "2733:4453",
-     "name": "SV22c · Cuidador · Cancelado e estornado",
-     "x": 2285.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Hospedagem do Rex",
-      "10 a 15 de setembro · tutor Carlos",
-      "Cancelado e estornado",
-      "O valor foi devolvido ao tutor. Nenhum repasse será feito.",
-      "Histórico",
-      "O serviço fica no histórico como cancelado.",
-      "RESUMO",
-      "Pet",
-      "Rex · cão dócil, 3 anos",
-      "Período",
-      "10 a 15 de setembro",
-      "Busca e entrega",
-      "Carlos pede busca e devolução",
-      "Voltar para a agenda",
       "Ver conversa"
-     ]
-    },
-    {
-     "id": "2733:4491",
-     "name": "SV24c · Cuidador · Detalhe do repasse",
-     "x": 2730.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Conversar",
-      "Detalhe do repasse",
-      "Hospedagem do Rex · transação PX-48213",
-      "Repasse concluído",
-      "Recebido em 17/09 às 09:12.",
-      "REPASSE",
-      "Serviço",
-      "Hospedagem do Rex",
-      "Valor bruto",
-      "R$ 430,00",
-      "Taxas da plataforma",
-      "a definir",
-      "Líquido",
-      "Transação",
-      "PX-48213",
-      "Compartilhar comprovante",
-      "Fechar"
-     ]
-    },
-    {
-     "id": "2748:482",
-     "name": "DISP03 · Enviar Defesa e Evidências (Cuidador)",
-     "x": 3175.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Enviar minha versão",
-      "Responda à disputa #DSP-2094 com seus argumentos.",
-      "RELATO DO TUTOR",
-      "“O Rex voltou com o pelo sujo e sem a ração combinada.”",
-      "SUA VERSÃO DOS FATOS",
-      "O Rex brincou no quintal antes da entrega e toda a ração restante foi devolvida na mochila.",
-      "Evidências anexadas",
-      "📷 foto-entrega-rex.jpg · anexada",
-      "Enviar defesa"
      ]
     }
    ]
   },
   {
-   "id": "2734:226",
-   "name": "08 · Hubs do Cuidador, Agenda, Oferta, Selo e Financeiro (RF-25 a RF-34, RF-49, RF-60, RF-61)",
-   "title": "08 · Hubs do Cuidador, Agenda, Oferta, Selo e Financeiro",
-   "subtitle": "RF-25 a RF-34, RF-49, RF-60, RF-61 · Home do cuidador, calendário mensal, mensagens, configurações de oferta, selo profissional e histórico financeiro",
+   "id": "2787:7628",
+   "name": "08 · Hubs do Cuidador, Agenda, Oferta e Selo (RF-25 a RF-34, RF-49)",
+   "title": "08 · Hubs do Cuidador, Agenda, Oferta e Selo (RF-25 a RF-34, RF-49)",
+   "subtitle": "RF-25 a RF-34, RF-49 · Home do cuidador, calendário mensal, preços, agenda, selo e notificações",
    "w": 3628.0,
    "h": 3812.0,
    "frames": [
     {
-     "id": "2734:229",
+     "id": "2787:7631",
      "name": "C01 · Home Cuidador · Agenda de Hoje (RF-49)",
      "x": 60.0,
      "y": 140.0,
@@ -3709,7 +3014,7 @@
      ]
     },
     {
-     "id": "2734:425",
+     "id": "2787:7760",
      "name": "C02 · Minha Agenda · Mês Completo",
      "x": 505.0,
      "y": 140.0,
@@ -3778,7 +3083,7 @@
      ]
     },
     {
-     "id": "2734:601",
+     "id": "2787:7938",
      "name": "C02b · Escolher Mês e Ano",
      "x": 950.0,
      "y": 140.0,
@@ -3864,7 +3169,7 @@
      ]
     },
     {
-     "id": "2734:834",
+     "id": "2787:8176",
      "name": "C02c · Outro Mês (Outubro)",
      "x": 1395.0,
      "y": 140.0,
@@ -3929,7 +3234,7 @@
      ]
     },
     {
-     "id": "2734:1003",
+     "id": "2787:8347",
      "name": "C02d · Dia Livre (Sem Compromissos)",
      "x": 1840.0,
      "y": 140.0,
@@ -3952,7 +3257,7 @@
      ]
     },
     {
-     "id": "2734:1044",
+     "id": "2787:8389",
      "name": "C03 · Mensagens · Conversas (Cuidador)",
      "x": 2285.0,
      "y": 140.0,
@@ -3980,7 +3285,7 @@
      ]
     },
     {
-     "id": "2734:1087",
+     "id": "2787:8438",
      "name": "CH_C01 · Chat com João Pedro (Cuidador)",
      "x": 2730.0,
      "y": 140.0,
@@ -3998,11 +3303,13 @@
       "Combinado! Vou anotar aqui e seguir certinho 🐶",
       "agora ✓✓",
       "Escreva uma mensagem...",
-      "↑"
+      "↑",
+      "titulo",
+      "texto"
      ]
     },
     {
-     "id": "2734:1118",
+     "id": "2787:8470",
      "name": "CH_C02 · Chat Tutor Banido (Exceção)",
      "x": 3175.0,
      "y": 140.0,
@@ -4023,7 +3330,7 @@
      ]
     },
     {
-     "id": "2734:1146",
+     "id": "2787:8499",
      "name": "C_NOTIF · Notificações do Cuidador (RF-50)",
      "x": 60.0,
      "y": 1060.0,
@@ -4057,7 +3364,7 @@
      ]
     },
     {
-     "id": "2734:1205",
+     "id": "2787:8563",
      "name": "C04 · Meu Perfil e Oferta (Cuidador)",
      "x": 505.0,
      "y": 1060.0,
@@ -4078,17 +3385,12 @@
       "Filtros de aceite",
       "2 animais, sem medicaç",
       "3 regras",
-      "Onde eu recebo",
-      "Pix · liz@email.com",
-      "ativa",
       "SITUAÇÃO DO PERFIL",
       "Perfil ativo",
       "Aparecendo nas buscas",
       "Sair da conta",
       "Selo Profissional Capacitado",
       "Solicitar ›",
-      "Histórico financeiro e repasses",
-      "R$ 459,00 ›",
       "Início",
       "Mensagens",
       "Perfil",
@@ -4097,7 +3399,7 @@
      ]
     },
     {
-     "id": "2734:1270",
+     "id": "2787:8643",
      "name": "CO01 · Meus Preços (RF-25)",
      "x": 950.0,
      "y": 1060.0,
@@ -4124,7 +3426,7 @@
      ]
     },
     {
-     "id": "2734:1310",
+     "id": "2787:8684",
      "name": "CO02 · Agenda Semanal (RF-26)",
      "x": 1395.0,
      "y": 1060.0,
@@ -4152,7 +3454,7 @@
      ]
     },
     {
-     "id": "2734:1379",
+     "id": "2787:8740",
      "name": "CO03 · Granularidade por Serviço (RF-32)",
      "x": 1840.0,
      "y": 1060.0,
@@ -4175,7 +3477,7 @@
      ]
     },
     {
-     "id": "2734:1430",
+     "id": "2787:8776",
      "name": "CO03b · Bloqueios Dentro do Dia (RF-32)",
      "x": 2285.0,
      "y": 1060.0,
@@ -4199,7 +3501,7 @@
      ]
     },
     {
-     "id": "2734:1499",
+     "id": "2787:8824",
      "name": "CO04 · Espécies que Atendo (RF-31)",
      "x": 2730.0,
      "y": 1060.0,
@@ -4221,7 +3523,7 @@
      ]
     },
     {
-     "id": "2734:1555",
+     "id": "2787:8863",
      "name": "CO05 · Filtros de Aceite (RF-27)",
      "x": 3175.0,
      "y": 1060.0,
@@ -4251,35 +3553,9 @@
      ]
     },
     {
-     "id": "2734:1612",
-     "name": "CO06 · Dados de Recebimento (RF-61)",
-     "x": 60.0,
-     "y": 1980.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹",
-      "Passo 3 de 3",
-      "Onde você recebe",
-      "Sem dados válidos, nenhu",
-      "E-mail da chave Pix",
-      "liz@email.com",
-      "Nome do titular",
-      "Amara Liz Egler Cardoso",
-      "COMO FUNCIONA",
-      "Validação",
-      "Feita pelo provedor de p",
-      "na hora",
-      "Repasse",
-      "Depois do serviço conclu",
-      "automático",
-      "Fazer isso depois"
-     ]
-    },
-    {
-     "id": "2734:1669",
+     "id": "2787:8956",
      "name": "CO07 · Pausar Meu Perfil (RF-30)",
-     "x": 505.0,
+     "x": 60.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4305,9 +3581,9 @@
      ]
     },
     {
-     "id": "2734:1716",
+     "id": "2787:9003",
      "name": "C_SAIR · Confirmar Saída (Cuidador)",
-     "x": 950.0,
+     "x": 505.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4332,9 +3608,9 @@
      ]
     },
     {
-     "id": "2734:1767",
+     "id": "2787:9059",
      "name": "SELO01 · Solicitar Selo (Sem Anexo)",
-     "x": 1395.0,
+     "x": 950.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4350,9 +3626,9 @@
      ]
     },
     {
-     "id": "2734:1791",
+     "id": "2787:9085",
      "name": "SELO02 · Solicitar Selo (Com Anexo)",
-     "x": 1840.0,
+     "x": 1395.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4368,9 +3644,9 @@
      ]
     },
     {
-     "id": "2734:1816",
+     "id": "2787:9112",
      "name": "SELO03 · Solicitação Enviada",
-     "x": 2285.0,
+     "x": 1840.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4386,9 +3662,9 @@
      ]
     },
     {
-     "id": "2734:1839",
+     "id": "2787:9140",
      "name": "SELO04 · Acompanhar Análise do Selo",
-     "x": 2730.0,
+     "x": 2285.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4412,9 +3688,9 @@
      ]
     },
     {
-     "id": "2734:1880",
+     "id": "2787:9188",
      "name": "SELO05 · Selo Aprovado",
-     "x": 3175.0,
+     "x": 2730.0,
      "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
@@ -4435,10 +3711,10 @@
      ]
     },
     {
-     "id": "2734:1925",
+     "id": "2787:9235",
      "name": "SELO06 · Selo Não Aprovado",
-     "x": 60.0,
-     "y": 2900.0,
+     "x": 3175.0,
+     "y": 1980.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
@@ -4460,76 +3736,20 @@
      ]
     },
     {
-     "id": "2734:1971",
-     "name": "FIN01 · Histórico Financeiro (RF-60)",
-     "x": 505.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Histórico financeiro",
-      "Este mês",
-      "Últimos 3 meses",
-      "Personalizado",
-      "Hospedagem — Rex",
-      "22 nov · taxa R$ 28,00",
-      "+R$ 252,00",
-      "Passeio — Mel",
-      "25 nov · taxa R$ 9,00",
-      "+R$ 81,00",
-      "Creche — Thor",
-      "27 nov · taxa R$ 14,00",
-      "+R$ 126,00",
-      "Exportar período"
-     ]
-    },
-    {
-     "id": "2734:2007",
-     "name": "FIN02 · Exportar Período",
-     "x": 950.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Histórico financeiro",
-      "Este mês",
-      "3 movimentações",
-      "Total líquido: R$ 459,00",
-      "Exportar período"
-     ]
-    },
-    {
-     "id": "2734:2029",
-     "name": "FIN03 · Arquivo Exportado",
-     "x": 1395.0,
-     "y": 2900.0,
-     "w": 393.0,
-     "h": 852.0,
-     "texts": [
-      "‹ Voltar",
-      "Arquivo exportado",
-      "Data, serviço, valor bruto, taxa e líquido de cada lançamento.",
-      "↓",
-      "Voltar ao perfil"
-     ]
-    },
-    {
-     "id": "2748:516",
+     "id": "2787:9368",
      "name": "C02_PEDIDOS · Meus Serviços e Ocorrências (Cuidador)",
-     "x": 1840.0,
+     "x": 60.0,
      "y": 2900.0,
      "w": 393.0,
      "h": 852.0,
      "texts": [
       "‹ Agenda",
       "Meus serviços",
-      "Acompanhe pedidos, repasses, disputas e estornos.",
+      "Acompanhe pedidos, termos, andamento e cancelamentos.",
       "Biscuit · Pedido pendente",
       "Responder ›",
       "Passeio 60 min · Tutora Lia · R$ 18",
-      "Rex · Aguardando pagamento",
+      "Rex · Confirmado (chat)",
       "Ver ›",
       "10 a 15 set · Tutor Carlos · R$ 430",
       "Rex · Em andamento",
@@ -4537,10 +3757,9 @@
       "Dia 3 de 5 · Devolução 15/09",
       "Rex · Concluído e avaliado",
       "Abrir ›",
-      "Repasse R$ 387 · Cobrança extra",
-      "Rex · Em disputa (Repasse suspenso)",
-      "Protocolo #DSP-2094 · Enviar defesa",
-      "Rex · Cancelado / Estorno",
+      "10 a 15 set · Avaliar tutor e pet",
+      "Avaliações registradas · Ver resumo",
+      "Rex · Cancelado",
       "Detalhes ›",
       "Datas liberadas na agenda",
       "Início",
@@ -4550,9 +3769,9 @@
      ]
     },
     {
-     "id": "2748:568",
+     "id": "2787:9430",
      "name": "SELO_MOTIVO · Motivo Detalhado da Recusa (RN06)",
-     "x": 2285.0,
+     "x": 505.0,
      "y": 2900.0,
      "w": 393.0,
      "h": 852.0,
@@ -4572,7 +3791,7 @@
    ]
   },
   {
-   "id": "2733:1468",
+   "id": "2787:4172",
    "name": "09 · Segurança, Denúncia, Bloqueio e LGPD (RF-51, RF-52, RF-53)",
    "title": "09 · Segurança, Denúncia, Bloqueio e LGPD",
    "subtitle": "RF-51, RF-52, RF-53 · Denúncia sigilosa, proteção de endereço com log, bloqueio e banimento de CPF",
@@ -4580,7 +3799,7 @@
    "h": 1972.0,
    "frames": [
     {
-     "id": "2733:1471",
+     "id": "2787:4175",
      "name": "SEC01 · Ações da Conversa (RF-51)",
      "x": 60.0,
      "y": 140.0,
@@ -4601,7 +3820,7 @@
      ]
     },
     {
-     "id": "2733:1506",
+     "id": "2787:4216",
      "name": "SEC02 · Motivo da Denúncia (RF-51)",
      "x": 505.0,
      "y": 140.0,
@@ -4625,7 +3844,7 @@
      ]
     },
     {
-     "id": "2733:1541",
+     "id": "2787:4254",
      "name": "SEC03 · Anexar Evidências (US-127)",
      "x": 950.0,
      "y": 140.0,
@@ -4646,7 +3865,7 @@
      ]
     },
     {
-     "id": "2733:1576",
+     "id": "2787:4292",
      "name": "SEC04 · Denúncia Enviada (Protocolo)",
      "x": 1395.0,
      "y": 140.0,
@@ -4666,7 +3885,7 @@
      ]
     },
     {
-     "id": "2733:1600",
+     "id": "2787:4320",
      "name": "SEC_ADDR01 · Perfil Tutor · Endereço Oculto (RF-53)",
      "x": 1840.0,
      "y": 140.0,
@@ -4689,7 +3908,7 @@
      ]
     },
     {
-     "id": "2733:1632",
+     "id": "2787:4356",
      "name": "SEC_ADDR_EXC · Exceção Endereço Oculto",
      "x": 2285.0,
      "y": 140.0,
@@ -4708,7 +3927,7 @@
      ]
     },
     {
-     "id": "2733:1657",
+     "id": "2787:4384",
      "name": "SEC_ADDR02 · Endereço Liberado + Log (RF-53)",
      "x": 2730.0,
      "y": 140.0,
@@ -4731,7 +3950,7 @@
      ]
     },
     {
-     "id": "2733:1689",
+     "id": "2787:4419",
      "name": "BLK01 · Aviso · Cuidador Bloqueado (RF-52)",
      "x": 3175.0,
      "y": 140.0,
@@ -4743,8 +3962,8 @@
       "Passeio de sábado · Biscuit",
       "09h às 10h · com Priya R.",
       "cancelado",
-      "Seu pagamento está retido",
-      "O valor não será repassado à cuidadora. Veja como isso será resolvido.",
+      "Serviço cancelado por segurança",
+      "Não realize nenhum pagamento a esta cuidadora. Veja os próximos passos.",
       "Ver encaminhamento",
       "Falar com o suporte",
       "Ver conta bloqueada →",
@@ -4752,8 +3971,8 @@
      ]
     },
     {
-     "id": "2733:1713",
-     "name": "BLK02 · Encaminhamento e Reembolso",
+     "id": "2787:4450",
+     "name": "BLK02 · Encaminhamento e Segurança",
      "x": 60.0,
      "y": 1060.0,
      "w": 393.0,
@@ -4762,9 +3981,9 @@
       "‹ Priya R. foi bloqueada",
       "Próximos passos",
       "Aqui está o que preparamos para o seu caso.",
-      "Reembolso do valor pago",
+      "Serviço cancelado",
       "Passeio de sábado · Biscuit",
-      "em até 5 dias",
+      "cancelado",
       "Nova cuidadora sugerida",
       "Disponível na sua região",
       "ver opções",
@@ -4776,7 +3995,7 @@
      ]
     },
     {
-     "id": "2733:1748",
+     "id": "2787:4489",
      "name": "BLK03 · Conta Bloqueada (US-128)",
      "x": 505.0,
      "y": 1060.0,
@@ -4798,7 +4017,7 @@
      ]
     },
     {
-     "id": "2733:1778",
+     "id": "2787:4523",
      "name": "BLK04 · Mensagem Bloqueada",
      "x": 950.0,
      "y": 1060.0,
@@ -4812,7 +4031,7 @@
      ]
     },
     {
-     "id": "2733:1795",
+     "id": "2787:4542",
      "name": "BLK05 · CPF Impedido no Cadastro",
      "x": 1395.0,
      "y": 1060.0,
@@ -4832,7 +4051,7 @@
      ]
     },
     {
-     "id": "2748:600",
+     "id": "2787:4570",
      "name": "SUP01 · Central de Suporte Wagtail",
      "x": 1840.0,
      "y": 1060.0,
@@ -4843,8 +4062,8 @@
       "Suporte Wagtail",
       "Atendimento prioritário · Protocolo #SUP-8841",
       "ASSUNTOS RÁPIDOS",
-      "• Disputas e retenção de pagamento",
-      "• Estorno recusado pelo cartão",
+      "• Problemas durante um serviço",
+      "• Cancelamentos e descumprimento de termos",
       "• Denúncias e segurança da conta",
       "Equipe Wagtail · Online",
       "Olá! Recebemos seu chamado e já estamos analisando seu histórico. Descreva abaixo se quiser acrescentar algo.",
@@ -4853,7 +4072,7 @@
      ]
     },
     {
-     "id": "2748:625",
+     "id": "2787:4597",
      "name": "SEC_BLK · Confirmar Bloqueio de Usuário",
      "x": 2285.0,
      "y": 1060.0,
@@ -4872,7 +4091,7 @@
      ]
     },
     {
-     "id": "2748:644",
+     "id": "2787:4619",
      "name": "SEC_LIST · Minhas Denúncias",
      "x": 2730.0,
      "y": 1060.0,

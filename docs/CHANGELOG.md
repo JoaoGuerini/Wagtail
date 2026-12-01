@@ -4,11 +4,11 @@ Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
 
 Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
 
-## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO
+## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO - SD
 
-* As 190 telas da página ML3 - FLUXO substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.
+* As 159 telas da página ML3 - FLUXO - SD (fluxo final, sem pagamento) substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.
 * Requisitos, histórias, casos de uso, matriz, site map, IFML e guia de uso regenerados com as telas novas.
-* Divergências registradas: pagamento pela plataforma no protótipo (P1, ADR-002 em revisão), contas separadas no protótipo (P2) e rótulos de RF das seções 02 e 04 no Figma.
+* Divergências registradas: texto de contas separadas na tela A04 (P2) e rótulos de RF das seções 02 e 04 no Figma.
 
 ## 2026-12-01 · Documentação reorganizada em `docs/`
 

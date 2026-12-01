@@ -108,7 +108,7 @@ def readme():
         ["RNF-NN", "Requisito não funcional", "RNF-05 Privacidade e LGPD", "[03-requisitos/requisitos-nao-funcionais.md](03-requisitos/requisitos-nao-funcionais.md)"],
         ["RNNN", "Regra de negócio (numeração do PM Canvas, sem hífen)", "RN04 Restrição de capacidade e saúde", "[03-requisitos/requisitos-funcionais.md](03-requisitos/requisitos-funcionais.md#regras-de-negócio)"],
         ["US-NNN", "História de usuário (duas por requisito)", "US-042", "[03-requisitos/historias-de-usuario.md](03-requisitos/historias-de-usuario.md)"],
-        ["T-PUB-NN, T-TUT-NN, T-CUI-NN", "Tela da página ML3 - FLUXO do Figma (público, tutor, cuidador), com o código do Figma ao lado", f"{w.TELA_DO_CODIGO['REQ01'][0]} · REQ01 Solicitar serviço", "[04-prototipo/wireframes](04-prototipo/wireframes/README.md)"],
+        ["T-PUB-NN, T-TUT-NN, T-CUI-NN", "Tela da página ML3 - FLUXO - SD do Figma (público, tutor, cuidador), com o código do Figma ao lado", f"{w.TELA_DO_CODIGO['REQ01'][0]} · REQ01 Solicitar serviço", "[04-prototipo/wireframes](04-prototipo/wireframes/README.md)"],
         ["PT-NN, TP-NNN", "Fluxo e tela de protótipo planejados na M2 (cards do board)", "PT-06, TP-026", "[04-prototipo/README.md](04-prototipo/README.md)"],
         ["DC-NN, DI-NNN", "Card guarda-chuva e item de trabalho da M3", "DC-01, DI-005", "[03-requisitos/backlog.md](03-requisitos/backlog.md)"],
         ["ADR-NNN", "Registro de decisão", "ADR-002 Pagamento fora da plataforma", "[adr](adr/README.md)"],
@@ -119,10 +119,10 @@ def readme():
     L.append("## Divergências conhecidas\n")
     L.append("Pontos em que as fontes do projeto não batem. Estão registrados para decisão do grupo, sem correção silenciosa.\n")
     L.append(table(["Divergência", "Situação", "Detalhes"], [
-        ["Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO (190 telas)", "Corrigido em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
-        ["O protótipo da M3 desenha pagamento pela plataforma; o banco v5 não tem tabelas e a ADR-002 dizia pagamento combinado no chat", "Pendência P1, ADR-002 em revisão", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["RN07 e o protótipo (tela A04) pedem contas separadas; o banco usa uma conta por CPF com dois papéis", "Pendência P2, ADR-001", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["Rótulos de RF das seções 02 e 04 da página ML3 não batem com as telas", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
+        [f"Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO - SD ({len(w.TELAS)} telas, sem pagamento)", "Corrigido em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
+        ["RF-54 a RF-61 e RNF-06 (pagamento) ainda constam como ativos no board e no PM Canvas; banco e protótipo final já não têm pagamento", "Pendência P1, ADR-002", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
+        ["RN07 e o texto da tela A04 pedem contas separadas; o banco usa uma conta por CPF com dois papéis", "Pendência P2, ADR-001", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
+        ["Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3", "Diagramas refeitos com UC-01 a UC-17", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21)", "Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10)", "As duas leituras estão registradas", "[metricas](02-processo/metricas/README.md)"],
@@ -138,10 +138,10 @@ def readme():
 def changelog():
     L = [head("Histórico de versões", "Milestone 3 (Final)", "CHANGELOG"),
          "Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.\n"]
-    L.append("## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO\n")
-    L += [f"* As {len(w.TELAS)} telas da página ML3 - FLUXO substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.",
+    L.append("## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO - SD\n")
+    L += [f"* As {len(w.TELAS)} telas da página ML3 - FLUXO - SD (fluxo final, sem pagamento) substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.",
           "* Requisitos, histórias, casos de uso, matriz, site map, IFML e guia de uso regenerados com as telas novas.",
-          "* Divergências registradas: pagamento pela plataforma no protótipo (P1, ADR-002 em revisão), contas separadas no protótipo (P2) e rótulos de RF das seções 02 e 04 no Figma.\n"]
+          "* Divergências registradas: texto de contas separadas na tela A04 (P2) e rótulos de RF das seções 02 e 04 no Figma.\n"]
     L.append("## 2026-12-01 · Documentação reorganizada em `docs/`\n")
     L += ["* Toda a documentação passa a seguir a estrutura de pastas `docs/01-visao` a `docs/09-entregas`, com `adr/` e `templates/`.",
           "* Diagramas de casos de uso refeitos com o catálogo do grupo (UC-01 a UC-17); a numeração antiga (UC01 a UC21) foi aposentada.",
@@ -215,7 +215,7 @@ def visao():
          "## Escopo\n",
          table(["Dentro do escopo da Fábrica de Software I", "Fora do escopo"], [
              ["Elicitação e análise: requisitos, histórias de usuário, regras de negócio", "Código da aplicação (não há implementação nesta fase)"],
-             ["Protótipo navegável no Figma (telas mobile 393×852)", "Tabelas de pagamento no banco: o protótipo desenha o pagamento, o banco v5 não (P1, ADR-002)"],
+             ["Protótipo navegável no Figma (telas mobile 393×852)", "Pagamento pela plataforma: combinado direto no chat (ADR-002)"],
              ["Modelo de dados completo (MySQL 8, v5) e diagramas UML", "Decisão final entre app nativo e site responsivo (ADR-008)"],
              ["Processo Kanban e métricas no GitLab", "Integrações reais de e-mail, SMS e geolocalização"],
          ]),
@@ -271,7 +271,7 @@ def visao():
           "Validação nas apresentações de milestone, com a nota do cliente registrada em cada uma (ver [09-entregas](../09-entregas/README.md)).\n",
           "## 8. Mudanças depois do pedido original\n",
           "* RF-34 e RF-54 a RF-61 (taxa de busca e entrega e pagamento) entraram no board durante a Milestone 2.",
-          "* Nos slides da Milestone 2 o pagamento passou a ser combinado fora da plataforma, mas o protótipo da M3 voltou a desenhá-lo pela plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão). Os RF de pagamento aguardam decisão (P1)."]
+          "* Nos slides da Milestone 2 o pagamento passou a ser combinado direto no chat, fora da plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)); o protótipo final e o banco v5 seguem essa decisão. Os RF de pagamento precisam ser marcados como fora do escopo (P1)."]
     wr("01-visao/rfp.md", "\n".join(R))
 
     C = [head("PM Canvas", "Milestone 1", "Visão"),
@@ -376,7 +376,7 @@ def processo():
             ["Conversa no privado", "Telefone pessoal exposto; nada fica registrado", "Chat interno (RF-35, US-040)"],
             ["Saber se aceita o animal", "Descoberto só na conversa", "Filtros de aceite e compatibilidade (RF-22, RF-27, RN04)"],
             ["Combinar verbalmente", "Sem termo de responsabilidade em caso de incidente", "Termo aceito pelos dois lados (RF-40, RN02)"],
-            ["Pagar", "Combinado à parte, sem garantia", "Pagamento pela plataforma com valor retido até a conclusão, no protótipo (RF-55); sem tabelas no banco v5 (P1)"],
+            ["Pagar", "Combinado à parte", "Continua combinado no chat, com os valores de referência registrados no serviço (ADR-002)"],
         ])]))
 
     # métricas
@@ -526,7 +526,7 @@ def requisitos():
              "RNF-03": "O banco guarda latitude e longitude em `user_addresses` com índice composto para a busca por raio; o raio padrão fica em `platform_settings`.",
              "RNF-04": "O índice único `messages (conversation_id, sender_id, client_message_id)` impede mensagem duplicada quando o aparelho reenvia.",
              "RNF-05": "CPF, endereço exato e texto do chat ficam em colunas `*_encrypted`; quem viu o endereço fica em `address_access_logs`, que não aceita UPDATE nem DELETE.",
-             "RNF-06": "O protótipo mostra só a bandeira e os últimos dígitos do cartão (tela T_PAG_SAVED). Sem tabelas de pagamento no banco v5 (P1)."}
+             "RNF-06": "Fora do escopo: o pagamento é combinado no chat (ADR-002). Sem tabelas no banco v5 nem telas no protótipo final (P1)."}
     for c in RNF:
         r = REQS[c]
         N.append(f"## {c} · {r['name']}\n")
@@ -627,11 +627,11 @@ def prototipo():
     perfil_nome = {k: n for k, n, _ in PERFIS}
     L = [head("Protótipo", "Milestone 3 (Final)", "Protótipo"),
          f"Protótipo navegável no Figma: [Wagtail — Petsitter Flow]({FIGMA}). A fonte das telas é a página "
-         f"[ML3 - FLUXO]({figma_node('2725:4')}), com {len(w.TELAS)} telas em {len(secs)} seções.\n",
+         f"[ML3 - FLUXO - SD]({figma_node('2787:363')}), o fluxo final sem pagamento, com {len(w.TELAS)} telas em {len(secs)} seções.\n",
          "* Telas mobile de 393×852.",
          "* Roxo identifica o papel de **tutor** e verde o de **cuidador** (RNF-02).",
-         "* Cada tela tem um código no Figma (A01, B07, SV12t…) e um ID fixo na documentação (T-PUB-NN, T-TUT-NN, T-CUI-NN).\n",
-         "## Seções da página ML3 - FLUXO\n",
+         "* Cada tela tem um código no Figma (A01, B07, SV08t…) e um ID fixo na documentação (T-PUB-NN, T-TUT-NN, T-CUI-NN).\n",
+         "## Seções da página ML3 - FLUXO - SD\n",
          table(["Seção", "Nome", "Telas", "Requisitos (rótulo no Figma)", "Figma"],
                [[n, nome, qt, sub.split(" · ")[0], f"[abrir]({figma_node(nid)})"] for n, nome, sub, nid, qt in secs], [":---:", ":---", ":---:", ":---", ":---"]),
          "\nOs rótulos de requisitos das seções foram copiados do Figma. Os RF de cada tela, conferidos tela a tela, estão em "
@@ -640,7 +640,7 @@ def prototipo():
          table(["Perfil", "Telas", "Pasta"], [[n, sum(1 for t in w.TELAS if t[0].startswith(p)), f"[wireframes/{k}](wireframes/{k}/README.md)"] for k, n, p in PERFIS]),
          "\n## Outras páginas do arquivo\n",
          table(["Página", "Uso"], [
-             [f"[ML3 - FLUXO - BACKUP]({figma_node('2775:363')}) e [ML3 - FLUXO - SD]({figma_node('2787:363')})", "Cópias da página ML3 - FLUXO"],
+             [f"[ML3 - FLUXO]({figma_node('2725:4')}) e [ML3 - FLUXO - BACKUP]({figma_node('2775:363')})", "Versão anterior do fluxo, com pagamento pela plataforma (31 telas a mais). Não é a fonte das telas"],
              [f"[FLUXO COMPLETO · PADRÃO]({figma_node('963:131')}), [com divisórias]({figma_node('1156:4')}) e [TODAS AQUI]({figma_node('1510:2')})", "Versões anteriores do fluxo (até a M2). Não são mais a fonte das telas"],
              ["Site Map · Fluxo principal e Site Map · Modelo do professor", "Mapa do site apresentado na M2"],
              [f"[SLIDES MILESTONE 3]({figma_node('2814:122')}) e SLIDES MILESTONE 2", "Apresentações das entregas"],
@@ -651,7 +651,7 @@ def prototipo():
                [[p["code"], p["name"], p["epic"], ", ".join(p["rfs"]), f"{p['tps'][0]} a {p['tps'][-1]}", NAME_OF.get(p["assignee"], p["assignee"])] for p in PTS]),
          "\n## Nesta pasta\n",
          table(["Arquivo", "Conteúdo"], [
-             ["[conferencia-ml3.md](conferencia-ml3.md)", "Conferência da documentação com a página ML3 - FLUXO (01/12/2026)"],
+             ["[conferencia-ml3.md](conferencia-ml3.md)", "Conferência da documentação com a página ML3 - FLUXO - SD (01/12/2026)"],
              ["[site-map.md](site-map.md) · [site-map.svg](site-map.svg)", "Mapa de navegação por perfil e seção, com os RF de cada tela"],
              ["[ifml/](ifml/README.md)", "Dois modelos IFML: solicitar serviço (tutor) e responder pedido (cuidador)"],
              ["[wireframes/](wireframes/README.md)", f"As {len(w.TELAS)} telas da ML3, por perfil"],
@@ -670,39 +670,39 @@ def prototipo():
     for o in items:
         cont[veredito(o)] = cont.get(veredito(o), 0) + 1
     sem_rf = [t for t in w.TELAS if not t[3]]
-    C = [head("Conferência com a página ML3 - FLUXO", "Milestone 3 (Final)", "Protótipo"),
-         f"Conferência feita em 01/12/2026 entre a documentação e as telas da página [ML3 - FLUXO]({figma_node('2725:4')}) do Figma, "
-         "lida pelo Figma MCP (estrutura, textos e capturas de cada tela). Os dados ficam em `tools/figma_ml3.json` e `tools/conferencia_ml3.json`.\n",
+    C = [head("Conferência com a página ML3 - FLUXO - SD", "Milestone 3 (Final)", "Protótipo"),
+         f"Conferência feita em 01/12/2026 entre a documentação e as telas da página [ML3 - FLUXO - SD]({figma_node('2787:363')}) do Figma, "
+         "o fluxo final sem pagamento, lida pelo Figma MCP (estrutura, textos e capturas de cada tela). Os dados ficam em `tools/figma_ml3.json` e `tools/conferencia_ml3.json`.\n",
          "## Resultado\n",
-         f"* **A documentação anterior não batia com a ML3.** As 35 telas exportadas vinham das páginas antigas (FLUXO COMPLETO · PADRÃO, com divisórias e TODAS AQUI); "
-         f"a ML3 tem {len(w.TELAS)} telas. Das 35: " + ", ".join(f"{v} {k.lower()}" for k, v in sorted(cont.items(), key=lambda x: -x[1])) + ".",
-         f"* **Corrigido:** as {len(w.TELAS)} telas da ML3 foram exportadas para [wireframes/](wireframes/README.md) com novos IDs (T-PUB-01 a T-PUB-{sum(1 for t in w.TELAS if t[0].startswith('T-PUB')):02d}, "
+         f"* **A documentação anterior não batia com o fluxo final.** As 35 telas exportadas vinham das páginas antigas (FLUXO COMPLETO · PADRÃO, com divisórias e TODAS AQUI); "
+         f"a página ML3 - FLUXO - SD tem {len(w.TELAS)} telas. Das 35: " + ", ".join(f"{v} {k.lower()}" for k, v in sorted(cont.items(), key=lambda x: -x[1])) + ".",
+         f"* **Página certa:** a ML3 - FLUXO - SD é a [ML3 - FLUXO]({figma_node('2725:4')}) sem as 31 telas de pagamento, repasse, estorno, cobrança extra, disputa e financeiro. "
+         "As telas de confirmação passam a dizer \"Combine o pagamento direto no chat\", de acordo com a ADR-002 e com o banco v5.",
+         f"* **Corrigido:** as {len(w.TELAS)} telas foram exportadas para [wireframes/](wireframes/README.md) com novos IDs (T-PUB-01 a T-PUB-{sum(1 for t in w.TELAS if t[0].startswith('T-PUB')):02d}, "
          f"T-TUT-01 a T-TUT-{sum(1 for t in w.TELAS if t[0].startswith('T-TUT')):02d}, T-CUI-01 a T-CUI-{sum(1 for t in w.TELAS if t[0].startswith('T-CUI')):02d}). "
          "Requisitos, histórias, casos de uso, matriz, site map, IFML e guia de uso foram regenerados com elas.",
          "* **Os IDs T-* mudaram.** O ID antigo de cada tela e o equivalente novo estão na tabela abaixo.\n",
          "## Divergências de conteúdo encontradas\n",
-         table(["#", "O que a ML3 mostra", "O que a documentação ou o banco dizia", "Encaminhamento"], [
-             ["1", f"Pagamento pela plataforma: cartão e Pix ({tel('PAY01')}, {tel('PAY_PIX')}), valor retido até a conclusão ({tel('SV12t')}), repasse ao cuidador, estorno, cobrança extra e histórico financeiro",
-              "ADR-002 e a pendência P1 diziam que o pagamento era combinado no chat (slides da M2). O banco v5 não tem tabelas de pagamento", "P1 atualizada; ADR-002 em revisão"],
-             ["2", f"Contas separadas: \"Dá para ter os dois, mas cada um é uma conta separada\" ({tel('A04')})",
-              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "O protótipo segue a RN07; quem diverge é o banco (P2)"],
-             ["3", f"Taxa de busca e entrega como valor próprio no resumo ({tel('SV12t')}, {tel('SV09t')})", "O banco v5 não tem coluna para a taxa", "P3 continua"],
-             ["4", f"Disputa do serviço ({tel('DISP01')}, {tel('DISP02')}, {tel('DISP03')}, {tel('SV17t')}) e suporte ({tel('SUP01')})",
-              "Nenhum RF cobre disputa nem suporte; o banco tem `disputes` e `dispute_entries`", "Lacuna L-06 e L-10"],
-             ["5", "Seção 04 rotulada \"RF-10, RF-11, RF-24, RF-29, RF-33, RF-38\"", "RF-10 e RF-11 são foto de perfil e troca de senha; as telas da seção cobrem RF-20 a RF-24, RF-29, RF-33 e RNF-03",
+         table(["#", "O que o protótipo mostra", "O que a documentação ou o banco diz", "Encaminhamento"], [
+             ["1", f"Contas separadas: \"Dá para ter os dois, mas cada um é uma conta separada\" ({tel('A04')})",
+              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "Ajustar o texto da A04 ou o banco (P2)"],
+             ["2", f"Taxa de busca e entrega como valor de referência no resumo ({tel('SV08t')}, {tel('SV09t')})", "O banco v5 não tem coluna para a taxa", "P3 continua"],
+             ["3", "Seção 04 rotulada \"RF-10, RF-11, RF-24, RF-29, RF-33, RF-38\"", "RF-10 e RF-11 são foto de perfil e troca de senha; as telas da seção cobrem RF-20 a RF-24, RF-29, RF-33 e RNF-03",
               "Corrigir o rótulo no Figma"],
-             ["6", "Seção 02 rotulada \"RF-48, RF-50, RF-53, RNF-06\"", "A seção também cobre a conta (RF-05, RF-08 a RF-13) e a forma de pagamento (RF-54)", "Corrigir o rótulo no Figma"],
-             ["7", f"Tela de recusa do pedido ({tel('REQ_RECUSAR')}) na seção do chat do tutor", "A recusa é do cuidador (RF-37)", "Documentada no perfil do cuidador"],
+             ["4", "Seção 02 rotulada \"RF-48, RF-50, RF-53\"", "A seção também cobre a conta (RF-05, RF-08 a RF-13)", "Corrigir o rótulo no Figma"],
+             ["5", f"Tela de recusa do pedido ({tel('REQ_RECUSAR')}) na seção do chat do tutor", "A recusa é do cuidador (RF-37)", "Documentada no perfil do cuidador"],
+             ["6", f"Central de suporte ({tel('SUP01')})", "Nenhum RF cobre suporte", "Lacuna L-10"],
+             ["7", "Disputas", "O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela no fluxo final", "Lacuna L-06"],
          ]),
-         "\n## Telas antigas e equivalentes na ML3\n",
+         "\n## Telas antigas e equivalentes no fluxo final\n",
          "Semelhança: proporção de textos iguais entre a tela antiga e a equivalente (1,00 = mesmos textos).\n",
-         table(["ID antigo", "Tela antiga", "Página antiga", "Equivalente na ML3", "Semelhança", "Situação"],
+         table(["ID antigo", "Tela antiga", "Página antiga", "Equivalente na ML3 - FLUXO - SD", "Semelhança", "Situação"],
                [[o["old_id"], o["old_name"], o["old_page"], tel(o["ml3_code"]) if o["ml3_code"] else "— (A04 escolhe o perfil; A08c confirma a conta de cuidador)",
                  f"{o['similarity']:.2f}".replace(".", ",") if o["similarity"] is not None else "—", veredito(o)] for o in items]),
-         "\n## Telas da ML3 sem requisito\n",
+         "\n## Telas sem requisito\n",
          table(["Tela", "Nome", "Assunto"], [[tel(t[6]), t[2], SEM_RF_MOTIVO[t[6]]] for t in sem_rf]),
          "\n## Como refazer a conferência\n",
-         "1. Leia a página com `get_metadata` (nó `2725:4`) e salve seções, telas e textos em `tools/figma_ml3.json`.",
+         "1. Leia a página com `get_metadata` (nó `2787:363`) e salve seções, telas e textos em `tools/figma_ml3.json`.",
          "2. Capture cada seção com `get_screenshot` em escala 1 e rode `python -I export_wireframes.py PASTA ../docs` em `tools/`.",
          "3. Ajuste RF e US das telas novas em `tools/telas_ml3.py` e rode `sh build_docs.sh`."]
     wr("04-prototipo/conferencia-ml3.md", "\n".join(C))
@@ -715,7 +715,7 @@ def prototipo():
                 sec = next(s for s in secs if s[0] == t[7])
                 rows.append([n, f"{sec[0]} · {sec[1]}", f"[{t[0]}](wireframes/{t[1]})", t[6], t[2], ", ".join(t[3]) or "—"])
     SM = [head("Site map", "Milestone 3 (Final)", "Protótipo"),
-          "Mapa de navegação do Wagtail a partir da página ML3 - FLUXO. A entrada é pública; depois do cadastro o usuário cai no início do papel escolhido. "
+          "Mapa de navegação do Wagtail a partir da página ML3 - FLUXO - SD. A entrada é pública; depois do cadastro o usuário cai no início do papel escolhido. "
           "Tutor e cuidador navegam por uma barra inferior com quatro abas.\n",
           "![Site map](site-map.svg)\n",
           "## Navegação\n",
@@ -737,7 +737,7 @@ def prototipo():
     # ---- IFML
     IF = [head("Modelos IFML", "Milestone 3 (Final)", "Protótipo"),
           "Modelos de interação no padrão IFML (Interaction Flow Modeling Language, OMG) para os dois fluxos centrais do Wagtail. "
-          "Cada contêiner de tela corresponde a uma tela da página ML3 - FLUXO.\n",
+          "Cada contêiner de tela corresponde a uma tela da página ML3 - FLUXO - SD.\n",
           "## Notação\n",
           table(["Elemento", "Desenho", "Significa"], [
               ["ViewContainer", "Retângulo com título", "Tela ou janela"],
@@ -762,13 +762,13 @@ def prototipo():
 
     # ---- wireframes
     WI = [head("Wireframes", "Milestone 3 (Final)", "Protótipo"),
-          f"{len(w.TELAS)} telas da página ML3 - FLUXO do Figma, exportadas em 393×852, com ID fixo por perfil. Fotos e textos são de exemplo.\n",
+          f"{len(w.TELAS)} telas da página ML3 - FLUXO - SD do Figma, exportadas em 393×852, com ID fixo por perfil. Fotos e textos são de exemplo.\n",
           table(["ID", "Código no Figma", "Tela", "Requisitos", "Histórias", "Figma"],
                 [[f"[{t[0]}]({t[1]})", t[6], t[2], ", ".join(t[3]) or "—", ", ".join(t[4]) or "—", f"[nó {t[5]}]({figma_node(t[5])})"] for t in w.TELAS])]
     wr("04-prototipo/wireframes/README.md", "\n".join(WI))
     for k, n, p in PERFIS:
         ts = [t for t in w.TELAS if t[0].startswith(p)]
-        P = [head(f"Wireframes · {n}", "Milestone 3 (Final)", "Protótipo"), f"{len(ts)} telas da página ML3 - FLUXO. Voltar ao [índice dos wireframes](../README.md).\n"]
+        P = [head(f"Wireframes · {n}", "Milestone 3 (Final)", "Protótipo"), f"{len(ts)} telas da página ML3 - FLUXO - SD. Voltar ao [índice dos wireframes](../README.md).\n"]
         cur = None
         for t in ts:
             if t[7] != cur:
@@ -783,7 +783,7 @@ def prototipo():
     def step(txt, codes):
         return f"{txt} " + ("(" + ", ".join(tel(c) for c in codes) + ")" if codes else "")
     G = [head("Guia de uso", "Milestone 3 (Final)", "Protótipo"),
-         "Fluxos principais do Wagtail narrados em passos, com as telas da página ML3 - FLUXO do Figma.\n",
+         "Fluxos principais do Wagtail narrados em passos, com as telas da página ML3 - FLUXO - SD do Figma.\n",
          "## Tutor: do cadastro à avaliação\n",
          "1. " + step("Abra o Wagtail, passe pelas boas-vindas e escolha começar como tutor. Cada perfil é uma conta separada.", ["A01", "A02", "A03", "A04"]),
          "2. " + step("Crie a conta em três passos: dados, CPF e senha.", ["A05", "A06", "A07", "A08"]),
@@ -793,32 +793,28 @@ def prototipo():
          "6. " + step("Converse pelo chat; o telefone pessoal não aparece.", ["CH01"]),
          "7. " + step("Monte a solicitação e revise antes de enviar. Se algum pet não for compatível, o envio é barrado com o motivo.", ["REQ01", "REQ02", "REQ03", "REQ04"]),
          "8. " + step("Acompanhe o pedido. Quando o cuidador aceitar, leia o termo de serviço até o fim e aceite; o serviço fica confirmado com os dois aceites.", ["SV01t", "SV04t", "TERM_OK", "SV08t"]),
-         "9. " + step("Pague pela plataforma, com cartão ou Pix. O valor fica retido até a conclusão do serviço.", ["PAY01", "PAY_PIX", "SV12t"]),
+         "9. Combine o pagamento direto com o cuidador pelo chat. O resumo mostra os valores de referência; o Wagtail não processa pagamentos ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)).",
          "10. " + step("Acompanhe o serviço em andamento e confirme a conclusão.", ["SV13t", "SV14t"]),
          "11. " + step("Avalie o cuidador com nota de 1 a 5, marcadores e comentário opcional.", ["SV15t", "AV01", "AV02"]),
          "\n**Outros caminhos do tutor**\n",
          "* " + step("Entrar com telefone ou e-mail; recuperar a senha.", ["A09", "A10", "A12"]),
          "* " + step("Cancelar um pedido ainda não confirmado, informando o motivo.", ["REQ_CANCEL", "SV03t"]),
          "* " + step("Editar o pet (o cuidador recebe um aviso no chat), removê-lo ou declarar o óbito.", ["P11", "P12_CHAT", "P13", "P17"]),
-         "* " + step("Aceitar ou recusar uma cobrança extra; abrir disputa; receber estorno de serviço cancelado.", ["SV18t", "COB02", "DISP01", "SV21t"]),
          "* " + step("Denunciar ou bloquear um usuário pelo chat.", ["SEC01", "SEC02", "SEC_BLK"]),
          "* " + step("Gerenciar a conta: dados, foto, endereço, senha, aparelhos conectados, notificações e exclusão.", ["T_CONTA", "T_END", "T_DEV1", "T_NOTIF_PREF", "T_EXCL1"]),
          "* " + step("Cadastro recusado quando o CPF está impedido.", ["BLK05"]),
          "\n## Cuidador: da configuração ao repasse\n",
          "1. " + step("Crie a conta escolhendo começar como cuidador.", ["A04", "A08c"]),
-         "2. " + step("Configure o perfil de oferta: preços, agenda semanal, granularidade por serviço, espécies, filtros de aceite e dados de recebimento.", ["C04", "CO01", "CO02", "CO03", "CO04", "CO05", "CO06"]),
+         "2. " + step("Configure o perfil de oferta: preços de referência, agenda semanal, granularidade por serviço, espécies e filtros de aceite.", ["C04", "CO01", "CO02", "CO03", "CO04", "CO05"]),
          "3. " + step("Acompanhe a agenda de hoje e a do mês.", ["C01", "C02"]),
          "4. " + step("Responda ao pedido pendente: aceite ou recuse com motivo.", ["SV01c", "REQ_RECUSAR"]),
-         "5. " + step("Leia e aceite o termo de serviço. Depois do pagamento do tutor, o valor fica garantido.", ["SV05c", "SV07c", "SV12c"]),
+         "5. " + step("Leia e aceite o termo de serviço; com os dois aceites o serviço fica confirmado e o pagamento é combinado no chat.", ["SV05c", "SV07c", "SV08c"]),
          "6. " + step("Realize o serviço e envie o retorno sobre o pet (alimentação, comportamento, medicação e foto).", ["SV13c", "RET01"]),
-         "7. " + step("Avalie o tutor e o pet; para a categoria \"Outro\", descreva o problema.", ["AV03", "AV04", "AV05"]),
-         "8. " + step("Acompanhe o repasse do valor.", ["SV15c", "SV16c", "SV24c"]),
+         "7. " + step("Avalie o tutor e o pet; para a categoria \"Outro\", descreva o problema.", ["SV15c", "AV03", "AV04", "AV05", "SV16c"]),
          "\n**Outros caminhos do cuidador**\n",
          "* " + step("Pausar o perfil até uma data, para sumir da busca.", ["CO07"]),
          "* " + step("Pedir o selo de profissional anexando o comprovante e acompanhar a análise.", ["SELO01", "SELO02", "SELO04", "SELO05"]),
-         "* " + step("Registrar uma cobrança extra por dano; enviar defesa numa disputa.", ["COB01", "DISP03"]),
-         "* " + step("Consultar e exportar o histórico financeiro.", ["FIN01", "FIN02"]),
-         "\n> O protótipo desenha o pagamento pela plataforma; o banco v5 ainda não tem as tabelas de pagamento, repasse, estorno e cobrança extra (pendência P1)."]
+         "\n> Pagamento, repasse, estorno, cobrança extra e histórico financeiro ficaram fora do escopo (ADR-002) e não têm telas no protótipo final."]
     wr("04-prototipo/guia-de-uso.md", "\n".join(G))
 
 
@@ -873,6 +869,9 @@ def modelagem():
         rows = [[f"*Atores:* {actor_names(act)}"], [f"*Requisitos:* {', '.join(rfs)}"]]
         if sp.get("pay"):
             rows.append([f"*Situação:* {PAY_NOTE}"])
+            C.append(table([f"{code} · {name}"], rows))
+            C.append("")
+            continue
         rows += [[f"*Pré-condições:* {sp['pre']}"], [f"*Pós-condições:* {sp['pos']}"], ["*FLUXO PRINCIPAL:*"]]
         rows += [[f"{i}. {s}"] for i, s in enumerate(sp["main"], 1)]
         if sp["alt"]:
@@ -927,8 +926,8 @@ def modelagem():
              ["Nota das avaliações", "Validada na aplicação", "Validada por trigger (OCL-01)", "—"],
          ]),
          "\n## Protótipo\n",
-         f"Na M2 foram planejadas 80 telas (TP-001 a TP-080). A fonte atual é a página ML3 - FLUXO, com {len(w.TELAS)} telas (T-*). "
-         "Ela desenha o pagamento pela plataforma (retenção, repasse, estorno, cobrança extra e disputa), que não tem tabela no banco v5 (P1)."]
+         f"Na M2 foram planejadas 80 telas (TP-001 a TP-080). A fonte atual é a página ML3 - FLUXO - SD, com {len(w.TELAS)} telas (T-*), sem pagamento: "
+         "as telas de pagamento, repasse, estorno, cobrança extra e disputa da página ML3 - FLUXO saíram, de acordo com a ADR-002."]
     wr("05-modelagem/ocl/divergencias-m2.md", "\n".join(D))
 
 
@@ -1069,8 +1068,8 @@ def rastreabilidade():
               ["L-03", f"Requisito sem tela planejada na M2 ({len(sem_tp)})", ", ".join(sem_tp) or "—", "Conferir no Figma (página TODAS AQUI)"],
               ["L-04", f"Caso de uso sem diagrama de sequência ({len(sem_seq)})", ", ".join(sem_seq), "Prioridade sugerida: UC-02 (busca) e UC-17 (moderação)"],
               ["L-05", f"Caso de uso sem tela exportada ({len(uc_sem_tela)})", ", ".join(uc_sem_tela) or "—", "UC de pagamento ficam fora (P1); os demais dependem de L-02"],
-              ["L-06", f"Tabela do banco que nenhum RF cita ({len(tab_sem_rf)})", ", ".join(f"`{t}`" for t in tab_sem_rf), "Disputas existem no banco e no protótipo sem requisito; favoritos e parâmetros só no banco: criar RF ou registrar como suporte"],
-              ["L-10", "Tela do protótipo sem requisito", ", ".join(f"{t[0]} ({t[6]})" for t in w.TELAS if not t[3]), "Criar RF de disputa e de suporte, ou registrar como fora do escopo"],
+              ["L-06", f"Tabela do banco que nenhum RF cita ({len(tab_sem_rf)})", ", ".join(f"`{t}`" for t in tab_sem_rf), "Disputas, favoritos e parâmetros existem só no banco, sem requisito nem tela: criar RF ou registrar como suporte"],
+              ["L-10", "Tela do protótipo sem requisito", ", ".join(f"{t[0]} ({t[6]})" for t in w.TELAS if not t[3]), "Criar RF de suporte ou registrar como fora do escopo"],
               ["L-07", f"História sem tela exportada ({len(us_sem_tela)} de {len(USS)})", "ver matriz", "Mesma ação de L-02"],
               ["L-08", "Artefato citado em card e ausente no repositório", "`alteracoes-banco-v2.md` (DI-004), `alteracoes-banco-v3-performance.md` (DI-005)", "Publicar em 06-banco-de-dados ou registrar o conteúdo no README do banco"],
               ["L-09", "Monitorias, autoavaliação e nota do cliente sem registro", "[monitorias.md](../08-qualidade/monitorias.md), [09-entregas](../09-entregas/README.md)", "Preencher com as datas e notas reais"],

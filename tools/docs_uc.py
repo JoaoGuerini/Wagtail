@@ -20,9 +20,9 @@ UC_OLD_TO_NEW = [
     ("UC21", "Mediar disputa do serviço", "UC-17"),
 ]
 
-PAY_NOTE = ("O protótipo da M3 desenha este caso de uso, mas o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra "
-            "(pendência P1). A decisão entre criar as tabelas ou retirar o pagamento está na "
-            "[ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão.")
+PAY_NOTE = ("Fora do escopo. O pagamento é combinado direto no chat entre tutor e cuidador "
+            "([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)); o banco v5 não tem tabelas de pagamento e o protótipo final "
+            "(página ML3 - FLUXO - SD) não tem telas de pagamento. O caso de uso fica registrado para manter a numeração do catálogo do grupo.")
 
 UC_SPECS = {
     "UC-01": {
@@ -150,33 +150,9 @@ UC_SPECS = {
             ("A2: Aceite duplicado", ["O índice único `service_term_acceptances (service_id, party)` impede um segundo aceite da mesma parte."]),
         ],
     },
-    "UC-09": {
-        "pay": True, "pre": "Tutor autenticado.", "pos": "Forma de pagamento salva, com só a bandeira e os últimos dígitos visíveis.",
-        "main": ["Tutor abre \"Meus dados de pagamento\" em Minha conta (tela T_PAG_SAVED).",
-                 "Cadastra um cartão (tela T_PAG_ADD) (RF-54).",
-                 "O sistema mostra só a bandeira e os últimos dígitos; o número completo não fica salvo (RNF-06)."],
-        "alt": [("A1: Trocar a forma padrão", ["Tutor escolhe outra forma de pagamento como padrão (US-032)."])],
-    },
-    "UC-10": {
-        "pay": True, "pre": "Serviço confirmado, aguardando pagamento (tela SV08t).", "pos": "Serviço pago, com o valor retido até a conclusão.",
-        "main": ["Tutor abre o pagamento do serviço e confere o total, com a taxa de busca e entrega quando houver (telas PAY01, SV09t) (RF-34, RF-55).",
-                 "Paga com o cartão salvo ou com Pix (telas PAY01, PAY_PIX).",
-                 "O sistema confirma o pagamento e retém o valor até a conclusão (tela SV12t).",
-                 "O comprovante fica disponível no detalhe do serviço, em PDF (telas SV24t, COMP_PDF) (RF-57)."],
-        "alt": [("A1: Pagamento recusado", ["O sistema avisa e mantém o serviço aguardando pagamento (tela SV11t)."]),
-                ("A2: Serviço cancelado", ["O valor é estornado e o tutor acompanha até o dinheiro voltar (telas SV21t, SV22t) (RF-58)."]),
-                ("A3: Cobrança extra", ["O cuidador registra um valor extra por dano; o tutor aceita ou recusa com motivo, e a recusa vira disputa (telas SV18t, COB02, SV20t) (RF-59)."]),
-                ("A4: Histórico", ["Tutor consulta e exporta o histórico financeiro (RF-60)."])],
-    },
-    "UC-11": {
-        "pay": True, "pre": "Serviço concluído pelos dois lados.", "pos": "Valor repassado ao cuidador.",
-        "main": ["Cuidador cadastra os dados de recebimento (tela CO06) (RF-61).",
-                 "Ao concluir o serviço, o sistema solicita o repasse (tela SV15c) (RF-56).",
-                 "O repasse é concluído e o cuidador vê o detalhe do valor e dos descontos (telas SV16c, SV24c) (US-059).",
-                 "Cuidador consulta e exporta o histórico financeiro (telas FIN01 a FIN03) (RF-60)."],
-        "alt": [("A1: Disputa aberta", ["O repasse fica suspenso até a decisão da equipe (tela SV17c)."]),
-                ("A2: Cancelamento antes da execução", ["O serviço é cancelado e o valor estornado ao tutor (telas SV21c, SV22c)."])],
-    },
+    "UC-09": {"pay": True},
+    "UC-10": {"pay": True},
+    "UC-11": {"pay": True},
     "UC-12": {
         "pre": "Visitante sem conta.",
         "pos": "Conta criada com o papel escolhido e aceite dos termos de uso registrado; ou usuário autenticado.",

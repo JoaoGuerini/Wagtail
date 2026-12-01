@@ -413,7 +413,7 @@ PURPLE, PURPLE_F, GREEN, GREEN_F, GRAY, GRAY_F = "#6a4ce2", "#EFEAFD", "#008a17"
 def site_map():
     from astah import tw as _tw
     svg = Svg()
-    svg.text(30, 32, "Wagtail · site map (página ML3 - FLUXO do Figma)", 15, bold=True)
+    svg.text(30, 32, "Wagtail · site map (página ML3 - FLUXO - SD do Figma, sem pagamento)", 15, bold=True)
     svg.text(30, 52, "Roxo: tutor · verde: cuidador · cinza: área pública. Cada caixa lista os códigos das telas da seção no Figma.", 11, color="#555555")
     cores = {"pub": ("Público", GRAY, GRAY_F), "tutor": ("Tutor", PURPLE, PURPLE_F), "cuidador": ("Cuidador", GREEN, GREEN_F)}
     secs = {s[0]: s for s in w.SECOES}

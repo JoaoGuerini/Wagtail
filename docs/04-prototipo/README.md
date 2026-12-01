@@ -2,25 +2,25 @@
 
 Fábrica de Software I · Milestone 3 (Final) · Protótipo
 
-Protótipo navegável no Figma: [Wagtail — Petsitter Flow](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow). A fonte das telas é a página [ML3 - FLUXO](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2725-4), com 190 telas em 9 seções.
+Protótipo navegável no Figma: [Wagtail — Petsitter Flow](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow). A fonte das telas é a página [ML3 - FLUXO - SD](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-363), o fluxo final sem pagamento, com 159 telas em 9 seções.
 
 * Telas mobile de 393×852.
 * Roxo identifica o papel de **tutor** e verde o de **cuidador** (RNF-02).
-* Cada tela tem um código no Figma (A01, B07, SV12t…) e um ID fixo na documentação (T-PUB-NN, T-TUT-NN, T-CUI-NN).
+* Cada tela tem um código no Figma (A01, B07, SV08t…) e um ID fixo na documentação (T-PUB-NN, T-TUT-NN, T-CUI-NN).
 
-## Seções da página ML3 - FLUXO
+## Seções da página ML3 - FLUXO - SD
 
 | Seção | Nome | Telas | Requisitos (rótulo no Figma) | Figma |
 |:---:|:---|:---:|:---|:---|
-| 01 | Boas-vindas, Cadastro e Login | 16 | RF-01 a RF-07 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-4) |
-| 02 | Hubs do Tutor, Conta, Notificações e Privacidade | 22 | RF-48, RF-50, RF-53, RNF-06 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2732-94) |
-| 03 | Meus Pets — Cadastro, Edição, Remoção e Óbito | 19 | RF-14 a RF-19 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-131) |
-| 04 | Busca, Localização, Filtros e Perfil do Cuidador | 18 | RF-10, RF-11, RF-24, RF-29, RF-33, RF-38 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-371) |
-| 05 | Chat Interno e Solicitação de Serviço | 12 | RF-35, RF-36, RF-38, RF-39 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-1114) |
-| 06 | Ciclo de Vida do Serviço — Tutor | 34 | RF-36 a RF-60 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-1820) |
-| 07 | Ciclo de Vida do Serviço — Cuidador | 24 | RF-37 a RF-60 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-3272) |
-| 08 | Hubs do Cuidador, Agenda, Oferta, Selo e Financeiro | 30 | RF-25 a RF-34, RF-49, RF-60, RF-61 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2734-226) |
-| 09 | Segurança, Denúncia, Bloqueio e LGPD | 15 | RF-51, RF-52, RF-53 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-1468) |
+| 01 | Boas-vindas, Cadastro e Login | 16 | RF-01 a RF-07 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-364) |
+| 02 | Hubs do Tutor, Conta, Notificações e Privacidade | 20 | RF-48, RF-50, RF-53 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-1751) |
+| 03 | Meus Pets — Cadastro, Edição, Remoção e Óbito | 19 | RF-14 a RF-19 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-2773) |
+| 04 | Busca, Localização, Filtros e Perfil do Cuidador | 18 | RF-10, RF-11, RF-24, RF-29, RF-33, RF-38 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-855) |
+| 05 | Chat Interno e Solicitação de Serviço | 12 | RF-35, RF-36, RF-38, RF-39 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-3714) |
+| 06 | Ciclo de Vida do Serviço — Tutor | 18 | 5 Fases | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-4639) |
+| 07 | Ciclo de Vida do Serviço — Cuidador | 15 | 5 Fases | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-6302) |
+| 08 | Hubs do Cuidador, Agenda, Oferta e Selo | 26 | RF-25 a RF-34, RF-49 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-7628) |
+| 09 | Segurança, Denúncia, Bloqueio e LGPD | 15 | RF-51, RF-52, RF-53 | [abrir](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-4172) |
 
 Os rótulos de requisitos das seções foram copiados do Figma. Os RF de cada tela, conferidos tela a tela, estão em [wireframes/README.md](wireframes/README.md); as diferenças entre os rótulos e o conteúdo estão em [conferencia-ml3.md](conferencia-ml3.md).
 
@@ -29,14 +29,14 @@ Os rótulos de requisitos das seções foram copiados do Figma. Os RF de cada te
 | Perfil | Telas | Pasta |
 |:---|:---|:---|
 | Público (visitante) | 17 | [wireframes/pub](wireframes/pub/README.md) |
-| Tutor | 118 | [wireframes/tutor](wireframes/tutor/README.md) |
-| Cuidador | 55 | [wireframes/cuidador](wireframes/cuidador/README.md) |
+| Tutor | 100 | [wireframes/tutor](wireframes/tutor/README.md) |
+| Cuidador | 42 | [wireframes/cuidador](wireframes/cuidador/README.md) |
 
 ## Outras páginas do arquivo
 
 | Página | Uso |
 |:---|:---|
-| [ML3 - FLUXO - BACKUP](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2775-363) e [ML3 - FLUXO - SD](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2787-363) | Cópias da página ML3 - FLUXO |
+| [ML3 - FLUXO](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2725-4) e [ML3 - FLUXO - BACKUP](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2775-363) | Versão anterior do fluxo, com pagamento pela plataforma (31 telas a mais). Não é a fonte das telas |
 | [FLUXO COMPLETO · PADRÃO](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-131), [com divisórias](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1156-4) e [TODAS AQUI](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1510-2) | Versões anteriores do fluxo (até a M2). Não são mais a fonte das telas |
 | Site Map · Fluxo principal e Site Map · Modelo do professor | Mapa do site apresentado na M2 |
 | [SLIDES MILESTONE 3](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2814-122) e SLIDES MILESTONE 2 | Apresentações das entregas |
@@ -68,8 +68,8 @@ Na M2 cada fluxo (card PT) agrupou cinco telas (cards TP). As telas da ML3 cobre
 
 | Arquivo | Conteúdo |
 |:---|:---|
-| [conferencia-ml3.md](conferencia-ml3.md) | Conferência da documentação com a página ML3 - FLUXO (01/12/2026) |
+| [conferencia-ml3.md](conferencia-ml3.md) | Conferência da documentação com a página ML3 - FLUXO - SD (01/12/2026) |
 | [site-map.md](site-map.md) · [site-map.svg](site-map.svg) | Mapa de navegação por perfil e seção, com os RF de cada tela |
 | [ifml/](ifml/README.md) | Dois modelos IFML: solicitar serviço (tutor) e responder pedido (cuidador) |
-| [wireframes/](wireframes/README.md) | As 190 telas da ML3, por perfil |
+| [wireframes/](wireframes/README.md) | As 159 telas da ML3, por perfil |
 | [guia-de-uso.md](guia-de-uso.md) | Fluxos principais do tutor e do cuidador narrados em passos (DI-013) |

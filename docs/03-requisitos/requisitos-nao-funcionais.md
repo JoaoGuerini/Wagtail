@@ -54,7 +54,7 @@ A busca por proximidade deve usar a geolocalização do navegador, com raio defi
 | Épico | Descoberta |
 | Histórias | [US-132](../03-requisitos/historias-de-usuario.md#us-132--buscar-mesmo-sem-liberar-minha-localização), [US-133](../03-requisitos/historias-de-usuario.md#us-133--ajustar-minha-referência-quando-estou-fora-de-casa) |
 | Protótipo (M2) | PT-14 |
-| Telas (ML3) | [T-TUT-45](../04-prototipo/wireframes/tutor/45-b02-localizacao-atual.png), [T-TUT-46](../04-prototipo/wireframes/tutor/46-b02b-escolher-endereco-de-referencia.png), [T-TUT-47](../04-prototipo/wireframes/tutor/47-b02c-permissao-de-localizacao-negada.png), [T-TUT-59](../04-prototipo/wireframes/tutor/59-map01-visualizar-localizacao-no-mapa.png) |
+| Telas (ML3) | [T-TUT-43](../04-prototipo/wireframes/tutor/43-b02-localizacao-atual.png), [T-TUT-44](../04-prototipo/wireframes/tutor/44-b02b-escolher-endereco-de-referencia.png), [T-TUT-45](../04-prototipo/wireframes/tutor/45-b02c-permissao-de-localizacao-negada.png), [T-TUT-57](../04-prototipo/wireframes/tutor/57-map01-visualizar-localizacao-no-mapa.png) |
 | Como se prova | Negar a permissão de localização e conferir que a busca funciona a partir do endereço de referência. |
 | Situação no modelo | O banco guarda latitude e longitude em `user_addresses` com índice composto para a busca por raio; o raio padrão fica em `platform_settings`. |
 
@@ -69,7 +69,7 @@ O chat deve entregar mensagens em tempo real, por WebSockets ou polling otimizad
 | Épico | Negociação |
 | Histórias | [US-134](../03-requisitos/historias-de-usuario.md#us-134--receber-as-mensagens-em-tempo-real), [US-135](../03-requisitos/historias-de-usuario.md#us-135--saber-se-a-outra-pessoa-recebeu) |
 | Protótipo (M2) | PT-16 |
-| Telas (ML3) | [T-TUT-69](../04-prototipo/wireframes/tutor/69-ch-offline-chat-sem-conexao-excecao.png) |
+| Telas (ML3) | [T-TUT-67](../04-prototipo/wireframes/tutor/67-ch-offline-chat-sem-conexao-excecao.png) |
 | Como se prova | Enviar uma mensagem de uma conta com a conversa aberta na outra e conferir que ela aparece sem recarregar a página. |
 | Situação no modelo | O índice único `messages (conversation_id, sender_id, client_message_id)` impede mensagem duplicada quando o aparelho reenvia. |
 
@@ -99,6 +99,6 @@ O tratamento de dados de pagamento deve seguir o padrão PCI-DSS: a plataforma n
 | Épico | Conformidade |
 | Histórias | [US-068](../03-requisitos/historias-de-usuario.md#us-068--ter-meu-cartão-tratado-com-segurança), [US-069](../03-requisitos/historias-de-usuario.md#us-069--pagar-sem-digitar-o-cartão-de-novo) |
 | Protótipo (M2) | PT-08 |
-| Telas (ML3) | [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-pag-saved-meus-dados-de-pagamento.png) |
+| Telas (ML3) | — |
 | Como se prova | Inspecionar banco e logs após um pagamento e conferir que não há número completo de cartão, CVV ou validade em nenhum registro. |
-| Situação no modelo | O protótipo mostra só a bandeira e os últimos dígitos do cartão (tela T_PAG_SAVED). Sem tabelas de pagamento no banco v5 (P1). |
+| Situação no modelo | Fora do escopo: o pagamento é combinado no chat (ADR-002). Sem tabelas no banco v5 nem telas no protótipo final (P1). |

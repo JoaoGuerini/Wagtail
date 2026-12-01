@@ -1,4 +1,4 @@
-"""Telas da página ML3 - FLUXO do Figma: requisitos e histórias de cada tela.
+"""Telas da página ML3 - FLUXO - SD do Figma (fluxo final, sem pagamento): requisitos e histórias de cada tela.
 
 A lista de telas, a seção, o nó e os textos vêm de figma_ml3.json. Aqui fica só o que o Figma não diz de forma
 estruturada: os RF e US que cada tela cobre (lidos do nome da tela, da seção e do conteúdo) e as exceções de perfil.
@@ -57,7 +57,7 @@ RF_US = {
     # 06 · Ciclo de vida do serviço, tutor
     "SV01t": (["RF-36", "RF-48"], []), "SV02t": (["RF-37"], []), "SV03t": (["RF-39"], []),
     "SV04t": (["RF-40", "RF-41"], ["US-053"]), "SV06t": (["RF-40"], ["US-050"]), "TERM_OK": (["RF-40"], ["US-050"]),
-    "SV07t": (["RF-40"], ["US-051"]), "SV08t": (["RF-41", "RF-42"], ["US-052", "US-054"]), "SV09t": (["RF-34"], ["US-029"]),
+    "SV07t": (["RF-40"], ["US-051"]), "SV08t": (["RF-41", "RF-42", "RF-34"], ["US-052", "US-054", "US-029"]), "SV09t": (["RF-34"], ["US-029"]),
     "SV10t": (["RF-34"], ["US-030"]), "PAY01": (["RF-55"], ["US-056"]), "SV11t": (["RF-55"], []),
     "SV12t": (["RF-55", "RF-57"], ["US-057"]), "SV13t": (["RF-48"], []), "SV14t": (["RF-48"], []), "SV15t": (["RF-43"], []),
     "AV01": (["RF-43"], ["US-082"]), "AV02": (["RF-43"], ["US-083"]), "SV16t": (["RF-43"], []),
@@ -68,10 +68,10 @@ RF_US = {
     "DISP01": ([], []), "DISP02": ([], []),
     # 07 · Ciclo de vida do serviço, cuidador
     "SV01c": (["RF-37"], ["US-044", "US-045"]), "SV02c": (["RF-37"], []), "SV05c": (["RF-40", "RF-41"], ["US-053"]),
-    "SV06c": (["RF-40"], ["US-050"]), "SV07c": (["RF-40"], ["US-051"]), "SV08c": (["RF-41"], ["US-052"]),
+    "SV06c": (["RF-40"], ["US-050"]), "SV07c": (["RF-40"], ["US-051"]), "SV08c": (["RF-41", "RF-42"], ["US-052", "US-054"]),
     "SV12c": (["RF-55"], ["US-057"]), "SV13c": (["RF-49"], []), "SV14c": (["RF-49"], []), "RET01": (["RF-47"], ["US-090", "US-091"]),
-    "SV15c": (["RF-56"], ["US-058"]), "AV03": (["RF-44", "RF-45"], ["US-084", "US-086", "US-087"]), "AV04": (["RF-44", "RF-45"], ["US-085"]),
-    "AV05": (["RF-44"], []), "SV16c": (["RF-56"], ["US-059"]), "SV17c": (["RF-56"], []), "COB01": (["RF-59"], ["US-064"]),
+    "SV15c": (["RF-44"], []), "AV03": (["RF-44", "RF-45"], ["US-084", "US-086", "US-087"]), "AV04": (["RF-44", "RF-45"], ["US-085"]),
+    "AV05": (["RF-44"], []), "SV16c": (["RF-44"], []), "SV17c": (["RF-56"], []), "COB01": (["RF-59"], ["US-064"]),
     "SV18c": (["RF-59"], ["US-064"]), "SV19c": (["RF-59"], []), "SV20c": (["RF-59"], []), "SV21c": (["RF-39"], []),
     "SV22c": (["RF-58"], []), "SV24c": (["RF-56", "RF-57"], ["US-059"]), "DISP03": ([], []),
     # 08 · Hubs do cuidador, agenda, oferta, selo e financeiro
@@ -88,10 +88,10 @@ RF_US = {
     # 09 · Segurança, denúncia, bloqueio e LGPD
     "SEC01": (["RF-51"], []), "SEC02": (["RF-51"], ["US-126"]), "SEC03": (["RF-51"], ["US-127"]), "SEC04": (["RF-51"], ["US-126"]),
     "SEC_ADDR01": (["RF-53"], ["US-130"]), "SEC_ADDR_EXC": (["RF-53"], ["US-130"]), "SEC_ADDR02": (["RF-53"], ["US-130", "US-131"]),
-    "BLK01": (["RF-52"], ["US-129"]), "BLK02": (["RF-52", "RF-58"], ["US-129"]), "BLK03": (["RF-52"], ["US-128"]),
+    "BLK01": (["RF-52"], ["US-129"]), "BLK02": (["RF-52"], ["US-129"]), "BLK03": (["RF-52"], ["US-128"]),
     "BLK04": (["RF-52"], []), "BLK05": (["RF-07", "RF-52"], ["US-014"]), "SUP01": ([], []),
     "SEC_BLK": (["RF-51"], []), "SEC_LIST": (["RF-51"], []),
 }
 
 # telas sem requisito que as cubra (funcionalidade desenhada sem RF)
-SEM_RF_MOTIVO = {"SV17t": "disputa", "DISP01": "disputa", "DISP02": "disputa", "DISP03": "disputa", "SUP01": "suporte"}
+SEM_RF_MOTIVO = {"SUP01": "suporte"}

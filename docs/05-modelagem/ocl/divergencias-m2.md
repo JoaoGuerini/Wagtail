@@ -56,4 +56,4 @@ Os diagramas feitos no início da M3 usaram a numeração UC01 a UC21. Pela [ADR
 
 ## Protótipo
 
-Na M2 foram planejadas 80 telas (TP-001 a TP-080). A fonte atual é a página ML3 - FLUXO, com 190 telas (T-*). Ela desenha o pagamento pela plataforma (retenção, repasse, estorno, cobrança extra e disputa), que não tem tabela no banco v5 (P1).
+Na M2 foram planejadas 80 telas (TP-001 a TP-080). A fonte atual é a página ML3 - FLUXO - SD, com 159 telas (T-*), sem pagamento: as telas de pagamento, repasse, estorno, cobrança extra e disputa da página ML3 - FLUXO saíram, de acordo com a ADR-002.

@@ -2,7 +2,7 @@
 
 Fábrica de Software I · Milestone 2 · Decisões
 
-**Status:** Em revisão: o protótipo da M3 desenha o pagamento pela plataforma (P1)  
+**Status:** Aceita · seguida pelo protótipo final (ML3 - FLUXO - SD) e pelo banco v5  
 **Rastreabilidade:** RF-54 a RF-61, RNF-06, UC-09 a UC-11, P1
 
 ## Contexto
@@ -15,6 +15,6 @@ O pagamento é combinado direto no chat entre tutor e cuidador. O banco v5 não 
 
 ## Consequências
 
-* O protótipo da M3 (página ML3 - FLUXO, seções 06 a 08) voltou a desenhar o pagamento pela plataforma: cartão e Pix, valor retido até a conclusão, repasse, estorno, cobrança extra, disputa e histórico financeiro. Protótipo e banco discordam.
-* UC-09, UC-10 e UC-11 têm fluxo e telas no protótipo, mas nenhuma tabela no banco v5.
-* É preciso decidir com o cliente entre criar as tabelas de pagamento no banco ou retirar as telas e os RF de pagamento.
+* UC-09, UC-10 e UC-11 saem do escopo da Fábrica de Software I.
+* O protótipo final (página ML3 - FLUXO - SD) tira as telas de pagamento, repasse, estorno, cobrança extra, disputa e financeiro que existiam na página ML3 - FLUXO; as telas de confirmação mostram valores de referência e pedem para combinar o pagamento no chat.
+* RF-54 a RF-61 e RNF-06 precisam ser marcados como fora do escopo no board e no PM Canvas, com o cliente.

@@ -63,4 +63,4 @@ Validação nas apresentações de milestone, com a nota do cliente registrada e
 ## 8. Mudanças depois do pedido original
 
 * RF-34 e RF-54 a RF-61 (taxa de busca e entrega e pagamento) entraram no board durante a Milestone 2.
-* Nos slides da Milestone 2 o pagamento passou a ser combinado fora da plataforma, mas o protótipo da M3 voltou a desenhá-lo pela plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão). Os RF de pagamento aguardam decisão (P1).
+* Nos slides da Milestone 2 o pagamento passou a ser combinado direto no chat, fora da plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)); o protótipo final e o banco v5 seguem essa decisão. Os RF de pagamento precisam ser marcados como fora do escopo (P1).

@@ -1,4 +1,4 @@
-# Próximos passos
+﻿# Próximos passos
 
 Situação da reorganização da documentação no padrão `docs/` do professor (modelo: `gitlab.fslab.dev/gilberto/aula-webservice-2026-2/-/tree/main/filaCidada-sgbd-betherAuth/docs`, só leitura). Trabalho na branch `amara`.
 
@@ -8,7 +8,7 @@ Regras do usuário: não mencionar IA em commits e PR; não commitar nada no Git
 
 - Estrutura completa: `docs/README.md`, `CHANGELOG.md`, `CONTRIBUTING.md`, `01-visao` a `09-entregas`, `adr/` (ADR-001 a ADR-009) e `templates/`.
 - Diagramas de casos de uso refeitos com o catálogo do grupo (UC-01 a UC-17): visão geral e quatro diagramas por área, em `docs/05-modelagem`.
-- Protótipo conferido com a página ML3 - FLUXO do Figma (190 telas, ver docs/04-prototipo/conferencia-ml3.md).
+- Protótipo conferido com a página ML3 - FLUXO - SD do Figma (fluxo final sem pagamento, 159 telas, ver docs/04-prototipo/conferencia-ml3.md).
 - Novos artefatos: RFP reconstruído, glossário (50 termos), PM Canvas em SVG, fluxo do processo, BPMN as-is (`.bpmn` e `.svg`), gráfico de métricas e CSV da M2 e M3, site map, dois modelos IFML, guia de uso, especificação dos 17 casos de uso, 16 restrições OCL, divergências desde a M2, modelo conceitual, matriz, lacunas e malha de rastreabilidade, checklists das três milestones.
 - Pastas antigas removidas (`MODELAGEM/`, `img/`, `arquivos/`, `banco_de_dados/`, `PROTOTIPO/`, `REQUISITOS/`, `projeto.md`); o `README.md` da raiz aponta para `docs/README.md`.
 - Tudo é gerado por `tools/build_docs.sh` (ver `tools/README.md`). O script do banco agora vive em `docs/06-banco-de-dados/schema.sql`.

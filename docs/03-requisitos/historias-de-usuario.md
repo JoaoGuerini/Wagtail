@@ -285,7 +285,7 @@ E      nenhum e-mail é enviado
 
 ### US-009 · Encerrar minha sessão
 
-**Requisito:** [RF-05](../03-requisitos/requisitos-funcionais.md#rf-05--logout) Logout · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-19](../04-prototipo/wireframes/tutor/19-t-sair-confirmar-saida-da-conta.png), [T-CUI-19](../04-prototipo/wireframes/cuidador/19-c-sair-confirmar-saida-cuidador.png)
+**Requisito:** [RF-05](../03-requisitos/requisitos-funcionais.md#rf-05--logout) Logout · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-17](../04-prototipo/wireframes/tutor/17-t-sair-confirmar-saida-da-conta.png), [T-CUI-18](../04-prototipo/wireframes/cuidador/18-c-sair-confirmar-saida-cuidador.png)
 
 **Como** tutora que usa o celular da família, **quero** encerrar minha sessão ao terminar, **para** que ninguém de casa veja minhas conversas com o cuidador.
 
@@ -303,7 +303,7 @@ E      nenhum dado da sessão anterior é exibido
 
 ### US-010 · Sair de todos os aparelhos de uma vez
 
-**Requisito:** [RF-05](../03-requisitos/requisitos-funcionais.md#rf-05--logout) Logout · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-17](../04-prototipo/wireframes/tutor/17-t-dev1-aparelhos-conectados.png), [T-TUT-18](../04-prototipo/wireframes/tutor/18-t-dev2-confirmar-encerrar-sessoes.png)
+**Requisito:** [RF-05](../03-requisitos/requisitos-funcionais.md#rf-05--logout) Logout · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-15](../04-prototipo/wireframes/tutor/15-t-dev1-aparelhos-conectados.png), [T-TUT-16](../04-prototipo/wireframes/tutor/16-t-dev2-confirmar-encerrar-sessoes.png)
 
 **Como** tutor que perdeu o celular, **quero** encerrar a sessão em todos os aparelhos conectados, **para** impedir que quem achou o aparelho leia minhas conversas.
 
@@ -418,7 +418,7 @@ Então  ela não está disponível nesse perfil
 
 ### US-106 · Manter meu contato atualizado
 
-**Requisito:** [RF-09](../03-requisitos/requisitos-funcionais.md#rf-09--edição-dos-dados-da-conta) Edição dos dados da conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-10](../04-prototipo/wireframes/tutor/10-t-dados2-dados-atualizados.png), [T-TUT-22](../04-prototipo/wireframes/tutor/22-t-dados-edit-editar-meus-dados.png)
+**Requisito:** [RF-09](../03-requisitos/requisitos-funcionais.md#rf-09--edição-dos-dados-da-conta) Edição dos dados da conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-10](../04-prototipo/wireframes/tutor/10-t-dados2-dados-atualizados.png), [T-TUT-20](../04-prototipo/wireframes/tutor/20-t-dados-edit-editar-meus-dados.png)
 
 **Como** tutora que trocou de telefone, **quero** atualizar meu contato no perfil, **para** que o cuidador consiga falar comigo no dia do serviço.
 
@@ -435,7 +435,7 @@ E      o contato anterior continua valendo
 
 ### US-107 · Ser avisada quando meu novo e-mail já está em uso
 
-**Requisito:** [RF-09](../03-requisitos/requisitos-funcionais.md#rf-09--edição-dos-dados-da-conta) Edição dos dados da conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-22](../04-prototipo/wireframes/tutor/22-t-dados-edit-editar-meus-dados.png)
+**Requisito:** [RF-09](../03-requisitos/requisitos-funcionais.md#rf-09--edição-dos-dados-da-conta) Edição dos dados da conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-20](../04-prototipo/wireframes/tutor/20-t-dados-edit-editar-meus-dados.png)
 
 **Como** tutora que tentou usar o e-mail do marido, **quero** saber que o e-mail informado já pertence a outra conta, **para** escolher outro contato em vez de ficar tentando salvar.
 
@@ -485,7 +485,7 @@ Então  vê a imagem padrão, e não um espaço vazio
 
 ### US-110 · Trocar minha senha por segurança
 
-**Requisito:** [RF-11](../03-requisitos/requisitos-funcionais.md#rf-11--troca-de-senha) Troca de senha · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-15](../04-prototipo/wireframes/tutor/15-t-senha1-trocar-senha-verificar-e-mail.png), [T-TUT-16](../04-prototipo/wireframes/tutor/16-t-senha2-senha-alterada-com-sucesso.png)
+**Requisito:** [RF-11](../03-requisitos/requisitos-funcionais.md#rf-11--troca-de-senha) Troca de senha · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-13](../04-prototipo/wireframes/tutor/13-t-senha1-trocar-senha-verificar-e-mail.png), [T-TUT-14](../04-prototipo/wireframes/tutor/14-t-senha2-senha-alterada-com-sucesso.png)
 
 **Como** tutor que compartilhou a senha com alguém,\
 
@@ -508,7 +508,7 @@ Então  a nova senha passa a valer
 
 ### US-112 · Encerrar minha conta e sair da plataforma
 
-**Requisito:** [RF-12](../03-requisitos/requisitos-funcionais.md#rf-12--exclusão-de-conta) Exclusão de conta · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-20](../04-prototipo/wireframes/tutor/20-t-excl1-confirmar-exclusao-de-conta.png), [T-TUT-21](../04-prototipo/wireframes/tutor/21-t-excl2-conta-excluida-com-sucesso.png)
+**Requisito:** [RF-12](../03-requisitos/requisitos-funcionais.md#rf-12--exclusão-de-conta) Exclusão de conta · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-18](../04-prototipo/wireframes/tutor/18-t-excl1-confirmar-exclusao-de-conta.png), [T-TUT-19](../04-prototipo/wireframes/tutor/19-t-excl2-conta-excluida-com-sucesso.png)
 
 **Como** cuidador que parou de atender, **quero** excluir minha conta de forma definitiva, com confirmação, **para** não continuar recebendo solicitações de um serviço que não presto mais.
 
@@ -526,7 +526,7 @@ E      sou orientado a concluir ou cancelar o serviço antes
 
 ### US-113 · Entender o que perco ao excluir a conta
 
-**Requisito:** [RF-12](../03-requisitos/requisitos-funcionais.md#rf-12--exclusão-de-conta) Exclusão de conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-20](../04-prototipo/wireframes/tutor/20-t-excl1-confirmar-exclusao-de-conta.png)
+**Requisito:** [RF-12](../03-requisitos/requisitos-funcionais.md#rf-12--exclusão-de-conta) Exclusão de conta · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-18](../04-prototipo/wireframes/tutor/18-t-excl1-confirmar-exclusao-de-conta.png)
 
 **Como** cuidadora pensando em sair da plataforma, **quero** ver o que será apagado antes de confirmar, **para** decidir com clareza em vez de descobrir depois que perdi as avaliações.
 
@@ -577,7 +577,7 @@ E      sou orientado a revisar os dados
 
 ### US-070 · Cadastrar meu pet
 
-**Requisito:** [RF-14](../03-requisitos/requisitos-funcionais.md#rf-14--cadastro-de-pet) Cadastro de pet · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-25](../04-prototipo/wireframes/tutor/25-p03-cadastrar-pet-passo-1-foto-e-nome.png), [T-TUT-26](../04-prototipo/wireframes/tutor/26-p04-cadastrar-pet-passo-2-idade-e-especie.png), [T-TUT-27](../04-prototipo/wireframes/tutor/27-p05-cadastrar-pet-passo-3-raca-e-porte.png), [T-TUT-28](../04-prototipo/wireframes/tutor/28-p06-cadastrar-pet-passo-4-temperamento.png), [T-TUT-29](../04-prototipo/wireframes/tutor/29-p07-cadastrar-pet-passo-5-alergias.png), [T-TUT-30](../04-prototipo/wireframes/tutor/30-p08-cadastrar-pet-passo-6-medicacoes.png), [T-TUT-31](../04-prototipo/wireframes/tutor/31-p09-cadastrar-pet-passo-7-revisao.png)
+**Requisito:** [RF-14](../03-requisitos/requisitos-funcionais.md#rf-14--cadastro-de-pet) Cadastro de pet · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-23](../04-prototipo/wireframes/tutor/23-p03-cadastrar-pet-passo-1-foto-e-nome.png), [T-TUT-24](../04-prototipo/wireframes/tutor/24-p04-cadastrar-pet-passo-2-idade-e-especie.png), [T-TUT-25](../04-prototipo/wireframes/tutor/25-p05-cadastrar-pet-passo-3-raca-e-porte.png), [T-TUT-26](../04-prototipo/wireframes/tutor/26-p06-cadastrar-pet-passo-4-temperamento.png), [T-TUT-27](../04-prototipo/wireframes/tutor/27-p07-cadastrar-pet-passo-5-alergias.png), [T-TUT-28](../04-prototipo/wireframes/tutor/28-p08-cadastrar-pet-passo-6-medicacoes.png), [T-TUT-29](../04-prototipo/wireframes/tutor/29-p09-cadastrar-pet-passo-7-revisao.png)
 
 **Como** tutor de um cão idoso que toma remédio, **quero** cadastrar alergias, medicações e temperamento do meu pet, **para** que o cuidador saiba como cuidar dele sem depender da minha memória na entrega.
 
@@ -595,7 +595,7 @@ E      o campo pendente é indicado, mantendo o que já preenchi
 
 ### US-071 · Cadastrar meu primeiro pet para poder buscar
 
-**Requisito:** [RF-14](../03-requisitos/requisitos-funcionais.md#rf-14--cadastro-de-pet) Cadastro de pet · **Prioridade:** Essencial · **Tamanho:** P · **Telas:** [T-TUT-25](../04-prototipo/wireframes/tutor/25-p03-cadastrar-pet-passo-1-foto-e-nome.png), [T-TUT-32](../04-prototipo/wireframes/tutor/32-p10-pet-cadastrado-com-sucesso.png)
+**Requisito:** [RF-14](../03-requisitos/requisitos-funcionais.md#rf-14--cadastro-de-pet) Cadastro de pet · **Prioridade:** Essencial · **Tamanho:** P · **Telas:** [T-TUT-23](../04-prototipo/wireframes/tutor/23-p03-cadastrar-pet-passo-1-foto-e-nome.png), [T-TUT-30](../04-prototipo/wireframes/tutor/30-p10-pet-cadastrado-com-sucesso.png)
 
 **Como** tutora que acabou de criar a conta, **quero** ser levada ao cadastro do pet antes de buscar cuidadores, **para** não descobrir só no fim da busca que faltava cadastrar o animal.
 
@@ -612,7 +612,7 @@ Então  a busca fica disponível com o pet já selecionado
 
 ### US-072 · Ver a lista dos meus pets
 
-**Requisito:** [RF-15](../03-requisitos/requisitos-funcionais.md#rf-15--listagem-de-pets) Listagem de pets · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-23](../04-prototipo/wireframes/tutor/23-p01-meus-pets-lista.png)
+**Requisito:** [RF-15](../03-requisitos/requisitos-funcionais.md#rf-15--listagem-de-pets) Listagem de pets · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-21](../04-prototipo/wireframes/tutor/21-p01-meus-pets-lista.png)
 
 **Como** tutora com três gatos, **quero** ver meus pets lado a lado na mesma tela, **para** escolher rapidamente qual deles precisa de cuidado nesta semana.
 
@@ -629,7 +629,7 @@ E      não vejo uma lista vazia sem explicação
 
 ### US-073 · Distinguir meus pets rapidamente no card
 
-**Requisito:** [RF-15](../03-requisitos/requisitos-funcionais.md#rf-15--listagem-de-pets) Listagem de pets · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-23](../04-prototipo/wireframes/tutor/23-p01-meus-pets-lista.png)
+**Requisito:** [RF-15](../03-requisitos/requisitos-funcionais.md#rf-15--listagem-de-pets) Listagem de pets · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-21](../04-prototipo/wireframes/tutor/21-p01-meus-pets-lista.png)
 
 **Como** tutora com dois gatos parecidos, **quero** ver foto, nome e espécie em cada card, **para** escolher o pet certo sem abrir um por um.
 
@@ -645,7 +645,7 @@ Então  aparece a imagem padrão da espécie
 
 ### US-074 · Conferir os dados do pet sem perder o contexto
 
-**Requisito:** [RF-16](../03-requisitos/requisitos-funcionais.md#rf-16--detalhes-do-pet) Detalhes do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-24](../04-prototipo/wireframes/tutor/24-p02-detalhes-do-pet.png)
+**Requisito:** [RF-16](../03-requisitos/requisitos-funcionais.md#rf-16--detalhes-do-pet) Detalhes do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-22](../04-prototipo/wireframes/tutor/22-p02-detalhes-do-pet.png)
 
 **Como** tutor que está preenchendo uma solicitação, **quero** abrir os detalhes do pet em um painel sobre a tela atual, **para** conferir alergias e medicação sem sair do que estou fazendo.
 
@@ -661,7 +661,7 @@ Então  volto exatamente para onde estava, sem recarregar a lista
 
 ### US-075 · Ver alergias e medicação em destaque no detalhe
 
-**Requisito:** [RF-16](../03-requisitos/requisitos-funcionais.md#rf-16--detalhes-do-pet) Detalhes do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-24](../04-prototipo/wireframes/tutor/24-p02-detalhes-do-pet.png)
+**Requisito:** [RF-16](../03-requisitos/requisitos-funcionais.md#rf-16--detalhes-do-pet) Detalhes do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-22](../04-prototipo/wireframes/tutor/22-p02-detalhes-do-pet.png)
 
 **Como** tutor entregando o pet ao cuidador, **quero** que as informações críticas apareçam primeiro no painel, **para** conferir o essencial em segundos, na porta de casa.
 
@@ -677,7 +677,7 @@ Então  vejo a indicação de que não há restrições registradas
 
 ### US-076 · Editar os dados do meu pet
 
-**Requisito:** [RF-17](../03-requisitos/requisitos-funcionais.md#rf-17--edição-de-pet) Edição de pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-33](../04-prototipo/wireframes/tutor/33-p11-editar-pet-passo-1.png), [T-TUT-34](../04-prototipo/wireframes/tutor/34-p11-rev-editar-pet-revisao.png)
+**Requisito:** [RF-17](../03-requisitos/requisitos-funcionais.md#rf-17--edição-de-pet) Edição de pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-31](../04-prototipo/wireframes/tutor/31-p11-editar-pet-passo-1.png), [T-TUT-32](../04-prototipo/wireframes/tutor/32-p11-rev-editar-pet-revisao.png)
 
 **Como** tutora cujo gato começou tratamento novo, **quero** atualizar os dados do meu pet a qualquer momento, **para** que a informação passada ao cuidador continue confiável.
 
@@ -694,7 +694,7 @@ E      o serviço não é cancelado automaticamente
 
 ### US-077 · Saber quando alterei os dados pela última vez
 
-**Requisito:** [RF-17](../03-requisitos/requisitos-funcionais.md#rf-17--edição-de-pet) Edição de pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-35](../04-prototipo/wireframes/tutor/35-p12-pet-atualizado-com-sucesso.png)
+**Requisito:** [RF-17](../03-requisitos/requisitos-funcionais.md#rf-17--edição-de-pet) Edição de pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-33](../04-prototipo/wireframes/tutor/33-p12-pet-atualizado-com-sucesso.png)
 
 **Como** tutora que não lembra se atualizou o peso do cão, **quero** ver a data da última alteração do perfil do pet, **para** confiar que a informação passada ao cuidador está atual.
 
@@ -710,13 +710,13 @@ Então  vejo a data do cadastro como referência
 
 ### US-078 · Tirar da lista um pet que não é mais meu
 
-**Requisito:** [RF-18](../03-requisitos/requisitos-funcionais.md#rf-18--remoção-de-pet) Remoção de pet · **Prioridade:** Importante · **Tamanho:**  · **Telas:** [T-TUT-39](../04-prototipo/wireframes/tutor/39-p15-pet-removido-da-lista.png)
+**Requisito:** [RF-18](../03-requisitos/requisitos-funcionais.md#rf-18--remoção-de-pet) Remoção de pet · **Prioridade:** Importante · **Tamanho:**  · **Telas:** [T-TUT-37](../04-prototipo/wireframes/tutor/37-p15-pet-removido-da-lista.png)
 
 
 
 ### US-079 · Confirmar a remoção antes de perder o cadastro
 
-**Requisito:** [RF-18](../03-requisitos/requisitos-funcionais.md#rf-18--remoção-de-pet) Remoção de pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-38](../04-prototipo/wireframes/tutor/38-p14-confirmar-remocao-de-cadastro.png)
+**Requisito:** [RF-18](../03-requisitos/requisitos-funcionais.md#rf-18--remoção-de-pet) Remoção de pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-36](../04-prototipo/wireframes/tutor/36-p14-confirmar-remocao-de-cadastro.png)
 
 **Como** tutor que quase apagou o pet errado, **quero** ter uma confirmação que mostre qual pet será removido, **para** não apagar por engano o animal errado.
 
@@ -732,7 +732,7 @@ Então  o pet deixa de aparecer na lista
 
 ### US-080 · Declarar o óbito do meu pet
 
-**Requisito:** [RF-19](../03-requisitos/requisitos-funcionais.md#rf-19--óbito-do-pet) Óbito do pet · **Prioridade:** Desejável · **Tamanho:** M · **Telas:** [T-TUT-40](../04-prototipo/wireframes/tutor/40-p16-declarar-obito-confirmacao.png), [T-TUT-41](../04-prototipo/wireframes/tutor/41-p17-memorial-do-pet-obito-declarado.png)
+**Requisito:** [RF-19](../03-requisitos/requisitos-funcionais.md#rf-19--óbito-do-pet) Óbito do pet · **Prioridade:** Desejável · **Tamanho:** M · **Telas:** [T-TUT-38](../04-prototipo/wireframes/tutor/38-p16-declarar-obito-confirmacao.png), [T-TUT-39](../04-prototipo/wireframes/tutor/39-p17-memorial-do-pet-obito-declarado.png)
 
 **Como** tutora cujo cão faleceu, **quero** declarar o óbito e manter o perfil arquivado, **para** preservar a memória dele sem continuar recebendo sugestões de agendamento.
 
@@ -750,7 +750,7 @@ E      continuo conseguindo consultá-lo no histórico
 
 ### US-081 · Consultar o perfil arquivado quando quiser
 
-**Requisito:** [RF-19](../03-requisitos/requisitos-funcionais.md#rf-19--óbito-do-pet) Óbito do pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-41](../04-prototipo/wireframes/tutor/41-p17-memorial-do-pet-obito-declarado.png)
+**Requisito:** [RF-19](../03-requisitos/requisitos-funcionais.md#rf-19--óbito-do-pet) Óbito do pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-39](../04-prototipo/wireframes/tutor/39-p17-memorial-do-pet-obito-declarado.png)
 
 **Como** tutora que gosta de rever as fotos do cão, **quero** acessar o perfil arquivado pelo histórico, **para** guardar a lembrança dele sem que apareça como pet ativo.
 
@@ -768,7 +768,7 @@ Então  ele não aparece
 
 ### US-116 · Encontrar quem atende nas datas da minha viagem
 
-**Requisito:** [RF-20](../03-requisitos/requisitos-funcionais.md#rf-20--busca-por-período) Busca por período · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-44](../04-prototipo/wireframes/tutor/44-b01-periodo-da-busca.png)
+**Requisito:** [RF-20](../03-requisitos/requisitos-funcionais.md#rf-20--busca-por-período) Busca por período · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-42](../04-prototipo/wireframes/tutor/42-b01-periodo-da-busca.png)
 
 **Como** tutor que viaja a trabalho na próxima semana, **quero** buscar cuidadores informando o período exato, **para** falar só com quem realmente pode atender nas minhas datas.
 
@@ -785,7 +785,7 @@ E      sou orientado a corrigir as datas
 
 ### US-117 · Buscar sem saber a data exata do retorno
 
-**Requisito:** [RF-20](../03-requisitos/requisitos-funcionais.md#rf-20--busca-por-período) Busca por período · **Prioridade:** Desejável · **Tamanho:** M · **Telas:** [T-TUT-44](../04-prototipo/wireframes/tutor/44-b01-periodo-da-busca.png)
+**Requisito:** [RF-20](../03-requisitos/requisitos-funcionais.md#rf-20--busca-por-período) Busca por período · **Prioridade:** Desejável · **Tamanho:** M · **Telas:** [T-TUT-42](../04-prototipo/wireframes/tutor/42-b01-periodo-da-busca.png)
 
 **Como** tutor com viagem de volta ainda indefinida, **quero** buscar informando só a data de início e uma duração estimada, **para** começar a procurar cuidador antes de fechar a passagem de volta.
 
@@ -802,7 +802,7 @@ E      sou orientado a informar ao menos o início
 
 ### US-118 · Ver os cuidadores ordenados por proximidade
 
-**Requisito:** [RF-21](../03-requisitos/requisitos-funcionais.md#rf-21--ordenação-por-proximidade) Ordenação por proximidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-45](../04-prototipo/wireframes/tutor/45-b02-localizacao-atual.png), [T-TUT-48](../04-prototipo/wireframes/tutor/48-b03-cuidadores-disponiveis.png)
+**Requisito:** [RF-21](../03-requisitos/requisitos-funcionais.md#rf-21--ordenação-por-proximidade) Ordenação por proximidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-43](../04-prototipo/wireframes/tutor/43-b02-localizacao-atual.png), [T-TUT-46](../04-prototipo/wireframes/tutor/46-b03-cuidadores-disponiveis.png)
 
 **Como** tutora sem carro para levar o pet longe, **quero** ver primeiro os cuidadores mais próximos, **para** conseguir levar e buscar meu pet a pé.
 
@@ -820,7 +820,7 @@ E      vejo qual referência está sendo usada
 
 ### US-119 · Definir até onde estou disposto a ir
 
-**Requisito:** [RF-21](../03-requisitos/requisitos-funcionais.md#rf-21--ordenação-por-proximidade) Ordenação por proximidade · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-50](../04-prototipo/wireframes/tutor/50-b04-buscar-por-raio.png)
+**Requisito:** [RF-21](../03-requisitos/requisitos-funcionais.md#rf-21--ordenação-por-proximidade) Ordenação por proximidade · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-48](../04-prototipo/wireframes/tutor/48-b04-buscar-por-raio.png)
 
 **Como** tutora que só considera o próprio bairro, **quero** limitar o raio da busca, **para** não perder tempo com cuidadores longe demais.
 
@@ -836,7 +836,7 @@ Então  vejo a sugestão de ampliar o raio
 
 ### US-120 · Ver só quem pode receber o meu pet
 
-**Requisito:** [RF-22](../03-requisitos/requisitos-funcionais.md#rf-22--filtro-de-compatibilidade) Filtro de compatibilidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-51](../04-prototipo/wireframes/tutor/51-b05-filtros-de-compatibilidade.png), [T-TUT-52](../04-prototipo/wireframes/tutor/52-b06-resultados-compativeis.png)
+**Requisito:** [RF-22](../03-requisitos/requisitos-funcionais.md#rf-22--filtro-de-compatibilidade) Filtro de compatibilidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-49](../04-prototipo/wireframes/tutor/49-b05-filtros-de-compatibilidade.png), [T-TUT-50](../04-prototipo/wireframes/tutor/50-b06-resultados-compativeis.png)
 
 **Como** tutora de uma calopsita, **quero** que a busca mostre apenas cuidadores compatíveis com meu pet, **para** não perder tempo conversando com quem vai recusar depois.
 
@@ -853,7 +853,7 @@ E      a sugestão de ampliar o período ou a distância
 
 ### US-121 · Trocar de pet sem refazer a busca
 
-**Requisito:** [RF-22](../03-requisitos/requisitos-funcionais.md#rf-22--filtro-de-compatibilidade) Filtro de compatibilidade · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-58](../04-prototipo/wireframes/tutor/58-b-pick-pet-selecionar-pet-na-busca.png)
+**Requisito:** [RF-22](../03-requisitos/requisitos-funcionais.md#rf-22--filtro-de-compatibilidade) Filtro de compatibilidade · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-56](../04-prototipo/wireframes/tutor/56-b-pick-pet-selecionar-pet-na-busca.png)
 
 **Como** tutora com um cão e um gato, **quero** trocar o pet selecionado e ver os resultados atualizarem, **para** comparar quem atende cada um dos meus animais.
 
@@ -869,7 +869,7 @@ Então  vejo apenas quem aceita os dois juntos
 
 ### US-122 · Comparar opções sem abrir cada perfil
 
-**Requisito:** [RF-23](../03-requisitos/requisitos-funcionais.md#rf-23--dados-do-resultado-da-busca) Dados do resultado da busca · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-48](../04-prototipo/wireframes/tutor/48-b03-cuidadores-disponiveis.png)
+**Requisito:** [RF-23](../03-requisitos/requisitos-funcionais.md#rf-23--dados-do-resultado-da-busca) Dados do resultado da busca · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-46](../04-prototipo/wireframes/tutor/46-b03-cuidadores-disponiveis.png)
 
 **Como** tutor com pouco tempo para decidir, **quero** ver foto, distância, preço e selo já na lista, **para** restringir a três ou quatro candidatos antes de entrar em detalhes.
 
@@ -902,7 +902,7 @@ Então  não recebe a indicação de ativo
 
 ### US-124 · Abrir o perfil completo do cuidador
 
-**Requisito:** [RF-24](../03-requisitos/requisitos-funcionais.md#rf-24--perfil-público-do-cuidador) Perfil público do cuidador · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-53](../04-prototipo/wireframes/tutor/53-b07-perfil-completo-priya-r.png)
+**Requisito:** [RF-24](../03-requisitos/requisitos-funcionais.md#rf-24--perfil-público-do-cuidador) Perfil público do cuidador · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-51](../04-prototipo/wireframes/tutor/51-b07-perfil-completo-priya-r.png)
 
 **Como** tutora que nunca contratou esse serviço, **quero** ler as avaliações e as restrições no perfil completo, **para** decidir com segurança em quem confiar meu pet.
 
@@ -919,7 +919,7 @@ E      vejo apenas a região aproximada e a distância
 
 ### US-125 · Ler os comentários, não só a nota
 
-**Requisito:** [RF-24](../03-requisitos/requisitos-funcionais.md#rf-24--perfil-público-do-cuidador) Perfil público do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-56](../04-prototipo/wireframes/tutor/56-b09-todas-as-avaliacoes.png)
+**Requisito:** [RF-24](../03-requisitos/requisitos-funcionais.md#rf-24--perfil-público-do-cuidador) Perfil público do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-54](../04-prototipo/wireframes/tutor/54-b09-todas-as-avaliacoes.png)
 
 **Como** tutora que desconfia de nota alta sem contexto, **quero** ler os comentários deixados por outros tutores, **para** entender o que exatamente agradou ou incomodou quem já contratou.
 
@@ -935,7 +935,7 @@ Então  vejo apenas as notas, sem área vazia de comentários
 
 ### US-132 · Buscar mesmo sem liberar minha localização
 
-**Requisito:** [RNF-03](../03-requisitos/requisitos-nao-funcionais.md#rnf-03--geolocalização) Geolocalização · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-47](../04-prototipo/wireframes/tutor/47-b02c-permissao-de-localizacao-negada.png)
+**Requisito:** [RNF-03](../03-requisitos/requisitos-nao-funcionais.md#rnf-03--geolocalização) Geolocalização · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-45](../04-prototipo/wireframes/tutor/45-b02c-permissao-de-localizacao-negada.png)
 
 **Como** tutora que não gosta de compartilhar localização, **quero** que a busca use meu endereço de referência quando eu negar o acesso, **para** encontrar cuidadores perto sem abrir mão da minha privacidade.
 
@@ -952,7 +952,7 @@ E      vejo qual referência está sendo usada
 
 ### US-133 · Ajustar minha referência quando estou fora de casa
 
-**Requisito:** [RNF-03](../03-requisitos/requisitos-nao-funcionais.md#rnf-03--geolocalização) Geolocalização · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-46](../04-prototipo/wireframes/tutor/46-b02b-escolher-endereco-de-referencia.png)
+**Requisito:** [RNF-03](../03-requisitos/requisitos-nao-funcionais.md#rnf-03--geolocalização) Geolocalização · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-44](../04-prototipo/wireframes/tutor/44-b02b-escolher-endereco-de-referencia.png)
 
 **Como** tutor que está no trabalho ao fazer a busca, **quero** escolher entre minha posição atual e meu endereço cadastrado, **para** encontrar cuidadores perto de casa, e não perto do escritório.
 
@@ -1087,7 +1087,7 @@ E      vejo quais compromissos impedem a mudança
 
 ### US-022 · Desativar meu perfil temporariamente
 
-**Requisito:** [RF-30](../03-requisitos/requisitos-funcionais.md#rf-30--edição-do-perfil-do-cuidador) Edição do perfil do cuidador · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-18](../04-prototipo/wireframes/cuidador/18-co07-pausar-meu-perfil.png)
+**Requisito:** [RF-30](../03-requisitos/requisitos-funcionais.md#rf-30--edição-do-perfil-do-cuidador) Edição do perfil do cuidador · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-17](../04-prototipo/wireframes/cuidador/17-co07-pausar-meu-perfil.png)
 
 **Como** cuidador de férias por um mês, **quero** desativar meu perfil sem excluir a conta, **para** parar de receber pedidos e voltar depois sem recomeçar.
 
@@ -1169,7 +1169,7 @@ Então  meu perfil aparece normalmente
 
 ### US-027 · Pedir exatamente o serviço que preciso
 
-**Requisito:** [RF-33](../03-requisitos/requisitos-funcionais.md#rf-33--tipos-de-serviço) Tipos de serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-42](../04-prototipo/wireframes/tutor/42-b00-escolher-tipo-de-servico.png)
+**Requisito:** [RF-33](../03-requisitos/requisitos-funcionais.md#rf-33--tipos-de-serviço) Tipos de serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-40](../04-prototipo/wireframes/tutor/40-b00-escolher-tipo-de-servico.png)
 
 **Como** tutor que só precisa de alguém para passear com o cão, **quero** escolher o tipo de serviço ao solicitar, **para** não contratar hospedagem quando só quero um passeio diário.
 
@@ -1186,7 +1186,7 @@ Então  o tipo não aparece como opção para esse cuidador
 
 ### US-028 · Entender o que cada tipo de serviço inclui
 
-**Requisito:** [RF-33](../03-requisitos/requisitos-funcionais.md#rf-33--tipos-de-serviço) Tipos de serviço · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-43](../04-prototipo/wireframes/tutor/43-b00b-o-que-cada-servico-inclui.png)
+**Requisito:** [RF-33](../03-requisitos/requisitos-funcionais.md#rf-33--tipos-de-serviço) Tipos de serviço · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-41](../04-prototipo/wireframes/tutor/41-b00b-o-que-cada-servico-inclui.png)
 
 **Como** tutor que nunca contratou petsitter, **quero** ver a descrição do que cada tipo de serviço cobre, **para** escolher o serviço certo em vez de adivinhar pelo nome.
 
@@ -1202,7 +1202,7 @@ Então  o tipo não aparece entre as opções
 
 ### US-039 · Conversar com o cuidador pelo chat interno
 
-**Requisito:** [RF-35](../03-requisitos/requisitos-funcionais.md#rf-35--chat-interno) Chat interno · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-60](../04-prototipo/wireframes/tutor/60-ch01-chat-com-marina-rocha.png), [T-CUI-07](../04-prototipo/wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png)
+**Requisito:** [RF-35](../03-requisitos/requisitos-funcionais.md#rf-35--chat-interno) Chat interno · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-58](../04-prototipo/wireframes/tutor/58-ch01-chat-com-marina-rocha.png), [T-CUI-07](../04-prototipo/wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png)
 
 **Como** tutor inseguro em deixar o cachorro com um desconhecido, **quero** conversar com o cuidador dentro da plataforma, **para** avaliar se há confiança e alinhar a rotina do meu pet.
 
@@ -1220,7 +1220,7 @@ E      posso reenviá-las sem digitar de novo
 
 ### US-040 · Conversar sem expor meu telefone pessoal
 
-**Requisito:** [RF-35](../03-requisitos/requisitos-funcionais.md#rf-35--chat-interno) Chat interno · **Prioridade:** Essencial · **Tamanho:** P · **Telas:** [T-TUT-60](../04-prototipo/wireframes/tutor/60-ch01-chat-com-marina-rocha.png)
+**Requisito:** [RF-35](../03-requisitos/requisitos-funcionais.md#rf-35--chat-interno) Chat interno · **Prioridade:** Essencial · **Tamanho:** P · **Telas:** [T-TUT-58](../04-prototipo/wireframes/tutor/58-ch01-chat-com-marina-rocha.png)
 
 **Como** cuidadora que atende vários tutores, **quero** responder pelas mensagens da plataforma, **para** manter o combinado registrado sem dar meu número para desconhecidos.
 
@@ -1254,7 +1254,7 @@ E      o campo de envio fica indisponível
 
 ### US-042 · Solicitar hospedagem para o período da viagem
 
-**Requisito:** [RF-36](../03-requisitos/requisitos-funcionais.md#rf-36--envio-da-solicitação) Envio da solicitação · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-63](../04-prototipo/wireframes/tutor/63-req01-solicitar-servico.png), [T-TUT-67](../04-prototipo/wireframes/tutor/67-req04-solicitacao-enviada-no-chat.png)
+**Requisito:** [RF-36](../03-requisitos/requisitos-funcionais.md#rf-36--envio-da-solicitação) Envio da solicitação · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-61](../04-prototipo/wireframes/tutor/61-req01-solicitar-servico.png), [T-TUT-65](../04-prototipo/wireframes/tutor/65-req04-solicitacao-enviada-no-chat.png)
 
 **Como** tutor que vai viajar por cinco dias, **quero** enviar uma solicitação com as datas e o pet escolhido, **para** deixar o combinado registrado, em vez de acertar por mensagem solta.
 
@@ -1272,7 +1272,7 @@ E      sou orientado a corrigir as datas
 
 ### US-043 · Rever o que estou pedindo antes de enviar
 
-**Requisito:** [RF-36](../03-requisitos/requisitos-funcionais.md#rf-36--envio-da-solicitação) Envio da solicitação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-66](../04-prototipo/wireframes/tutor/66-req03-revisar-solicitacao.png), [T-TUT-70](../04-prototipo/wireframes/tutor/70-req-edit-corrigir-solicitacao.png)
+**Requisito:** [RF-36](../03-requisitos/requisitos-funcionais.md#rf-36--envio-da-solicitação) Envio da solicitação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-64](../04-prototipo/wireframes/tutor/64-req03-revisar-solicitacao.png), [T-TUT-68](../04-prototipo/wireframes/tutor/68-req-edit-corrigir-solicitacao.png)
 
 **Como** tutora que já mandou pedido com data errada, **quero** revisar tipo, pet e período antes de confirmar o envio, **para** não enviar uma solicitação errada e ter que cancelar depois.
 
@@ -1288,7 +1288,7 @@ Então  os dados são mantidos para edição
 
 ### US-044 · Decidir sobre cada pedido que recebo
 
-**Requisito:** [RF-37](../03-requisitos/requisitos-funcionais.md#rf-37--aceite-ou-recusa-da-solicitação) Aceite ou recusa da solicitação · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv01c-cuidador-pedido-pendente.png), [T-CUI-32](../04-prototipo/wireframes/cuidador/32-req-recusar-recusar-com-motivo.png)
+**Requisito:** [RF-37](../03-requisitos/requisitos-funcionais.md#rf-37--aceite-ou-recusa-da-solicitação) Aceite ou recusa da solicitação · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-27](../04-prototipo/wireframes/cuidador/27-sv01c-cuidador-pedido-pendente.png), [T-CUI-28](../04-prototipo/wireframes/cuidador/28-req-recusar-recusar-com-motivo.png)
 
 **Como** cuidadora que já tem outros animais hospedados, **quero** aceitar ou recusar cada solicitação vendo as datas e o perfil do pet, **para** não assumir mais serviços do que consigo atender bem.
 
@@ -1306,7 +1306,7 @@ E      o período volta a ficar livre na minha agenda
 
 ### US-045 · Responder rápido sem perder o pedido de vista
 
-**Requisito:** [RF-37](../03-requisitos/requisitos-funcionais.md#rf-37--aceite-ou-recusa-da-solicitação) Aceite ou recusa da solicitação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv01c-cuidador-pedido-pendente.png)
+**Requisito:** [RF-37](../03-requisitos/requisitos-funcionais.md#rf-37--aceite-ou-recusa-da-solicitação) Aceite ou recusa da solicitação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-27](../04-prototipo/wireframes/cuidador/27-sv01c-cuidador-pedido-pendente.png)
 
 **Como** cuidador que recebe pedidos durante o trabalho, **quero** aceitar ou recusar direto da notificação, **para** responder no intervalo, sem procurar o pedido depois.
 
@@ -1322,7 +1322,7 @@ Então  vejo que ela não está mais disponível
 
 ### US-046 · Saber antes se meu pet será aceito
 
-**Requisito:** [RF-38](../03-requisitos/requisitos-funcionais.md#rf-38--indicação-de-compatibilidade) Indicação de compatibilidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-64](../04-prototipo/wireframes/tutor/64-req02-pet-incompativel.png)
+**Requisito:** [RF-38](../03-requisitos/requisitos-funcionais.md#rf-38--indicação-de-compatibilidade) Indicação de compatibilidade · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-62](../04-prototipo/wireframes/tutor/62-req02-pet-incompativel.png)
 
 **Como** tutor de um cão que precisa de medicação, **quero** ver na solicitação se meu pet atende às restrições do cuidador, **para** não perder tempo com um pedido que será recusado.
 
@@ -1339,7 +1339,7 @@ E      vejo qual restrição não foi atendida
 
 ### US-047 · Entender exatamente o que impede meu pedido
 
-**Requisito:** [RF-38](../03-requisitos/requisitos-funcionais.md#rf-38--indicação-de-compatibilidade) Indicação de compatibilidade · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-65](../04-prototipo/wireframes/tutor/65-req02b-detalhe-da-restricao.png)
+**Requisito:** [RF-38](../03-requisitos/requisitos-funcionais.md#rf-38--indicação-de-compatibilidade) Indicação de compatibilidade · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-63](../04-prototipo/wireframes/tutor/63-req02b-detalhe-da-restricao.png)
 
 **Como** tutora de um cão grande e medicado, **quero** ver qual das restrições bloqueou minha solicitação, **para** saber se procuro outro cuidador ou ajusto o cadastro do pet.
 
@@ -1355,7 +1355,7 @@ Então  a solicitação é enviada normalmente
 
 ### US-048 · Cancelar quando meus planos mudam
 
-**Requisito:** [RF-39](../03-requisitos/requisitos-funcionais.md#rf-39--cancelamento-da-solicitação) Cancelamento da solicitação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-68](../04-prototipo/wireframes/tutor/68-req-cancel-cancelar-solicitacao.png)
+**Requisito:** [RF-39](../03-requisitos/requisitos-funcionais.md#rf-39--cancelamento-da-solicitação) Cancelamento da solicitação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-66](../04-prototipo/wireframes/tutor/66-req-cancel-cancelar-solicitacao.png)
 
 **Como** tutor cuja viagem foi adiada, **quero** cancelar a solicitação enquanto ela não foi confirmada, **para** liberar a agenda do cuidador em vez de sumir da conversa.
 
@@ -1373,7 +1373,7 @@ E      sou orientado a tratar a desistência pelo chat
 
 ### US-049 · Explicar por que estou cancelando
 
-**Requisito:** [RF-39](../03-requisitos/requisitos-funcionais.md#rf-39--cancelamento-da-solicitação) Cancelamento da solicitação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-68](../04-prototipo/wireframes/tutor/68-req-cancel-cancelar-solicitacao.png)
+**Requisito:** [RF-39](../03-requisitos/requisitos-funcionais.md#rf-39--cancelamento-da-solicitação) Cancelamento da solicitação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-66](../04-prototipo/wireframes/tutor/66-req-cancel-cancelar-solicitacao.png)
 
 **Como** tutor que precisa cancelar por motivo de saúde, **quero** informar o motivo ao cancelar, **para** não parecer que sumi sem explicação e queimar meu nome.
 
@@ -1389,7 +1389,7 @@ Então  ele é concluído com o motivo em branco
 
 ### US-050 · Saber o que cada parte assume antes do serviço
 
-**Requisito:** [RF-40](../03-requisitos/requisitos-funcionais.md#rf-40--aceite-dos-termos) Aceite dos termos · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-75](../04-prototipo/wireframes/tutor/75-sv06t-tutor-termos-leitura-incompleta.png), [T-TUT-76](../04-prototipo/wireframes/tutor/76-term-ok-termos-lidos-ate-o-fim.png), [T-CUI-35](../04-prototipo/wireframes/cuidador/35-sv06c-cuidador-termos-leitura-incompleta.png)
+**Requisito:** [RF-40](../03-requisitos/requisitos-funcionais.md#rf-40--aceite-dos-termos) Aceite dos termos · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-73](../04-prototipo/wireframes/tutor/73-sv06t-tutor-termos-leitura-incompleta.png), [T-TUT-74](../04-prototipo/wireframes/tutor/74-term-ok-termos-lidos-ate-o-fim.png), [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv06c-cuidador-termos-leitura-incompleta.png)
 
 **Como** tutora que nunca deixou o pet com outra pessoa, **quero** ler e aceitar os termos de responsabilidade antes do serviço, **para** ter clareza sobre o que é responsabilidade minha e o que é do cuidador.
 
@@ -1407,7 +1407,7 @@ E      sou levado ao ponto do documento que falta ler
 
 ### US-051 · Consultar os termos depois de aceitos
 
-**Requisito:** [RF-40](../03-requisitos/requisitos-funcionais.md#rf-40--aceite-dos-termos) Aceite dos termos · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv07t-tutor-termos-aceitos-consulta.png), [T-TUT-102](../04-prototipo/wireframes/tutor/102-term-full-texto-completo-dos-termos-aceitos.png), [T-CUI-36](../04-prototipo/wireframes/cuidador/36-sv07c-cuidador-termos-aceitos-consulta.png)
+**Requisito:** [RF-40](../03-requisitos/requisitos-funcionais.md#rf-40--aceite-dos-termos) Aceite dos termos · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-75](../04-prototipo/wireframes/tutor/75-sv07t-tutor-termos-aceitos-consulta.png), [T-TUT-86](../04-prototipo/wireframes/tutor/86-term-full-texto-completo-dos-termos-aceitos.png), [T-CUI-32](../04-prototipo/wireframes/cuidador/32-sv07c-cuidador-termos-aceitos-consulta.png)
 
 **Como** cuidadora em dúvida sobre o que assinou, **quero** reabrir os termos que aceitei, **para** conferir minha responsabilidade quando surge um problema.
 
@@ -1423,7 +1423,7 @@ Então  vejo a data e a hora do meu aceite
 
 ### US-052 · Não me deslocar por um combinado que não fechou
 
-**Requisito:** [RF-41](../03-requisitos/requisitos-funcionais.md#rf-41--confirmação-do-serviço) Confirmação do serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv08t-tutor-confirmado-aguarda-pagamento.png), [T-CUI-37](../04-prototipo/wireframes/cuidador/37-sv08c-cuidador-confirmado-pag-pendente.png)
+**Requisito:** [RF-41](../03-requisitos/requisitos-funcionais.md#rf-41--confirmação-do-serviço) Confirmação do serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-CUI-33](../04-prototipo/wireframes/cuidador/33-sv08c-cuidador-confirmado-combinar-no-chat.png)
 
 **Como** cuidador que atende em bairro distante, **quero** que o serviço só fique confirmado com o aceite das duas partes, **para** não organizar minha semana em torno de algo que o tutor ainda não fechou.
 
@@ -1441,7 +1441,7 @@ E      aparece na minha agenda do período combinado
 
 ### US-053 · Saber o que falta para confirmar
 
-**Requisito:** [RF-41](../03-requisitos/requisitos-funcionais.md#rf-41--confirmação-do-serviço) Confirmação do serviço · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-74](../04-prototipo/wireframes/tutor/74-sv04t-tutor-aceita-falta-seu-aceite.png), [T-CUI-34](../04-prototipo/wireframes/cuidador/34-sv05c-cuidador-aceita-falta-seu-aceite.png)
+**Requisito:** [RF-41](../03-requisitos/requisitos-funcionais.md#rf-41--confirmação-do-serviço) Confirmação do serviço · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-72](../04-prototipo/wireframes/tutor/72-sv04t-tutor-aceita-falta-seu-aceite.png), [T-CUI-30](../04-prototipo/wireframes/cuidador/30-sv05c-cuidador-aceita-falta-seu-aceite.png)
 
 **Como** tutor esperando há dois dias, **quero** ver qual das partes ainda não aceitou os termos, **para** cobrar a pessoa certa em vez de esperar sem saber.
 
@@ -1457,7 +1457,7 @@ Então  o serviço passa a "Confirmado"
 
 ### US-054 · Ver a tela de confirmação do serviço
 
-**Requisito:** [RF-42](../03-requisitos/requisitos-funcionais.md#rf-42--tela-de-confirmação) Tela de confirmação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv08t-tutor-confirmado-aguarda-pagamento.png)
+**Requisito:** [RF-42](../03-requisitos/requisitos-funcionais.md#rf-42--tela-de-confirmação) Tela de confirmação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-CUI-33](../04-prototipo/wireframes/cuidador/33-sv08c-cuidador-confirmado-combinar-no-chat.png)
 
 **Como** tutor que já teve mal-entendido sobre preço, **quero** ver uma tela com tipo de serviço, período e valor após a confirmação, **para** não depender da memória de ninguém sobre o que foi combinado.
 
@@ -1474,7 +1474,7 @@ E      sou levado ao pagamento na plataforma
 
 ### US-055 · Guardar os dados do combinado
 
-**Requisito:** [RF-42](../03-requisitos/requisitos-funcionais.md#rf-42--tela-de-confirmação) Tela de confirmação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-100](../04-prototipo/wireframes/tutor/100-share-res-resumo-compartilhavel.png)
+**Requisito:** [RF-42](../03-requisitos/requisitos-funcionais.md#rf-42--tela-de-confirmação) Tela de confirmação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-85](../04-prototipo/wireframes/tutor/85-share-res-resumo-compartilhavel.png)
 
 **Como** tutora que precisa se organizar para a viagem, **quero** salvar ou compartilhar o resumo da confirmação, **para** ter o combinado à mão mesmo sem abrir o app.
 
@@ -1490,7 +1490,7 @@ Então  a opção não está disponível
 
 ### US-134 · Receber as mensagens em tempo real
 
-**Requisito:** [RNF-04](../03-requisitos/requisitos-nao-funcionais.md#rnf-04--chat-em-tempo-real) Chat em tempo real · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-69](../04-prototipo/wireframes/tutor/69-ch-offline-chat-sem-conexao-excecao.png)
+**Requisito:** [RNF-04](../03-requisitos/requisitos-nao-funcionais.md#rnf-04--chat-em-tempo-real) Chat em tempo real · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-67](../04-prototipo/wireframes/tutor/67-ch-offline-chat-sem-conexao-excecao.png)
 
 **Como** tutor negociando o horário de um passeio, **quero** receber as mensagens assim que forem enviadas, **para** fechar o combinado na hora, sem ficar recarregando a conversa.
 
@@ -1524,7 +1524,7 @@ Então  ela fica marcada como não enviada
 
 ### US-035 · Solicitar o selo anexando minha comprovação
 
-**Requisito:** [RF-28](../03-requisitos/requisitos-funcionais.md#rf-28--solicitação-do-selo) Solicitação do selo · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-20](../04-prototipo/wireframes/cuidador/20-selo01-solicitar-selo-sem-anexo.png), [T-CUI-21](../04-prototipo/wireframes/cuidador/21-selo02-solicitar-selo-com-anexo.png)
+**Requisito:** [RF-28](../03-requisitos/requisitos-funcionais.md#rf-28--solicitação-do-selo) Solicitação do selo · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-19](../04-prototipo/wireframes/cuidador/19-selo01-solicitar-selo-sem-anexo.png), [T-CUI-20](../04-prototipo/wireframes/cuidador/20-selo02-solicitar-selo-com-anexo.png)
 
 **Como** cuidadora com curso técnico em veterinária, **quero** anexar meu certificado e solicitar o selo, **para** me diferenciar de quem cuida sem formação.
 
@@ -1542,7 +1542,7 @@ E      posso enviar um novo comprovante
 
 ### US-036 · Acompanhar a análise do meu comprovante
 
-**Requisito:** [RF-28](../03-requisitos/requisitos-funcionais.md#rf-28--solicitação-do-selo) Solicitação do selo · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-22](../04-prototipo/wireframes/cuidador/22-selo03-solicitacao-enviada.png), [T-CUI-23](../04-prototipo/wireframes/cuidador/23-selo04-acompanhar-analise-do-selo.png), [T-CUI-25](../04-prototipo/wireframes/cuidador/25-selo06-selo-nao-aprovado.png), [T-CUI-30](../04-prototipo/wireframes/cuidador/30-selo-motivo-motivo-detalhado-da-recusa.png)
+**Requisito:** [RF-28](../03-requisitos/requisitos-funcionais.md#rf-28--solicitação-do-selo) Solicitação do selo · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-21](../04-prototipo/wireframes/cuidador/21-selo03-solicitacao-enviada.png), [T-CUI-22](../04-prototipo/wireframes/cuidador/22-selo04-acompanhar-analise-do-selo.png), [T-CUI-24](../04-prototipo/wireframes/cuidador/24-selo06-selo-nao-aprovado.png), [T-CUI-26](../04-prototipo/wireframes/cuidador/26-selo-motivo-motivo-detalhado-da-recusa.png)
 
 **Como** cuidadora que enviou o certificado há dias, **quero** acompanhar em que etapa está a análise, **para** saber se preciso providenciar outro documento.
 
@@ -1558,7 +1558,7 @@ Então  vejo o resultado e a data da decisão
 
 ### US-037 · Identificar quem tem preparo comprovado
 
-**Requisito:** [RF-29](../03-requisitos/requisitos-funcionais.md#rf-29--exibição-do-selo) Exibição do selo · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-49](../04-prototipo/wireframes/tutor/49-b03-selo-resultados-com-selo-certificado.png), [T-TUT-54](../04-prototipo/wireframes/tutor/54-b07b-perfil-com-selo-marina-rocha.png), [T-CUI-24](../04-prototipo/wireframes/cuidador/24-selo05-selo-aprovado.png)
+**Requisito:** [RF-29](../03-requisitos/requisitos-funcionais.md#rf-29--exibição-do-selo) Exibição do selo · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-47](../04-prototipo/wireframes/tutor/47-b03-selo-resultados-com-selo-certificado.png), [T-TUT-52](../04-prototipo/wireframes/tutor/52-b07b-perfil-com-selo-marina-rocha.png), [T-CUI-23](../04-prototipo/wireframes/cuidador/23-selo05-selo-aprovado.png)
 
 **Como** tutor de um pet que toma medicação diária, **quero** reconhecer nos resultados quem tem o selo, **para** priorizar cuidadores com formação para um pet que exige cuidado técnico.
 
@@ -1575,7 +1575,7 @@ E      o perfil não indica que existe pedido em andamento
 
 ### US-038 · Entender o que o selo significa
 
-**Requisito:** [RF-29](../03-requisitos/requisitos-funcionais.md#rf-29--exibição-do-selo) Exibição do selo · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-55](../04-prototipo/wireframes/tutor/55-b08-explicacao-do-selo-profissional.png)
+**Requisito:** [RF-29](../03-requisitos/requisitos-funcionais.md#rf-29--exibição-do-selo) Exibição do selo · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-53](../04-prototipo/wireframes/tutor/53-b08-explicacao-do-selo-profissional.png)
 
 **Como** tutor que viu o selo pela primeira vez, **quero** ver a explicação do que o selo garante, **para** não confundir selo com garantia de nota alta.
 
@@ -1591,7 +1591,7 @@ Então  volto à lista sem perder minha busca
 
 ### US-082 · Avaliar o cuidador após o serviço
 
-**Requisito:** [RF-43](../03-requisitos/requisitos-funcionais.md#rf-43--avaliação-do-cuidador) Avaliação do cuidador · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-87](../04-prototipo/wireframes/tutor/87-av01-avaliar-o-cuidador.png)
+**Requisito:** [RF-43](../03-requisitos/requisitos-funcionais.md#rf-43--avaliação-do-cuidador) Avaliação do cuidador · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-82](../04-prototipo/wireframes/tutor/82-av01-avaliar-o-cuidador.png)
 
 **Como** tutor que acabou de buscar o cachorro, **quero** dar uma nota e escrever um comentário sobre o serviço, **para** ajudar outros tutores do bairro a escolherem bem.
 
@@ -1608,7 +1608,7 @@ Então  vejo a avaliação já registrada, sem opção de reenviar
 
 ### US-083 · Avaliar sem escrever comentário
 
-**Requisito:** [RF-43](../03-requisitos/requisitos-funcionais.md#rf-43--avaliação-do-cuidador) Avaliação do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-88](../04-prototipo/wireframes/tutor/88-av02-avaliacao-enviada.png)
+**Requisito:** [RF-43](../03-requisitos/requisitos-funcionais.md#rf-43--avaliação-do-cuidador) Avaliação do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-83](../04-prototipo/wireframes/tutor/83-av02-avaliacao-enviada.png)
 
 **Como** tutor com pressa após buscar o pet, **quero** registrar só a nota, sem texto, **para** contribuir com a reputação mesmo sem tempo de escrever.
 
@@ -1624,7 +1624,7 @@ Então  o envio é recusado
 
 ### US-084 · Avaliar como foi lidar com o tutor e o pet
 
-**Requisito:** [RF-44](../03-requisitos/requisitos-funcionais.md#rf-44--avaliação-do-tutor-e-do-pet) Avaliação do tutor e do pet · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-43](../04-prototipo/wireframes/cuidador/43-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
+**Requisito:** [RF-44](../03-requisitos/requisitos-funcionais.md#rf-44--avaliação-do-tutor-e-do-pet) Avaliação do tutor e do pet · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-38](../04-prototipo/wireframes/cuidador/38-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
 
 **Como** cuidadora que recebeu um cão mais agitado do que o descrito, **quero** avaliar o tutor e o comportamento do pet, **para** que outros cuidadores saibam o que esperar antes de aceitar.
 
@@ -1642,7 +1642,7 @@ E      eu vejo o histórico e decido se aceito ou recuso
 
 ### US-085 · Avaliar o pet separado do tutor
 
-**Requisito:** [RF-44](../03-requisitos/requisitos-funcionais.md#rf-44--avaliação-do-tutor-e-do-pet) Avaliação do tutor e do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-44](../04-prototipo/wireframes/cuidador/44-av04-avaliar-o-pet-passo-2-de-2-rf-44-45.png)
+**Requisito:** [RF-44](../03-requisitos/requisitos-funcionais.md#rf-44--avaliação-do-tutor-e-do-pet) Avaliação do tutor e do pet · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-39](../04-prototipo/wireframes/cuidador/39-av04-avaliar-o-pet-passo-2-de-2-rf-44-45.png)
 
 **Como** cuidador que gostou do tutor mas não do animal, **quero** dar notas distintas ao tutor e ao comportamento do pet, **para** ser justo com quem cumpriu o combinado.
 
@@ -1658,7 +1658,7 @@ Então  a avaliação do pet fica em branco, sem bloquear o envio
 
 ### US-086 · Sinalizar problemas objetivos com o tutor
 
-**Requisito:** [RF-45](../03-requisitos/requisitos-funcionais.md#rf-45--categorias-de-avaliação) Categorias de avaliação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-43](../04-prototipo/wireframes/cuidador/43-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
+**Requisito:** [RF-45](../03-requisitos/requisitos-funcionais.md#rf-45--categorias-de-avaliação) Categorias de avaliação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-38](../04-prototipo/wireframes/cuidador/38-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
 
 **Como** cuidadora que esperou três horas além do combinado, **quero** marcar categorias como “atrasou” em vez de escrever um texto longo, **para** registrar o problema de forma comparável entre atendimentos.
 
@@ -1675,7 +1675,7 @@ E      sou orientado a descrever o que aconteceu
 
 ### US-087 · Marcar mais de um problema no mesmo atendimento
 
-**Requisito:** [RF-45](../03-requisitos/requisitos-funcionais.md#rf-45--categorias-de-avaliação) Categorias de avaliação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-43](../04-prototipo/wireframes/cuidador/43-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
+**Requisito:** [RF-45](../03-requisitos/requisitos-funcionais.md#rf-45--categorias-de-avaliação) Categorias de avaliação · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-38](../04-prototipo/wireframes/cuidador/38-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png)
 
 **Como** cuidadora que teve atraso e falta de aviso, **quero** selecionar mais de uma categoria na mesma avaliação, **para** registrar tudo que aconteceu, sem escolher só um problema.
 
@@ -1691,7 +1691,7 @@ Então  sou solicitada a indicar ao menos uma categoria
 
 ### US-088 · Julgar se a reputação é consistente
 
-**Requisito:** [RF-46](../03-requisitos/requisitos-funcionais.md#rf-46--reputação-do-cuidador) Reputação do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-53](../04-prototipo/wireframes/tutor/53-b07-perfil-completo-priya-r.png)
+**Requisito:** [RF-46](../03-requisitos/requisitos-funcionais.md#rf-46--reputação-do-cuidador) Reputação do cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-51](../04-prototipo/wireframes/tutor/51-b07-perfil-completo-priya-r.png)
 
 **Como** tutora escolhendo entre dois cuidadores, **quero** ver a nota média junto com o número de avaliações, **para** saber se a nota alta vem de muitos serviços ou de um caso isolado.
 
@@ -1708,7 +1708,7 @@ E      não vejo nota zero
 
 ### US-089 · Ver como a nota evoluiu
 
-**Requisito:** [RF-46](../03-requisitos/requisitos-funcionais.md#rf-46--reputação-do-cuidador) Reputação do cuidador · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-56](../04-prototipo/wireframes/tutor/56-b09-todas-as-avaliacoes.png)
+**Requisito:** [RF-46](../03-requisitos/requisitos-funcionais.md#rf-46--reputação-do-cuidador) Reputação do cuidador · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-54](../04-prototipo/wireframes/tutor/54-b09-todas-as-avaliacoes.png)
 
 **Como** tutora comparando um cuidador experiente com um novo, **quero** ver se as avaliações recentes seguem o padrão das antigas, **para** perceber se a qualidade caiu ou melhorou com o tempo.
 
@@ -1724,7 +1724,7 @@ Então  vejo o aviso de que a amostra ainda é pequena
 
 ### US-090 · Contar ao tutor como o pet passou
 
-**Requisito:** [RF-47](../03-requisitos/requisitos-funcionais.md#rf-47--retorno-sobre-o-pet) Retorno sobre o pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-41](../04-prototipo/wireframes/cuidador/41-ret01-enviar-retorno-sobre-o-rex.png)
+**Requisito:** [RF-47](../03-requisitos/requisitos-funcionais.md#rf-47--retorno-sobre-o-pet) Retorno sobre o pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-36](../04-prototipo/wireframes/cuidador/36-ret01-enviar-retorno-sobre-o-rex.png)
 
 **Como** cuidador que hospedou um cão ansioso, **quero** registrar um retorno sobre alimentação, comportamento e medicação, **para** tranquilizar o tutor e mostrar o cuidado que tive.
 
@@ -1741,7 +1741,7 @@ E      o campo de retorno fica vazio, sem bloquear o encerramento
 
 ### US-091 · Enviar foto junto com o retorno
 
-**Requisito:** [RF-47](../03-requisitos/requisitos-funcionais.md#rf-47--retorno-sobre-o-pet) Retorno sobre o pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-41](../04-prototipo/wireframes/cuidador/41-ret01-enviar-retorno-sobre-o-rex.png)
+**Requisito:** [RF-47](../03-requisitos/requisitos-funcionais.md#rf-47--retorno-sobre-o-pet) Retorno sobre o pet · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-36](../04-prototipo/wireframes/cuidador/36-ret01-enviar-retorno-sobre-o-rex.png)
 
 **Como** cuidador que quer mostrar o pet bem, **quero** anexar uma foto ao retorno sobre o pet, **para** tranquilizar o tutor com evidência, não só texto.
 
@@ -1862,7 +1862,7 @@ Então  a notificação é enviada mesmo assim, por ser essencial
 
 ### US-126 · Denunciar uma conduta que coloca animais em risco
 
-**Requisito:** [RF-51](../03-requisitos/requisitos-funcionais.md#rf-51--denúncia-de-usuário) Denúncia de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-106](../04-prototipo/wireframes/tutor/106-sec02-motivo-da-denuncia.png), [T-TUT-108](../04-prototipo/wireframes/tutor/108-sec04-denuncia-enviada-protocolo.png)
+**Requisito:** [RF-51](../03-requisitos/requisitos-funcionais.md#rf-51--denúncia-de-usuário) Denúncia de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-88](../04-prototipo/wireframes/tutor/88-sec02-motivo-da-denuncia.png), [T-TUT-90](../04-prototipo/wireframes/tutor/90-sec04-denuncia-enviada-protocolo.png)
 
 **Como** tutora que recebeu ameaças pelo chat, **quero** denunciar o usuário pelo próprio chat, informando o motivo, **para** que a plataforma avalie o caso e proteja outros tutores do bairro.
 
@@ -1880,7 +1880,7 @@ E      sou orientada a descrever o que aconteceu
 
 ### US-127 · Anexar evidência à denúncia
 
-**Requisito:** [RF-51](../03-requisitos/requisitos-funcionais.md#rf-51--denúncia-de-usuário) Denúncia de usuário · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-107](../04-prototipo/wireframes/tutor/107-sec03-anexar-evidencias.png)
+**Requisito:** [RF-51](../03-requisitos/requisitos-funcionais.md#rf-51--denúncia-de-usuário) Denúncia de usuário · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-89](../04-prototipo/wireframes/tutor/89-sec03-anexar-evidencias.png)
 
 **Como** tutora que recebeu mensagens agressivas, **quero** anexar print ou indicar as mensagens denunciadas, **para** que a análise tenha o que examinar, e não só a minha palavra.
 
@@ -1897,7 +1897,7 @@ E      posso registrar uma nova denúncia complementar
 
 ### US-128 · Manter fora quem coloca animais em risco
 
-**Requisito:** [RF-52](../03-requisitos/requisitos-funcionais.md#rf-52--bloqueio-de-usuário) Bloqueio de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-114](../04-prototipo/wireframes/tutor/114-blk03-conta-bloqueada.png)
+**Requisito:** [RF-52](../03-requisitos/requisitos-funcionais.md#rf-52--bloqueio-de-usuário) Bloqueio de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-96](../04-prototipo/wireframes/tutor/96-blk03-conta-bloqueada.png)
 
 **Como** responsável pela plataforma, **quero** bloquear contas com denúncias graves e impedir o retorno pelo CPF, **para** manter a comunidade segura para os animais e para os tutores.
 
@@ -1914,7 +1914,7 @@ E      a tentativa fica registrada para consulta
 
 ### US-129 · Saber o que acontece com meus serviços em andamento
 
-**Requisito:** [RF-52](../03-requisitos/requisitos-funcionais.md#rf-52--bloqueio-de-usuário) Bloqueio de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-112](../04-prototipo/wireframes/tutor/112-blk01-aviso-cuidador-bloqueado.png), [T-TUT-113](../04-prototipo/wireframes/tutor/113-blk02-encaminhamento-e-reembolso.png)
+**Requisito:** [RF-52](../03-requisitos/requisitos-funcionais.md#rf-52--bloqueio-de-usuário) Bloqueio de usuário · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-94](../04-prototipo/wireframes/tutor/94-blk01-aviso-cuidador-bloqueado.png), [T-TUT-95](../04-prototipo/wireframes/tutor/95-blk02-encaminhamento-e-seguranca.png)
 
 **Como** tutor cujo cuidador foi bloqueado, **quero** ser avisado e orientado quando a outra parte é bloqueada, **para** não descobrir na véspera que meu pet ficou sem quem cuidasse.
 
@@ -1931,7 +1931,7 @@ E      vejo o encaminhamento previsto para o meu caso
 
 ### US-130 · Revelar meu endereço só a quem vai buscar meu pet
 
-**Requisito:** [RF-53](../03-requisitos/requisitos-funcionais.md#rf-53--proteção-de-dados-sensíveis) Proteção de dados sensíveis · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-109](../04-prototipo/wireframes/tutor/109-sec-addr01-perfil-tutor-endereco-oculto.png), [T-TUT-110](../04-prototipo/wireframes/tutor/110-sec-addr-exc-excecao-endereco-oculto.png), [T-TUT-111](../04-prototipo/wireframes/tutor/111-sec-addr02-endereco-liberado-log.png)
+**Requisito:** [RF-53](../03-requisitos/requisitos-funcionais.md#rf-53--proteção-de-dados-sensíveis) Proteção de dados sensíveis · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-91](../04-prototipo/wireframes/tutor/91-sec-addr01-perfil-tutor-endereco-oculto.png), [T-TUT-92](../04-prototipo/wireframes/tutor/92-sec-addr-exc-excecao-endereco-oculto.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-sec-addr02-endereco-liberado-log.png)
 
 **Como** tutora que mora sozinha, **quero** que meu endereço completo apareça apenas para o cuidador com serviço confirmado, **para** conversar com vários cuidadores sem entregar onde eu moro para desconhecidos.
 
@@ -1948,7 +1948,7 @@ E      esse acesso fica registrado com data e hora
 
 ### US-131 · Consultar quem acessou meus dados
 
-**Requisito:** [RF-53](../03-requisitos/requisitos-funcionais.md#rf-53--proteção-de-dados-sensíveis) Proteção de dados sensíveis · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-14](../04-prototipo/wireframes/tutor/14-t-acessos-quem-acessou-meu-endereco.png), [T-TUT-111](../04-prototipo/wireframes/tutor/111-sec-addr02-endereco-liberado-log.png)
+**Requisito:** [RF-53](../03-requisitos/requisitos-funcionais.md#rf-53--proteção-de-dados-sensíveis) Proteção de dados sensíveis · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-acessos-quem-acessou-meu-endereco.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-sec-addr02-endereco-liberado-log.png)
 
 **Como** tutora preocupada com privacidade, **quero** ver quem acessou meu endereço e quando, **para** confiar que meus dados não circulam além de quem cuidou do meu pet.
 
@@ -1997,7 +1997,7 @@ Então  o pedido fica pendente até a conclusão do serviço
 
 ### US-068 · Ter meu cartão tratado com segurança
 
-**Requisito:** [RNF-06](../03-requisitos/requisitos-nao-funcionais.md#rnf-06--segurança-de-pagamento) Segurança de pagamento · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-pag-saved-meus-dados-de-pagamento.png)
+**Requisito:** [RNF-06](../03-requisitos/requisitos-nao-funcionais.md#rnf-06--segurança-de-pagamento) Segurança de pagamento · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** tutora que evita cadastrar cartão em app pequeno, **quero** que a plataforma não guarde os dados do meu cartão, **para** limitar o estrago caso a plataforma sofra um vazamento.
 
@@ -2014,7 +2014,7 @@ E      apenas o token do provedor é encontrado
 
 ### US-069 · Pagar sem digitar o cartão de novo
 
-**Requisito:** [RNF-06](../03-requisitos/requisitos-nao-funcionais.md#rnf-06--segurança-de-pagamento) Segurança de pagamento · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-pag-saved-meus-dados-de-pagamento.png)
+**Requisito:** [RNF-06](../03-requisitos/requisitos-nao-funcionais.md#rnf-06--segurança-de-pagamento) Segurança de pagamento · **Prioridade:** Importante · **Tamanho:** P
 
 **Como** tutora que contrata todo mês, **quero** usar o cartão salvo sem redigitar os dados, **para** pagar rápido sem que o app precise guardar meu número.
 
@@ -2032,7 +2032,7 @@ Então  sou orientada a cadastrar a forma novamente
 
 ### US-029 · Saber o custo total antes de confirmar
 
-**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-79](../04-prototipo/wireframes/tutor/79-sv09t-tutor-nova-taxa-busca-entrega.png)
+**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png)
 
 **Como** tutor que não pode levar o pet até o cuidador, **quero** ver a taxa de busca/entrega somada ao valor do serviço, **para** não ser surpreendido com um valor diferente do que combinei.
 
@@ -2049,7 +2049,7 @@ E      preciso confirmar novamente o novo valor
 
 ### US-030 · Recusar a busca/entrega e levar eu mesmo
 
-**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-80](../04-prototipo/wireframes/tutor/80-sv10t-tutor-sem-busca-e-entrega.png)
+**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv10t-tutor-sem-busca-e-entrega.png)
 
 **Como** tutor que quer economizar a taxa, **quero** optar por levar e buscar o pet por conta própria, **para** pagar apenas pelo serviço principal.
 
@@ -2065,7 +2065,7 @@ Então  a taxa volta a compor o valor total
 
 ### US-031 · Cadastrar minha forma de pagamento
 
-**Requisito:** [RF-54](../03-requisitos/requisitos-funcionais.md#rf-54--forma-de-pagamento-do-tutor) Forma de pagamento do tutor · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-13](../04-prototipo/wireframes/tutor/13-t-pag-add-cadastrar-forma-de-pagamento.png)
+**Requisito:** [RF-54](../03-requisitos/requisitos-funcionais.md#rf-54--forma-de-pagamento-do-tutor) Forma de pagamento do tutor · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** tutora que viaja com frequência, **quero** cadastrar meu cartão uma vez, **para** não digitar tudo de novo a cada serviço contratado.
 
@@ -2099,7 +2099,7 @@ Então  a remoção é recusada até a conclusão
 
 ### US-056 · Pagar o serviço pela plataforma
 
-**Requisito:** [RF-55](../03-requisitos/requisitos-funcionais.md#rf-55--pagamento-do-serviço) Pagamento do serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-81](../04-prototipo/wireframes/tutor/81-pay01-pagamento-do-servico.png), [T-TUT-101](../04-prototipo/wireframes/tutor/101-pay-pix-pagamento-via-pix.png)
+**Requisito:** [RF-55](../03-requisitos/requisitos-funcionais.md#rf-55--pagamento-do-serviço) Pagamento do serviço · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** tutor que já foi enganado em uma negociação online, **quero** pagar pela plataforma e ter o valor retido até o serviço acontecer, **para** não perder o dinheiro se o cuidador desistir na véspera.
 
@@ -2117,7 +2117,7 @@ E      vejo o motivo da recusa e posso tentar outra forma
 
 ### US-057 · Saber que o valor está garantido antes de receber o pet
 
-**Requisito:** [RF-55](../03-requisitos/requisitos-funcionais.md#rf-55--pagamento-do-serviço) Pagamento do serviço · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-83](../04-prototipo/wireframes/tutor/83-sv12t-tutor-pago-em-retencao.png), [T-CUI-38](../04-prototipo/wireframes/cuidador/38-sv12c-cuidador-pago-valor-garantido.png)
+**Requisito:** [RF-55](../03-requisitos/requisitos-funcionais.md#rf-55--pagamento-do-serviço) Pagamento do serviço · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** cuidadora que já ficou sem receber, **quero** ver que o tutor já pagou e o valor está retido, **para** receber o animal com a certeza de que serei paga ao final.
 
@@ -2134,7 +2134,7 @@ E      posso decidir se prossigo ou aciono o suporte
 
 ### US-058 · Receber o repasse ao concluir o serviço
 
-**Requisito:** [RF-56](../03-requisitos/requisitos-funcionais.md#rf-56--repasse-ao-cuidador) Repasse ao cuidador · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-42](../04-prototipo/wireframes/cuidador/42-sv15c-cuidador-concluido-repasse-solicitado.png)
+**Requisito:** [RF-56](../03-requisitos/requisitos-funcionais.md#rf-56--repasse-ao-cuidador) Repasse ao cuidador · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** cuidador que não quer cobrar ninguém, **quero** que o valor retido seja repassado quando eu concluir o serviço, **para** não precisar ficar lembrando o tutor de pagar.
 
@@ -2152,7 +2152,7 @@ E      vejo o motivo da suspensão e o que fazer em seguida
 
 ### US-059 · Entender quanto foi descontado do meu valor
 
-**Requisito:** [RF-56](../03-requisitos/requisitos-funcionais.md#rf-56--repasse-ao-cuidador) Repasse ao cuidador · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-CUI-46](../04-prototipo/wireframes/cuidador/46-sv16c-cuidador-repasse-concluido.png), [T-CUI-54](../04-prototipo/wireframes/cuidador/54-sv24c-cuidador-detalhe-do-repasse.png)
+**Requisito:** [RF-56](../03-requisitos/requisitos-funcionais.md#rf-56--repasse-ao-cuidador) Repasse ao cuidador · **Prioridade:** Importante · **Tamanho:** P
 
 **Como** cuidadora conferindo o que recebeu, **quero** ver o valor bruto, as taxas e o líquido do repasse, **para** saber exatamente quanto a plataforma reteve.
 
@@ -2168,7 +2168,7 @@ Então  vejo os valores previstos e o status atual
 
 ### US-060 · Acessar o comprovante da transação
 
-**Requisito:** [RF-57](../03-requisitos/requisitos-funcionais.md#rf-57--comprovante-de-transação) Comprovante de transação · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-97](../04-prototipo/wireframes/tutor/97-sv24t-tutor-comprovante-pago.png), [T-TUT-98](../04-prototipo/wireframes/tutor/98-sv26t-tutor-comprovante-estornado.png)
+**Requisito:** [RF-57](../03-requisitos/requisitos-funcionais.md#rf-57--comprovante-de-transação) Comprovante de transação · **Prioridade:** Importante · **Tamanho:** M
 
 **Como** tutor que precisa organizar seus gastos, **quero** acessar o comprovante de cada pagamento, **para** comprovar o que paguei se houver qualquer divergência depois.
 
@@ -2184,7 +2184,7 @@ Então  vejo que ele ficará disponível após a confirmação do provedor
 
 ### US-061 · Compartilhar o comprovante
 
-**Requisito:** [RF-57](../03-requisitos/requisitos-funcionais.md#rf-57--comprovante-de-transação) Comprovante de transação · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-TUT-99](../04-prototipo/wireframes/tutor/99-comp-pdf-comprovante-gerado-pdf.png)
+**Requisito:** [RF-57](../03-requisitos/requisitos-funcionais.md#rf-57--comprovante-de-transação) Comprovante de transação · **Prioridade:** Desejável · **Tamanho:** P
 
 **Como** tutor que divide o custo com a família, **quero** enviar o comprovante para fora do aplicativo, **para** acertar as contas com quem dividiu a despesa.
 
@@ -2200,7 +2200,7 @@ Então  ele aparece marcado como estornado
 
 ### US-062 · Receber o estorno do serviço cancelado
 
-**Requisito:** [RF-58](../03-requisitos/requisitos-funcionais.md#rf-58--estorno) Estorno · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-96](../04-prototipo/wireframes/tutor/96-sv22t-tutor-estornado.png)
+**Requisito:** [RF-58](../03-requisitos/requisitos-funcionais.md#rf-58--estorno) Estorno · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** tutora cujo cuidador desistiu na véspera, **quero** ter o valor estornado quando o serviço é cancelado, **para** não ficar no prejuízo por uma desistência que não foi minha.
 
@@ -2218,7 +2218,7 @@ E      sou orientada a abrir uma disputa sobre o serviço
 
 ### US-063 · Acompanhar até o dinheiro voltar
 
-**Requisito:** [RF-58](../03-requisitos/requisitos-funcionais.md#rf-58--estorno) Estorno · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-95](../04-prototipo/wireframes/tutor/95-sv21t-tutor-cancelado-estorno-em-andamento.png)
+**Requisito:** [RF-58](../03-requisitos/requisitos-funcionais.md#rf-58--estorno) Estorno · **Prioridade:** Importante · **Tamanho:** P
 
 **Como** tutora que teve o serviço cancelado, **quero** acompanhar o status do estorno até a conclusão, **para** saber quando o valor volta, sem ficar ligando para o banco.
 
@@ -2234,7 +2234,7 @@ Então  vejo o motivo e o caminho para abrir uma disputa
 
 ### US-064 · Cobrar por um dano causado durante a hospedagem
 
-**Requisito:** [RF-59](../03-requisitos/requisitos-funcionais.md#rf-59--cobrança-extra) Cobrança extra · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-48](../04-prototipo/wireframes/cuidador/48-cob01-registrar-cobranca-extra.png), [T-CUI-49](../04-prototipo/wireframes/cuidador/49-sv18c-cuidador-cobranca-extra-enviada.png)
+**Requisito:** [RF-59](../03-requisitos/requisitos-funcionais.md#rf-59--cobrança-extra) Cobrança extra · **Prioridade:** Importante · **Tamanho:** M
 
 **Como** cuidadora cujo sofá foi danificado pelo animal, **quero** registrar uma cobrança extra com descrição e valor, **para** ser ressarcida com respaldo do termo aceito, em vez de discutir por mensagem.
 
@@ -2251,7 +2251,7 @@ E      uma disputa é aberta para análise
 
 ### US-065 · Contestar uma cobrança que considero indevida
 
-**Requisito:** [RF-59](../03-requisitos/requisitos-funcionais.md#rf-59--cobrança-extra) Cobrança extra · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-91](../04-prototipo/wireframes/tutor/91-sv18t-tutor-cobranca-extra-decidir.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-cob02-recusar-cobranca-com-motivo.png), [T-TUT-94](../04-prototipo/wireframes/tutor/94-sv20t-tutor-cobranca-recusada-disputa.png)
+**Requisito:** [RF-59](../03-requisitos/requisitos-funcionais.md#rf-59--cobrança-extra) Cobrança extra · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** tutor cobrado por um dano que não reconhece, **quero** recusar a cobrança extra explicando o motivo, **para** não pagar por algo que meu pet não causou.
 
@@ -2268,7 +2268,7 @@ Então  o valor entra na liquidação do serviço
 
 ### US-066 · Consultar meu histórico financeiro
 
-**Requisito:** [RF-60](../03-requisitos/requisitos-funcionais.md#rf-60--histórico-financeiro) Histórico financeiro · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-CUI-26](../04-prototipo/wireframes/cuidador/26-fin01-historico-financeiro.png)
+**Requisito:** [RF-60](../03-requisitos/requisitos-funcionais.md#rf-60--histórico-financeiro) Histórico financeiro · **Prioridade:** Importante · **Tamanho:** M
 
 **Como** cuidadora que usa a renda para complementar o orçamento, **quero** consultar meus recebimentos por período, **para** saber quanto entrou sem anotar em caderno.
 
@@ -2285,7 +2285,7 @@ E      não vejo uma tela de erro
 
 ### US-067 · Exportar meu histórico financeiro
 
-**Requisito:** [RF-60](../03-requisitos/requisitos-funcionais.md#rf-60--histórico-financeiro) Histórico financeiro · **Prioridade:** Desejável · **Tamanho:** P · **Telas:** [T-CUI-27](../04-prototipo/wireframes/cuidador/27-fin02-exportar-periodo.png), [T-CUI-28](../04-prototipo/wireframes/cuidador/28-fin03-arquivo-exportado.png)
+**Requisito:** [RF-60](../03-requisitos/requisitos-funcionais.md#rf-60--histórico-financeiro) Histórico financeiro · **Prioridade:** Desejável · **Tamanho:** P
 
 **Como** cuidadora que declara a renda, **quero** exportar meus recebimentos do período, **para** organizar minha declaração sem recopiar tudo à mão.
 
@@ -2301,7 +2301,7 @@ Então  sou avisada de que não há dados no período
 
 ### US-033 · Cadastrar meus dados de recebimento
 
-**Requisito:** [RF-61](../03-requisitos/requisitos-funcionais.md#rf-61--dados-de-recebimento) Dados de recebimento · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-17](../04-prototipo/wireframes/cuidador/17-co06-dados-de-recebimento.png)
+**Requisito:** [RF-61](../03-requisitos/requisitos-funcionais.md#rf-61--dados-de-recebimento) Dados de recebimento · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** cuidador que começou a atender esta semana, **quero** informar minha chave Pix para recebimento, **para** receber o valor dos serviços sem depender de combinar transferência com cada tutor.
 
@@ -2319,7 +2319,7 @@ E      vejo o aviso do que preciso cadastrar
 
 ### US-034 · Corrigir meus dados de recebimento
 
-**Requisito:** [RF-61](../03-requisitos/requisitos-funcionais.md#rf-61--dados-de-recebimento) Dados de recebimento · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-CUI-17](../04-prototipo/wireframes/cuidador/17-co06-dados-de-recebimento.png)
+**Requisito:** [RF-61](../03-requisitos/requisitos-funcionais.md#rf-61--dados-de-recebimento) Dados de recebimento · **Prioridade:** Essencial · **Tamanho:** M
 
 **Como** cuidador que trocou de banco, **quero** atualizar minha chave de recebimento, **para** continuar recebendo sem perder os serviços já agendados.
 

@@ -16,5 +16,5 @@ O banco usa uma conta por CPF (`users.cpf_hash` único). Os papéis ficam em `us
 ## Consequências
 
 * O banimento por CPF vale para os dois papéis de uma vez.
-* A RN07, a US-004 ("atuar nos dois papéis com contas separadas") e o protótipo ficam em desacordo com o banco até a decisão do cliente.
-* Se a decisão for manter o banco, o protótipo precisa de uma troca de papel na mesma conta; se for manter a RN07, o banco precisa aceitar uma conta por papel com o mesmo CPF.
+* A RN07, a US-004 ("atuar nos dois papéis com contas separadas") e o texto da tela A04 ficam em desacordo com o banco até a decisão do cliente.
+* Se a decisão for manter o banco, o texto da A04 e a RN07 precisam falar em troca de papel na mesma conta; se for manter a RN07, o banco precisa aceitar uma conta por papel com o mesmo CPF.

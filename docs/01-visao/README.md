@@ -34,7 +34,7 @@ Entregar até 08/12/2026 o protótipo do sistema que permita ao tutor cadastrar 
 | Dentro do escopo da Fábrica de Software I | Fora do escopo |
 |:---|:---|
 | Elicitação e análise: requisitos, histórias de usuário, regras de negócio | Código da aplicação (não há implementação nesta fase) |
-| Protótipo navegável no Figma (telas mobile 393×852) | Tabelas de pagamento no banco: o protótipo desenha o pagamento, o banco v5 não (P1, ADR-002) |
+| Protótipo navegável no Figma (telas mobile 393×852) | Pagamento pela plataforma: combinado direto no chat (ADR-002) |
 | Modelo de dados completo (MySQL 8, v5) e diagramas UML | Decisão final entre app nativo e site responsivo (ADR-008) |
 | Processo Kanban e métricas no GitLab | Integrações reais de e-mail, SMS e geolocalização |
 

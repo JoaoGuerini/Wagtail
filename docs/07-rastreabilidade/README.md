@@ -23,7 +23,7 @@ ACT (ator) → UC (caso de uso) → RF/RNF (requisito) → US (história) → T-
 | RF com caso de uso | 61 | 61 |
 | RF com histórias | 61 | 61 |
 | RF com tabela no banco v5 | 53 | 61 |
-| RF com tela no protótipo (T-*) | 61 | 61 |
+| RF com tela no protótipo (T-*) | 53 | 61 |
 | RF com tela planejada na M2 (TP) | 56 | 61 |
 | Tabelas citadas por algum RF | 48 | 54 |
 | Casos de uso com diagrama de sequência | 4 | 17 |
