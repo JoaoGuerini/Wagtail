@@ -1,0 +1,135 @@
+US-001|RF-01|Criar minha conta na plataforma
+US-002|RF-01|Corrigir o cadastro sem recomeçar do zero
+US-003|RF-02|Escolher meu perfil já no cadastro
+US-004|RF-02|Atuar nos dois papéis com contas separadas
+US-005|RF-03|Entrar na conta com telefone e senha
+US-006|RF-03|Entrar pelo e-mail quando não lembro qual telefone usei
+US-007|RF-04|Redefinir a senha esquecida
+US-008|RF-04|Saber que o pedido de recuperação foi enviado
+US-009|RF-05|Encerrar minha sessão
+US-010|RF-05|Sair de todos os aparelhos de uma vez
+US-011|RF-06|Entender a plataforma antes de me cadastrar
+US-012|RF-06|Pular a apresentação quando já sei o que quero
+US-013|RF-07|Informar meu CPF no cadastro
+US-014|RF-07|Barrar novo cadastro de quem já foi banido
+US-015|RF-25|Definir meu valor por hora ou diária
+US-016|RF-25|Diferenciar preço por tipo de serviço
+US-017|RF-26|Publicar minha disponibilidade da semana
+US-018|RF-26|Repetir a mesma agenda toda semana
+US-019|RF-27|Limitar quantos animais recebo por vez
+US-020|RF-27|Revisar meus filtros quando recuso muitos pedidos
+US-021|RF-30|Editar as configurações do meu perfil
+US-022|RF-30|Desativar meu perfil temporariamente
+US-023|RF-31|Aceitar apenas os animais que sei cuidar
+US-024|RF-31|Descrever minha experiência com espécies incomuns
+US-025|RF-32|Oferecer passeio por hora e hospedagem por semana
+US-026|RF-32|Bloquear horários pontuais no meu dia
+US-027|RF-33|Pedir exatamente o serviço que preciso
+US-028|RF-33|Entender o que cada tipo de serviço inclui
+US-029|RF-34|Saber o custo total antes de confirmar
+US-030|RF-34|Recusar a busca/entrega e levar eu mesmo
+US-031|RF-54|Cadastrar minha forma de pagamento
+US-032|RF-54|Trocar a forma de pagamento padrão
+US-033|RF-61|Cadastrar meus dados de recebimento
+US-034|RF-61|Corrigir meus dados de recebimento
+US-035|RF-28|Solicitar o selo anexando minha comprovação
+US-036|RF-28|Acompanhar a análise do meu comprovante
+US-037|RF-29|Identificar quem tem preparo comprovado
+US-038|RF-29|Entender o que o selo significa
+US-039|RF-35|Conversar com o cuidador pelo chat interno
+US-040|RF-35|Conversar sem expor meu telefone pessoal
+US-041|RF-35|Encontrar uma conversa antiga
+US-042|RF-36|Solicitar hospedagem para o período da viagem
+US-043|RF-36|Rever o que estou pedindo antes de enviar
+US-044|RF-37|Decidir sobre cada pedido que recebo
+US-045|RF-37|Responder rápido sem perder o pedido de vista
+US-046|RF-38|Saber antes se meu pet será aceito
+US-047|RF-38|Entender exatamente o que impede meu pedido
+US-048|RF-39|Cancelar quando meus planos mudam
+US-049|RF-39|Explicar por que estou cancelando
+US-050|RF-40|Saber o que cada parte assume antes do serviço
+US-051|RF-40|Consultar os termos depois de aceitos
+US-052|RF-41|Não me deslocar por um combinado que não fechou
+US-053|RF-41|Saber o que falta para confirmar
+US-054|RF-42|Ver a tela de confirmação do serviço
+US-055|RF-42|Guardar os dados do combinado
+US-056|RF-55|Pagar o serviço pela plataforma
+US-057|RF-55|Saber que o valor está garantido antes de receber o pet
+US-058|RF-56|Receber o repasse ao concluir o serviço
+US-059|RF-56|Entender quanto foi descontado do meu valor
+US-060|RF-57|Acessar o comprovante da transação
+US-061|RF-57|Compartilhar o comprovante
+US-062|RF-58|Receber o estorno do serviço cancelado
+US-063|RF-58|Acompanhar até o dinheiro voltar
+US-064|RF-59|Cobrar por um dano causado durante a hospedagem
+US-065|RF-59|Contestar uma cobrança que considero indevida
+US-066|RF-60|Consultar meu histórico financeiro
+US-067|RF-60|Exportar meu histórico financeiro
+US-068|RNF-06|Ter meu cartão tratado com segurança
+US-069|RNF-06|Pagar sem digitar o cartão de novo
+US-070|RF-14|Cadastrar meu pet
+US-071|RF-14|Cadastrar meu primeiro pet para poder buscar
+US-072|RF-15|Ver a lista dos meus pets
+US-073|RF-15|Distinguir meus pets rapidamente no card
+US-074|RF-16|Conferir os dados do pet sem perder o contexto
+US-075|RF-16|Ver alergias e medicação em destaque no detalhe
+US-076|RF-17|Editar os dados do meu pet
+US-077|RF-17|Saber quando alterei os dados pela última vez
+US-078|RF-18|Tirar da lista um pet que não é mais meu
+US-079|RF-18|Confirmar a remoção antes de perder o cadastro
+US-080|RF-19|Declarar o óbito do meu pet
+US-081|RF-19|Consultar o perfil arquivado quando quiser
+US-082|RF-43|Avaliar o cuidador após o serviço
+US-083|RF-43|Avaliar sem escrever comentário
+US-084|RF-44|Avaliar como foi lidar com o tutor e o pet
+US-085|RF-44|Avaliar o pet separado do tutor
+US-086|RF-45|Sinalizar problemas objetivos com o tutor
+US-087|RF-45|Marcar mais de um problema no mesmo atendimento
+US-088|RF-46|Julgar se a reputação é consistente
+US-089|RF-46|Ver como a nota evoluiu
+US-090|RF-47|Contar ao tutor como o pet passou
+US-091|RF-47|Enviar foto junto com o retorno
+US-092|RF-48|Ver meus pets e solicitações na tela inicial
+US-093|RF-48|Ver primeiro o que exige ação minha
+US-094|RF-49|Ver minha agenda do dia
+US-095|RF-49|Navegar entre os dias da agenda
+US-096|RF-50|Não perder uma resposta importante
+US-097|RF-50|Escolher sobre o que quero ser avisado
+US-098|RNF-01|Usar a plataforma pelo celular
+US-099|RNF-01|Usar o app com uma mão só
+US-100|RNF-02|Ler as telas com contraste adequado
+US-101|RNF-02|Reconhecer a plataforma pela aparência
+US-102|RNF-05|Ter meus dados sensíveis protegidos
+US-103|RNF-05|Pedir a exclusão dos meus dados
+US-104|RF-08|Conferir meus dados de cadastro
+US-105|RF-08|Confirmar qual tipo de conta eu tenho
+US-106|RF-09|Manter meu contato atualizado
+US-107|RF-09|Ser avisada quando meu novo e-mail já está em uso
+US-108|RF-10|Colocar uma foto que me identifique
+US-109|RF-10|Remover minha foto sem colocar outra
+US-110|RF-11|Trocar minha senha por segurança
+US-111|RF-11|Ser avisado se a nova senha é fraca demais
+US-112|RF-12|Encerrar minha conta e sair da plataforma
+US-113|RF-12|Entender o que perco ao excluir a conta
+US-114|RF-13|Informar meu endereço de referência
+US-115|RF-13|Ajustar meu endereço quando eu mudo de bairro
+US-116|RF-20|Encontrar quem atende nas datas da minha viagem
+US-117|RF-20|Buscar sem saber a data exata do retorno
+US-118|RF-21|Ver os cuidadores ordenados por proximidade
+US-119|RF-21|Definir até onde estou disposto a ir
+US-120|RF-22|Ver só quem pode receber o meu pet
+US-121|RF-22|Trocar de pet sem refazer a busca
+US-122|RF-23|Comparar opções sem abrir cada perfil
+US-123|RF-23|Saber se o cuidador costuma responder
+US-124|RF-24|Abrir o perfil completo do cuidador
+US-125|RF-24|Ler os comentários, não só a nota
+US-126|RF-51|Denunciar uma conduta que coloca animais em risco
+US-127|RF-51|Anexar evidência à denúncia
+US-128|RF-52|Manter fora quem coloca animais em risco
+US-129|RF-52|Saber o que acontece com meus serviços em andamento
+US-130|RF-53|Revelar meu endereço só a quem vai buscar meu pet
+US-131|RF-53|Consultar quem acessou meus dados
+US-132|RNF-03|Buscar mesmo sem liberar minha localização
+US-133|RNF-03|Ajustar minha referência quando estou fora de casa
+US-134|RNF-04|Receber as mensagens em tempo real
+US-135|RNF-04|Saber se a outra pessoa recebeu
