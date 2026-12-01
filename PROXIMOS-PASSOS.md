@@ -32,3 +32,10 @@ UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora do banco v5, pendê
 12. Depois de mover tudo: apagar `MODELAGEM/`, `img/`, `arquivos/`, `banco_de_dados/`, `PROTOTIPO/`, `REQUISITOS/`, `projeto.md` e apontar o `README.md` da raiz para `docs/README.md`.
 
 Regras do usuário: não mencionar IA em commits/PR; não commitar nada no GitLab; não deixar sessões/abas abertas.
+
+## Como retomar (para o próximo agente)
+- **Modelo do professor:** o texto da pasta `docs/` dele NÃO foi salvo aqui (não é nosso). Releia pelo Chrome logado no gitlab.fslab.dev, só com leitura: API `/api/v4/projects/gilberto%2Faula-webservice-2026-2/repository/tree?path=filaCidada-sgbd-betherAuth/docs&recursive=true` e `/repository/files/<caminho>/raw?ref=main`. O retorno do javascript_tool corta em ~1000 caracteres; para textos grandes, crie um botão na página que copia para a área de transferência (clique real com a ferramenta computer) e leia com `Get-Clipboard` no PowerShell. Limpe a área de transferência depois.
+- **Formato a imitar:** cada arquivo do professor abre com título, linha "Fábrica de Software I · Milestone N · ..." e usa IDs fixos (ACT-xx, UC-xx, RF-xx, US-xxx, T-<perfil>-NN) em todos os documentos.
+- **Scripts:** rode de dentro de `tools/` (`python -I diagrams.py schema.json ../saida`, `python -I gen_dict.py schema.json <arquivo.md>`, `python -I gen_metrics.py`). `wdata.py` lê `gitlab.json` e `schema.json` da mesma pasta. Não é preciso acessar o GitLab do projeto de novo.
+- **Figma:** arquivo `wsRPSWLGJeuN1d69uD3qlr`. Slides da M3 na página `2814:122`. Telas-fonte nas páginas "FLUXO COMPLETO · PADRÃO" (`963:131`), "FLUXO COMPLETO · PADRÃO · com divisórias" (`1156:4`) e "TODAS AQUI" (`1510:2`).
+- **PR:** já existe o PR #1 (`amara` → `main`) em github.com/JoaoGuerini/Wagtail. Atualize a descrição quando terminar.
