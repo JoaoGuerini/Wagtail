@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1085" height="696" viewBox="0 0 1085 696">
+<rect width="1085" height="696" fill="#FFFFFF"/>
+<circle cx="90.0" cy="69.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="78.0" x2="90.0" y2="102.0" stroke="#000000" stroke-width="1"/>
+<line x1="74.0" y1="86.0" x2="106.0" y2="86.0" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="102.0" x2="77.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="102.0" x2="103.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<text x="90.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Visitante</text>
+<rect x="210.1" y="80.0" width="109.8" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="265.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:TelaCadastro</text>
+<rect x="381.8" y="80.0" width="116.4" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="440.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:ControleConta</text>
+<rect x="570.0" y="80.0" width="90.0" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="615.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:CpfBanido</text>
+<rect x="751.6" y="80.0" width="76.8" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="790.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:Usuario</text>
+<rect x="900.2" y="80.0" width="129.6" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="965.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:AceiteTermosUso</text>
+<line x1="90.0" y1="142.0" x2="90.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="265.0" y1="114.0" x2="265.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="440.0" y1="114.0" x2="440.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="615.0" y1="114.0" x2="615.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="790.0" y1="114.0" x2="790.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="965.0" y1="114.0" x2="965.0" y2="656.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="260.0" y="166.0" width="10.0" height="434.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="435.0" y="204.0" width="10.0" height="358.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="610.0" y="294.0" width="10.0" height="124.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="785.0" y="464.0" width="10.0" height="22.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="960.0" y="502.0" width="10.0" height="22.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polyline points="90.0,170.0 260.0,170.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="251.3,175.0 260.0,170.0 251.3,165.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="175.0" y="165.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">1: preencher(nome, contato, senha, CPF, tipo)</text>
+<polyline points="270.0,208.0 435.0,208.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="426.3,213.0 435.0,208.0 426.3,203.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="352.5" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">2: cadastrar(dados)</text>
+<polyline points="445.0,246.0 485.0,246.0 485.0,264.0 447.0,264.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="455.7,259.0 447.0,264.0 455.7,269.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="491.0" y="252.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">3: gerarHash(cpf)</text>
+<polyline points="445.0,298.0 610.0,298.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="601.3,303.0 610.0,298.0 601.3,293.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="293.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">4: existe(cpf_hash)</text>
+<polyline points="610.0,336.0 445.0,336.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="453.7,331.0 445.0,336.0 453.7,341.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="331.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">resultado</text>
+<polyline points="445.0,400.0 610.0,400.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="601.3,405.0 610.0,400.0 601.3,395.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">5: registrarTentativa(cpf_hash, contato)</text>
+<polyline points="435.0,438.0 270.0,438.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="278.7,433.0 270.0,438.0 278.7,443.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="352.5" y="433.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">cadastro recusado (RN05, RN08)</text>
+<polyline points="445.0,468.0 785.0,468.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="776.3,473.0 785.0,468.0 776.3,463.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="615.0" y="463.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">6: criar(dados, cpf_encrypted, papel)</text>
+<polyline points="445.0,506.0 960.0,506.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="951.3,511.0 960.0,506.0 951.3,501.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="702.5" y="501.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">7: registrar(versão vigente)</text>
+<polyline points="435.0,544.0 270.0,544.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="278.7,539.0 270.0,544.0 278.7,549.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="352.5" y="539.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">conta criada</text>
+<polyline points="260.0,582.0 95.0,582.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="103.7,577.0 95.0,582.0 103.7,587.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="177.5" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">boas-vindas (RF06)</text>
+<rect x="225.0" y="360.0" width="820.0" height="238.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="225,360 262.6,360 262.6,370 254.60000000000002,378 225,378" fill="#FFFFFF" stroke="#000"/>
+<text x="230.0" y="373.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">alt</text>
+<text x="270.6" y="388.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">[CPF banido]</text>
+<line x1="225.0" y1="440.0" x2="1045.0" y2="440.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<text x="233.0" y="454.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">[CPF liberado]</text>
+<rect x="10.0" y="10.0" width="1055.0" height="666.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 245.2,32.0 255.2,22.0 255.2,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 255.2,10 255.2,22 245.2,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">sd</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Criar conta com CPF (UC01)]</text>
+</svg>

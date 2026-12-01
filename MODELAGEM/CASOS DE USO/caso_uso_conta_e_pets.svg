@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="756" height="520" viewBox="0 0 756 520">
+<rect width="756" height="520" fill="#FFFFFF"/>
+<rect x="200.0" y="60.0" width="410.0" height="420.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="210.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · Petsitter de Bairro</text>
+<ellipse cx="480.0" cy="130.0" rx="84.0" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="480.0" y="126.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Criar conta e entrar</text>
+<text x="480.0" y="141.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF01–RF07)</text>
+<ellipse cx="480.0" cy="230.0" rx="100.5" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="480.0" y="226.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Gerenciar a própria conta</text>
+<text x="480.0" y="241.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF08–RF13)</text>
+<ellipse cx="480.0" cy="330.0" rx="64.2" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="480.0" y="326.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Gerenciar pets</text>
+<text x="480.0" y="341.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF14–RF19)</text>
+<ellipse cx="480.0" cy="430.0" rx="84.0" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="480.0" y="426.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Receber notificações</text>
+<text x="480.0" y="441.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF50)</text>
+<circle cx="110.0" cy="239.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="248.0" x2="110.0" y2="272.0" stroke="#000000" stroke-width="1"/>
+<line x1="94.0" y1="256.0" x2="126.0" y2="256.0" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="272.0" x2="97.0" y2="292.0" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="272.0" x2="123.0" y2="292.0" stroke="#000000" stroke-width="1"/>
+<text x="110.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Tutor</text>
+<circle cx="700.0" cy="239.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="700.0" y1="248.0" x2="700.0" y2="272.0" stroke="#000000" stroke-width="1"/>
+<line x1="684.0" y1="256.0" x2="716.0" y2="256.0" stroke="#000000" stroke-width="1"/>
+<line x1="700.0" y1="272.0" x2="687.0" y2="292.0" stroke="#000000" stroke-width="1"/>
+<line x1="700.0" y1="272.0" x2="713.0" y2="292.0" stroke="#000000" stroke-width="1"/>
+<text x="700.0" y="308.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Cuidador</text>
+<line x1="132.0" y1="265.0" x2="425.7" y2="149.8" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="265.0" x2="385.6" y2="238.9" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="265.0" x2="421.1" y2="319.7" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="265.0" x2="432.1" y2="408.6" stroke="#000000" stroke-width="1"/>
+<line x1="678.0" y1="265.0" x2="517.8" y2="153.2" stroke="#000000" stroke-width="1"/>
+<line x1="678.0" y1="265.0" x2="565.6" y2="243.6" stroke="#000000" stroke-width="1"/>
+<line x1="678.0" y1="265.0" x2="512.0" y2="406.0" stroke="#000000" stroke-width="1"/>
+<rect x="10.0" y="10.0" width="726.0" height="490.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 144.4,32.0 154.4,22.0 154.4,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 154.39999999999998,10 154.39999999999998,22 144.39999999999998,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">uc</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Conta e pets]</text>
+</svg>

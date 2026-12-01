@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1765" height="737" viewBox="0 0 1765 737">
+<rect width="1765" height="737" fill="#FFFFFF"/>
+<polyline points="241.5,176.0 277.1,176.0 277.1,315.4 371.5,315.4" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="229.4,358.5 296.7,358.5 296.7,438.2 371.5,438.2" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="223.4,578.5 316.3,578.5 316.3,499.6 371.5,499.6" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="371.5,376.8 335.9,376.8 335.9,199.0 241.5,199.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="757.5,236.5 655.7,236.5 655.7,292.4 627.5,292.4" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="757.5,463.5 668.0,463.5 668.0,484.2 627.5,484.2" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="757.5,634.5 680.2,634.5 680.2,522.6 627.5,522.6" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1173.7,257.5 1108.7,257.5 1108.7,80.0 692.5,80.0 692.5,330.8 627.5,330.8" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1256.2,299.0 1256.2,322.0 1289.5,322.0 1289.5,345.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1244.2,502.0 1244.2,479.0 1289.5,479.0 1289.5,456.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1535.4,262.3 1445.9,262.3 1445.9,87.0 704.7,87.0 704.7,369.1 627.5,369.1" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1535.4,280.7 1470.4,280.7 1470.4,94.0 717.0,94.0 717.0,407.5 627.5,407.5" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1535.4,386.5 1494.9,386.5 1494.9,101.0 729.2,101.0 729.2,445.9 627.5,445.9" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1630.1,474.0 1630.1,451.0 1615.0,451.0 1615.0,428.0" fill="none" stroke="#000000" stroke-width="1"/>
+<rect x="40.0" y="153.0" width="201.5" height="69.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="140.8" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">PapelUsuario</text>
+<line x1="40.0" y1="176.0" x2="241.5" y2="176.0" stroke="#000000" stroke-width="1"/>
+<text x="46.0" y="191.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- role : Enum{TUTOR,CAREGIVER}</text>
+<text x="46.0" y="205.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<line x1="40.0" y1="210.0" x2="241.5" y2="210.0" stroke="#000000" stroke-width="1"/>
+<rect x="40.0" y="268.0" width="189.4" height="181.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="134.7" y="285.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Sessao</text>
+<line x1="40.0" y1="291.0" x2="229.4" y2="291.0" stroke="#000000" stroke-width="1"/>
+<text x="46.0" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="46.0" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- refresh_token_hash : Bytes</text>
+<text x="46.0" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- device_label : String</text>
+<text x="46.0" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- user_agent : String</text>
+<text x="46.0" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- ip_address : String</text>
+<text x="46.0" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- location_label : String</text>
+<text x="46.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<text x="46.0" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- last_seen_at : DateTime</text>
+<text x="46.0" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- expires_at : DateTime</text>
+<text x="46.0" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- revoked_at : DateTime</text>
+<line x1="40.0" y1="437.0" x2="229.4" y2="437.0" stroke="#000000" stroke-width="1"/>
+<rect x="40.0" y="495.0" width="183.4" height="167.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="131.7" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">CodigoVerificacao</text>
+<line x1="40.0" y1="518.0" x2="223.4" y2="518.0" stroke="#000000" stroke-width="1"/>
+<text x="46.0" y="533.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="46.0" y="547.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- purpose : Enum</text>
+<text x="46.0" y="561.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- channel : Enum{EMAIL,SMS}</text>
+<text x="46.0" y="575.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- destination : String</text>
+<text x="46.0" y="589.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- code_hash : Bytes</text>
+<text x="46.0" y="603.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- attempts : Integer</text>
+<text x="46.0" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<text x="46.0" y="631.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- expires_at : DateTime</text>
+<text x="46.0" y="645.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- consumed_at : DateTime</text>
+<line x1="40.0" y1="650.0" x2="223.4" y2="650.0" stroke="#000000" stroke-width="1"/>
+<rect x="371.5" y="254.0" width="256.0" height="307.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="499.5" y="271.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Usuario</text>
+<line x1="371.5" y1="277.0" x2="627.5" y2="277.0" stroke="#000000" stroke-width="1"/>
+<text x="377.5" y="292.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- name : String</text>
+<text x="377.5" y="306.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- email : String</text>
+<text x="377.5" y="320.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- phone : String</text>
+<text x="377.5" y="334.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- password_hash : String</text>
+<text x="377.5" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- cpf_encrypted : Bytes</text>
+<text x="377.5" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- cpf_hash : Bytes</text>
+<text x="377.5" y="376.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- cpf_last_digits : String</text>
+<text x="377.5" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- photo_url : String</text>
+<text x="377.5" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- avatar_key : String</text>
+<text x="377.5" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- status : Enum{ACTIVE,BLOCKED,DELETED}</text>
+<text x="377.5" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- onboarding_completed : Boolean</text>
+<text x="377.5" y="446.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- default_search_radius_km : Decimal</text>
+<text x="377.5" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- last_active_at : DateTime</text>
+<text x="377.5" y="474.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- email_verified_at : DateTime</text>
+<text x="377.5" y="488.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- phone_verified_at : DateTime</text>
+<text x="377.5" y="502.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- password_changed_at : DateTime</text>
+<text x="377.5" y="516.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<text x="377.5" y="530.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- updated_at : DateTime</text>
+<text x="377.5" y="544.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- deleted_at : DateTime</text>
+<line x1="371.5" y1="549.0" x2="627.5" y2="549.0" stroke="#000000" stroke-width="1"/>
+<rect x="757.5" y="118.0" width="207.6" height="237.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="861.2" y="135.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Endereco</text>
+<line x1="757.5" y1="141.0" x2="965.0" y2="141.0" stroke="#000000" stroke-width="1"/>
+<text x="763.5" y="156.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="763.5" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- postal_code_encrypted : Bytes</text>
+<text x="763.5" y="184.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- street_encrypted : Bytes</text>
+<text x="763.5" y="198.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- number_encrypted : Bytes</text>
+<text x="763.5" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- complement_encrypted : Bytes</text>
+<text x="763.5" y="226.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- neighborhood : String</text>
+<text x="763.5" y="240.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- city : String</text>
+<text x="763.5" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- state : String</text>
+<text x="763.5" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- latitude : Decimal</text>
+<text x="763.5" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- longitude : Decimal</text>
+<text x="763.5" y="296.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- is_reference : Boolean</text>
+<text x="763.5" y="310.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<text x="763.5" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- updated_at : DateTime</text>
+<text x="763.5" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- deleted_at : DateTime</text>
+<line x1="757.5" y1="343.0" x2="965.0" y2="343.0" stroke="#000000" stroke-width="1"/>
+<rect x="757.5" y="401.0" width="225.7" height="125.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="870.3" y="418.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">DispositivoPush</text>
+<line x1="757.5" y1="424.0" x2="983.2" y2="424.0" stroke="#000000" stroke-width="1"/>
+<text x="763.5" y="439.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="763.5" y="453.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- platform : Enum{IOS,ANDROID,WEB}</text>
+<text x="763.5" y="467.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- token : String</text>
+<text x="763.5" y="481.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- enabled : Boolean</text>
+<text x="763.5" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<text x="763.5" y="509.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- last_seen_at : DateTime</text>
+<line x1="757.5" y1="514.0" x2="983.2" y2="514.0" stroke="#000000" stroke-width="1"/>
+<rect x="757.5" y="572.0" width="286.2" height="125.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="900.6" y="589.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">PedidoExclusaoDados</text>
+<line x1="757.5" y1="595.0" x2="1043.7" y2="595.0" stroke="#000000" stroke-width="1"/>
+<text x="763.5" y="610.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="763.5" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- status : Enum{PENDING,COMPLETED,CANCELLED}</text>
+<text x="763.5" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- requested_at : DateTime</text>
+<text x="763.5" y="652.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- due_at : DateTime</text>
+<text x="763.5" y="666.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- completed_at : DateTime</text>
+<text x="763.5" y="680.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- retained_note : String</text>
+<line x1="757.5" y1="685.0" x2="1043.7" y2="685.0" stroke="#000000" stroke-width="1"/>
+<rect x="1173.7" y="216.0" width="165.2" height="83.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1256.2" y="233.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">AceiteTermosUso</text>
+<line x1="1173.7" y1="239.0" x2="1338.9" y2="239.0" stroke="#000000" stroke-width="1"/>
+<text x="1179.7" y="254.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="1179.7" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- accepted_at : DateTime</text>
+<text x="1179.7" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- ip_address : String</text>
+<line x1="1173.7" y1="287.0" x2="1338.9" y2="287.0" stroke="#000000" stroke-width="1"/>
+<rect x="1173.7" y="345.0" width="231.8" height="111.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1289.5" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">VersaoTermos</text>
+<line x1="1173.7" y1="368.0" x2="1405.4" y2="368.0" stroke="#000000" stroke-width="1"/>
+<text x="1179.7" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="1179.7" y="397.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- kind : Enum{TERMS_OF_USE,SERVICE}</text>
+<text x="1179.7" y="411.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- version_label : String</text>
+<text x="1179.7" y="425.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- published_at : DateTime</text>
+<text x="1179.7" y="439.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- is_current : Boolean</text>
+<line x1="1173.7" y1="444.0" x2="1405.4" y2="444.0" stroke="#000000" stroke-width="1"/>
+<rect x="1173.7" y="502.0" width="141.0" height="97.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1244.2" y="519.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">SecaoTermos</text>
+<line x1="1173.7" y1="525.0" x2="1314.7" y2="525.0" stroke="#000000" stroke-width="1"/>
+<text x="1179.7" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="1179.7" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- position : Integer</text>
+<text x="1179.7" y="568.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- title : String</text>
+<text x="1179.7" y="582.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- body : String</text>
+<line x1="1173.7" y1="587.0" x2="1314.7" y2="587.0" stroke="#000000" stroke-width="1"/>
+<rect x="1535.4" y="244.0" width="171.2" height="55.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1621.0" y="261.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">BloqueioEntreUsuarios</text>
+<line x1="1535.4" y1="267.0" x2="1706.6" y2="267.0" stroke="#000000" stroke-width="1"/>
+<text x="1541.4" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<line x1="1535.4" y1="287.0" x2="1706.6" y2="287.0" stroke="#000000" stroke-width="1"/>
+<rect x="1535.4" y="345.0" width="159.2" height="83.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1615.0" y="362.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">CpfBanido</text>
+<line x1="1535.4" y1="368.0" x2="1694.6" y2="368.0" stroke="#000000" stroke-width="1"/>
+<text x="1541.4" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- cpf_hash : Bytes</text>
+<text x="1541.4" y="397.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- reason : String</text>
+<text x="1541.4" y="411.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- created_at : DateTime</text>
+<line x1="1535.4" y1="416.0" x2="1694.6" y2="416.0" stroke="#000000" stroke-width="1"/>
+<rect x="1535.4" y="474.0" width="189.4" height="97.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1630.1" y="491.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">TentativaCpfBanido</text>
+<line x1="1535.4" y1="497.0" x2="1724.8" y2="497.0" stroke="#000000" stroke-width="1"/>
+<text x="1541.4" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- id : UUID</text>
+<text x="1541.4" y="526.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- contact_attempted : String</text>
+<text x="1541.4" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- ip_address : String</text>
+<text x="1541.4" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">- attempted_at : DateTime</text>
+<line x1="1535.4" y1="559.0" x2="1724.8" y2="559.0" stroke="#000000" stroke-width="1"/>
+<text x="251.5" y="172.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="361.5" y="311.4" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">1</text>
+<text x="239.4" y="354.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="361.5" y="434.2" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">1</text>
+<text x="233.4" y="574.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="361.5" y="495.6" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">1</text>
+<text x="361.5" y="372.8" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="251.5" y="195.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">0..1</text>
+<text x="747.5" y="232.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="288.4" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="747.5" y="459.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="480.2" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="747.5" y="630.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="518.6" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1163.7" y="253.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="326.8" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1264.2" y="313.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="1297.5" y="331.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1252.2" y="488.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="1297.5" y="470.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1525.4" y="258.3" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="365.1" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1449.9" y="171.7" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#333333" style="font-style:italic">blocker</text>
+<text x="1525.4" y="276.7" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="403.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<text x="1474.4" y="184.3" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#333333" style="font-style:italic">blocked</text>
+<text x="1525.4" y="382.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="">*</text>
+<text x="637.5" y="441.9" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">0..1</text>
+<text x="1638.1" y="460.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">*</text>
+<text x="1623.0" y="442.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">1</text>
+<rect x="10.0" y="10.0" width="1734.8" height="707.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 238.0,32.0 248.0,22.0 248.0,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 248.0,10 248.0,22 238.0,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">class</text>
+<text x="56.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Conta, acesso e termos]</text>
+</svg>

@@ -1,10 +1,11 @@
 # PROJETO DE SOFTWARE
-ola teste talita
+
 ## *Stakeholders*
-|NOME|CARGO|E-MAIL|
-|:---|:---|:---|
-|Gilberto Silva|Professor|gilberto.silva@ifro.edu.br|
-|Taline França|Cliente|[E-MAIL]|
+|NOME|PAPEL|
+|:---|:---|
+|Matheus|Cliente|
+|Orientação da disciplina Fábrica de Software I|Mentoria e avaliação|
+|Tutores e cuidadores de Vilhena|Usuários finais|
 
 
 # Sumário
@@ -26,13 +27,14 @@ ola teste talita
   * [MINIMUNDO](#minimundo)
   * [REQUISITOS FUNCIONAIS](#requisitos-funcionais)
   * [REQUISITOS NÃO FUNCIONAIS](#requisitos-não-funcionais)
-  * [RASTREABILIDADE COM AS VERSÕES ANTERIORES](#rastreabilidade-com-as-versões-anteriores)
   * [REGRAS DE NEGÓCIO](#regras-de-negócio)
   * [USER STORIES](#user-stories)
   * [PENDÊNCIAS DE CONSISTÊNCIA COM O BANCO DE DADOS](#pendências-de-consistência-com-o-banco-de-dados)
 * [PROTOTIPAGEM](#prototipagem)
 * [MODELO LÓGICO DO BANCO DE DADOS](#modelo-lógico-do-banco-de-dados)
   * [DICIONÁRIO DE DADOS](#dicionário-de-dados)
+  * [TRIGGERS](#triggers)
+* [DIAGRAMA DE ESTADOS](#diagrama-de-estados)
 * [DIAGRAMA DE ATIVIDADES](#diagrama-de-atividades)
 * [DIAGRAMA DE SEQUÊNCIA](#diagrama-de-sequência)
 * [DIAGRAMA DE CLASSES](#diagrama-de-classes)
@@ -45,1687 +47,726 @@ ola teste talita
 
 |ITEM|DETALHES|
 |:---|:---|
-|NOME| HERA — Hospedagem, Estadias, Reservas e Acomodações |
-|MEMBROS DO PROJETO| Ana Clara Funari, Ana Claudia Santos Moura, Leticia Almeida e Thalita Cristina Chave Peronico |
-|CLIENTE| Taline França |
-|PRINCIPAL OBJETIVO| Desenvolver uma aplicação web que centralize a busca, o cadastro e o gerenciamento de acomodações e reservas de hospedagem, conectando clientes que procuram hospedagem a proprietários que oferecem acomodações. |
-|BENEFÍCIOS ESPERADOS| Substituir o controle manual de acomodações e reservas por um sistema único, reduzindo erros (como reservas em períodos já ocupados), facilitando a organização do proprietário e tornando a busca e a reserva mais simples para o cliente. |
+|NOME| Wagtail · Petsitter de Bairro |
+|MEMBROS DO PROJETO| Amara Liz, Erick, João G. e Mariana |
+|CLIENTE| Matheus |
+|PRINCIPAL OBJETIVO| Entregar até 08/12/2026 o protótipo de uma plataforma que liga tutores de pets a cuidadores do bairro, em que o tutor cadastra seus pets e solicita serviços de hospedagem, passeio e busca/entrega. |
+|BENEFÍCIOS ESPERADOS| Busca rápida por cuidadores capacitados para os tutores, visibilidade e renda extra para os cuidadores, e mais segurança na combinação: termo de responsabilidade, CPF obrigatório, avaliação nos dois sentidos e selo de profissional. |
 |INÍCIO E TÉRMINO PREVISTOS| 21/07/2026 - 08/12/2026 |
-|ENTREGAS (MILESTONES)| Milestone 1: 15/09/2026 · Milestone 2: 20/10/2026 · Milestone 3 (Final): 08/12/2026 |
+|ENTREGAS (MILESTONES)| Milestone 1: 15/09/2026 · Milestone 2: 20/10/2026 · Milestone 3 (Final): 08/12/2026 · Avaliação da Fábrica: 15/12/2026 |
+|LINKS| [PM Canvas](https://fspet-kappa.vercel.app/) · [Protótipo no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow) · [Board no GitLab](https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto7) |
 
 
 # INTRODUÇÃO
 
-Hoje, as informações de hospedagem e reservas costumam ser gerenciadas de forma manual (anotações, planilhas, conversas em aplicativos de mensagem), o que dificulta a organização e aumenta a possibilidade de erros, como reservas sobrepostas ou dados desatualizados sobre preços e disponibilidade.
+Hoje, quem precisa viajar ou passar o dia fora depende de indicação informal no grupo do bairro para encontrar alguém que cuide do pet. Não dá para comparar avaliações, ver quem está livre no dia, saber se a pessoa aceita aquele animal nem registrar o que foi combinado.
 
-O HERA é uma aplicação web que centraliza esse processo. De um lado, o **cliente** pesquisa acomodações, consulta os detalhes e solicita reservas. Do outro, o **proprietário** cadastra e administra suas acomodações, informa a disponibilidade e acompanha as reservas recebidas.
-
+O Wagtail liga o **tutor** a **cuidadores** da vizinhança, do primeiro contato ao fim do serviço. O tutor cadastra os pets com perfil de saúde e temperamento, busca cuidadores compatíveis perto de casa, combina tudo pelo chat e envia uma solicitação formal. O cuidador configura o que oferece (preço, agenda, espécies, portes e filtros de aceite), aceita ou recusa os pedidos e, ao fim, as duas partes se avaliam.
 
 ## PROPÓSITO DESTE DOCUMENTO
 
-Este documento descreve o projeto de software do HERA: o problema que ele resolve, para quem foi criado, os requisitos levantados, o protótipo, o modelo de dados e os diagramas UML que orientam o desenvolvimento.
+Este documento descreve o projeto de software do Wagtail: o problema que ele resolve, para quem foi criado, os requisitos levantados, o protótipo, o modelo de dados e os diagramas UML que orientam o desenvolvimento. O escopo da Fábrica de Software I é elicitação e análise. Não há código da aplicação nesta fase.
 
 ## CONCEPÇÃO DO SISTEMA
 
-Métodos utilizados para a obtenção dos requisitos do sistema:
-  * Entrevista com a cliente (Taline França).
-  * Análise de plataformas de hospedagem existentes.
-  * Validação dos diagramas e do protótipo nas entregas de milestone.
+Métodos usados para obter os requisitos:
+  * Reuniões com o cliente (Matheus) e mentorias da disciplina.
+  * Análise de plataformas existentes (DogHero, PetBacker) e da combinação informal em grupos de bairro.
+  * Validação do protótipo e do banco de dados nas entregas de milestone.
+
+[ [INÍCIO](#projeto-de-software) ]
 
 
 # DESCRIÇÃO GERAL
-
 
 ## Usuários do sistema
 
 | USUÁRIO | DESCRIÇÃO |
 |:---|:---|
-| **Cliente** | Pessoa que procura hospedagem. Pesquisa acomodações, consulta detalhes, solicita e cancela reservas, acompanha suas reservas e avalia a hospedagem após concluí-la. |
-| **Proprietário** | Pessoa física ou jurídica que oferece acomodações. Cadastra e administra acomodações, informa a disponibilidade e os preços por período, acompanha as reservas recebidas e atualiza a situação delas. |
-| **Administrador** | Responsável pela gestão da plataforma. Cadastra e gerencia cupons de desconto e consulta relatórios de reservas. |
-| **Visitante** | Pessoa sem cadastro. Pode pesquisar e consultar hospedagens, mas precisa se cadastrar para reservar. |
-
+| **Tutor** | Dono do pet. Cadastra os pets, busca cuidadores, conversa pelo chat, solicita e cancela serviços, aceita o termo de serviço e avalia o cuidador. |
+| **Cuidador** | Pessoa do bairro que hospeda, passeia ou busca e entrega pets. Configura preço, agenda, espécies, portes e filtros de aceite, pede o selo de profissional, aceita ou recusa pedidos, envia o retorno sobre o pet e avalia o tutor e o pet. |
+| **Equipe da plataforma** | Equipe interna (`staff_users`) que analisa pedidos de selo, denúncias e disputas, e aplica bloqueios de conta. |
+| **Visitante** | Pessoa sem cadastro. Vê as telas de boas-vindas e pode criar a conta. |
 
 ## Abrangência e sistemas similares
 
-O HERA abrange o ciclo da hospedagem: cadastro da acomodação, busca, reserva, acompanhamento e avaliação.
+O Wagtail cobre o ciclo do cuidado com o pet: cadastro do pet, busca do cuidador, combinação pelo chat, solicitação, aceite do termo, execução do serviço, retorno sobre o pet, avaliação e moderação (denúncias, bloqueios e disputas).
 
 ### Sistemas similares:
-* Airbnb
-* Booking.com
-
+* DogHero
+* PetBacker
+* Hotéis para pets, creches e clínicas veterinárias com hospedagem
+* Grupos de WhatsApp e Facebook do bairro (gratuitos, mas sem avaliação nem respaldo)
 
 ## Suposições e dependências
 
-* Os usuários acessarão a plataforma por qualquer dispositivo com navegador e acesso à internet.
-* O login com conta Google depende da disponibilidade do serviço de autenticação do Google.
-* O envio do código de recuperação de senha depende de um serviço de e-mail.
+* O cliente (Matheus) estará disponível para validar decisões ao longo do projeto.
+* Há demanda real de tutores e cuidadores em Vilhena dispostos a usar a plataforma.
+* Os usuários têm smartphone com navegador atualizado e GPS habilitado.
+* A busca por proximidade depende da geolocalização do navegador ou do endereço de referência.
+* O envio de códigos de verificação depende de serviços de e-mail e SMS.
 
 
 # ESTUDO DE VIABILIDADE
 
-O sistema é viável porque resolve um problema concreto da cliente (o controle manual de acomodações e reservas) com tecnologias web amplamente conhecidas pela equipe. O escopo foi dividido em três módulos — Gestão de Acomodações, Reserva de Hospedagem e Acompanhamento e Avaliação —, o que permite desenvolver e validar cada parte de forma incremental.
+O projeto é viável dentro do calendário da disciplina porque o escopo da Fábrica de Software I é a análise: requisitos, protótipo navegável no Figma e modelo de dados completo, sem implementação. O orçamento fixo é de **R$ 12.613,20**: 4 pessoas × 150 h × R$ 20,00/h = R$ 12.000,00, mais o plano de IA Claude Pro por 6 meses (US$ 20,00/mês) = R$ 613,20.
+
+Os principais riscos técnicos foram tratados já no modelo de dados: o chat em tempo real (mensagens com `client_message_id` para evitar duplicidade), a burla do banimento por CPF (hash único do CPF e registro de tentativas) e a exposição de dados sensíveis (colunas criptografadas e log imutável de acesso ao endereço).
 
 
 # PM CANVAS
 
-O Project Model Canvas foi elaborado no Milestone 1 para organizar a concepção do projeto em uma única página. Ele reúne a justificativa, o objetivo, os benefícios, o produto, os requisitos, os stakeholders, a equipe, as premissas, os riscos, as restrições, as entregas, a linha do tempo e os custos.
-
-![PM Canvas do projeto HERA](img/pm_canvas.png)
+O Project Model Canvas foi elaborado no Milestone 1 e está publicado em [fspet-kappa.vercel.app](https://fspet-kappa.vercel.app/).
 
 ## Justificativa
 
-* Necessidade de uma aplicação de hospedagem mais amigável, intuitiva e acessível aos usuários.
-* Existência de diversos locatários que gerenciam seus processos de forma manual, o que dificulta a organização e aumenta a possibilidade de erros.
+* Tutores não têm com quem deixar o pet ao viajar ou trabalhar.
+* A combinação atual é informal (conhecidos, grupos de bairro).
+* Não há avaliação, filtro de compatibilidade nem termo de responsabilidade.
 
 ## Objetivo SMART
 
-| | OBJETIVO |
-|:---:|:---|
-| **S** (específico) | Criar um protótipo de aplicação web de hospedagem com pesquisa, filtros, visualização, cadastro e gerenciamento de acomodações. |
-| **M** (mensurável) | Implementar e validar as principais funcionalidades propostas para o sistema. |
-| **A** (atingível) | Desenvolver o sistema com os recursos, conhecimentos e tecnologias disponíveis para a equipe. |
-| **R** (relevante) | Facilitar a busca por hospedagens e melhorar a organização e o gerenciamento das informações. |
-| **T** (temporal) | Concluir o desenvolvimento dentro do prazo do cronograma do projeto (08/12/2026). |
+Entregar até 08/12/2026 o protótipo do sistema que permita ao tutor cadastrar pets e solicitar serviços.
 
 ## Benefícios
 
-* Centralização das informações das hospedagens, facilitando o acesso dos usuários.
-* Busca por hospedagens mais rápida e prática, com melhor experiência para o usuário.
-* Melhor organização de reservas, taxas e histórico de locatários.
-* Contribuição para o desenvolvimento e o fortalecimento do turismo local.
+* Facilidade e agilidade na busca por profissionais capacitados, para os tutores.
+* Visibilidade e renda extra para os cuidadores.
+* Segurança: termos, CPF, avaliação mútua e selo profissional.
 
 ## Demais blocos do Canvas
 
 | BLOCO | RESUMO |
 |:---|:---|
-| Produto | Protótipo de aplicação web que centraliza a busca, a visualização e o gerenciamento de acomodações, reservas e informações relacionadas. |
-| Stakeholders e fatores externos | Hóspedes (clientes), proprietários de hospedagens, administradores, a cliente Taline França, o professor orientador, a equipe de desenvolvimento e aplicativos concorrentes. Como fatores externos, a LGPD e os serviços externos de login Google e envio de e-mail. |
-| Equipe | Analista de requisitos, designer UX/UI, desenvolvedor e administrador de banco de dados, e documentador. |
-| Premissas | Equipe disponível durante o projeto, usuários com acesso à internet, recursos tecnológicos disponíveis e informações das hospedagens fornecidas corretamente. |
-| Riscos | Requisitos mal compreendidos, mudanças nos requisitos, atraso no desenvolvimento, baixa participação da cliente e falta de tempo para revisão das entregas. |
-| Restrições | Equipe pequena, orçamento e recursos tecnológicos limitados, dependência de internet, pouco tempo para testes e cumprimento dos requisitos definidos. |
-| Entregas | Milestone 1 (15/09): PM Canvas, requisitos e métricas · Milestone 2 (20/10): wireframes, protótipos e site map · Milestone 3 (08/12): modelagem do banco de dados. |
-| Custos | Custo total estimado de R$ 28.950: mão de obra (4 pessoas × 84 h × R$ 30/h = R$ 10.080), equipamentos (notebooks, mouses e monitores = R$ 17.520) e infraestrutura (internet e energia = R$ 1.350). |
-
-## Alterações em relação à primeira versão
-
-Na revisão feita no Milestone 3, o Canvas recebeu as seguintes correções:
-
-* Remoção do item de custo "Equipamentos – Mouse", que estava duplicado.
-* Correção do custo total estimado, de R$ 30.050 para R$ 28.950, conforme a soma dos itens.
-* Correção de erros de digitação nos blocos Produto, Objetivo SMART e Premissas.
-* Revisão dos stakeholders: separação entre a cliente (Taline França) e o professor orientador, troca de "Hóspedes/Usuários" por "Hóspedes (clientes)" e inclusão da LGPD e dos serviços externos (login Google e e-mail) como fatores externos.
+| Produto | Plataforma com perfis separados de Tutor e Cuidador. Serviços: hospedagem, passeio e busca/entrega. Formato em aberto: app nativo ou site responsivo. |
+| Stakeholders e fatores externos | Cliente (Matheus), orientação da disciplina, usuários finais (tutores e cuidadores de Vilhena) e o próximo grupo que pode herdar o projeto. Concorrentes: DogHero, PetBacker, hotéis para pets e grupos informais. |
+| Equipe | Amara, Erick, João G. e Mariana, todos atuando na elicitação de requisitos, na modelagem de dados e nos wireframes. |
+| Premissas | Cliente disponível para validar decisões, demanda real em Vilhena e usuários com smartphone, navegador atualizado e GPS. |
+| Riscos | Complexidade do chat em tempo real, banimento por CPF contornado com documento de terceiro, perda de contexto na troca de grupo e exposição de dados sensíveis (LGPD). |
+| Restrições | Prazo limitado ao calendário da disciplina e orçamento fixo de R$ 12.613,20. |
+| Entregas | E1 (15/09): PM Canvas, requisitos e métricas · E2 (20/10): wireframes, protótipos e site map no Figma · E3 (08/12): modelagem do banco de dados. |
+| Linha do tempo | 21 encontros às terças, de 4 h cada. |
+| Custos | R$ 12.000,00 de equipe e R$ 613,20 de ferramenta de IA. Total: R$ 12.613,20. |
 
 [ [INÍCIO](#projeto-de-software) ]
 
+
 # METODOLOGIA ADOTADA NO DESENVOLVIMENTO
 
-A equipe utiliza o método **Kanban**, acompanhando o progresso por meio das métricas de Throughput, Lead Time e Cycle Time. O protótipo das telas foi desenvolvido no **Figma**.
+A equipe usa **Kanban** no board do GitLab (`fabrica-de-software-i-2026/projeto7`), com as colunas `workflow::Opened`, `workflow::Doing` e `workflow::Closed` e limite de 1 card em Doing por pessoa. Cards `DC-*` agrupam entregas (guarda-chuva) e cards `DI-*` são os itens de trabalho. O protótipo foi feito no **Figma** e o banco de dados no **MySQL Workbench**.
 
 ## Planejamento por marcos
 
-O trabalho é registrado como issues no GitLab, organizadas em três marcos:
-
-| MARCO | PERÍODO | ENTREGAS | ISSUES | SITUAÇÃO |
-|:---|:---|:---|:---:|:---|
-| Milestone 1 | 21/07 a 15/09/2026 | PM Canvas, requisitos funcionais e não funcionais, histórias de usuário | 40 | Concluído |
-| Milestone 2 | 16/09 a 20/10/2026 | Modelagem do banco de dados, diagramas UML e protótipos | 8 | Concluído |
-| Milestone 3 (Final) | 21/10 a 08/12/2026 | Ajustes do banco de dados e documentação do projeto | 2 | Em andamento |
+| MARCO | PERÍODO | ENTREGAS | SITUAÇÃO |
+|:---|:---|:---|:---|
+| Milestone 1 | 21/07 a 15/09/2026 | PM Canvas, requisitos (RF, RNF, RN), histórias de usuário e métricas | Concluído |
+| Milestone 2 | 16/09 a 20/10/2026 | Wireframes, protótipo navegável, site map e primeira versão do banco | Concluído |
+| Milestone 3 (Final) | 21/10 a 08/12/2026 | Banco de dados final (v5), diagramas UML, processos e documentação do projeto | Em andamento |
 
 ## Métricas
 
-**Issues no GitLab** (dados de 10/11/2026): 50 issues, 48 fechadas e 2 abertas (96% concluídas).
+**Board completo** (dados de 30/11/2026): 314 issues, 307 em `workflow::Closed`, 5 em Doing e 2 em Opened (98% concluídas).
 
-| RESPONSÁVEL | ISSUES |
-|:---|:---:|
-| Thalita Peronico | 20 |
-| Leticia Almeida | 13 |
-| Ana Moura | 11 |
-| Ana Funari | 6 |
+| RESPONSÁVEL | ISSUES | CONCLUÍDAS |
+|:---|:---:|:---:|
+| Amara Liz (`amara-liz`) | 81 | 79 |
+| João G. (`joao-pasquali`) | 81 | 77 |
+| Erick (`erik-beatto`) | 76 | 76 |
+| Mariana (`mariana-zorzi`) | 76 | 75 |
 
-### Milestone 1 (21/07 a 15/09/2026)
+### Milestone 2 (15/09 a 20/10/2026)
 
-Métricas obtidas no painel FSBoard (dashboard.fslab.dev), a partir do quadro de issues do GitLab:
-
-![Métricas do Milestone 1](img/metricas/metricas_m1.png)
+Números apresentados nos slides da Milestone 2, tirados do painel do FSLab:
 
 | MÉTRICA | VALOR |
 |:---|:---|
-| Issues entregues | 40 |
-| Throughput | 40 issues entregues na semana 37 (07/09 a 13/09) |
-| Lead time (mediana, criação → feito) | 17 dias |
-| Lead time P85 | 20,1 dias |
-| Cycle time (mediana, Doing → feito) | menos de 1 hora (24 issues) |
-| Tempo em revisão | nenhuma issue passou por Review/QA |
-| Retrabalho (voltaram ao quadro) | 40% (16 de 40) |
+| Throughput | 147 entregas no Milestone 2 |
+| Lead time (média, criação → Closed) | 10,7 dias |
+| WIP no dia da apresentação | 6 |
+| Cycle time (mediana, Doing → Closed) | menos de 1 hora |
 
-Distribuição do lead time: 31 issues entre 10 e 20 dias e 9 acima de 20 dias.
+**Leitura:** o painel conta a label de conclusão do quadro. As labels foram aplicadas em lote no fim, por isso o cycle time ficou abaixo de 1 hora e não mostra o tempo real de trabalho.
 
-![Distribuição do lead time no Milestone 1](img/metricas/metricas_m1_lead_time.png)
+### Milestone 3 (21/10 a 30/11/2026)
 
-**Análise:** todas as entregas do Milestone 1 foram concluídas na mesma semana, perto do prazo, o que explica o lead time alto (17 dias) e concentrado. O cycle time abaixo de 1 hora mostra que as issues eram movidas para Doing e para concluído quase ao mesmo tempo, ou seja, o quadro não acompanhava o andamento real do trabalho. Nenhuma issue passou pela coluna Review, e 40% voltaram ao quadro depois de entregues. A partir disso, a equipe passou a mover as issues no quadro conforme o trabalho avança e a usar a coluna Review antes de concluir.
-
-### Milestone 2 (16/09 a 20/10/2026)
-
-**Fluxo Kanban no Milestone 2** (8 itens concluídos, apresentado em 20/10/2026):
-
-![Métricas do Milestone 2](img/metricas/metricas_m2.png)
+Cards `DC-*` e `DI-*` da Milestone 3, calculados pelos eventos de label do GitLab:
 
 | MÉTRICA | VALOR |
 |:---|:---|
-| Lead Time (mediana, To Do → Done) | 181,8 h (faixa: 34,8 h a 498,4 h) |
-| Cycle Time (mediana, Doing → Done) | 181,8 h (faixa: 34,8 h a 498,1 h) |
-| Cycle Time P50 | 7,6 dias |
-| Cycle Time P85 | 20,7 dias |
+| Itens no ciclo | 15 (3 guarda-chuvas `DC` e 12 itens `DI`) |
+| Throughput | 9 itens concluídos entre 17/11 e 30/11 (cerca de 4,5 por semana) |
+| Lead time (média, criação → Closed) | 15,9 dias |
+| Cycle time (média, Doing → Closed) | 7,3 dias |
+| WIP em 30/11 | 5 cards em Doing (2 de Amara, 2 de João, 1 de Mariana) |
+| Retrabalho (voltou para Doing) | 0 |
 
-Distribuição do Cycle Time: 3 itens em até 2 dias, 2 itens entre 5 e 10 dias e 3 itens acima de 20 dias.
-
-Tarefas por responsável no Milestone 2:
-
-| RESPONSÁVEL | ISSUES |
-|:---|:---:|
-| Thalita Peronico | 7 |
-| Ana Moura | 1 |
+**Leitura:** desta vez os cards foram movidos para Doing quando o trabalho começou, e o cycle time passou de menos de 1 hora (M2) para 7,3 dias, um número que reflete o trabalho real. O WIP de 2 cards por pessoa (Amara e João) passa do limite de 1 e mostra entregas sendo fechadas em paralelo perto do prazo.
 
 ## Dificuldades e aprendizados
 
 | DIFICULDADES | APRENDIZADOS |
 |:---|:---|
-| Distribuição de tarefas | Alinhar a disponibilidade logo no início |
-| Disponibilidade limitada dos membros | Fazer acompanhamentos curtos e frequentes |
-| Prazo curto | Dividir as tarefas de acordo com a disponibilidade |
-| Volume grande de documentação | Planejar o tempo por tipo de entrega |
+| A documentação da matéria listava entregas diferentes para o Milestone 2 | Conferir o template da milestone no GitLab antes de abrir os cards |
+| Banco e telas evoluíram em paralelo e divergiram | Conferir cada tela contra o banco antes de fechar o modelo |
+| Telas copiadas em várias páginas do Figma, cada uma numa versão | Ter uma página de fluxo padrão como fonte única das telas |
+| Mudança de escopo (ex.: pagamento fora da plataforma) não voltou para os RF | Mudança de escopo precisa voltar para o RF e para o board |
+| O banco passou por cinco versões até a v5 | Registrar cada ajuste (triggers, índices, tabelas removidas) no card da versão |
+
+[ [INÍCIO](#projeto-de-software) ]
 
 
 # Requisitos do Software
 
-A especificação dos requisitos deste documento segue as recomendações da norma IEEE Std-830-1998, levando em conta as recomendações do documento de [características dos requisitos](caracteristicas_requisitos.md).
+A especificação segue as recomendações da norma IEEE Std-830-1998. Os requisitos estão registrados como issues no GitLab (RF-01 a RF-61 e RNF-01 a RNF-06), cada um com duas histórias de usuário.
 
 ## Minimundo
 
-Uma plataforma de hospedagem por temporada conecta proprietários de imóveis (casas, apartamentos, chalés, pousadas e similares) a clientes que desejam se hospedar por períodos curtos. Hoje, o controle de disponibilidade, preços por período, reservas, pagamentos e avaliações é feito de forma manual, por mensagens e planilhas, o que dificulta a organização e o controle das informações.
+Uma plataforma conecta tutores de pets a cuidadores do mesmo bairro. Cada pessoa tem uma conta com CPF, telefone e, opcionalmente, e-mail, e atua como tutor, como cuidador ou nos dois papéis. O endereço de referência guarda bairro, cidade e coordenadas abertos para a busca, e rua, número, complemento e CEP criptografados.
 
-Para resolver esse problema, será desenvolvido um website que armazena as informações de usuários, clientes, proprietários, endereços, hospedagens, fotos, comodidades, preços por período, cupons de desconto, reservas, pagamentos e avaliações. O sistema permitirá cadastrar e publicar hospedagens, registrar reservas, aplicar cupons, registrar pagamentos com formas combinadas, receber avaliações e gerar relatórios de reservas.
+O tutor cadastra seus pets com espécie, porte, data de nascimento, alergias, medicações e temperamento. O cuidador informa os serviços que oferece (hospedagem, passeio, visita, busca e entrega), com preço por hora ou diária, as espécies e portes que aceita, quantos animais recebe por vez, se aceita pets medicados, a disponibilidade semanal e os períodos em que não atende. Pode pedir o selo de profissional enviando um comprovante, que é analisado pela equipe.
+
+O tutor busca cuidadores compatíveis por período e raio, conversa pelo chat e envia uma solicitação formal com os pets e o período. Se algum pet não atende aos filtros do cuidador, a tentativa é registrada e o pedido não sai. O cuidador aceita ou recusa. Depois do aceite, tutor e cuidador aceitam o termo de serviço vigente e o serviço fica confirmado. O cuidador recebe o pet, realiza o serviço e devolve o pet, podendo enviar um retorno sobre alimentação, comportamento e medicação. Ao fim, o tutor avalia o cuidador e o cuidador avalia o tutor e cada pet, com nota de 1 a 5 e marcadores.
+
+Qualquer usuário pode denunciar outro. A equipe analisa a denúncia e pode bloquear a conta e banir o CPF. Disputas sobre um serviço são mediadas pela equipe. As notificações avisam sobre mensagens, solicitações e avaliações, e as essenciais não podem ser desligadas.
 
 ## Requisitos Funcionais
 
-Os requisitos RF-001 a RF-010 foram elicitados no Milestone 1, por entrevista com a cliente. Os requisitos RF-011 a RF-014 foram identificados durante a modelagem do banco de dados (Milestone 2) e incorporados à especificação no Milestone 3.
+Os requisitos RF-01 a RF-53 estão no PM Canvas (Milestone 1). RF-34 e RF-54 a RF-61 foram incluídos no GitLab durante a Milestone 2.
 
-| IDENTIFICADOR | NOME | DESCRIÇÃO | PRIORIDADE | ORIGEM |
-| :--- | :--- | :--- | :--- | :--- |
-| **RF-001** | Cadastro e manutenção de usuários | O sistema deve permitir o cadastro de usuário com e-mail e senha ou conta Google, com perfil de cliente e/ou de proprietário, a exclusão da conta e a alteração dos dados cadastrais: nome completo, CPF (ou CNPJ, para proprietário), data de nascimento (cliente), celular e endereço. | Essencial | Entrevista (#4) |
-| **RF-002** | Autenticação de usuários | O sistema deve permitir o acesso com e-mail e senha ou com conta Google, e a recuperação de senha por um código de 5 caracteres enviado ao e-mail, com prazo de validade e uso único. | Essencial | Entrevista (#6) |
-| **RF-003** | Cadastro e manutenção de acomodações | O sistema deve permitir que o proprietário cadastre, altere e exclua hospedagens (dados do imóvel, endereço, regras, horários, valores, fotos ordenadas e comodidades), defina preços por período e publique a hospedagem, que fica como rascunho até ser publicada. | Essencial | Entrevista (#11) |
-| **RF-004** | Consulta de acomodações | O sistema deve permitir que qualquer pessoa pesquise hospedagens publicadas por cidade, período e número de hóspedes, com filtros de preço, avaliação, tipo e comodidades, e consulte os detalhes de cada uma (fotos, descrição, comodidades, regras, preços e avaliações). | Essencial | Entrevista (#7) |
-| **RF-005** | Solicitação de reserva | O sistema deve permitir que o cliente solicite uma reserva informando check-in, check-out e número de hóspedes, verificando a disponibilidade do período, calculando o valor total conforme o preço por noite de cada período e aplicando cupom de desconto ativo e válido. | Essencial | Entrevista (#15) |
-| **RF-006** | Ciclo da reserva | O sistema deve controlar a situação da reserva (pendente, confirmada, concluída e cancelada) e permitir apenas as transições válidas entre situações. | Essencial | Entrevista (#18) |
-| **RF-007** | Reservas do proprietário | O sistema deve permitir que o proprietário consulte as reservas recebidas em suas hospedagens e atualize a situação de cada uma. | Essencial | Entrevista (#17) |
-| **RF-008** | Reservas do cliente | O sistema deve permitir que o cliente consulte suas reservas, com hospedagem, período, valor e situação. | Essencial | Entrevista (#8) |
-| **RF-009** | Cancelamento de reserva | O sistema deve permitir que o cliente cancele uma reserva ainda não concluída, liberando o período na hospedagem. | Essencial | Entrevista (#10) |
-| **RF-010** | Avaliações | O sistema deve permitir que, após a hospedagem concluída, o cliente avalie a hospedagem (notas de 1 a 5 para geral, limpeza, conforto, atendimento e custo-benefício) e o proprietário avalie o cliente (notas de 1 a 5 para geral, comunicação, pontualidade, respeito às regras e cuidado com o imóvel), uma única vez por reserva, com comentário opcional. | Essencial | Entrevista (#14) |
-| **RF-011** | Pagamento da reserva | O sistema deve registrar o pagamento da reserva, permitindo combinar mais de uma forma de pagamento, com valor pago, data e situação de cada pagamento. | Essencial | Modelagem do BD |
-| **RF-012** | Preferências do cliente | O sistema deve permitir que o cliente registre suas preferências de hospedagem. | Opcional | Modelagem do BD |
-| **RF-013** | Gestão de cupons | O sistema deve permitir que o administrador cadastre cupons de desconto com código único, tipo, valor e validade, e os ative ou desative. | Condicional | Modelagem do BD |
-| **RF-014** | Relatórios de reservas | O sistema deve permitir que o proprietário consulte relatórios das reservas de suas hospedagens e que o administrador consulte relatórios de todas as reservas da plataforma. | Condicional | Modelagem do BD |
-
+| IDENTIFICADOR | NOME | DESCRIÇÃO | HISTÓRIAS | ORIGEM |
+|:---|:---|:---|:---|:---|
+| **RF-01** | Criação de conta | Criar conta com nome, e-mail/telefone, senha e confirmação. | US-001, US-002 | PM Canvas |
+| **RF-02** | Tipo de conta no cadastro | Exigir a seleção do tipo de conta no cadastro: Tutor ou Cuidador. | US-003, US-004 | PM Canvas |
+| **RF-03** | Login | Entrar com e-mail/telefone e senha. | US-005, US-006 | PM Canvas |
+| **RF-04** | Recuperação de senha | Recuperar a senha esquecida. | US-007, US-008 | PM Canvas |
+| **RF-05** | Logout | Sair da conta. | US-009, US-010 | PM Canvas |
+| **RF-06** | Tela de boas-vindas | Mostrar a tela de boas-vindas (onboarding) antes do cadastro. | US-011, US-012 | PM Canvas |
+| **RF-07** | CPF no cadastro | Exigir CPF no cadastro (RN08), para impedir a volta de usuário banido (RN05). | US-013, US-014 | PM Canvas |
+| **RF-08** | Visualização dos dados da conta | Mostrar os dados da conta: nome, foto, tipo de conta e contato. | US-104, US-105 | PM Canvas |
+| **RF-09** | Edição dos dados da conta | Editar nome, e-mail e telefone. | US-106, US-107 | PM Canvas |
+| **RF-10** | Foto de perfil | Trocar a foto de perfil pela câmera ou pela galeria. | US-108, US-109 | PM Canvas |
+| **RF-11** | Troca de senha | Trocar a senha. | US-110, US-111 | PM Canvas |
+| **RF-12** | Exclusão de conta | Excluir a conta de forma permanente, com confirmação explícita. | US-112, US-113 | PM Canvas |
+| **RF-13** | Endereço de referência | Editar o endereço ou a região aproximada usada como referência de localização. | US-114, US-115 | PM Canvas |
+| **RF-14** | Cadastro de pet | Cadastrar pet com nome, espécie, porte, idade, alergias, necessidades médicas e temperamento. Toda conta de Tutor precisa ter ao menos 1 pet. | US-070, US-071 | PM Canvas |
+| **RF-15** | Listagem de pets | Listar os pets do tutor em cards, em grade de 2 por linha. | US-072, US-073 | PM Canvas |
+| **RF-16** | Detalhes do pet | Mostrar os detalhes do pet em uma gaveta (drawer) aberta ao tocar no card. | US-074, US-075 | PM Canvas |
+| **RF-17** | Edição de pet | Editar os dados de um pet cadastrado. | US-076, US-077 | PM Canvas |
+| **RF-18** | Remoção de pet | Remover o cadastro de um pet de forma definitiva. | US-078, US-079 | PM Canvas |
+| **RF-19** | Óbito do pet | Declarar o óbito do pet como alternativa à remoção: o perfil é arquivado (sem excluir e sem aparecer em buscas) e o sistema mostra uma tela de acolhimento. | US-080, US-081 | PM Canvas |
+| **RF-20** | Busca por período | Buscar cuidadores definindo um período (data de/até). | US-116, US-117 | PM Canvas |
+| **RF-21** | Ordenação por proximidade | Ordenar os resultados por proximidade, pela geolocalização do navegador. | US-118, US-119 | PM Canvas |
+| **RF-22** | Filtro de compatibilidade | Filtrar cuidadores compatíveis com o perfil do pet (espécie, porte, medicação e quantidade de animais). | US-120, US-121 | PM Canvas |
+| **RF-23** | Dados do resultado da busca | Mostrar no resultado: foto, nome, distância, preço e selo (quando houver). | US-122, US-123 | PM Canvas |
+| **RF-24** | Perfil público do cuidador | Mostrar o perfil completo do cuidador: avaliações, preço e restrições de aceite. | US-124, US-125 | PM Canvas |
+| **RF-25** | Valor do serviço | Configurar o valor por hora ou por diária (opcional). | US-015, US-016 | PM Canvas |
+| **RF-26** | Dias de atendimento | Configurar os dias disponíveis na semana. | US-017, US-018 | PM Canvas |
+| **RF-27** | Filtros de aceite | Configurar filtros de aceite: espécie, porte, medicação e número máximo de animais por vez. | US-019, US-020 | PM Canvas |
+| **RF-28** | Solicitação do selo | Anexar comprovação de formação técnica para pedir o selo de profissional capacitado. | US-035, US-036 | PM Canvas |
+| **RF-29** | Exibição do selo | Mostrar o selo no perfil e nos resultados de busca. | US-037, US-038 | PM Canvas |
+| **RF-30** | Edição do perfil do cuidador | Editar ou remover qualquer configuração do perfil a qualquer momento. | US-021, US-022 | PM Canvas |
+| **RF-31** | Espécies atendidas | Indicar as espécies atendidas, além de cão e gato (coelho, periquito, hamster etc.). | US-023, US-024 | PM Canvas |
+| **RF-32** | Granularidade da disponibilidade | Configurar a disponibilidade em horas, dias ou semanas. | US-025, US-026 | PM Canvas |
+| **RF-33** | Tipos de serviço | Separar a solicitação por tipo de serviço: hospedagem, passeio e busca/entrega do pet. | US-027, US-028 | PM Canvas |
+| **RF-34** | Taxa de busca e entrega | Informar a taxa de busca e entrega do pet quando o cuidador oferece esse serviço. | US-029, US-030 | GitLab (Milestone 2) |
+| **RF-35** | Chat interno | Abrir chat interno, em tempo real, entre tutor e cuidador. | US-039, US-040, US-041 | PM Canvas |
+| **RF-36** | Envio da solicitação | Enviar, pelo chat, uma solicitação formal de serviço com o período desejado. | US-042, US-043 | PM Canvas |
+| **RF-37** | Aceite ou recusa da solicitação | O cuidador aceita ou recusa a solicitação recebida. | US-044, US-045 | PM Canvas |
+| **RF-38** | Indicação de compatibilidade | Indicar, na solicitação, se o pet é compatível com os filtros do cuidador. | US-046, US-047 | PM Canvas |
+| **RF-39** | Cancelamento da solicitação | O tutor cancela a solicitação antes da confirmação. | US-048, US-049 | PM Canvas |
+| **RF-40** | Aceite dos termos | Exigir o aceite do termo de responsabilidade pelo tutor e pelo cuidador antes de confirmar. | US-050, US-051 | PM Canvas |
+| **RF-41** | Confirmação do serviço | Marcar o serviço como "Confirmado" só depois que as duas partes aceitarem o termo. | US-052, US-053 | PM Canvas |
+| **RF-42** | Tela de confirmação | Mostrar a tela de confirmação com os dados combinados (data e valor). | US-054, US-055 | PM Canvas |
+| **RF-43** | Avaliação do cuidador | O tutor avalia o cuidador (nota e comentário) depois do serviço concluído. | US-082, US-083 | PM Canvas |
+| **RF-44** | Avaliação do tutor e do pet | O cuidador avalia o tutor e o comportamento do pet (nota e comentário) depois do serviço concluído. | US-084, US-085 | PM Canvas |
+| **RF-45** | Categorias de avaliação | Avaliar o tutor com categorias ("atrasou", "não avisou sobre o comportamento do pet", "Outro: detalhe aqui"). | US-086, US-087 | PM Canvas |
+| **RF-46** | Reputação do cuidador | Mostrar a nota média e o número de avaliações no perfil do cuidador. | US-088, US-089 | PM Canvas |
+| **RF-47** | Retorno sobre o pet | Ao encerrar o serviço, o cuidador pode enviar ao tutor um retorno sobre o pet (alimentação, comportamento, medicação). | US-090, US-091 | PM Canvas |
+| **RF-48** | Tela inicial do tutor | A tela inicial do tutor mostra os pets e as solicitações com status (pendente, confirmado, concluído). | US-092, US-093 | PM Canvas |
+| **RF-49** | Agenda do cuidador | A tela inicial do cuidador funciona como agenda: quais pets buscar ou receber em cada dia. | US-094, US-095 | PM Canvas |
+| **RF-50** | Notificações | Avisar sobre novas mensagens, aceite ou recusa de solicitação e avaliações recebidas. | US-096, US-097 | PM Canvas |
+| **RF-51** | Denúncia de usuário | Denunciar um usuário pelo chat ou pelo perfil. | US-126, US-127 | PM Canvas |
+| **RF-52** | Bloqueio de usuário | Bloquear usuários com denúncias graves ou avaliações recorrentes de inadimplência ou maus-tratos (RN05). | US-128, US-129 | PM Canvas |
+| **RF-53** | Proteção de dados sensíveis | Criptografar CPF, endereço exato e histórico de conversas, expostos só com autorização no fechamento do serviço (RNF05). | US-130, US-131 | PM Canvas |
+| **RF-54** | Forma de pagamento do tutor | O tutor cadastra a forma de pagamento. | US-031, US-032 | GitLab (Milestone 2) |
+| **RF-55** | Pagamento do serviço | O tutor paga o serviço pela plataforma. | US-056, US-057 | GitLab (Milestone 2) |
+| **RF-56** | Repasse ao cuidador | O cuidador recebe o repasse ao concluir o serviço. | US-058, US-059 | GitLab (Milestone 2) |
+| **RF-57** | Comprovante de transação | Mostrar o comprovante de cada transação. | US-060, US-061 | GitLab (Milestone 2) |
+| **RF-58** | Estorno | Estornar o valor de um serviço cancelado. | US-062, US-063 | GitLab (Milestone 2) |
+| **RF-59** | Cobrança extra | O cuidador cobra um valor extra por dano durante o serviço, e o tutor pode contestar. | US-064, US-065 | GitLab (Milestone 2) |
+| **RF-60** | Histórico financeiro | Consultar e exportar o histórico financeiro. | US-066, US-067 | GitLab (Milestone 2) |
+| **RF-61** | Dados de recebimento | O cuidador cadastra os dados de recebimento. | US-033, US-034 | GitLab (Milestone 2) |
 
 ## Requisitos Não Funcionais
 
-Os requisitos RNF-001 a RNF-004 foram elicitados no Milestone 1. Os requisitos RNF-005 a RNF-008 vieram da modelagem do banco de dados e foram reescritos de forma verificável.
-
-| IDENTIFICADOR | NOME | DESCRIÇÃO | ORIGEM |
+| IDENTIFICADOR | NOME | DESCRIÇÃO | HISTÓRIAS |
 |:---|:---|:---|:---|
-| RNF-001 | Proteção dos dados pessoais | As senhas devem ser armazenadas com hash, e o tratamento de dados pessoais (CPF, CNPJ, e-mail e celular) deve seguir a LGPD (Lei nº 13.709/2018). | Entrevista (#19) |
-| RNF-002 | Controle de acesso por perfil | Cada funcionalidade só pode ser executada pelo perfil autorizado: o cliente acessa apenas as próprias reservas; o proprietário, apenas as próprias hospedagens e as reservas recebidas nelas; e o administrador, as funções de gestão da plataforma. | Entrevista (#39) |
-| RNF-003 | Integridade dos dados das reservas | O sistema não deve permitir duas reservas ativas para a mesma hospedagem em períodos sobrepostos. | Entrevista (#42) |
-| RNF-004 | Rastreabilidade das alterações | O sistema deve registrar as alterações relevantes, como mudanças na situação da reserva, com data, hora e usuário responsável. | Entrevista (#43) |
-| RNF-005 | Usabilidade | O usuário deve conseguir concluir uma reserva, a partir da página da hospedagem, em no máximo 5 passos. | Modelagem do BD |
-| RNF-006 | Desempenho | 95% das buscas de hospedagens devem retornar resultados em até 3 segundos. | Modelagem do BD |
-| RNF-007 | Compatibilidade | O sistema deve funcionar nas versões atuais do Chrome, Firefox, Edge e Safari, com layout responsivo para celulares, tablets e computadores. | Modelagem do BD |
-| RNF-008 | Normalização do banco de dados | O banco de dados deve seguir a 3ª Forma Normal. | Modelagem do BD |
-
-
-## Rastreabilidade com as versões anteriores
-
-Os requisitos atuais consolidam duas versões anteriores: a lista RF01–RF10, registrada nas issues do GitLab, e a lista RF01–RF18, do documento do banco de dados. A tabela a seguir indica onde cada requisito antigo está contemplado.
-
-| VERSÃO ANTERIOR | REQUISITO ANTIGO | REQUISITO ATUAL |
-|:---|:---|:---|
-| GitLab | RF01 – Cadastro e manutenção de usuários | RF-001 |
-| GitLab | RF02 – Autenticação | RF-002 |
-| GitLab | RF03 – Cadastro e manutenção de acomodações | RF-003 |
-| GitLab | RF04 – Consulta de acomodações | RF-004 |
-| GitLab | RF05 – Solicitação de reserva | RF-005 |
-| GitLab | RF06 – Ciclo da reserva | RF-006 |
-| GitLab | RF07 – Reservas do proprietário | RF-007 |
-| GitLab | RF08 – Reservas do cliente | RF-008 |
-| GitLab | RF09 – Cancelamento de reservas | RF-009 |
-| GitLab | RF10 – Avaliações | RF-010 |
-| Banco de dados | RF01 – Cadastrar usuário | RF-001 |
-| Banco de dados | RF02 – Autenticar (e-mail/senha ou Google) | RF-002 |
-| Banco de dados | RF03 – Recuperar senha | RF-002 |
-| Banco de dados | RF04 – Cadastrar e alterar endereço | RF-001 (usuário), RF-003 (hospedagem) |
-| Banco de dados | RF05 – Cadastrar hospedagem (fotos ordenadas e comodidades) | RF-003 |
-| Banco de dados | RF06 – Definir preços por período | RF-003 |
-| Banco de dados | RF07 – Publicar hospedagem | RF-003 |
-| Banco de dados | RF08 – Gerenciar cupons (ativar/desativar) | RF-013 |
-| Banco de dados | RF09 – Registrar preferências do cliente | RF-012 |
-| Banco de dados | RF10 – Consultar e buscar hospedagens | RF-004 |
-| Banco de dados | RF11 – Registrar reserva | RF-005 |
-| Banco de dados | RF12 – Aplicar cupom | RF-005 |
-| Banco de dados | RF13 – Registrar pagamento combinado | RF-011 |
-| Banco de dados | RF14 – Registrar avaliação | RF-010 |
-| Banco de dados | RF15 – Consultar reservas realizadas | RF-007, RF-008 |
-| Banco de dados | RF16 – Gerar relatórios | RF-014 |
-| Banco de dados | RF17 – Alterar dados cadastrais | RF-001 |
-| Banco de dados | RF18 – Excluir registros | RF-001, RF-003 |
-
+| **RNF-01** | Usabilidade mobile-first | Funcionar no navegador do celular, sem exigir app nativo. A decisão entre app nativo e site responsivo segue em aberto (sugestão da mentoria). | US-098, US-099 |
+| **RNF-02** | Identidade visual | Interface limpa. O protótipo usa roxo para o papel de tutor e verde para o de cuidador. | US-100, US-101 |
+| **RNF-03** | Geolocalização | Buscar pela geolocalização do navegador, calculando a distância dentro de um raio e ordenando por proximidade. | US-132, US-133 |
+| **RNF-04** | Chat em tempo real | Mensagens em tempo real (WebSockets ou polling otimizado). | US-134, US-135 |
+| **RNF-05** | Privacidade e LGPD | CPF, endereço exato e histórico de conversas criptografados no banco, expostos só com autorização no fechamento do serviço. | US-102, US-103 |
+| **RNF-06** | Segurança de pagamento | Tratar os dados de cartão com segurança e permitir pagar sem digitar o cartão de novo (US-068, US-069). | US-068, US-069 |
 
 ## Regras de Negócio
 
-| IDENTIFICADOR | REGRA |
-|:---|:---|
-| RN-001 | Um usuário acessa o sistema por e-mail e senha ou pela conta Google. |
-| RN-002 | Um usuário pode ter perfil de cliente, de proprietário ou os dois. |
-| RN-003 | Um usuário pode solicitar várias recuperações de senha; cada uma tem código próprio, prazo de validade e controle de uso. |
-| RN-004 | O proprietário deve informar CPF ou CNPJ. |
-| RN-005 | Um proprietário pode cadastrar várias hospedagens, e cada hospedagem pertence a um único proprietário. |
-| RN-006 | Cliente, proprietário e hospedagem possuem, cada um, um único endereço. Um endereço tem um único CEP, e um CEP pertence a uma única cidade. |
-| RN-007 | Uma hospedagem pode ter várias fotos, exibidas em ordem definida pelo proprietário. |
-| RN-008 | Uma hospedagem pode oferecer várias comodidades, e uma comodidade pode estar em várias hospedagens. |
-| RN-009 | Uma hospedagem pode ter vários períodos com preço por noite diferenciado. |
-| RN-010 | Toda hospedagem começa como rascunho e só aparece nas buscas depois de publicada pelo proprietário. |
-| RN-011 | Um cliente pode escolher várias preferências, e uma preferência pode ser escolhida por vários clientes. |
-| RN-012 | Uma reserva pertence a um único cliente e a uma única hospedagem; um cliente e uma hospedagem podem ter várias reservas. |
-| RN-013 | Não pode haver duas reservas ativas para a mesma hospedagem em períodos sobrepostos. |
-| RN-014 | O valor total da reserva é calculado pelo preço por noite de cada período, somado à taxa de limpeza e descontado o cupom. |
-| RN-015 | Uma reserva pode usar no máximo um cupom; um cupom tem código único, pode ser usado em várias reservas e precisa estar ativo e dentro da validade. |
-| RN-016 | Uma reserva pode ser paga com várias formas de pagamento combinadas. |
-| RN-017 | Cada reserva pode ter no máximo uma avaliação da hospedagem (feita pelo cliente) e uma avaliação do cliente (feita pelo proprietário), apenas após a hospedagem concluída. |
-| RN-018 | As notas das avaliações vão de 1 a 5. |
-
+| IDENTIFICADOR | REGRA | ONDE O BANCO GARANTE |
+|:---|:---|:---|
+| **RN02** | Aceite do termo de responsabilidade: para formalizar o serviço, tutor e cuidador precisam aceitar o termo (incidentes, danos ou fuga) antes da confirmação. | service_term_acceptances (imutável por trigger) |
+| **RN04** | Restrição de capacidade e saúde: só é possível solicitar o serviço se o pet for 100% compatível com os filtros do cuidador (espécie, porte, medicação, quantidade de animais). | caregiver_species, caregiver_sizes, caregiver_profiles, compat_block_attempts |
+| **RN05** | Política de banimento: usuários (CPF) com denúncias graves ou avaliações recorrentes de inadimplência ou maus-tratos são bloqueados. | reports, account_blocks, banned_cpfs |
+| **RN06** | Selo de profissional capacitado: cuidadores com formação técnica comprovada (ex.: Medicina Veterinária) recebem um selo, visível na busca. | badge_requests |
+| **RN07** | Cuidador e Tutor são fluxos de conta separados. Quem se cadastra como cuidador não solicita serviço pelo mesmo cadastro; para deixar o próprio pet com alguém, precisa de uma conta de Tutor à parte. | user_roles, users.active_role (ver pendência P2) |
+| **RN08** | O cadastro exige CPF, para dificultar que um usuário banido volte com outra conta. | users.cpf_hash (único), banned_cpf_attempts |
+| **RN11** | Avaliação baixa recorrente do tutor pode levar cuidadores a recusarem os pedidos dele, sem bloqueio automático. O bloqueio automático é só o da RN05. | tutor_reviews, tutor_review_tags |
 
 ## User Stories
 
-As 25 histórias de usuário foram elaboradas no Milestone 1 e estão registradas como issues no GitLab (US-001 a US-025). Cada história segue o formato "Como [perfil], quero [ação], para [benefício]" e tem critérios de aceitação no formato Dado / Quando / Então.
-
-### Resumo das histórias
-
-| ID | HISTÓRIA | PERFIL | REQUISITOS |
-|:---|:---|:---|:---|
-| US-001 | Cadastrar cliente | cliente | RF-001 |
-| US-002 | Cadastrar proprietário | proprietário | RF-001 |
-| US-003 | Atualizar dados cadastrais | usuário cadastrado | RF-001 |
-| US-004 | Entrar na plataforma | cliente ou proprietário cadastrado | RF-002 |
-| US-005 | Acessar funcionalidades conforme o perfil | usuário autenticado | RF-002, RNF-002 |
-| US-006 | Cadastrar acomodação | proprietário | RF-003 |
-| US-007 | Atualizar acomodação | proprietário | RF-003 |
-| US-008 | Adicionar e atualizar fotos | proprietário | RF-003 |
-| US-009 | Definir preço por período | proprietário | RF-003 |
-| US-010 | Informar disponibilidade da acomodação | proprietário | RF-003, RNF-003 |
-| US-011 | Pesquisar acomodações | cliente | RF-004 |
-| US-012 | Filtrar acomodações | cliente | RF-004 |
-| US-013 | Visualizar detalhes da acomodação | cliente | RF-004 |
-| US-014 | Solicitar reserva | cliente | RF-005 |
-| US-015 | Impedir reservas conflitantes | cliente | RF-005, RNF-003 |
-| US-016 | Acompanhar situação da reserva | cliente | RF-006, RF-008 |
-| US-017 | Atualizar situação da reserva | proprietário | RF-006, RF-007 |
-| US-018 | Consultar reservas das acomodações | proprietário | RF-007 |
-| US-019 | Consultar minhas reservas | cliente | RF-008 |
-| US-020 | Cancelar reserva | cliente | RF-009 |
-| US-021 | Avaliar hospedagem | cliente | RF-010 |
-| US-022 | Consultar avaliações | cliente | RF-004, RF-010 |
-| US-023 | Avaliar hóspede | proprietário | RF-010 |
-| US-024 | Restringir acesso aos dados pessoais | usuário da plataforma | RNF-001, RNF-002 |
-| US-025 | Registrar alterações | proprietário | RNF-004 |
-
-### US-001 — Cadastrar cliente
-
-**Como** cliente, **quero** criar uma conta na plataforma, **para** utilizar as funcionalidades disponíveis para clientes.
-
-**Requisitos relacionados:** RF-001
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou na tela de cadastro
-  Quando informo os dados obrigatórios válidos
-  Então minha conta de cliente é criada
-  E posso acessar as funcionalidades destinadas aos clientes
-
-Cenário 2
-  Dado que estou preenchendo o cadastro
-  Quando deixo um campo obrigatório sem preenchimento
-  Então o sistema informa o campo que precisa ser preenchido
-  E não conclui o cadastro
-```
-
-### US-002 — Cadastrar proprietário
-
-**Como** proprietário, **quero** criar uma conta na plataforma, **para** cadastrar e administrar minhas acomodações.
-
-**Requisitos relacionados:** RF-001
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou na tela de cadastro
-  Quando informo os dados obrigatórios válidos e seleciono o perfil de proprietário
-  Então minha conta de proprietário é criada
-  E posso acessar as funcionalidades destinadas ao proprietário
-
-Cenário 2
-  Dado que estou preenchendo o cadastro
-  Quando informo dados obrigatórios inválidos
-  Então o sistema informa os dados que precisam ser corrigidos
-  E não conclui o cadastro
-```
-
-### US-003 — Atualizar dados cadastrais
-
-**Como** usuário cadastrado, **quero** atualizar meus dados cadastrais, **para** manter minhas informações atualizadas.
-
-**Requisitos relacionados:** RF-001
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou autenticado
-  Quando altero meus dados cadastrais com informações válidas
-  Então os novos dados são salvos
-  E passam a ser apresentados no meu cadastro
-
-Cenário 2
-  Dado que estou editando meus dados
-  Quando informo dados inválidos
-  Então o sistema informa o problema
-  E não salva a alteração
-```
-
-### US-004 — Entrar na plataforma
-
-**Como** cliente ou proprietário cadastrado, **quero** entrar na minha conta, **para** acessar as funcionalidades disponíveis para meu perfil.
-
-**Requisitos relacionados:** RF-002
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma conta cadastrada
-  Quando informo minhas credenciais válidas
-  Então o sistema permite meu acesso
-  E apresenta as funcionalidades correspondentes ao meu perfil
-
-Cenário 2
-  Dado que estou na tela de login
-  Quando informo credenciais inválidas
-  Então o sistema informa que não foi possível realizar a autenticação
-  E não permite o acesso à conta
-```
-
-### US-005 — Acessar funcionalidades conforme o perfil
-
-**Como** usuário autenticado, **quero** acessar somente as funcionalidades permitidas para meu perfil, **para** utilizar o sistema de acordo com minhas permissões.
-
-**Requisitos relacionados:** RF-002, RNF-002
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou autenticado como proprietário
-  Quando acesso a plataforma
-  Então o sistema disponibiliza as funcionalidades destinadas ao proprietário
-
-Cenário 2
-  Dado que estou autenticado como cliente
-  Quando tento acessar uma funcionalidade exclusiva de proprietário
-  Então o sistema impede o acesso
-```
-
-### US-006 — Cadastrar acomodação
-
-**Como** proprietário, **quero** cadastrar uma acomodação, **para** disponibilizá-la para hospedagem.
-
-**Requisitos relacionados:** RF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou autenticado como proprietário
-  Quando cadastro uma acomodação com as informações obrigatórias válidas
-  Então a acomodação é registrada
-  E fica disponível conforme as regras definidas
-
-Cenário 2
-  Dado que estou cadastrando uma acomodação
-  Quando deixo uma informação obrigatória sem preenchimento
-  Então o sistema informa o campo que precisa ser preenchido
-  E não conclui o cadastro
-```
-
-### US-007 — Atualizar acomodação
-
-**Como** proprietário, **quero** alterar as informações da minha acomodação, **para** mantê-las atualizadas para os clientes.
-
-**Requisitos relacionados:** RF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma acomodação cadastrada
-  Quando altero suas informações com dados válidos
-  Então o sistema salva as alterações
-  E apresenta as informações atualizadas
-
-Cenário 2
-  Dado que estou alterando uma acomodação
-  Quando informo dados inválidos
-  Então o sistema informa o problema
-  E não salva a alteração
-```
-
-### US-008 — Adicionar e atualizar fotos
-
-**Como** proprietário, **quero** adicionar e atualizar fotos da minha acomodação, **para** apresentar o espaço aos clientes.
-
-**Requisitos relacionados:** RF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma acomodação cadastrada
-  Quando adiciono uma imagem aceita pelo sistema
-  Então a imagem fica vinculada à acomodação
-  E pode ser visualizada pelos clientes
-
-Cenário 2
-  Dado que estou adicionando uma imagem
-  Quando o arquivo não atende aos critérios aceitos pelo sistema
-  Então a imagem não é adicionada
-  E o sistema informa o problema
-```
-
-### US-009 — Definir preço por período
-
-**Como** proprietário, **quero** cadastrar e atualizar preços para diferentes períodos, **para** disponibilizar aos clientes os valores das hospedagens.
-
-**Requisitos relacionados:** RF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma acomodação cadastrada
-  Quando cadastro um preço para um período válido
-  Então o preço fica associado à acomodação e ao período informado
-
-Cenário 2
-  Dado que estou cadastrando ou alterando um preço
-  Quando informo um valor ou período inválido
-  Então o sistema informa o problema
-  E não salva a informação incorreta
-```
-
-### US-010 — Informar disponibilidade da acomodação
-
-**Como** proprietário, **quero** informar períodos disponíveis e indisponíveis da minha acomodação, **para** controlar quando ela poderá receber reservas.
-
-**Requisitos relacionados:** RF-003, RNF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma acomodação cadastrada
-  Quando informo um período como indisponível
-  Então o período passa a ser identificado como indisponível
-  E não pode ser utilizado para uma nova reserva
-
-Cenário 2
-  Dado que tento bloquear um período que possui uma situação conflitante
-  Quando confirmo o bloqueio
-  Então o sistema informa o conflito
-  E não realiza a alteração sem atender à regra definida
-```
-
-### US-011 — Pesquisar acomodações
-
-**Como** cliente, **quero** pesquisar acomodações considerando o período desejado, **para** encontrar opções disponíveis para minha hospedagem.
-
-**Requisitos relacionados:** RF-004
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existem acomodações disponíveis para o período informado
-  Quando realizo a pesquisa
-  Então o sistema apresenta as acomodações disponíveis
-
-Cenário 2
-  Dado que nenhuma acomodação está disponível no período informado
-  Quando realizo a pesquisa
-  Então o sistema informa que não foram encontradas acomodações disponíveis
-```
-
-### US-012 — Filtrar acomodações
-
-**Como** cliente, **quero** filtrar as acomodações utilizando características disponíveis, **para** encontrar opções compatíveis com minhas necessidades.
-
-**Requisitos relacionados:** RF-004
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existem várias acomodações disponíveis
-  Quando aplico um filtro disponível no sistema
-  Então o sistema apresenta somente as acomodações compatíveis
-
-Cenário 2
-  Dado que nenhuma acomodação atende ao filtro
-  Quando aplico o filtro
-  Então o sistema informa que nenhuma acomodação foi encontrada
-  E disponibiliza uma opção para remover o filtro
-```
-
-### US-013 — Visualizar detalhes da acomodação
-
-**Como** cliente, **quero** visualizar os detalhes de uma acomodação, **para** conhecer o local antes de solicitar uma reserva.
-
-**Requisitos relacionados:** RF-004
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que uma acomodação está disponível para consulta
-  Quando acesso seus detalhes
-  Então visualizo suas informações
-  E consigo consultar características, regras, fotos, preços e disponibilidade
-
-Cenário 2
-  Dado que uma acomodação não está disponível para novas reservas
-  Quando acesso seus detalhes
-  Então o sistema informa que ela não pode ser reservada
-```
-
-### US-014 — Solicitar reserva
-
-**Como** cliente, **quero** solicitar uma reserva informando o período desejado, **para** reservar uma acomodação disponível.
-
-**Requisitos relacionados:** RF-005
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que uma acomodação está disponível no período escolhido
-  Quando solicito a reserva
-  Então o sistema registra a solicitação
-  E associa a reserva ao cliente, à acomodação e ao período informado
-
-Cenário 2
-  Dado que o período escolhido não está disponível
-  Quando tento solicitar a reserva
-  Então o sistema recusa a solicitação
-  E informa que o período não está disponível
-```
-
-### US-015 — Impedir reservas conflitantes
-
-**Como** cliente, **quero** que o sistema impeça reservas conflitantes, **para** evitar que uma acomodação seja reservada por mais de um cliente no mesmo período.
-
-**Requisitos relacionados:** RF-005, RNF-003
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que uma acomodação possui uma reserva para determinado período
-  Quando solicito uma nova reserva para um período conflitante
-  Então o sistema impede o registro
-  E informa que a acomodação está indisponível
-
-Cenário 2
-  Dado que o período solicitado não possui conflito
-  Quando solicito a reserva
-  Então a solicitação pode prosseguir conforme o fluxo definido
-```
-
-### US-016 — Acompanhar situação da reserva
-
-**Como** cliente, **quero** acompanhar a situação da minha reserva, **para** saber em qual etapa está minha hospedagem.
-
-**Requisitos relacionados:** RF-006, RF-008
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma reserva registrada
-  Quando consulto seus dados
-  Então visualizo a situação atual da reserva
-
-Cenário 2
-  Dado que a reserva ainda não avançou para a próxima etapa
-  Quando consulto a reserva
-  Então o sistema apresenta somente a situação atual
-```
-
-### US-017 — Atualizar situação da reserva
-
-**Como** proprietário, **quero** atualizar a situação da reserva conforme as etapas permitidas, **para** manter o processo de hospedagem atualizado.
-
-**Requisitos relacionados:** RF-006, RF-007
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existe uma reserva em uma etapa que permite determinada alteração
-  Quando realizo a ação correspondente
-  Então o sistema atualiza a situação conforme o fluxo definido
-
-Cenário 2
-  Dado que tento realizar uma alteração não permitida para a situação atual
-  Quando solicito a alteração
-  Então o sistema recusa a operação
-  E mantém a situação anterior
-```
-
-### US-018 — Consultar reservas das acomodações
-
-**Como** proprietário, **quero** consultar as reservas das minhas acomodações, **para** acompanhar as hospedagens agendadas.
-
-**Requisitos relacionados:** RF-007
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existem reservas relacionadas às minhas acomodações
-  Quando acesso a consulta de reservas
-  Então visualizo as reservas correspondentes
-
-Cenário 2
-  Dado que não existem reservas relacionadas às minhas acomodações
-  Quando acesso a consulta
-  Então o sistema informa que não existem reservas registradas
-```
-
-### US-019 — Consultar minhas reservas
-
-**Como** cliente, **quero** consultar minhas reservas, **para** acompanhar minhas hospedagens e suas situações.
-
-**Requisitos relacionados:** RF-008
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo reservas registradas
-  Quando acesso minhas reservas
-  Então visualizo as reservas vinculadas à minha conta
-  E consigo identificar a situação de cada uma
-
-Cenário 2
-  Dado que não possuo reservas
-  Quando acesso a consulta
-  Então o sistema informa que não existem reservas registradas
-```
-
-### US-020 — Cancelar reserva
-
-**Como** cliente, **quero** cancelar uma reserva quando permitido, **para** desistir de uma hospedagem que não poderei realizar.
-
-**Requisitos relacionados:** RF-009
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que possuo uma reserva que pode ser cancelada conforme as regras definidas
-  Quando solicito o cancelamento
-  Então a reserva passa para a situação correspondente ao cancelamento
-  E o período fica disponível conforme as regras do sistema
-
-Cenário 2
-  Dado que a reserva não pode ser cancelada na situação atual
-  Quando solicito o cancelamento
-  Então o sistema recusa a operação
-  E informa o motivo
-```
-
-### US-021 — Avaliar hospedagem
-
-**Como** cliente, **quero** avaliar uma hospedagem realizada, **para** registrar minha experiência.
-
-**Requisitos relacionados:** RF-010
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que minha hospedagem foi concluída
-  Quando estou autorizado a realizar uma avaliação
-  E registro minha avaliação
-  Então ela fica associada à hospedagem correspondente
-
-Cenário 2
-  Dado que não estou autorizado a avaliar a hospedagem
-  Quando tento registrar uma avaliação
-  Então o sistema impede o registro
-  E informa o motivo
-```
-
-### US-022 — Consultar avaliações
-
-**Como** cliente, **quero** consultar as avaliações de uma acomodação, **para** conhecer a experiência de outros hóspedes.
-
-**Requisitos relacionados:** RF-004, RF-010
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existem avaliações disponíveis para uma acomodação
-  Quando acesso suas avaliações
-  Então visualizo as avaliações que tenho permissão para consultar
-
-Cenário 2
-  Dado que uma acomodação não possui avaliações
-  Quando acesso sua área de avaliações
-  Então o sistema informa que ainda não existem avaliações disponíveis
-```
-
-### US-023 — Avaliar hóspede
-
-**Como** proprietário, **quero** avaliar um hóspede após uma hospedagem, **para** registrar minha experiência como anfitrião.
-
-**Requisitos relacionados:** RF-010
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que a hospedagem foi concluída
-  E o proprietário está autorizado a avaliar o hóspede
-  Quando registro a avaliação
-  Então ela fica associada ao hóspede e à hospedagem correspondente
-
-Cenário 2
-  Dado que o proprietário não está autorizado a realizar a avaliação
-  Quando tenta registrar uma avaliação
-  Então o sistema impede o registro
-```
-
-### US-024 — Restringir acesso aos dados pessoais
-
-**Como** usuário da plataforma, **quero** que meus dados pessoais sejam acessíveis somente por usuários autorizados, **para** preservar a privacidade das minhas informações.
-
-**Requisitos relacionados:** RNF-001, RNF-002
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que estou autenticado e possuo permissão para acessar determinada informação
-  Quando solicito essa informação
-  Então o sistema permite o acesso conforme minha autorização
-
-Cenário 2
-  Dado que não possuo permissão para acessar determinada informação
-  Quando tento acessá-la
-  Então o sistema nega o acesso
-  E não apresenta os dados protegidos
-```
-
-### US-025 — Registrar alterações
-
-**Como** proprietário, **quero** que as alterações relevantes realizadas nas informações das minhas acomodações e reservas sejam registradas, **para** identificar o que foi alterado, por quem e quando.
-
-**Requisitos relacionados:** RNF-004
-
-**Critérios de aceitação:**
-
-```gherkin
-Cenário 1
-  Dado que existe uma informação com rastreabilidade definida
-  Quando realizo uma alteração nessa informação
-  Então o sistema registra a alteração realizada
-  E identifica o usuário responsável
-  E registra a data e hora da operação
-
-Cenário 2
-  Dado que realizo uma alteração em uma informação que possui rastreabilidade definida
-  Quando consulto o registro da alteração
-  Então consigo identificar o usuário responsável
-  E a data e hora da operação
-```
-
+São 135 histórias de usuário, duas por requisito, registradas como issues no GitLab no formato "RF-xx/US-yyy · título". Cada história segue o formato "Como [perfil], quero [ação], para [benefício]" e tem critérios de aceitação no formato Dado / Quando / Então.
+
+| ID | HISTÓRIA | REQUISITO |
+|:---|:---|:---|
+| US-001 | Criar minha conta na plataforma | RF-01 |
+| US-002 | Corrigir o cadastro sem recomeçar do zero | RF-01 |
+| US-003 | Escolher meu perfil já no cadastro | RF-02 |
+| US-004 | Atuar nos dois papéis com contas separadas | RF-02 |
+| US-005 | Entrar na conta com telefone e senha | RF-03 |
+| US-006 | Entrar pelo e-mail quando não lembro qual telefone usei | RF-03 |
+| US-007 | Redefinir a senha esquecida | RF-04 |
+| US-008 | Saber que o pedido de recuperação foi enviado | RF-04 |
+| US-009 | Encerrar minha sessão | RF-05 |
+| US-010 | Sair de todos os aparelhos de uma vez | RF-05 |
+| US-011 | Entender a plataforma antes de me cadastrar | RF-06 |
+| US-012 | Pular a apresentação quando já sei o que quero | RF-06 |
+| US-013 | Informar meu CPF no cadastro | RF-07 |
+| US-014 | Barrar novo cadastro de quem já foi banido | RF-07 |
+| US-015 | Definir meu valor por hora ou diária | RF-25 |
+| US-016 | Diferenciar preço por tipo de serviço | RF-25 |
+| US-017 | Publicar minha disponibilidade da semana | RF-26 |
+| US-018 | Repetir a mesma agenda toda semana | RF-26 |
+| US-019 | Limitar quantos animais recebo por vez | RF-27 |
+| US-020 | Revisar meus filtros quando recuso muitos pedidos | RF-27 |
+| US-021 | Editar as configurações do meu perfil | RF-30 |
+| US-022 | Desativar meu perfil temporariamente | RF-30 |
+| US-023 | Aceitar apenas os animais que sei cuidar | RF-31 |
+| US-024 | Descrever minha experiência com espécies incomuns | RF-31 |
+| US-025 | Oferecer passeio por hora e hospedagem por semana | RF-32 |
+| US-026 | Bloquear horários pontuais no meu dia | RF-32 |
+| US-027 | Pedir exatamente o serviço que preciso | RF-33 |
+| US-028 | Entender o que cada tipo de serviço inclui | RF-33 |
+| US-029 | Saber o custo total antes de confirmar | RF-34 |
+| US-030 | Recusar a busca/entrega e levar eu mesmo | RF-34 |
+| US-031 | Cadastrar minha forma de pagamento | RF-54 |
+| US-032 | Trocar a forma de pagamento padrão | RF-54 |
+| US-033 | Cadastrar meus dados de recebimento | RF-61 |
+| US-034 | Corrigir meus dados de recebimento | RF-61 |
+| US-035 | Solicitar o selo anexando minha comprovação | RF-28 |
+| US-036 | Acompanhar a análise do meu comprovante | RF-28 |
+| US-037 | Identificar quem tem preparo comprovado | RF-29 |
+| US-038 | Entender o que o selo significa | RF-29 |
+| US-039 | Conversar com o cuidador pelo chat interno | RF-35 |
+| US-040 | Conversar sem expor meu telefone pessoal | RF-35 |
+| US-041 | Encontrar uma conversa antiga | RF-35 |
+| US-042 | Solicitar hospedagem para o período da viagem | RF-36 |
+| US-043 | Rever o que estou pedindo antes de enviar | RF-36 |
+| US-044 | Decidir sobre cada pedido que recebo | RF-37 |
+| US-045 | Responder rápido sem perder o pedido de vista | RF-37 |
+| US-046 | Saber antes se meu pet será aceito | RF-38 |
+| US-047 | Entender exatamente o que impede meu pedido | RF-38 |
+| US-048 | Cancelar quando meus planos mudam | RF-39 |
+| US-049 | Explicar por que estou cancelando | RF-39 |
+| US-050 | Saber o que cada parte assume antes do serviço | RF-40 |
+| US-051 | Consultar os termos depois de aceitos | RF-40 |
+| US-052 | Não me deslocar por um combinado que não fechou | RF-41 |
+| US-053 | Saber o que falta para confirmar | RF-41 |
+| US-054 | Ver a tela de confirmação do serviço | RF-42 |
+| US-055 | Guardar os dados do combinado | RF-42 |
+| US-056 | Pagar o serviço pela plataforma | RF-55 |
+| US-057 | Saber que o valor está garantido antes de receber o pet | RF-55 |
+| US-058 | Receber o repasse ao concluir o serviço | RF-56 |
+| US-059 | Entender quanto foi descontado do meu valor | RF-56 |
+| US-060 | Acessar o comprovante da transação | RF-57 |
+| US-061 | Compartilhar o comprovante | RF-57 |
+| US-062 | Receber o estorno do serviço cancelado | RF-58 |
+| US-063 | Acompanhar até o dinheiro voltar | RF-58 |
+| US-064 | Cobrar por um dano causado durante a hospedagem | RF-59 |
+| US-065 | Contestar uma cobrança que considero indevida | RF-59 |
+| US-066 | Consultar meu histórico financeiro | RF-60 |
+| US-067 | Exportar meu histórico financeiro | RF-60 |
+| US-068 | Ter meu cartão tratado com segurança | RNF-06 |
+| US-069 | Pagar sem digitar o cartão de novo | RNF-06 |
+| US-070 | Cadastrar meu pet | RF-14 |
+| US-071 | Cadastrar meu primeiro pet para poder buscar | RF-14 |
+| US-072 | Ver a lista dos meus pets | RF-15 |
+| US-073 | Distinguir meus pets rapidamente no card | RF-15 |
+| US-074 | Conferir os dados do pet sem perder o contexto | RF-16 |
+| US-075 | Ver alergias e medicação em destaque no detalhe | RF-16 |
+| US-076 | Editar os dados do meu pet | RF-17 |
+| US-077 | Saber quando alterei os dados pela última vez | RF-17 |
+| US-078 | Tirar da lista um pet que não é mais meu | RF-18 |
+| US-079 | Confirmar a remoção antes de perder o cadastro | RF-18 |
+| US-080 | Declarar o óbito do meu pet | RF-19 |
+| US-081 | Consultar o perfil arquivado quando quiser | RF-19 |
+| US-082 | Avaliar o cuidador após o serviço | RF-43 |
+| US-083 | Avaliar sem escrever comentário | RF-43 |
+| US-084 | Avaliar como foi lidar com o tutor e o pet | RF-44 |
+| US-085 | Avaliar o pet separado do tutor | RF-44 |
+| US-086 | Sinalizar problemas objetivos com o tutor | RF-45 |
+| US-087 | Marcar mais de um problema no mesmo atendimento | RF-45 |
+| US-088 | Julgar se a reputação é consistente | RF-46 |
+| US-089 | Ver como a nota evoluiu | RF-46 |
+| US-090 | Contar ao tutor como o pet passou | RF-47 |
+| US-091 | Enviar foto junto com o retorno | RF-47 |
+| US-092 | Ver meus pets e solicitações na tela inicial | RF-48 |
+| US-093 | Ver primeiro o que exige ação minha | RF-48 |
+| US-094 | Ver minha agenda do dia | RF-49 |
+| US-095 | Navegar entre os dias da agenda | RF-49 |
+| US-096 | Não perder uma resposta importante | RF-50 |
+| US-097 | Escolher sobre o que quero ser avisado | RF-50 |
+| US-098 | Usar a plataforma pelo celular | RNF-01 |
+| US-099 | Usar o app com uma mão só | RNF-01 |
+| US-100 | Ler as telas com contraste adequado | RNF-02 |
+| US-101 | Reconhecer a plataforma pela aparência | RNF-02 |
+| US-102 | Ter meus dados sensíveis protegidos | RNF-05 |
+| US-103 | Pedir a exclusão dos meus dados | RNF-05 |
+| US-104 | Conferir meus dados de cadastro | RF-08 |
+| US-105 | Confirmar qual tipo de conta eu tenho | RF-08 |
+| US-106 | Manter meu contato atualizado | RF-09 |
+| US-107 | Ser avisada quando meu novo e-mail já está em uso | RF-09 |
+| US-108 | Colocar uma foto que me identifique | RF-10 |
+| US-109 | Remover minha foto sem colocar outra | RF-10 |
+| US-110 | Trocar minha senha por segurança | RF-11 |
+| US-111 | Ser avisado se a nova senha é fraca demais | RF-11 |
+| US-112 | Encerrar minha conta e sair da plataforma | RF-12 |
+| US-113 | Entender o que perco ao excluir a conta | RF-12 |
+| US-114 | Informar meu endereço de referência | RF-13 |
+| US-115 | Ajustar meu endereço quando eu mudo de bairro | RF-13 |
+| US-116 | Encontrar quem atende nas datas da minha viagem | RF-20 |
+| US-117 | Buscar sem saber a data exata do retorno | RF-20 |
+| US-118 | Ver os cuidadores ordenados por proximidade | RF-21 |
+| US-119 | Definir até onde estou disposto a ir | RF-21 |
+| US-120 | Ver só quem pode receber o meu pet | RF-22 |
+| US-121 | Trocar de pet sem refazer a busca | RF-22 |
+| US-122 | Comparar opções sem abrir cada perfil | RF-23 |
+| US-123 | Saber se o cuidador costuma responder | RF-23 |
+| US-124 | Abrir o perfil completo do cuidador | RF-24 |
+| US-125 | Ler os comentários, não só a nota | RF-24 |
+| US-126 | Denunciar uma conduta que coloca animais em risco | RF-51 |
+| US-127 | Anexar evidência à denúncia | RF-51 |
+| US-128 | Manter fora quem coloca animais em risco | RF-52 |
+| US-129 | Saber o que acontece com meus serviços em andamento | RF-52 |
+| US-130 | Revelar meu endereço só a quem vai buscar meu pet | RF-53 |
+| US-131 | Consultar quem acessou meus dados | RF-53 |
+| US-132 | Buscar mesmo sem liberar minha localização | RNF-03 |
+| US-133 | Ajustar minha referência quando estou fora de casa | RNF-03 |
+| US-134 | Receber as mensagens em tempo real | RNF-04 |
+| US-135 | Saber se a outra pessoa recebeu | RNF-04 |
 
 ## Pendências de consistência com o banco de dados
 
-Os itens a seguir foram identificados ao comparar os requisitos com o [Dicionário de Dados](#dicionário-de-dados) e devem ser resolvidos na próxima revisão do banco:
+Pontos em que os requisitos e o banco v5 não dizem a mesma coisa. Precisam de decisão do grupo com o cliente.
 
-| # | PENDÊNCIA | REQUISITOS AFETADOS |
-|:---|:---|:---|
-| 1 | Resolvida: a tabela RESERVA recebeu o campo RESE_DS_STATUS (PENDENTE, CONFIRMADA, CANCELADA e CONCLUIDA) ([issue #73](https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto5/-/issues/73)). | RF-006, RF-007, RF-008, RF-009 |
-| 2 | Não há tabela de log para registrar as alterações relevantes com data, hora e usuário responsável. | RNF-004 |
-| 3 | O campo `USUA_DS_TIPO` guarda um único perfil, mas a regra permite que o mesmo usuário seja cliente e proprietário. | RF-001, RN-002 |
-| 4 | O perfil de administrador não está previsto no banco (`USUA_DS_TIPO` aceita apenas cliente ou proprietário). Perfil fora do escopo desta versão. | RF-013, RF-014, RNF-002 |
-| 5 | Resolvida: o grupo decidiu não implementar o bloqueio manual de datas; a disponibilidade depende das reservas. | RF-003, RF-005 |
+| ID | PENDÊNCIA | REQUISITOS | O QUE O BANCO V5 FAZ |
+|:---|:---|:---|:---|
+| P1 | Pagamento pela plataforma | RF-54 a RF-61, RNF-06, US-031 a US-069 (parte) | Não tem tabelas de pagamento, repasse, estorno, cobrança extra nem dados de recebimento. Nos slides da Milestone 2, o pagamento foi definido como combinado direto no chat, fora da plataforma. Os RF de pagamento precisam ser retirados ou marcados como fora do escopo. |
+| P2 | Contas separadas para tutor e cuidador | RN07, RF-02, US-004 | Usa uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF. |
+| P3 | Taxa de busca e entrega | RF-34, US-029 | `caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` existem, mas não há coluna de taxa. O valor fica só em `total_amount_cents`. |
+| P4 | Política de cancelamento | RF-39, US-048, US-049 | Guarda quem cancelou, quando e o motivo, mas não há tabela de política (prazos e percentuais). |
+| P5 | RF-43 duplicado no PM Canvas | RF-43 | O Canvas tem duas linhas RF43. O GitLab usa RF-43 só para a avaliação do cuidador; a avaliação mútua ficou em RF-43 e RF-44. |
+
+[ [INÍCIO](#projeto-de-software) ]
 
 
 # Prototipagem
 
-O protótipo das telas foi desenvolvido no Figma: [HERA — Protótipo](https://www.figma.com/design/Ap64svSqPkcBFoPZL0mJrf/Fabrica-I?node-id=0-1&p=f&t=wRyGjbrLVNiPLK7Z-0)
+O protótipo navegável está no Figma: [Wagtail — Petsitter Flow](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow). As telas são mobile (393×852), com roxo para o papel de tutor e verde para o de cuidador. A página "FLUXO COMPLETO · MILESTONE 2" reúne o fluxo principal, e as páginas "Site Map · Fluxo principal" e "Site Map · Modelo do professor" trazem o mapa do site.
 
-## Site map
-
-![Site map do HERA](img/wireframes/site_map.png)
-
-O site map foi revisado no Milestone 3 para refletir os casos de uso finais: inclusão de Recuperar senha (RF-002), Pagamento (RF-011), Reservas recebidas (UC-07/UC-08) e Avaliar hóspede (UC-10), e troca de "Calendário" por "Calendário e preços" (UC-02).
-
-O sistema está organizado em quatro áreas, a partir da página inicial (Home):
-
-| ÁREA | PÁGINAS | QUEM ACESSA |
-|:---|:---|:---|
-| Área pública | Início, Explorar, Login, Cadastro e Recuperar senha | Qualquer visitante, sem login |
-| Sistema | Notificações, Galeria, Segurança e Configurações | Usuário autenticado (cliente ou proprietário) |
-| Área do cliente | Acomodações, Reservas, Pagamento, Contrato, Avaliações e Meu perfil | Cliente autenticado |
-| Área do proprietário | Dashboard, Acomodações, Calendário e preços, Reservas recebidas, Avaliar hóspede, Contrato, Financeiro e Relatórios | Proprietário autenticado |
-
-O acesso a cada área segue o perfil do usuário (RNF-002): o visitante só navega pela área pública e precisa entrar para reservar, e o cliente não acessa a área do proprietário.
-
-## Wireframes
-
-Os wireframes foram elaborados no Figma e orientaram a criação do protótipo de alta fidelidade.
-
-### Home
-
-![Home](img/wireframes/01_home.png)
-
-### Login
-
-![Login](img/wireframes/02_login.png)
-
-### Tipo de conta
-
-![Tipo de conta](img/wireframes/03_tipo_de_conta.png)
-
-### Cadastro de cliente
-
-![Cadastro de cliente](img/wireframes/04_cadastro_cliente.png)
-
-### Detalhe da hospedagem
-
-![Detalhe da hospedagem](img/wireframes/05_detalhe_hospedagem.png)
-
-### Reserva – data
-
-![Reserva – data](img/wireframes/06_reserva_data.png)
-
-### Reserva – pagamento
-
-![Reserva – pagamento](img/wireframes/07_reserva_pagamento.png)
-
-### Reserva confirmada
-
-![Reserva confirmada](img/wireframes/08_reserva_confirmada.png)
-
-### Avaliar hospedagem
-
-![Avaliar hospedagem](img/wireframes/09_avaliar_hospedagem.png)
-
-### Painel do proprietário
-
-![Painel do proprietário](img/wireframes/10_painel_proprietario.png)
-
-### Cadastrar hospedagem
-
-![Cadastrar hospedagem](img/wireframes/11_cadastrar_hospedagem.png)
-
-### Calendário e preços
-
-![Calendário e preços](img/wireframes/12_calendario.png)
-
-## Fluxo Completo Protótipo
-
-As telas a seguir compõem o protótipo de alta fidelidade, organizadas por área do sistema.
-
-### Área pública e acesso
-
-#### Home
-
-![Home](img/prototipo/01_home.png)
-
-#### Login
-
-![Login](img/prototipo/02_login.png)
-
-#### Tipo de conta
-
-![Tipo de conta](img/prototipo/03_tipo_de_conta.png)
-
-#### Cadastro cliente
-
-![Cadastro cliente](img/prototipo/04_cadastro_cliente.png)
-
-#### Home logado
-
-![Home logado](img/prototipo/15_home_logado.png)
-
-#### Personalização
-
-![Personalização](img/prototipo/16_personalizacao.png)
-
-#### Cadastro proprietário 1
-
-![Cadastro proprietário 1](img/prototipo/17_cadastro_proprietario_1.png)
-
-#### Cadastro cliente 2
-
-![Cadastro cliente 2](img/prototipo/18_cadastro_cliente_2.png)
-
-#### Cadastro proprietário 2
-
-![Cadastro proprietário 2](img/prototipo/19_cadastro_proprietario_2.png)
-
-#### Recuperar senha 1
-
-![Recuperar senha 1](img/prototipo/37_recuperar_senha_1.png)
-
-#### Recuperar senha 2
-
-![Recuperar senha 2](img/prototipo/38_recuperar_senha_2.png)
-
-#### Recuperar senha 3
-
-![Recuperar senha 3](img/prototipo/39_recuperar_senha_3.png)
-
-#### Visitante não logado
-
-![Visitante não logado](img/prototipo/40_visitante_nao_logado.png)
-
-#### Login perfil
-
-![Login perfil](img/prototipo/43_login_perfil.png)
-
-### Hospedagens
-
-#### Detalhe hospedagem
-
-![Detalhe hospedagem](img/prototipo/05_detalhe_hospedagem.png)
-
-#### Bloco avaliações comodidades
-
-![Bloco avaliações comodidades](img/prototipo/20_bloco_avaliacoes_comodidades.png)
-
-#### Detalhe hospedagem logado
-
-![Detalhe hospedagem logado](img/prototipo/21_detalhe_hospedagem_logado.png)
-
-#### Hospedagem logado
-
-![Hospedagem logado](img/prototipo/22_hospedagem_logado.png)
-
-#### Hospedagem sem login
-
-![Hospedagem sem login](img/prototipo/23_hospedagem_sem_login.png)
-
-#### Detalhe hospedagem visitante
-
-![Detalhe hospedagem visitante](img/prototipo/42_detalhe_hospedagem_visitante.png)
-
-### Reserva
-
-#### Reserva data
-
-![Reserva data](img/prototipo/06_reserva_data.png)
-
-#### Reserva cálculo
-
-![Reserva cálculo](img/prototipo/28_reserva_calculo.png)
-
-#### Reserva contrato
-
-![Reserva contrato](img/prototipo/29_reserva_contrato.png)
-
-#### Reserva pagamento
-
-![Reserva pagamento](img/prototipo/07_reserva_pagamento.png)
-
-#### Reserva confirmada
-
-![Reserva confirmada](img/prototipo/08_reserva_confirmada.png)
-
-#### Check in
-
-![Check in](img/prototipo/34_check_in.png)
-
-#### Estadia em andamento
-
-![Estadia em andamento](img/prototipo/36_estadia_em_andamento.png)
-
-#### Check out
-
-![Check out](img/prototipo/35_check_out.png)
-
-#### Avaliar hospedagem
-
-![Avaliar hospedagem](img/prototipo/09_avaliar_hospedagem.png)
-
-### Minha conta (cliente)
-
-#### Minha conta perfil
-
-![Minha conta perfil](img/prototipo/25_minha_conta_perfil.png)
-
-#### Editar perfil
-
-![Editar perfil](img/prototipo/26_editar_perfil.png)
-
-#### Editar endereço
-
-![Editar endereço](img/prototipo/27_editar_endereco.png)
-
-#### Configurações conta
-
-![Configurações conta](img/prototipo/44_configuracoes_conta.png)
-
-### Área do proprietário
-
-#### Painel proprietário
-
-![Painel proprietário](img/prototipo/10_painel_proprietario.png)
-
-#### Gerenciar hospedagens
-
-![Gerenciar hospedagens](img/prototipo/24_gerenciar_hospedagens.png)
-
-#### Cadastrar hospedagem
-
-![Cadastrar hospedagem](img/prototipo/11_cadastrar_hospedagem.png)
-
-#### Editar hospedagem
-
-![Editar hospedagem](img/prototipo/41_editar_hospedagem.png)
-
-#### Calendário
-
-![Calendário](img/prototipo/12_calendario.png)
-
-#### Meu perfil proprietário
-
-![Meu perfil proprietário](img/prototipo/13_meu_perfil_proprietario.png)
-
-#### Meu perfil proprietário curto
-
-![Meu perfil proprietário curto](img/prototipo/14_meu_perfil_proprietario_curto.png)
-
-### Estados do sistema
-
-#### Estado erro
-
-![Estado erro](img/prototipo/30_estado_erro.png)
-
-#### Estado acesso bloqueado
-
-![Estado acesso bloqueado](img/prototipo/31_estado_acesso_bloqueado.png)
-
-#### Estado visitante não logado
-
-![Estado visitante não logado](img/prototipo/32_estado_visitante_nao_logado.png)
-
-#### Estado painel normal
-
-![Estado painel normal](img/prototipo/33_estado_painel_normal.png)
-
+Mais detalhes em [PROTOTIPO/README.md](PROTOTIPO/README.md).
 
 [ [INÍCIO](#projeto-de-software) ]
+
 
 # Modelo Lógico do Banco de Dados
 
-O banco de dados (MySQL) é composto por 20 tabelas, organizadas em quatro grupos:
+Banco `petssiter`, MySQL 8.0+, versão **v5**: **54 tabelas, 99 chaves estrangeiras e 21 triggers**. Script: [arquivos/petssiter_v5.sql](arquivos/petssiter_v5.sql).
 
-* **Usuários:** `usuarios`, `cliente`, `proprietario`, `recuperacao_senha`, `preferencia` e `cliente_preferencia`.
-* **Endereço:** `endereco`, `endereco_cep` e `endereco_cidade`.
-* **Acomodações:** `cadastro_hospedagem`, `foto_hospedagem`, `comodidades`, `hospedagem_comodidades` e `preco_periodo`.
-* **Reservas:** `reserva`, `cupom`, `pagamento`, `reserva_pagamento`, `avaliacao_hospedagem` e `avaliacao_cliente`.
+Em relação à Milestone 2 (56 tabelas e 104 FKs), saíram `service_fee_changes` e `extra_charges`, porque o pagamento passou a ser combinado fora da plataforma (pendência P1).
 
-![Modelo lógico do banco de dados](img/modelo_logico_bd.png)
+Os diagramas seguem a notação de engenharia de informação (pé de galinha), no estilo do Astah. Os arquivos SVG estão em [MODELAGEM/BANCO](MODELAGEM/BANCO).
 
-Script de criação do banco: [GESTAO_HOSPEDAGEM.sql](arquivos/GESTAO_HOSPEDAGEM.sql)
+### Visão geral (só chaves)
 
-Dados de exemplo para demonstração, a executar depois do script de criação: [GESTAO_HOSPEDAGEM_dados_exemplo.sql](arquivos/GESTAO_HOSPEDAGEM_dados_exemplo.sql). Todos os dados são fictícios e preenchem as 20 tabelas: 2 proprietários, 4 clientes, 4 hospedagens e 5 reservas que cobrem os quatro status, com avaliações nas reservas concluídas.
+![Modelo lógico completo](img/modelo_logico/modelo_logico_bd.png)
 
-Dicionário de dados completo (tipo, nulo, padrão e chaves de cada campo): [dicionario_de_dados.md](banco_de_dados/dicionario_de_dados.md)
+### Conta, acesso e termos
 
-A tabela `RESERVA` tem o campo `RESE_DS_STATUS` (situação da reserva), com valor padrão `'PENDENTE'` e valores restritos a `PENDENTE`, `CONFIRMADA`, `CANCELADA` e `CONCLUIDA` ([issue #73](https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto5/-/issues/73)).
+![Modelo lógico: conta, acesso e termos](img/modelo_logico/modelo_logico_conta.png)
 
-Modelo editável (MySQL Workbench): [modelo_logico.mwb](arquivos/modelo_logico.mwb)
+### Pets do tutor
+
+![Modelo lógico: pets](img/modelo_logico/modelo_logico_pets.png)
+
+### Cuidador e oferta de serviço
+
+![Modelo lógico: cuidador](img/modelo_logico/modelo_logico_cuidador.png)
+
+### Serviço e chat
+
+![Modelo lógico: serviço e chat](img/modelo_logico/modelo_logico_servico.png)
+
+### Avaliações
+
+![Modelo lógico: avaliações](img/modelo_logico/modelo_logico_avaliacao.png)
+
+### Moderação, disputas e notificações
+
+![Modelo lógico: moderação](img/modelo_logico/modelo_logico_moderacao.png)
 
 ## Dicionário de Dados
 
-### USUARIOS
+O dicionário completo, com as 54 tabelas, tipos, nulidade, padrão, chaves e descrição de cada coluna, está em [banco_de_dados/dicionario_de_dados.md](banco_de_dados/dicionario_de_dados.md).
 
-Contas de acesso à plataforma. Cada usuário pode ter um perfil de cliente e/ou de proprietário.
+## Triggers
 
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `USUA_ID_USUARIO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do usuário |
-| `USUA_DS_EMAIL` | VARCHAR(150) | UNIQUE | NOT NULL | E-mail de acesso do usuário |
-| `USUA_DS_SENHA` | VARCHAR(255) | Simples | NULL | Senha criptografada (hash). Fica vazia quando o acesso é pela conta Google |
-| `USUA_ID_GOOGLE` | VARCHAR(255) | UNIQUE | NULL | Identificador da conta Google vinculada |
-| `USUA_DS_TIPO` | VARCHAR(12) | Simples | NOT NULL | Tipo de usuário (cliente ou proprietário) |
-
-### RECUPERACAO_SENHA
-
-Solicitações de recuperação de senha. Cada solicitação gera um código próprio, com prazo de validade e uso único.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `RESN_ID_RECUPERACAO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da solicitação de recuperação |
-| `FK_USUA_ID_USUARIO` | INT | FK | NOT NULL | Usuário que solicitou a recuperação (USUARIOS) |
-| `RESN_DS_CODIGO` | VARCHAR(5) | Simples | NOT NULL | Código de verificação enviado ao e-mail |
-| `RESN_DT_EXPIRAR` | DATETIME | Simples | NOT NULL | Data e hora em que o código expira |
-| `RESN_LG_USADO` | TINYINT(1) | Simples | NOT NULL, DEFAULT 0 | Indica se o código já foi usado (0 = não, 1 = sim) |
-
-### CLIENTE
-
-Dados pessoais do perfil de cliente (hóspede).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `CLIE_ID_CLIENTE` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do cliente |
-| `FK_USUA_ID_USUARIO` | INT | FK / UNIQUE | NOT NULL | Conta de usuário do cliente (USUARIOS). Um usuário tem no máximo um perfil de cliente |
-| `CLIE_NM_COMPLETO` | VARCHAR(150) | Simples | NOT NULL | Nome completo do cliente |
-| `CLIE_NR_CPF` | VARCHAR(14) | UNIQUE | NOT NULL | CPF do cliente |
-| `CLIE_DT_NASCIMENTO` | DATE | Simples | NOT NULL | Data de nascimento do cliente |
-| `CLIE_DS_CELULAR` | VARCHAR(12) | Simples | NOT NULL | Número de celular do cliente |
-| `FK_ENDE_ID_ENDERECO` | INT | FK | NOT NULL | Endereço do cliente (ENDERECO) |
-
-### PROPRIETARIO
-
-Dados do perfil de proprietário, pessoa física (CPF) ou jurídica (CNPJ).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `PROP_ID_PROPRIETARIO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do proprietário |
-| `FK_USUA_ID_USUARIO` | INT | FK / UNIQUE | NOT NULL | Conta de usuário do proprietário (USUARIOS). Um usuário tem no máximo um perfil de proprietário |
-| `PROP_NR_CPF` | VARCHAR(14) | UNIQUE | NULL | CPF do proprietário pessoa física. Deve ser informado o CPF ou o CNPJ (regra da aplicação, o banco não exige) |
-| `PROP_NR_CNPJ` | VARCHAR(18) | UNIQUE | NULL | CNPJ do proprietário pessoa jurídica. Deve ser informado o CPF ou o CNPJ (regra da aplicação, o banco não exige) |
-| `PROP_NM_COMPLETO` | VARCHAR(255) | Simples | NOT NULL | Nome completo ou razão social do proprietário |
-| `PROP_DS_CELULAR` | VARCHAR(12) | Simples | NOT NULL | Número de celular do proprietário |
-| `FK_ENDE_ID_ENDERECO` | INT | FK | NOT NULL | Endereço do proprietário (ENDERECO) |
-
-### PREFERENCIA
-
-Lista de preferências de hospedagem que o cliente pode escolher (ex.: praia, pet friendly).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `PREF_ID_PREFERENCIA` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da preferência |
-| `PREF_NM_PREFERENCIA` | VARCHAR(50) | Simples | NOT NULL | Nome da preferência |
-
-### CLIENTE_PREFERENCIA
-
-Associação entre clientes e preferências (relacionamento N:N).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `FK_CLIE_ID_CLIENTE` | INT | PK / FK | NOT NULL | Cliente que escolheu a preferência (CLIENTE) |
-| `FK_PREF_ID_PREFERENCIA` | INT | PK / FK | NOT NULL | Preferência escolhida pelo cliente (PREFERENCIA) |
-
-### ENDERECO_CIDADE
-
-Cidades e seus estados.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `ENCI_ID_CIDADE` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da cidade |
-| `ENCI_NM_CIDADE` | VARCHAR(100) | Simples | NOT NULL | Nome da cidade |
-| `ENCI_SG_ESTADO` | CHAR(2) | Simples | NOT NULL | Sigla do estado (UF) |
-
-### ENDERECO_CEP
-
-CEPs cadastrados. Cada CEP pertence a uma única cidade.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `ENCE_ID_CEP` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do CEP |
-| `ENCE_NR_CEP` | VARCHAR(8) | UNIQUE | NOT NULL | Número do CEP, somente dígitos |
-| `FK_ENCI_ID_CIDADE` | INT | FK | NOT NULL | Cidade do CEP (ENDERECO_CIDADE) |
-
-### ENDERECO
-
-Endereços de clientes, proprietários e hospedagens.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `ENDE_ID_ENDERECO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do endereço |
-| `ENDE_NR_ENDERECO` | VARCHAR(10) | Simples | NULL | Número do imóvel. Fica vazio quando o endereço não tem número (s/n) |
-| `ENDE_DS_COMPLEMENTO` | VARCHAR(100) | Simples | NULL | Complemento do endereço (apartamento, bloco etc.) |
-| `FK_ENCE_ID_CEP` | INT | FK | NOT NULL | CEP do endereço (ENDERECO_CEP) |
-| `ENDE_DS_BAIRRO` | VARCHAR(100) | Simples | NOT NULL | Bairro do endereço |
-| `ENDE_DS_LOGRADOURO` | VARCHAR(100) | Simples | NOT NULL | Logradouro (rua, avenida etc.) |
-
-### CADASTRO_HOSPEDAGEM
-
-Hospedagens cadastradas pelos proprietários. Toda hospedagem começa como rascunho até ser publicada.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `CAHO_ID_HOSPEDAGEM` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da hospedagem |
-| `FK_PROP_ID_PROPRIETARIO` | INT | FK | NOT NULL | Proprietário da hospedagem (PROPRIETARIO) |
-| `CAHO_NM_HOSPEDAGEM` | VARCHAR(100) | Simples | NOT NULL | Nome da hospedagem exibido no anúncio |
-| `CAHO_DS_IMOVEL` | VARCHAR(255) | Simples | NULL | Descrição do imóvel |
-| `CAHO_TP_IMOVEL` | VARCHAR(30) | Simples | NOT NULL | Tipo de imóvel (casa, apartamento, chalé, pousada etc.) |
-| `CAHO_NR_CAPACIDADE` | INT | Simples | NULL | Número máximo de hóspedes |
-| `CAHO_NR_AREA` | DECIMAL(7,2) | Simples | NULL | Área do imóvel, em m² |
-| `CAHO_HR_CHECKIN` | TIME | Simples | NOT NULL | Horário de check-in |
-| `CAHO_HR_CHECKOUT` | TIME | Simples | NOT NULL | Horário de check-out |
-| `CAHO_NR_ANTECEDENCIA` | INT | Simples | NOT NULL | Antecedência mínima para reservar, em dias |
-| `CAHO_NR_ESTADIA_MINIMA` | INT | Simples | NOT NULL | Número mínimo de noites por reserva |
-| `CAHO_LG_FUMANTES` | TINYINT(1) | Simples | NOT NULL, DEFAULT 0 | Indica se é permitido fumar (0 = não, 1 = sim) |
-| `CAHO_LG_FESTAS` | TINYINT(1) | Simples | NOT NULL, DEFAULT 0 | Indica se são permitidas festas (0 = não, 1 = sim) |
-| `CAHO_VL_DIARIA` | DECIMAL(10,2) | Simples | NOT NULL | Valor padrão da diária |
-| `CAHO_VL_FIM_SEMANA` | DECIMAL(10,2) | Simples | NULL | Valor da diária nos fins de semana |
-| `CAHO_VL_LIMPEZA` | DECIMAL(10,2) | Simples | NULL, DEFAULT 0.00 | Taxa de limpeza cobrada por reserva |
-| `CAHO_DS_STATUS` | VARCHAR(20) | Simples | NOT NULL, DEFAULT 'RASCUNHO' | Situação da hospedagem (RASCUNHO ou PUBLICADA; valores não restringidos no banco) |
-| `FK_ENDE_ID_ENDERECO` | INT | FK / UNIQUE | NOT NULL | Endereço da hospedagem (ENDERECO). Cada endereço pertence a uma única hospedagem |
-
-### FOTO_HOSPEDAGEM
-
-Fotos das hospedagens, exibidas na ordem definida pelo proprietário.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `FOHO_ID_FOTO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da foto |
-| `FK_CAHO_ID_HOSPEDAGEM` | INT | FK | NOT NULL | Hospedagem da foto (CADASTRO_HOSPEDAGEM) |
-| `FOHO_DS_CAMINHO` | VARCHAR(255) | Simples | NOT NULL | Caminho ou URL do arquivo da foto |
-| `FOHO_NR_ORDEM` | INT | Simples | NOT NULL | Posição da foto na galeria |
-
-### COMODIDADES
-
-Lista de comodidades que uma hospedagem pode oferecer (ex.: Wi-Fi, piscina).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `COMO_ID_COMODIDADES` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da comodidade |
-| `COMO_NM_COMODIDADE` | VARCHAR(50) | UNIQUE | NOT NULL | Nome da comodidade |
-
-### HOSPEDAGEM_COMODIDADES
-
-Associação entre hospedagens e comodidades (relacionamento N:N).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `FK_COMO_ID_COMODIDADES` | INT | PK / FK | NOT NULL | Comodidade oferecida (COMODIDADES) |
-| `FK_CAHO_ID_HOSPEDAGEM` | INT | PK / FK | NOT NULL | Hospedagem que oferece a comodidade (CADASTRO_HOSPEDAGEM) |
-
-### PRECO_PERIODO
-
-Preços por noite diferenciados por período (ex.: alta temporada, feriados).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `PRPE_ID_PERIODO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do período |
-| `FK_CAHO_ID_HOSPEDAGEM` | INT | FK | NOT NULL | Hospedagem a que o preço se aplica (CADASTRO_HOSPEDAGEM) |
-| `PRPE_DT_INICIO` | DATE | Simples | NOT NULL | Data de início do período |
-| `PRPE_DT_FIM` | DATE | Simples | NOT NULL | Data de fim do período |
-| `PRPE_DS_TIPO` | VARCHAR(30) | Simples | NOT NULL | Tipo do período (ex.: alta temporada, feriado) |
-| `PRPE_VL_NOITE` | DECIMAL(10,2) | Simples | NOT NULL | Valor da noite no período |
-
-### CUPOM
-
-Cupons de desconto que podem ser aplicados nas reservas.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `CUPO_ID_CUPOM` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador do cupom |
-| `CUPO_DS_CODIGO` | VARCHAR(30) | UNIQUE | NOT NULL | Código que o cliente digita para usar o cupom |
-| `CUPO_DS_TIPO` | VARCHAR(12) | Simples | NOT NULL | Tipo de desconto (percentual ou valor fixo) |
-| `CUPO_VL_DESCONTO` | DECIMAL(10,2) | Simples | NOT NULL | Valor do desconto (percentual ou em reais, conforme o tipo) |
-| `CUPO_DT_VALIDADE` | DATE | Simples | NULL | Data de validade do cupom. Vazio = sem prazo |
-| `CUPO_LG_ATIVO` | TINYINT(1) | Simples | NOT NULL, DEFAULT 1 | Indica se o cupom está ativo (0 = não, 1 = sim) |
-
-### RESERVA
-
-Reservas feitas pelos clientes nas hospedagens.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `FK_CAHO_ID_HOSPEDAGEM` | INT | FK | NOT NULL | Hospedagem reservada (CADASTRO_HOSPEDAGEM) |
-| `FK_CLIE_ID_CLIENTE` | INT | FK | NOT NULL | Cliente que fez a reserva (CLIENTE) |
-| `FK_CUPO_ID_CUPOM` | INT | FK | NULL | Cupom aplicado na reserva (CUPOM). Vazio quando não há cupom |
-| `RESE_ID_RESERVA` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da reserva |
-| `RESE_DT_CHECKIN` | DATETIME | Simples | NOT NULL | Data e hora de entrada (check-in) da reserva |
-| `RESE_DT_CHECKOUT` | DATETIME | Simples | NOT NULL | Data e hora de saída (check-out) da reserva |
-| `RESE_NR_HOSPEDE` | INT | Simples | NOT NULL | Quantidade de hóspedes da reserva |
-| `RESE_LG_CONTRATO` | TINYINT(1) | Simples | NOT NULL, DEFAULT 0 | Indica se o cliente aceitou o contrato (0 = não, 1 = sim) |
-| `RESE_DS_CODIGO` | VARCHAR(15) | UNIQUE | NULL | Código da reserva exibido ao cliente (ex.: #HERA-02541) |
-| `RESE_VL_TOTAL` | DECIMAL(10,2) | Simples | NOT NULL | Valor total da reserva |
-| `RESE_VL_DESCONTO` | DECIMAL(10,2) | Simples | NOT NULL, DEFAULT 0.00 | Valor do desconto aplicado à reserva (0.00 quando não há cupom) |
-| `RESE_DS_STATUS` | VARCHAR(20) | Simples | NOT NULL, DEFAULT 'PENDENTE', CHECK | Situação da reserva: PENDENTE (solicitada, aguardando pagamento), CONFIRMADA (pagamento registrado), CANCELADA (cancelada antes do check-in) ou CONCLUIDA (estadia encerrada). Ver o [dicionário de dados](banco_de_dados/dicionario_de_dados.md#situação-da-reserva-rese_ds_status) |
-
-### PAGAMENTO
-
-Formas de pagamento aceitas (ex.: Pix, cartão de crédito).
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `PAGA_ID_PAGAMENTO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da forma de pagamento |
-| `PAGA_TP_PAGAMENTO` | VARCHAR(20) | Simples | NOT NULL | Nome da forma de pagamento |
-
-### RESERVA_PAGAMENTO
-
-Pagamentos de cada reserva. Uma reserva pode ser paga com várias formas combinadas.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `FK_RESE_ID_RESERVA` | INT | PK / FK | NOT NULL | Reserva paga (RESERVA) |
-| `FK_PAGA_ID_PAGAMENTO` | INT | PK / FK | NOT NULL | Forma de pagamento usada (PAGAMENTO) |
-| `REPA_VL_PAGO` | DECIMAL(10,2) | Simples | NOT NULL | Valor pago nessa forma de pagamento |
-| `REPA_DT_PAGAMENTO` | DATETIME | Simples | NOT NULL | Data e hora do pagamento |
-| `REPA_DS_STATUS` | VARCHAR(20) | Simples | NOT NULL | Situação do pagamento (ex.: pendente, aprovado, recusado) |
-
-### AVALIACAO_HOSPEDAGEM
-
-Avaliação da hospedagem feita pelo cliente. Cada reserva recebe no máximo uma avaliação.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `AVHO_ID_AVALIACAO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da avaliação |
-| `AVHO_NR_GERAL` | INT | Simples | NOT NULL | Nota geral (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_LIMPEZA` | INT | Simples | NOT NULL | Nota de limpeza (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_CONFORTO` | INT | Simples | NOT NULL | Nota de conforto (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_ATENDIMENTO` | INT | Simples | NOT NULL | Nota de atendimento (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_CUSTO_BENEFICIO` | INT | Simples | NOT NULL | Nota de custo-benefício (1 a 5, faixa validada pela aplicação) |
-| `AVHO_DS_COMENTARIO` | VARCHAR(255) | Simples | NULL | Comentário opcional do cliente |
-| `AVHO_DT_AVALIACAO` | DATETIME | Simples | NULL, DEFAULT CURRENT_TIMESTAMP | Data e hora da avaliação, preenchida automaticamente pelo banco |
-| `FK_RESE_ID_RESERVA` | INT | FK / UNIQUE | NOT NULL | Reserva avaliada (RESERVA) |
-
-### AVALIACAO_CLIENTE
-
-Avaliação do cliente feita pelo proprietário. Cada reserva recebe no máximo uma avaliação.
-
-| CAMPO | TIPO SQL | TIPO | OPÇÕES | DESCRIÇÃO |
-|:---|:---|:---|:---|:---|
-| `AVCL_ID_AVALIACAO` | INT | PK | NOT NULL, AUTO_INCREMENT | Identificador da avaliação |
-| `AVCL_NR_GERAL` | INT | Simples | NOT NULL | Nota geral do cliente (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_COMUNICACAO` | INT | Simples | NOT NULL | Nota de comunicação (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_PONTUALIDADE` | INT | Simples | NOT NULL | Nota de pontualidade no check-in e no check-out (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_RESPEITO_REGRA` | INT | Simples | NOT NULL | Nota de respeito às regras da hospedagem (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_CUIDADO_IMOVEL` | INT | Simples | NOT NULL | Nota de cuidado com o imóvel (1 a 5, faixa validada pela aplicação) |
-| `AVCL_DS_COMENTARIO` | VARCHAR(255) | Simples | NULL | Comentário opcional do proprietário |
-| `AVCL_DT_AVALIACAO` | DATETIME | Simples | NULL, DEFAULT CURRENT_TIMESTAMP | Data e hora da avaliação, preenchida automaticamente pelo banco |
-| `FK_RESE_ID_RESERVA` | INT | FK / UNIQUE | NOT NULL | Reserva avaliada (RESERVA) |
-
+| GRUPO | TRIGGERS | O QUE GARANTEM |
+|:---|:---:|:---|
+| Registros imutáveis | 6 | `service_term_acceptances`, `user_term_acceptances` e `address_access_logs` não aceitam UPDATE nem DELETE (prova do aceite e LGPD). |
+| Aceite do termo certo | 2 | O aceite do cadastro precisa ser de termos de uso, e o aceite do serviço precisa ser do termo de serviço. |
+| Papel de cuidador | 2 | Só quem tem o papel `caregiver` pode ter perfil de cuidador. |
+| Avaliações | 6 | Nota de 1 a 5 e marcador do escopo certo (cuidador, tutor ou pet). O marcador "Outro" exige texto. |
+| Notificações essenciais | 2 | Notificação essencial não pode ser desligada. |
+| Histórico e chat | 3 | Grava cada mudança de status do serviço e atualiza a data da última mensagem da conversa. |
 
 [ [INÍCIO](#projeto-de-software) ]
 
+
+# Diagrama de Estados
+
+Ciclo de vida do serviço (`services.status`). Cada transição é gravada em `service_status_history` por trigger.
+
+![Diagrama de estados do serviço](img/estados/estados_do_servico.png)
+
+
 # Diagrama de Atividades
 
-[INSERIR DIAGRAMA DE ATIVIDADES EM `img/`]
+### Ciclo do serviço, da busca à avaliação
+
+![Diagrama de atividades do ciclo do serviço](img/atividades/atividades_ciclo_do_servico.png)
+
+### Denúncia e bloqueio de conta
+
+![Diagrama de atividades da denúncia](img/atividades/atividades_denuncia.png)
 
 
 # Diagrama de Sequência
 
-### Solicitar Reserva
+### Criar conta com CPF (UC01)
 
-![Diagrama de sequência — Solicitar Reserva](img/sequencia_solicitar_reserva.png)
+![Diagrama de sequência do cadastro](img/sequencia/sequencia_cadastrar_conta.png)
 
-### Cadastrar Acomodação
+### Solicitar serviço pelo chat (UC06)
 
-![Diagrama de sequência — Cadastrar Acomodação](img/sequencia_cadastrar_acomodacao.png)
+![Diagrama de sequência da solicitação](img/sequencia/sequencia_solicitar_servico.png)
+
+### Aceitar solicitação e confirmar serviço (UC13, UC09)
+
+![Diagrama de sequência da confirmação](img/sequencia/sequencia_confirmar_servico.png)
 
 
 # Diagrama de Classes
 
-### Usuários
+Classes de domínio derivadas do banco v5, uma figura por área. As chaves estrangeiras viraram associações com multiplicidade. Classes de outras áreas aparecem só com o nome.
 
-![Diagrama de classes — Usuários](img/classes_usuarios.png)
+### Conta, acesso e termos
 
-### Acomodações
+![Classes: conta](img/classes/classes_conta.png)
 
-![Diagrama de classes — Acomodações](img/classes_acomodacoes.png)
+### Pets do tutor
 
-### Reservas e Avaliação
+![Classes: pets](img/classes/classes_pets.png)
 
-![Diagrama de classes — Reservas e Avaliação](img/classes_reservas_avaliacao.png)
+### Cuidador e oferta de serviço
 
-> Valores do enum `SituacaoReserva`: Pendente, Confirmada, Concluída e Cancelada (RF-006).
+![Classes: cuidador](img/classes/classes_cuidador.png)
+
+### Serviço e chat
+
+![Classes: serviço](img/classes/classes_servico.png)
+
+### Avaliações
+
+![Classes: avaliações](img/classes/classes_avaliacao.png)
+
+### Moderação, disputas e notificações
+
+![Classes: moderação](img/classes/classes_moderacao.png)
 
 
 # Diagrama de Casos de Uso
 
-### Diagrama geral (versão final)
+### Diagrama geral
 
-![Diagrama de casos de uso do sistema HERA](img/diagrama_casos_de_uso.png)
+![Diagrama geral de casos de uso](img/casos_de_uso/diagrama_casos_de_uso.png)
 
-Arquivo editável: [img/diagrama_casos_de_uso.svg](img/diagrama_casos_de_uso.svg).
+### Conta e pets
 
-Decisões do grupo no Milestone 3: o perfil Administrador (RF-013 e RF-014, requisitos condicionais) ficou fora do escopo desta versão; foi incluído o UC-10 – Avaliar Hóspede; o bloqueio manual de datas não será implementado.
+![Casos de uso: conta e pets](img/casos_de_uso/caso_uso_conta_e_pets.png)
 
-### Gestão de Acomodações
+### Busca, chat e contratação
 
-![Casos de uso — Gestão de Acomodações](img/caso_uso_gestao_acomodacoes.png)
+![Casos de uso: busca e contratação](img/casos_de_uso/caso_uso_busca_e_contratacao.png)
 
-### Reserva de Hospedagem
+### Pós-serviço e moderação
 
-![Casos de uso — Reserva de Hospedagem](img/caso_uso_reserva_hospedagem.png)
-
-### Acompanhamento e Avaliação
-
-![Casos de uso — Acompanhamento e Avaliação](img/caso_uso_acompanhamento_avaliacao.png)
-
+![Casos de uso: pós-serviço e moderação](img/casos_de_uso/caso_uso_pos_servico_e_moderacao.png)
 
 ## Especificação dos Casos de Uso
 
-### UC-01 - Cadastrar Acomodação
+### UC01 - Criar conta e entrar
 
-|UC-01 - Cadastrar Acomodação|
+|UC01 - Criar conta e entrar|
 |:---|
-|*Descrição/Objetivo:* Permite que o proprietário cadastre uma nova acomodação na plataforma.|
-|*Atores:* Proprietário|
-|*Pré-condições:* Proprietário autenticado no sistema.|
-|*Pós-condições:* Acomodação cadastrada como rascunho. Ela só aparece nas pesquisas depois de publicada pelo proprietário (RN-010).|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Proprietário acessa a opção "Cadastrar acomodação".|
-|2. O sistema exibe o formulário com dados do imóvel, endereço, regras, preços e fotos.|
-|3. Proprietário preenche os dados e adiciona as fotos (no mínimo 1 foto).|
-|4. Proprietário confirma o cadastro.|
-|5. O sistema valida se os dados obrigatórios estão completos.|
-|6. O sistema cria a acomodação e exibe mensagem de sucesso.|
-|7. Proprietário publica a acomodação, que passa a aparecer nas pesquisas.|
+|*Atores:* Tutor, Cuidador|
+|*Pré-condições:* Visitante sem conta.|
+|*Pós-condições:* Conta criada com o papel escolhido e aceite dos termos de uso registrado.|
+|*FLUXO PRINCIPAL:*|
+|1. Visitante passa pelas telas de boas-vindas (RF06) ou pula a apresentação.|
+|2. Informa nome, telefone, e-mail (opcional), senha, CPF e o papel (tutor ou cuidador).|
+|3. O sistema gera o hash do CPF e confere a lista de CPFs banidos.|
+|4. O sistema cria o usuário, o papel e o aceite dos termos de uso.|
+|5. O sistema abre a tela inicial do papel escolhido.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Dados incompletos ou inválidos:*|
-|1. No passo 5, o sistema identifica campos obrigatórios ausentes ou inválidos, ou nenhuma foto.|
-|2. O sistema exibe a mensagem "dados inválidos", indicando os campos.|
-|3. Proprietário corrige os dados e o fluxo retorna ao passo 4.|
+|*A1: CPF banido:*|
+|1. No passo 3, o CPF está em `banned_cpfs`.|
+|2. O sistema registra a tentativa em `banned_cpf_attempts` e recusa o cadastro (RN05, RN08).|
+|*A2: Contato já usado:*|
+|1. E-mail ou telefone já existe.|
+|2. O sistema avisa e mantém os dados preenchidos para correção (US-002).|
 
-### UC-02 - Informar Disponibilidade
+### UC03 - Gerenciar pets
 
-|UC-02 - Informar Disponibilidade|
+|UC03 - Gerenciar pets|
 |:---|
-|*Descrição/Objetivo:* Permite que o proprietário defina os preços por período de uma acomodação.|
-|*Atores:* Proprietário|
-|*Pré-condições:* Proprietário autenticado e com ao menos uma acomodação cadastrada.|
-|*Pós-condições:* Preços por período da acomodação atualizados.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Proprietário seleciona uma de suas acomodações.|
-|2. O sistema exibe os períodos com preço definido e os períodos reservados.|
-|3. Proprietário seleciona um período e define o preço por noite.|
-|4. O sistema valida o período e salva a alteração.|
+|*Atores:* Tutor|
+|*Pré-condições:* Tutor autenticado.|
+|*Pós-condições:* Pet cadastrado, alterado, removido ou arquivado por óbito.|
+|*FLUXO PRINCIPAL:*|
+|1. Tutor abre "Meus pets" (grade de 2 por linha).|
+|2. Toca em "Adicionar pet" e informa nome, espécie, porte, data de nascimento (pode ser estimada), alergias, medicações e temperamento.|
+|3. O sistema valida e salva o pet.|
+|4. Tutor toca no card para ver os detalhes na gaveta, com alergias e medicação em destaque.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Data final anterior à inicial:*|
-|1. No passo 4, o sistema exibe alerta e solicita a correção do período.|
+|*A1: Declarar óbito:*|
+|1. Tutor escolhe "Declarar óbito" no detalhe.|
+|2. O sistema grava `deceased_at`, tira o pet das buscas e mostra a tela de acolhimento (RF19).|
+|*A2: Remover pet:*|
+|1. Tutor confirma a remoção.|
+|2. O sistema grava `deleted_at`. O pet continua nos serviços antigos pela cópia em `service_pets.pet_snapshot`.|
 
-### UC-03 - Pesquisar Acomodações
+### UC04 - Buscar cuidadores
 
-|UC-03 - Pesquisar Acomodações|
+|UC04 - Buscar cuidadores|
 |:---|
-|*Descrição/Objetivo:* Permite que o cliente encontre acomodações de acordo com seus critérios.|
-|*Atores:* Cliente, Visitante|
-|*Pré-condições:* Nenhuma.|
-|*Pós-condições:* Lista de acomodações compatíveis exibida.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Cliente informa cidade, datas de check-in e check-out e número de hóspedes e, se quiser, aplica filtros de preço, avaliação, tipo e comodidades.|
-|2. O sistema busca as acomodações compatíveis e disponíveis no período.|
-|3. O sistema exibe a lista com foto, nome, preço e nota média.|
-|4. Cliente seleciona uma acomodação e o sistema exibe seus detalhes.|
+|*Atores:* Tutor|
+|*Pré-condições:* Tutor autenticado com ao menos 1 pet.|
+|*Pós-condições:* Lista de cuidadores compatíveis, ordenada por distância.|
+|*FLUXO PRINCIPAL:*|
+|1. Tutor escolhe o pet, o tipo de serviço e o período.|
+|2. O sistema usa o endereço de referência ou a localização do navegador e o raio padrão.|
+|3. O sistema filtra por espécie, porte, medicação, disponibilidade e pausa do perfil.|
+|4. O sistema mostra foto, nome, distância, preço, nota e selo.|
+|5. Tutor abre o perfil completo de um cuidador.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
 |*A1: Nenhum resultado:*|
-|1. No passo 2, o sistema informa que não há acomodações para os critérios e sugere alterar a busca.|
+|1. O sistema oferece aumentar o raio ou criar um alerta de busca (`search_alerts`).|
 
-### UC-04 - Solicitar Reserva
+### UC06 - Solicitar serviço
 
-|UC-04 - Solicitar Reserva|
+|UC06 - Solicitar serviço|
 |:---|
-|*Descrição/Objetivo:* Permite que o cliente reserve uma acomodação para um período.|
-|*Atores:* Cliente|
-|*Pré-condições:* Cliente autenticado e acomodação selecionada.|
-|*Pós-condições:* Reserva registrada com situação "Pendente" e o período ocupado na acomodação.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Cliente informa o período e o número de hóspedes e solicita a reserva.|
-|2. O sistema verifica a disponibilidade do período (inclui UC-05).|
-|3. O sistema calcula e exibe o valor total (diárias, taxa de limpeza e descontos).|
-|4. Cliente confirma a reserva e aceita o contrato da hospedagem.|
-|5. O sistema registra a reserva e exibe o código da reserva.|
-|6. Cliente realiza o pagamento, podendo combinar mais de uma forma de pagamento (RF-011).|
+|*Atores:* Tutor|
+|*Pré-condições:* Conversa aberta com o cuidador (UC05).|
+|*Pós-condições:* Serviço criado com status `pending` e cartão da solicitação no chat.|
+|*FLUXO PRINCIPAL:*|
+|1. Tutor preenche tipo de serviço, período, pets e quem leva o pet.|
+|2. O sistema verifica a compatibilidade dos pets com os filtros do cuidador (UC07).|
+|3. O sistema cria o serviço com prazo de resposta e guarda a cópia dos pets.|
+|4. O sistema envia o cartão da solicitação no chat e notifica o cuidador.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Período indisponível:*|
-|1. No passo 2, o sistema retorna "indisponível" e solicita outro período.|
-|*A2: Hóspedes acima da capacidade:*|
-|1. No passo 1, o sistema informa a capacidade máxima e solicita a correção.|
-|*A3: Cupom de desconto:*|
-|1. No passo 3, cliente informa um cupom.|
-|2. Se o cupom estiver ativo e válido, o sistema aplica o desconto; caso contrário, informa que o cupom é inválido.|
-|*A4: Pagamento recusado:*|
-|1. No passo 6, o sistema informa a recusa e permite tentar outra forma de pagamento.|
+|*A1: Pet incompatível:*|
+|1. No passo 2, algum filtro barra o pedido.|
+|2. O sistema registra a tentativa em `compat_block_attempts` e mostra o motivo (RN04, US-047).|
 
-### UC-05 - Verificar Disponibilidade
+### UC13 - Aceitar ou recusar solicitação
 
-|UC-05 - Verificar Disponibilidade|
+|UC13 - Aceitar ou recusar solicitação|
 |:---|
-|*Descrição/Objetivo:* Verifica se a acomodação está livre no período solicitado. É incluído pelo UC-04.|
-|*Atores:* Nenhum ator direto (incluído pelo UC-04)|
-|*Pré-condições:* Período e acomodação informados.|
-|*Pós-condições:* Resultado "disponível" ou "indisponível" retornado.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. O sistema consulta as reservas ativas da acomodação.|
-|2. Se não houver sobreposição, retorna "disponível"; caso contrário, "indisponível".|
+|*Atores:* Cuidador|
+|*Pré-condições:* Serviço com status `pending`.|
+|*Pós-condições:* Serviço `accepted` ou `refused`.|
+|*FLUXO PRINCIPAL:*|
+|1. Cuidador abre a solicitação pelo chat ou pela agenda.|
+|2. Confere pets, período e valor.|
+|3. Aceita a solicitação.|
+|4. O sistema muda o status para `accepted`, grava o histórico por trigger e notifica o tutor.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|Não há fluxos alternativos. O resultado "indisponível" é tratado no passo 2 do fluxo principal e devolvido ao UC-04 (fluxo A1).|
+|*A1: Recusar:*|
+|1. Cuidador recusa e escolhe o motivo (agenda cheia, pet incompatível, outro).|
+|2. O sistema muda para `refused` e notifica o tutor.|
+|*A2: Prazo vencido:*|
+|1. Sem resposta até `expires_at`, o serviço passa para `expired`.|
 
-### UC-06 - Cancelar Reserva
+### UC09 - Aceitar termo de serviço
 
-|UC-06 - Cancelar Reserva|
+|UC09 - Aceitar termo de serviço|
 |:---|
-|*Descrição/Objetivo:* Permite que o cliente cancele uma reserva.|
-|*Atores:* Cliente|
-|*Pré-condições:* Cliente autenticado com reserva ainda não concluída.|
-|*Pós-condições:* Reserva com situação "Cancelada" e período liberado na acomodação.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Cliente acessa "Minhas reservas" e seleciona a reserva.|
-|2. Cliente escolhe "Cancelar reserva".|
-|3. O sistema pede confirmação.|
-|4. Cliente confirma.|
-|5. O sistema altera a situação para "Cancelada" e libera o período.|
+|*Atores:* Tutor, Cuidador|
+|*Pré-condições:* Serviço com status `accepted`.|
+|*Pós-condições:* Serviço `confirmed` depois dos dois aceites.|
+|*FLUXO PRINCIPAL:*|
+|1. Cada parte abre o termo vigente e rola o texto até o fim.|
+|2. A parte marca o aceite.|
+|3. O sistema registra o aceite com a versão do termo, a hora da leitura e o IP. O registro não pode ser alterado nem apagado.|
+|4. Quando as duas partes aceitam, o sistema confirma o serviço e mostra a tela de confirmação com data e valor (RF42).|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Reserva já concluída ou cancelada:*|
-|1. No passo 2, o sistema não exibe a opção de cancelamento.|
+|*A1: Só uma parte aceitou:*|
+|1. O serviço continua `accepted` e a tela mostra o que falta para confirmar (US-053).|
 
-### UC-07 - Acompanhar Reservas
+### UC15 - Avaliar tutor e pet
 
-|UC-07 - Acompanhar Reservas|
+|UC15 - Avaliar tutor e pet|
 |:---|
-|*Descrição/Objetivo:* Permite que cliente e proprietário consultem suas reservas.|
-|*Atores:* Cliente, Proprietário|
-|*Pré-condições:* Usuário autenticado.|
-|*Pós-condições:* Lista de reservas exibida.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Usuário acessa "Minhas reservas" (cliente) ou "Reservas recebidas" (proprietário).|
-|2. O sistema exibe as reservas com acomodação, período, valor e situação.|
-|3. Usuário seleciona uma reserva para ver os detalhes.|
+|*Atores:* Cuidador|
+|*Pré-condições:* Serviço `completed`.|
+|*Pós-condições:* Avaliação do tutor e de cada pet registrada.|
+|*FLUXO PRINCIPAL:*|
+|1. Cuidador dá a nota de 1 a 5 ao tutor e marca as categorias de problema, se houver.|
+|2. Avalia cada pet do serviço.|
+|3. O sistema valida o escopo das categorias e a nota por trigger.|
 |*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Nenhuma reserva:*|
-|1. No passo 2, o sistema informa que não há reservas.|
+|*A1: Categoria "Outro":*|
+|1. Sem texto livre, o banco recusa a categoria (RF45).|
 
-### UC-08 - Atualizar Situação da Reserva
+### UC20 - Analisar denúncia e bloquear conta
 
-|UC-08 - Atualizar Situação da Reserva|
+|UC20 - Analisar denúncia e bloquear conta|
 |:---|
-|*Descrição/Objetivo:* Permite que o proprietário atualize a situação de uma reserva da sua acomodação.|
-|*Atores:* Proprietário|
-|*Pré-condições:* Proprietário autenticado com reserva recebida.|
-|*Pós-condições:* Situação da reserva atualizada. Se "Concluída", o cliente passa a poder avaliar (UC-09).|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Proprietário seleciona uma reserva recebida.|
-|2. Proprietário escolhe a nova situação.|
-|3. O sistema valida se a transição é permitida.|
-|4. O sistema salva a nova situação.|
-|*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Transição inválida:*|
-|1. No passo 3, se a transição não for permitida, o sistema informa e mantém a situação atual. (transições válidas: Pendente → Confirmada, Confirmada → Concluída, Pendente ou Confirmada → Cancelada)|
-
-### UC-09 - Avaliar Hospedagem
-
-|UC-09 - Avaliar Hospedagem|
-|:---|
-|*Descrição/Objetivo:* Permite que o cliente avalie a hospedagem. Estende o UC-08 quando a hospedagem é concluída.|
-|*Atores:* Cliente|
-|*Pré-condições:* Reserva com situação "Concluída" e ainda sem avaliação.|
-|*Pós-condições:* Avaliação registrada e exibida na página da acomodação.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Cliente acessa a reserva concluída e escolhe "Avaliar".|
-|2. O sistema exibe o formulário de avaliação.|
-|3. Cliente informa notas de 1 a 5 (geral, limpeza, conforto, atendimento e custo-benefício) e, opcionalmente, um comentário.|
-|4. O sistema registra a avaliação.|
-|*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Reserva já avaliada:*|
-|1. No passo 1, o sistema informa que a reserva já foi avaliada.|
-|*A2: Nota fora do intervalo:*|
-|1. No passo 3, o sistema solicita notas entre 1 e 5.|
-
-### UC-10 - Avaliar Hóspede
-
-|UC-10 - Avaliar Hóspede|
-|:---|
-|*Descrição/Objetivo:* Permite que o proprietário avalie o cliente após a hospedagem concluída.|
-|*Atores:* Proprietário|
-|*Pré-condições:* Reserva com situação "Concluída" e ainda sem avaliação do cliente.|
-|*Pós-condições:* Avaliação do cliente registrada.|
-|*FLUXO PRINCIPAL / BÁSICO:*|
-|1. Proprietário acessa a reserva concluída e escolhe "Avaliar hóspede".|
-|2. O sistema exibe o formulário.|
-|3. Proprietário informa notas de 1 a 5 (geral, comunicação, pontualidade, respeito às regras e cuidado com o imóvel) e, opcionalmente, um comentário.|
-|4. O sistema registra a avaliação.|
-|*FLUXOS ALTERNATIVOS / EXCEÇÕES:*|
-|*A1: Cliente já avaliado:*|
-|1. No passo 1, o sistema informa que o cliente já foi avaliado nessa reserva.|
-|*A2: Nota fora do intervalo:*|
-|1. No passo 3, o sistema solicita notas entre 1 e 5.|
-
-
+|*Atores:* Equipe da plataforma|
+|*Pré-condições:* Denúncia com status `under_review`.|
+|*Pós-condições:* Denúncia decidida e, se for o caso, conta bloqueada e CPF banido.|
+|*FLUXO PRINCIPAL:*|
+|1. A equipe abre a denúncia pelo protocolo e confere as provas.|
+|2. Decide se procede (`upheld`) ou arquiva (`dismissed`).|
+|3. Em caso grave ou reincidente, aplica o bloqueio da conta e inclui o CPF na lista de banidos (RN05).|
+|4. O sistema avisa as partes pela notificação.|
 
 [ [INÍCIO](#projeto-de-software) ]
 
+
 # REFERÊNCIAS
 
-Esta subseção apresenta as referências aos documentos que utilizamos no auxílio à construção deste documento.
-* [UML](https://www.omg.org/spec/UML/2.5/About-UML/)
+* [UML 2.5](https://www.omg.org/spec/UML/2.5/About-UML/)
 * [Práticas para Especificação de Requisitos IEEE-830](https://ieeexplore.ieee.org/document/720574)
 * [Lei Geral de Proteção de Dados (Lei nº 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm)
+* [Project Model Canvas](https://pmcanvas.com.br/)
+* [MySQL 8.0 Reference Manual](https://dev.mysql.com/doc/refman/8.0/en/)

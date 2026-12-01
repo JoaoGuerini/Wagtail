@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="650" viewBox="0 0 976 650">
+<rect width="976" height="650" fill="#FFFFFF"/>
+<rect x="200.0" y="60.0" width="630.0" height="550.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="210.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · Petsitter de Bairro</text>
+<ellipse cx="560.0" cy="110.0" rx="93.9" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="560.0" y="106.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Acompanhar agenda</text>
+<text x="560.0" y="121.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">e serviços (RF48, RF49)</text>
+<ellipse cx="420.0" cy="200.0" rx="70.8" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="196.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Avaliar cuidador</text>
+<text x="420.0" y="211.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF43, RF45)</text>
+<ellipse cx="700.0" cy="200.0" rx="80.7" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="700.0" y="196.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Avaliar tutor e pet</text>
+<text x="700.0" y="211.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF44)</text>
+<ellipse cx="700.0" cy="290.0" rx="77.4" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="700.0" y="286.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Enviar retorno</text>
+<text x="700.0" y="301.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">sobre o pet (RF47)</text>
+<ellipse cx="560.0" cy="380.0" rx="87.3" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="560.0" y="376.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Denunciar ou bloquear</text>
+<text x="560.0" y="391.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">usuário (RF51)</text>
+<ellipse cx="700.0" cy="470.0" rx="93.9" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="700.0" y="466.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Analisar pedido de selo</text>
+<text x="700.0" y="481.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF29)</text>
+<ellipse cx="560.0" cy="560.0" rx="107.1" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="560.0" y="556.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Analisar denúncia e</text>
+<text x="560.0" y="571.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">bloquear conta (RF52, RN05)</text>
+<ellipse cx="420.0" cy="470.0" rx="64.2" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="466.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Mediar disputa</text>
+<text x="420.0" y="481.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">do serviço</text>
+<circle cx="110.0" cy="304.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="313.0" x2="110.0" y2="337.0" stroke="#000000" stroke-width="1"/>
+<line x1="94.0" y1="321.0" x2="126.0" y2="321.0" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="337.0" x2="97.0" y2="357.0" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="337.0" x2="123.0" y2="357.0" stroke="#000000" stroke-width="1"/>
+<text x="110.0" y="373.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Tutor</text>
+<circle cx="920.0" cy="304.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="313.0" x2="920.0" y2="337.0" stroke="#000000" stroke-width="1"/>
+<line x1="904.0" y1="321.0" x2="936.0" y2="321.0" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="337.0" x2="907.0" y2="357.0" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="337.0" x2="933.0" y2="357.0" stroke="#000000" stroke-width="1"/>
+<text x="920.0" y="373.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Cuidador</text>
+<circle cx="920.0" cy="529.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="538.0" x2="920.0" y2="562.0" stroke="#000000" stroke-width="1"/>
+<line x1="904.0" y1="546.0" x2="936.0" y2="546.0" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="562.0" x2="907.0" y2="582.0" stroke="#000000" stroke-width="1"/>
+<line x1="920.0" y1="562.0" x2="933.0" y2="582.0" stroke="#000000" stroke-width="1"/>
+<text x="920.0" y="598.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Equipe da plataforma</text>
+<line x1="132.0" y1="330.0" x2="513.7" y2="132.6" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="330.0" x2="373.4" y2="219.6" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="330.0" x2="478.2" y2="370.9" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="330.0" x2="377.1" y2="450.6" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="330.0" x2="598.8" y2="133.7" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="330.0" x2="738.6" y2="222.8" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="330.0" x2="768.1" y2="302.4" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="330.0" x2="639.1" y2="369.0" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="555.0" x2="754.7" y2="491.1" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="555.0" x2="666.9" y2="558.5" stroke="#000000" stroke-width="1"/>
+<line x1="898.0" y1="555.0" x2="479.2" y2="480.1" stroke="#000000" stroke-width="1"/>
+<rect x="10.0" y="10.0" width="946.0" height="620.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 223.6,32.0 233.6,22.0 233.6,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 233.6,10 233.6,22 223.6,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">uc</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Pós-serviço e moderação]</text>
+</svg>

@@ -1,317 +1,1031 @@
-# Dicionário de Dados — HERA (Gestão de Hospedagem)
+# Dicionário de Dados — Wagtail (Petsitter de Bairro)
 
-Banco: `GESTAO_HOSPEDAGEM` (MySQL 9.7, InnoDB, `utf8mb4`).
-Script de criação: [GESTAO_HOSPEDAGEM.sql](../arquivos/GESTAO_HOSPEDAGEM.sql)
+Banco: `petssiter` (MySQL 8.0+, InnoDB, `utf8mb4`). Versão do modelo: **v5**.  
+Script de criação: [petssiter_v5.sql](../arquivos/petssiter_v5.sql)
+
+**Resumo:** 54 tabelas · 398 colunas · 99 chaves estrangeiras · 21 triggers.
 
 **Legenda**
 
 * **Nulo:** "Não" = `NOT NULL`; "Sim" = aceita `NULL`.
 * **Padrão:** valor `DEFAULT` do SQL. "—" = sem valor padrão.
-* **Chave:** PK = chave primária; FK = chave estrangeira; UK = valor único (`UNIQUE`).
+* **Chave:** PK = chave primária; FK = chave estrangeira; UK = valor único (`UNIQUE`); UK* = faz parte de um `UNIQUE` composto.
+* Os identificadores são UUID (`CHAR(36)`, gerados com `uuid()`), exceto nas tabelas de catálogo, que usam `SMALLINT` autoincremento.
+* Dados sensíveis (CPF, endereço exato, texto do chat) ficam em colunas `*_encrypted` (RNF05 / LGPD).
 
-As tabelas estão na mesma ordem do script SQL.
+As tabelas estão agrupadas por área do sistema.
 
 ## Sumário
 
-* [AVALIACAO_CLIENTE](#avaliacao_cliente)
-* [AVALIACAO_HOSPEDAGEM](#avaliacao_hospedagem)
-* [CADASTRO_HOSPEDAGEM](#cadastro_hospedagem)
-* [CLIENTE](#cliente)
-* [CLIENTE_PREFERENCIA](#cliente_preferencia)
-* [COMODIDADES](#comodidades)
-* [CUPOM](#cupom)
-* [ENDERECO](#endereco)
-* [ENDERECO_CEP](#endereco_cep)
-* [ENDERECO_CIDADE](#endereco_cidade)
-* [FOTO_HOSPEDAGEM](#foto_hospedagem)
-* [HOSPEDAGEM_COMODIDADES](#hospedagem_comodidades)
-* [PAGAMENTO](#pagamento)
-* [PRECO_PERIODO](#preco_periodo)
-* [PREFERENCIA](#preferencia)
-* [PROPRIETARIO](#proprietario)
-* [RECUPERACAO_SENHA](#recuperacao_senha)
-* [RESERVA](#reserva)
-* [RESERVA_PAGAMENTO](#reserva_pagamento)
-* [USUARIOS](#usuarios)
-
----
-
-## AVALIACAO_CLIENTE
-
-Avaliação do cliente feita pelo proprietário. Cada reserva recebe no máximo uma avaliação.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `AVCL_ID_AVALIACAO` | int | Não | — | PK | Identificador da avaliação (AUTO_INCREMENT) |
-| `AVCL_NR_GERAL` | int | Não | — | | Nota geral do cliente (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_COMUNICACAO` | int | Não | — | | Nota de comunicação (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_PONTUALIDADE` | int | Não | — | | Nota de pontualidade no check-in e no check-out (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_RESPEITO_REGRA` | int | Não | — | | Nota de respeito às regras da hospedagem (1 a 5, faixa validada pela aplicação) |
-| `AVCL_NR_CUIDADO_IMOVEL` | int | Não | — | | Nota de cuidado com o imóvel (1 a 5, faixa validada pela aplicação) |
-| `AVCL_DS_COMENTARIO` | varchar(255) | Sim | NULL | | Comentário opcional do proprietário |
-| `AVCL_DT_AVALIACAO` | datetime | Sim | CURRENT_TIMESTAMP | | Data e hora da avaliação, preenchida automaticamente pelo banco |
-| `FK_RESE_ID_RESERVA` | int | Não | — | FK, UK | Reserva avaliada (RESERVA) |
-
-## AVALIACAO_HOSPEDAGEM
-
-Avaliação da hospedagem feita pelo cliente. Cada reserva recebe no máximo uma avaliação.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `AVHO_ID_AVALIACAO` | int | Não | — | PK | Identificador da avaliação (AUTO_INCREMENT) |
-| `AVHO_NR_GERAL` | int | Não | — | | Nota geral (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_LIMPEZA` | int | Não | — | | Nota de limpeza (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_CONFORTO` | int | Não | — | | Nota de conforto (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_ATENDIMENTO` | int | Não | — | | Nota de atendimento (1 a 5, faixa validada pela aplicação) |
-| `AVHO_NR_CUSTO_BENEFICIO` | int | Não | — | | Nota de custo-benefício (1 a 5, faixa validada pela aplicação) |
-| `AVHO_DS_COMENTARIO` | varchar(255) | Sim | NULL | | Comentário opcional do cliente |
-| `AVHO_DT_AVALIACAO` | datetime | Sim | CURRENT_TIMESTAMP | | Data e hora da avaliação, preenchida automaticamente pelo banco |
-| `FK_RESE_ID_RESERVA` | int | Não | — | FK, UK | Reserva avaliada (RESERVA) |
-
-## CADASTRO_HOSPEDAGEM
-
-Hospedagens cadastradas pelos proprietários. Toda hospedagem começa como rascunho até ser publicada.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `CAHO_ID_HOSPEDAGEM` | int | Não | — | PK | Identificador da hospedagem (AUTO_INCREMENT) |
-| `FK_PROP_ID_PROPRIETARIO` | int | Não | — | FK | Proprietário da hospedagem (PROPRIETARIO) |
-| `CAHO_NM_HOSPEDAGEM` | varchar(100) | Não | — | | Nome da hospedagem exibido no anúncio |
-| `CAHO_DS_IMOVEL` | varchar(255) | Sim | NULL | | Descrição do imóvel |
-| `CAHO_TP_IMOVEL` | varchar(30) | Não | — | | Tipo de imóvel (casa, apartamento, chalé, pousada etc.) |
-| `CAHO_NR_CAPACIDADE` | int | Sim | NULL | | Número máximo de hóspedes |
-| `CAHO_NR_AREA` | decimal(7,2) | Sim | NULL | | Área do imóvel, em m² |
-| `CAHO_HR_CHECKIN` | time | Não | — | | Horário de check-in |
-| `CAHO_HR_CHECKOUT` | time | Não | — | | Horário de check-out |
-| `CAHO_NR_ANTECEDENCIA` | int | Não | — | | Antecedência mínima para reservar, em dias |
-| `CAHO_NR_ESTADIA_MINIMA` | int | Não | — | | Número mínimo de noites por reserva |
-| `CAHO_LG_FUMANTES` | tinyint(1) | Não | '0' | | Indica se é permitido fumar (0 = não, 1 = sim) |
-| `CAHO_LG_FESTAS` | tinyint(1) | Não | '0' | | Indica se são permitidas festas (0 = não, 1 = sim) |
-| `CAHO_VL_DIARIA` | decimal(10,2) | Não | — | | Valor padrão da diária |
-| `CAHO_VL_FIM_SEMANA` | decimal(10,2) | Sim | NULL | | Valor da diária nos fins de semana |
-| `CAHO_VL_LIMPEZA` | decimal(10,2) | Sim | '0.00' | | Taxa de limpeza cobrada por reserva |
-| `CAHO_DS_STATUS` | varchar(20) | Não | 'RASCUNHO' | | Situação da hospedagem (RASCUNHO ou PUBLICADA; valores não restringidos no banco) |
-| `FK_ENDE_ID_ENDERECO` | int | Não | — | FK, UK | Endereço da hospedagem (ENDERECO). Cada endereço pertence a uma única hospedagem |
-
-## CLIENTE
-
-Dados pessoais do perfil de cliente (hóspede).
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `CLIE_ID_CLIENTE` | int | Não | — | PK | Identificador do cliente (AUTO_INCREMENT) |
-| `FK_USUA_ID_USUARIO` | int | Não | — | FK, UK | Conta de usuário do cliente (USUARIOS). Um usuário tem no máximo um perfil de cliente |
-| `CLIE_NM_COMPLETO` | varchar(150) | Não | — | | Nome completo do cliente |
-| `CLIE_NR_CPF` | varchar(14) | Não | — | UK | CPF do cliente |
-| `CLIE_DT_NASCIMENTO` | date | Não | — | | Data de nascimento do cliente |
-| `CLIE_DS_CELULAR` | varchar(12) | Não | — | | Número de celular do cliente |
-| `FK_ENDE_ID_ENDERECO` | int | Não | — | FK | Endereço do cliente (ENDERECO) |
-
-## CLIENTE_PREFERENCIA
-
-Associação entre clientes e preferências (relacionamento N:N). A chave primária é composta pelos dois campos.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `FK_CLIE_ID_CLIENTE` | int | Não | — | PK, FK | Cliente que escolheu a preferência (CLIENTE) |
-| `FK_PREF_ID_PREFERENCIA` | int | Não | — | PK, FK | Preferência escolhida pelo cliente (PREFERENCIA) |
+* **Conta, acesso e termos**: [users](#users), [user_roles](#user_roles), [user_sessions](#user_sessions), [verification_codes](#verification_codes), [user_addresses](#user_addresses), [push_devices](#push_devices), [data_deletion_requests](#data_deletion_requests), [terms_versions](#terms_versions), [terms_sections](#terms_sections), [user_term_acceptances](#user_term_acceptances), [user_blocks](#user_blocks), [banned_cpfs](#banned_cpfs), [banned_cpf_attempts](#banned_cpf_attempts)
+* **Pets do tutor**: [pets](#pets), [pet_temperaments](#pet_temperaments), [pet_allergies](#pet_allergies), [pet_medications](#pet_medications), [species](#species), [search_alerts](#search_alerts)
+* **Cuidador e oferta de serviço**: [caregiver_profiles](#caregiver_profiles), [caregiver_services](#caregiver_services), [caregiver_species](#caregiver_species), [caregiver_sizes](#caregiver_sizes), [caregiver_weekly_availability](#caregiver_weekly_availability), [caregiver_unavailability](#caregiver_unavailability), [badge_requests](#badge_requests), [favorite_caregivers](#favorite_caregivers), [compat_block_attempts](#compat_block_attempts), [service_types](#service_types), [staff_users](#staff_users)
+* **Serviço e chat**: [conversations](#conversations), [messages](#messages), [services](#services), [service_pets](#service_pets), [service_status_history](#service_status_history), [service_term_acceptances](#service_term_acceptances), [service_pet_reports](#service_pet_reports), [address_access_logs](#address_access_logs)
+* **Avaliações**: [caregiver_reviews](#caregiver_reviews), [caregiver_review_tags](#caregiver_review_tags), [tutor_reviews](#tutor_reviews), [tutor_review_tags](#tutor_review_tags), [pet_reviews](#pet_reviews), [pet_review_tags](#pet_review_tags), [review_tags](#review_tags)
+* **Moderação, disputas e notificações**: [reports](#reports), [report_evidence](#report_evidence), [account_blocks](#account_blocks), [disputes](#disputes), [dispute_entries](#dispute_entries), [notifications](#notifications), [notification_types](#notification_types), [notification_preferences](#notification_preferences), [platform_settings](#platform_settings)
+* [Triggers](#triggers)
+
+## Conta, acesso e termos
+
+### users
+
+Conta única de cada pessoa na plataforma, com dados de contato, CPF criptografado e papel ativo (tutor ou cuidador).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK, FK | Referência a `user_roles.user_id` |
+| `name` | VARCHAR(255) | Não | — | — | Nome |
+| `email` | VARCHAR(255) | Sim | NULL | UK | E-mail |
+| `phone` | VARCHAR(50) | Não | — | UK | Telefone |
+| `password_hash` | VARCHAR(255) | Não | — | — | Hash da senha |
+| `cpf_encrypted` | BLOB | Não | — | — | CPF criptografado |
+| `cpf_hash` | VARBINARY(255) | Não | — | UK | Hash do CPF, usado para impedir duplicidade e banimento |
+| `cpf_last_digits` | VARCHAR(4) | Não | — | — | Últimos dígitos do CPF, para exibição |
+| `photo_url` | VARCHAR(500) | Sim | NULL | — | Endereço (URL) da foto |
+| `avatar_key` | VARCHAR(100) | Sim | NULL | — | Avatar ilustrado escolhido no lugar da foto |
+| `status` | ENUM('active', 'blocked', 'deleted') | Não | active | — | Situação do registro |
+| `active_role` | ENUM('tutor', 'caregiver') | Sim | NULL | FK | Referência a `user_roles.role` |
+| `onboarding_completed` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Concluiu as telas de boas-vindas |
+| `default_search_radius_km` | DECIMAL(4,1) | Sim | NULL | — | Raio padrão de busca em km (passos de 0,5) |
+| `last_active_at` | DATETIME | Sim | NULL | — | Último acesso |
+| `email_verified_at` | DATETIME | Sim | NULL | — | Quando o e-mail foi confirmado |
+| `phone_verified_at` | DATETIME | Sim | NULL | — | Quando o telefone foi confirmado |
+| `password_changed_at` | DATETIME | Sim | NULL | — | Última troca de senha |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+| `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
+
+* FK (id, active_role) → `user_roles` (user_id, role), ao excluir: RESTRICT.
+
+### user_roles
+
+Papéis que a conta possui (tutor, cuidador ou os dois). A troca de papel usa o campo users.active_role.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `user_id` | CHAR(36) | Não | — | PK, FK | Referência a `users.id` |
+| `role` | ENUM('tutor', 'caregiver') | Não | — | PK | Papel |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* Chave primária composta: (user_id, role).
+* FK (user_id) → `users` (id), ao excluir: RESTRICT.
+
+### user_sessions
+
+Sessões de login abertas por dispositivo, com token de renovação guardado só como hash.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `refresh_token_hash` | VARBINARY(255) | Não | — | UK | Hash do token de renovação da sessão |
+| `device_label` | VARCHAR(255) | Sim | NULL | — | Nome do aparelho |
+| `user_agent` | TEXT | Sim | NULL | — | Navegador ou app usado |
+| `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
+| `location_label` | VARCHAR(255) | Sim | NULL | — | Local aproximado da sessão |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `last_seen_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Último uso registrado |
+| `expires_at` | DATETIME | Não | — | — | Data e hora de expiração |
+| `revoked_at` | DATETIME | Sim | NULL | — | Quando a sessão foi encerrada |
+
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+
+### verification_codes
+
+Códigos de verificação enviados por e-mail ou SMS para recuperar senha, trocar senha ou trocar contato.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `purpose` | ENUM('password_reset', 'password_change', 'contact_change') | Não | — | — | Finalidade do código |
+| `channel` | ENUM('email', 'sms') | Não | — | — | Canal de envio |
+| `destination` | VARCHAR(255) | Não | — | — | E-mail ou telefone de destino |
+| `code_hash` | VARBINARY(255) | Não | — | — | Hash do código enviado |
+| `attempts` | SMALLINT | Não | 0 | — | Tentativas de validação |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `expires_at` | DATETIME | Não | — | — | Data e hora de expiração |
+| `consumed_at` | DATETIME | Sim | NULL | — | Quando o código foi usado |
+
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+
+### user_addresses
+
+Endereços do usuário. Rua, número, complemento e CEP ficam criptografados; bairro e cidade ficam abertos para a busca.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `postal_code_encrypted` | BLOB | Não | — | — | CEP (criptografado) |
+| `street_encrypted` | BLOB | Não | — | — | Rua (criptografada) |
+| `number_encrypted` | BLOB | Não | — | — | Número (criptografado) |
+| `complement_encrypted` | BLOB | Sim | NULL | — | Complemento (criptografado) |
+| `neighborhood` | VARCHAR(255) | Não | — | — | Bairro |
+| `city` | VARCHAR(255) | Não | — | — | Cidade |
+| `state` | CHAR(2) | Não | — | — | UF |
+| `latitude` | DECIMAL(9,6) | Não | — | — | Latitude |
+| `longitude` | DECIMAL(9,6) | Não | — | — | Longitude |
+| `is_reference` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Endereço usado como referência de localização |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+| `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
+
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+
+### push_devices
+
+Aparelhos cadastrados para receber notificações push.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `platform` | ENUM('ios', 'android', 'web') | Não | — | — | Sistema do aparelho |
+| `token` | VARCHAR(500) | Não | — | UK | Token do aparelho |
+| `enabled` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ligado |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `last_seen_at` | DATETIME | Sim | NULL | — | Último uso registrado |
+
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+
+### data_deletion_requests
+
+Pedidos de exclusão de conta e de dados (LGPD), com prazo e o que precisou ser retido.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `status` | ENUM('pending', 'completed', 'cancelled') | Não | pending | — | Situação do registro |
+| `requested_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora do pedido |
+| `due_at` | DATETIME | Sim | NULL | — | Prazo para concluir o pedido |
+| `completed_at` | DATETIME | Sim | NULL | — | Data e hora da conclusão |
+| `retained_note` | TEXT | Sim | NULL | — | Dados que precisaram ser mantidos e por quê |
 
-## COMODIDADES
+* FK (user_id) → `users` (id), ao excluir: RESTRICT.
 
-Lista de comodidades que uma hospedagem pode oferecer (ex.: Wi-Fi, piscina).
+### terms_versions
+
+Versões publicadas dos termos de uso (cadastro) e do termo de serviço (cada contratação).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `kind` | ENUM('terms_of_use', 'service') | Não | service | UK* | Tipo do registro |
+| `version_label` | VARCHAR(100) | Não | — | UK* | Identificação da versão |
+| `published_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data de publicação |
+| `is_current` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Versão vigente |
+
+* Único composto: (kind, version_label).
+
+### terms_sections
+
+Seções numeradas do texto de cada versão dos termos.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `terms_version_id` | CHAR(36) | Não | — | FK, UK* | Referência a `terms_versions.id` |
+| `position` | SMALLINT | Não | — | UK* | Ordem de exibição na lista |
+| `title` | VARCHAR(255) | Não | — | — | Título |
+| `body` | TEXT | Não | — | — | Texto do conteúdo |
+
+* Único composto: (terms_version_id, position).
+* FK (terms_version_id) → `terms_versions` (id), ao excluir: RESTRICT.
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `COMO_ID_COMODIDADES` | int | Não | — | PK | Identificador da comodidade (AUTO_INCREMENT) |
-| `COMO_NM_COMODIDADE` | varchar(50) | Não | — | UK | Nome da comodidade |
+### user_term_acceptances
 
-## CUPOM
+Aceite dos termos de uso no cadastro. Registro imutável.
 
-Cupons de desconto que podem ser aplicados nas reservas.
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK, UK* | Referência a `users.id` |
+| `terms_version_id` | CHAR(36) | Não | — | FK, UK* | Referência a `terms_versions.id` |
+| `accepted_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora do aceite |
+| `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `CUPO_ID_CUPOM` | int | Não | — | PK | Identificador do cupom (AUTO_INCREMENT) |
-| `CUPO_DS_CODIGO` | varchar(30) | Não | — | UK | Código que o cliente digita para usar o cupom |
-| `CUPO_DS_TIPO` | varchar(12) | Não | — | | Tipo de desconto (percentual ou valor fixo) |
-| `CUPO_VL_DESCONTO` | decimal(10,2) | Não | — | | Valor do desconto (percentual ou em reais, conforme o tipo) |
-| `CUPO_DT_VALIDADE` | date | Sim | NULL | | Data de validade do cupom. Vazio = sem prazo |
-| `CUPO_LG_ATIVO` | tinyint(1) | Não | '1' | | Indica se o cupom está ativo (0 = não, 1 = sim) |
+* Único composto: (user_id, terms_version_id).
+* FK (user_id) → `users` (id), ao excluir: RESTRICT.
+* FK (terms_version_id) → `terms_versions` (id), ao excluir: RESTRICT.
+* Trigger `trg_check_user_term_acceptance` (BEFORE INSERT).
+* Trigger `trg_user_term_acceptances_no_update` (BEFORE UPDATE).
+* Trigger `trg_user_term_acceptances_no_delete` (BEFORE DELETE).
 
-## ENDERECO
+### user_blocks
+
+Bloqueios feitos por um usuário contra outro (um não vê nem fala mais com o outro).
 
-Endereços de clientes, proprietários e hospedagens.
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `blocker_id` | CHAR(36) | Não | — | PK, FK | Referência a `users.id` |
+| `blocked_id` | CHAR(36) | Não | — | PK, FK | Referência a `users.id` |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `ENDE_ID_ENDERECO` | int | Não | — | PK | Identificador do endereço (AUTO_INCREMENT) |
-| `ENDE_NR_ENDERECO` | varchar(10) | Sim | NULL | | Número do imóvel. Fica vazio quando o endereço não tem número (s/n) |
-| `ENDE_DS_COMPLEMENTO` | varchar(100) | Sim | NULL | | Complemento do endereço (apartamento, bloco etc.) |
-| `FK_ENCE_ID_CEP` | int | Não | — | FK | CEP do endereço (ENDERECO_CEP) |
-| `ENDE_DS_BAIRRO` | varchar(100) | Não | — | | Bairro do endereço |
-| `ENDE_DS_LOGRADOURO` | varchar(100) | Não | — | | Logradouro (rua, avenida etc.) |
+* Chave primária composta: (blocker_id, blocked_id).
+* FK (blocker_id) → `users` (id), ao excluir: CASCADE.
+* FK (blocked_id) → `users` (id), ao excluir: CASCADE.
 
-## ENDERECO_CEP
+### banned_cpfs
 
-CEPs cadastrados. Cada CEP pertence a uma única cidade.
+CPFs banidos pela política de banimento (RN05), guardados só como hash.
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `ENCE_ID_CEP` | int | Não | — | PK | Identificador do CEP (AUTO_INCREMENT) |
-| `ENCE_NR_CEP` | varchar(8) | Não | — | UK | Número do CEP, somente dígitos |
-| `FK_ENCI_ID_CIDADE` | int | Não | — | FK | Cidade do CEP (ENDERECO_CIDADE) |
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `cpf_hash` | VARBINARY(255) | Não | — | PK | Hash do CPF, usado para impedir duplicidade e banimento |
+| `source_user_id` | CHAR(36) | Sim | NULL | FK | Referência a `users.id` |
+| `reason` | TEXT | Sim | NULL | — | Motivo |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
-## ENDERECO_CIDADE
+* FK (source_user_id) → `users` (id), ao excluir: SET NULL.
 
-Cidades e seus estados.
+### banned_cpf_attempts
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `ENCI_ID_CIDADE` | int | Não | — | PK | Identificador da cidade (AUTO_INCREMENT) |
-| `ENCI_NM_CIDADE` | varchar(100) | Não | — | | Nome da cidade |
-| `ENCI_SG_ESTADO` | char(2) | Não | — | | Sigla do estado (UF) |
+Tentativas de cadastro com CPF banido (RN08).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `cpf_hash` | VARBINARY(255) | Não | — | FK | Referência a `banned_cpfs.cpf_hash` |
+| `contact_attempted` | VARCHAR(255) | Sim | NULL | — | E-mail ou telefone usado na tentativa |
+| `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
+| `attempted_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora da tentativa |
+
+* FK (cpf_hash) → `banned_cpfs` (cpf_hash), ao excluir: CASCADE.
 
-## FOTO_HOSPEDAGEM
+## Pets do tutor
 
-Fotos das hospedagens, exibidas na ordem definida pelo proprietário.
+### pets
 
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `FOHO_ID_FOTO` | int | Não | — | PK | Identificador da foto (AUTO_INCREMENT) |
-| `FK_CAHO_ID_HOSPEDAGEM` | int | Não | — | FK | Hospedagem da foto (CADASTRO_HOSPEDAGEM) |
-| `FOHO_DS_CAMINHO` | varchar(255) | Não | — | | Caminho ou URL do arquivo da foto |
-| `FOHO_NR_ORDEM` | int | Não | — | | Posição da foto na galeria |
+Pets cadastrados pelo tutor. Óbito e exclusão são marcados por data, sem apagar o registro.
 
-## HOSPEDAGEM_COMODIDADES
-
-Associação entre hospedagens e comodidades (relacionamento N:N). A chave primária é composta pelos dois campos.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `FK_COMO_ID_COMODIDADES` | int | Não | — | PK, FK | Comodidade oferecida (COMODIDADES) |
-| `FK_CAHO_ID_HOSPEDAGEM` | int | Não | — | PK, FK | Hospedagem que oferece a comodidade (CADASTRO_HOSPEDAGEM) |
-
-## PAGAMENTO
-
-Formas de pagamento aceitas (ex.: Pix, cartão de crédito).
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `PAGA_ID_PAGAMENTO` | int | Não | — | PK | Identificador da forma de pagamento (AUTO_INCREMENT) |
-| `PAGA_TP_PAGAMENTO` | varchar(20) | Não | — | | Nome da forma de pagamento |
-
-## PRECO_PERIODO
-
-Preços por noite diferenciados por período (ex.: alta temporada, feriados).
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `PRPE_ID_PERIODO` | int | Não | — | PK | Identificador do período (AUTO_INCREMENT) |
-| `FK_CAHO_ID_HOSPEDAGEM` | int | Não | — | FK | Hospedagem a que o preço se aplica (CADASTRO_HOSPEDAGEM) |
-| `PRPE_DT_INICIO` | date | Não | — | | Data de início do período |
-| `PRPE_DT_FIM` | date | Não | — | | Data de fim do período |
-| `PRPE_DS_TIPO` | varchar(30) | Não | — | | Tipo do período (ex.: alta temporada, feriado) |
-| `PRPE_VL_NOITE` | decimal(10,2) | Não | — | | Valor da noite no período |
-
-## PREFERENCIA
-
-Lista de preferências de hospedagem que o cliente pode escolher (ex.: praia, pet friendly).
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `PREF_ID_PREFERENCIA` | int | Não | — | PK | Identificador da preferência (AUTO_INCREMENT) |
-| `PREF_NM_PREFERENCIA` | varchar(50) | Não | — | | Nome da preferência |
-
-## PROPRIETARIO
-
-Dados do perfil de proprietário, pessoa física (CPF) ou jurídica (CNPJ).
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `PROP_ID_PROPRIETARIO` | int | Não | — | PK | Identificador do proprietário (AUTO_INCREMENT) |
-| `FK_USUA_ID_USUARIO` | int | Não | — | FK, UK | Conta de usuário do proprietário (USUARIOS). Um usuário tem no máximo um perfil de proprietário |
-| `PROP_NR_CPF` | varchar(14) | Sim | NULL | UK | CPF do proprietário pessoa física. Deve ser informado o CPF ou o CNPJ (regra da aplicação, o banco não exige) |
-| `PROP_NR_CNPJ` | varchar(18) | Sim | NULL | UK | CNPJ do proprietário pessoa jurídica. Deve ser informado o CPF ou o CNPJ (regra da aplicação, o banco não exige) |
-| `PROP_NM_COMPLETO` | varchar(255) | Não | — | | Nome completo ou razão social do proprietário |
-| `PROP_DS_CELULAR` | varchar(12) | Não | — | | Número de celular do proprietário |
-| `FK_ENDE_ID_ENDERECO` | int | Não | — | FK | Endereço do proprietário (ENDERECO) |
-
-## RECUPERACAO_SENHA
-
-Solicitações de recuperação de senha. Cada solicitação gera um código próprio, com prazo de validade e uso único.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `RESN_ID_RECUPERACAO` | int | Não | — | PK | Identificador da solicitação de recuperação (AUTO_INCREMENT) |
-| `FK_USUA_ID_USUARIO` | int | Não | — | FK | Usuário que solicitou a recuperação (USUARIOS) |
-| `RESN_DS_CODIGO` | varchar(5) | Não | — | | Código de verificação enviado ao e-mail |
-| `RESN_DT_EXPIRAR` | datetime | Não | — | | Data e hora em que o código expira |
-| `RESN_LG_USADO` | tinyint(1) | Não | '0' | | Indica se o código já foi usado (0 = não, 1 = sim) |
-
-## RESERVA
-
-Reservas feitas pelos clientes nas hospedagens.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `FK_CAHO_ID_HOSPEDAGEM` | int | Não | — | FK | Hospedagem reservada (CADASTRO_HOSPEDAGEM) |
-| `FK_CLIE_ID_CLIENTE` | int | Não | — | FK | Cliente que fez a reserva (CLIENTE) |
-| `FK_CUPO_ID_CUPOM` | int | Sim | NULL | FK | Cupom aplicado na reserva (CUPOM). Vazio quando não há cupom |
-| `RESE_ID_RESERVA` | int | Não | — | PK | Identificador da reserva (AUTO_INCREMENT) |
-| `RESE_DT_CHECKIN` | datetime | Não | — | | Data e hora de entrada (check-in) da reserva |
-| `RESE_DT_CHECKOUT` | datetime | Não | — | | Data e hora de saída (check-out) da reserva |
-| `RESE_NR_HOSPEDE` | int | Não | — | | Quantidade de hóspedes da reserva |
-| `RESE_LG_CONTRATO` | tinyint(1) | Não | '0' | | Indica se o cliente aceitou o contrato (0 = não, 1 = sim) |
-| `RESE_DS_CODIGO` | varchar(15) | Sim | NULL | UK | Código da reserva exibido ao cliente (ex.: #HERA-02541) |
-| `RESE_VL_TOTAL` | decimal(10,2) | Não | — | | Valor total da reserva |
-| `RESE_VL_DESCONTO` | decimal(10,2) | Não | '0.00' | | Valor do desconto aplicado à reserva (0.00 quando não há cupom) |
-| `RESE_DS_STATUS` | varchar(20) | Não | 'PENDENTE' | | Situação da reserva. Aceita apenas PENDENTE, CONFIRMADA, CANCELADA ou CONCLUIDA (restrição `chk_rese_status`). Ver detalhes abaixo |
-
-### Situação da reserva (`RESE_DS_STATUS`)
-
-Campo criado na [issue #73](https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto5/-/issues/73) para controlar o ciclo da reserva (RF-006). Os valores seguem o enum `SituacaoReserva` do diagrama de classes.
-
-* **Tipo:** `varchar(20)`, `NOT NULL`
-* **Valor padrão:** `'PENDENTE'`. Toda reserva nova começa pendente.
-* **Valores permitidos:** garantidos pela restrição `CONSTRAINT chk_rese_status CHECK (RESE_DS_STATUS IN ('PENDENTE','CONFIRMADA','CANCELADA','CONCLUIDA'))`. Qualquer outro valor é recusado pelo banco.
-* **Comentário no SQL:** "Situacao da reserva: PENDENTE, CONFIRMADA, CANCELADA, CONCLUIDA"
-
-| Valor | Significado |
-|:---|:---|
-| `PENDENTE` | A reserva foi solicitada pelo cliente, mas ainda não está garantida: aguarda o registro do pagamento. É o valor padrão ao criar a reserva. |
-| `CONFIRMADA` | O pagamento foi registrado e a reserva está garantida. As datas ficam ocupadas para a hospedagem. |
-| `CANCELADA` | A reserva foi cancelada antes do check-in, pelo cliente ou pelo proprietário. As datas voltam a ficar livres. É uma situação final. |
-| `CONCLUIDA` | A estadia terminou (check-out realizado). É uma situação final, e a partir dela cliente e proprietário podem se avaliar. |
-
-**Transições válidas** (controladas pela aplicação, pois o `CHECK` só limita os valores):
-
-* `PENDENTE` → `CONFIRMADA` (pagamento registrado)
-* `PENDENTE` → `CANCELADA`
-* `CONFIRMADA` → `CANCELADA` (antes do check-in)
-* `CONFIRMADA` → `CONCLUIDA` (após o check-out)
-
-`CANCELADA` e `CONCLUIDA` não mudam mais.
-
-## RESERVA_PAGAMENTO
-
-Pagamentos de cada reserva. Uma reserva pode ser paga com várias formas combinadas. A chave primária é composta pela reserva e pela forma de pagamento.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `FK_RESE_ID_RESERVA` | int | Não | — | PK, FK | Reserva paga (RESERVA) |
-| `FK_PAGA_ID_PAGAMENTO` | int | Não | — | PK, FK | Forma de pagamento usada (PAGAMENTO) |
-| `REPA_VL_PAGO` | decimal(10,2) | Não | — | | Valor pago nessa forma de pagamento |
-| `REPA_DT_PAGAMENTO` | datetime | Não | — | | Data e hora do pagamento |
-| `REPA_DS_STATUS` | varchar(20) | Não | — | | Situação do pagamento (ex.: pendente, aprovado, recusado) |
-
-## USUARIOS
-
-Contas de acesso à plataforma. Cada usuário pode ter um perfil de cliente e/ou de proprietário.
-
-| Campo | Tipo | Nulo | Padrão | Chave | Descrição |
-|:---|:---|:---|:---|:---|:---|
-| `USUA_ID_USUARIO` | int | Não | — | PK | Identificador do usuário (AUTO_INCREMENT) |
-| `USUA_DS_EMAIL` | varchar(150) | Não | — | UK | E-mail de acesso do usuário |
-| `USUA_DS_SENHA` | varchar(255) | Sim | NULL | | Senha criptografada (hash). Fica vazia quando o acesso é pela conta Google |
-| `USUA_ID_GOOGLE` | varchar(255) | Sim | NULL | UK | Identificador da conta Google vinculada |
-| `USUA_DS_TIPO` | varchar(12) | Não | — | | Tipo de usuário (cliente ou proprietário) |
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `name` | VARCHAR(255) | Não | — | — | Nome |
+| `photo_url` | VARCHAR(500) | Sim | NULL | — | Endereço (URL) da foto |
+| `birth_date` | DATE | Não | — | — | Data de nascimento |
+| `is_birth_date_estimated` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Data de nascimento estimada (pet adotado) |
+| `species_id` | SMALLINT | Não | — | FK | Referência a `species.id` |
+| `breed` | VARCHAR(255) | Sim | NULL | — | Raça |
+| `size` | ENUM('small', 'medium', 'large') | Não | — | — | Porte do animal |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+| `deceased_at` | DATETIME | Sim | NULL | — | Data do óbito declarado (perfil arquivado, RF19) |
+| `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
+
+* FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
+* FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
+
+### pet_temperaments
+
+Temperamentos marcados para o pet (medroso, agressivo, dócil, brincalhão, agitado).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `pet_id` | CHAR(36) | Não | — | PK, FK | Referência a `pets.id` |
+| `temperament` | ENUM('fearful', 'aggressive', 'docile', 'playful', 'agitated') | Não | — | PK | Temperamento |
+
+* Chave primária composta: (pet_id, temperament).
+* FK (pet_id) → `pets` (id), ao excluir: CASCADE.
+
+### pet_allergies
+
+Alergias do pet, em lista ordenada.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `pet_id` | CHAR(36) | Não | — | FK | Referência a `pets.id` |
+| `description` | VARCHAR(500) | Não | — | — | Descrição |
+| `position` | SMALLINT | Não | 0 | — | Ordem de exibição na lista |
+
+* FK (pet_id) → `pets` (id), ao excluir: CASCADE.
+
+### pet_medications
+
+Medicações de uso do pet, em lista ordenada.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `pet_id` | CHAR(36) | Não | — | FK | Referência a `pets.id` |
+| `description` | VARCHAR(500) | Não | — | — | Descrição |
+| `position` | SMALLINT | Não | 0 | — | Ordem de exibição na lista |
+
+* FK (pet_id) → `pets` (id), ao excluir: CASCADE.
+
+### species
+
+Espécies atendidas pela plataforma (cão, gato, coelho, ave etc.).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | SMALLINT | Não | — | PK | Identificador único (autoincremento) |
+| `code` | VARCHAR(100) | Não | — | UK | Código interno único |
+| `name_pt` | VARCHAR(255) | Não | — | — | Nome exibido em português |
+| `active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+
+### search_alerts
+
+Alertas de busca: o tutor pede para ser avisado quando aparecer cuidador compatível na região.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `pet_id` | CHAR(36) | Sim | NULL | FK | Referência a `pets.id` |
+| `species_id` | SMALLINT | Não | — | FK | Referência a `species.id` |
+| `service_type_id` | SMALLINT | Sim | NULL | FK | Referência a `service_types.id` |
+| `latitude` | DECIMAL(9,6) | Não | — | — | Latitude |
+| `longitude` | DECIMAL(9,6) | Não | — | — | Longitude |
+| `radius_km` | DECIMAL(4,1) | Não | — | — | Raio da busca em km |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `notified_at` | DATETIME | Sim | NULL | — | Quando o tutor foi avisado |
+| `cancelled_at` | DATETIME | Sim | NULL | — | Data e hora do cancelamento |
+
+* FK (tutor_id) → `users` (id), ao excluir: CASCADE.
+* FK (pet_id) → `pets` (id), ao excluir: CASCADE.
+* FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
+* FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
+
+## Cuidador e oferta de serviço
+
+### caregiver_profiles
+
+Perfil de oferta do cuidador: apresentação, pausa, filtros de aceite e busca/entrega.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `user_id` | CHAR(36) | Não | — | PK, FK | Referência a `user_roles.user_id` |
+| `role` | ENUM('tutor', 'caregiver') | Não | caregiver | FK | Referência a `user_roles.role` |
+| `about` | TEXT | Sim | NULL | — | Texto de apresentação do cuidador |
+| `is_active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+| `pause_ends_at` | DATETIME | Sim | NULL | — | Fim da pausa do perfil (perfil oculto até esta data) |
+| `accepts_medicated_pets` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Aceita pets que tomam medicação |
+| `max_simultaneous_pets` | SMALLINT | Sim | NULL | — | Máximo de pets ao mesmo tempo |
+| `offers_pickup_delivery` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Oferece busca e entrega do pet |
+| `identity_verified_at` | DATETIME | Sim | NULL | — | Quando a identidade do cuidador foi verificada |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+
+* FK (user_id, role) → `user_roles` (user_id, role), ao excluir: RESTRICT.
+* Trigger `trg_check_caregiver_profile_insert` (BEFORE INSERT).
+* Trigger `trg_check_caregiver_profile_update` (BEFORE UPDATE).
+
+### caregiver_services
+
+Serviços que o cuidador oferece, com preço, unidade de cobrança e granularidade da agenda.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `caregiver_id` | CHAR(36) | Não | — | FK, UK* | Referência a `caregiver_profiles.user_id` |
+| `service_type_id` | SMALLINT | Não | — | FK, UK* | Referência a `service_types.id` |
+| `price_cents` | INT | Sim | NULL | — | Preço em centavos |
+| `price_unit` | ENUM('hour', 'day') | Sim | NULL | — | Unidade de cobrança (hora ou diária) |
+| `granularity` | ENUM('hour', 'day', 'week') | Não | — | — | Granularidade da agenda (hora, dia ou semana) |
+| `min_units` | SMALLINT | Sim | NULL | — | Quantidade mínima de unidades por pedido |
+| `is_active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+
+* Único composto: (caregiver_id, service_type_id).
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
+
+### caregiver_species
+
+Espécies que o cuidador aceita, com descrição da experiência.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `caregiver_id` | CHAR(36) | Não | — | PK, FK | Referência a `caregiver_profiles.user_id` |
+| `species_id` | SMALLINT | Não | — | PK, FK | Referência a `species.id` |
+| `experience_description` | TEXT | Sim | NULL | — | Experiência do cuidador com a espécie |
+
+* Chave primária composta: (caregiver_id, species_id).
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
+
+### caregiver_sizes
+
+Portes de animal que o cuidador aceita.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `caregiver_id` | CHAR(36) | Não | — | PK, FK | Referência a `caregiver_profiles.user_id` |
+| `size` | ENUM('small', 'medium', 'large') | Não | — | PK | Porte do animal |
+
+* Chave primária composta: (caregiver_id, size).
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+
+### caregiver_weekly_availability
+
+Disponibilidade semanal do cuidador por dia da semana e faixa de horário.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `service_type_id` | SMALLINT | Sim | NULL | FK | Referência a `service_types.id` |
+| `weekday` | SMALLINT | Não | — | — | Dia da semana (1 = domingo ... 7 = sábado) |
+| `start_time` | TIME | Sim | NULL | — | Horário de início |
+| `end_time` | TIME | Sim | NULL | — | Horário de término |
+
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
+
+### caregiver_unavailability
+
+Períodos em que o cuidador fica indisponível (férias, compromissos).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `service_type_id` | SMALLINT | Sim | NULL | FK | Referência a `service_types.id` |
+| `starts_at` | DATETIME | Não | — | — | Início do período |
+| `ends_at` | DATETIME | Não | — | — | Fim do período |
+| `reason` | TEXT | Sim | NULL | — | Motivo |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
+
+### badge_requests
+
+Pedidos de selo de profissional capacitado, com documento enviado e decisão da equipe (RN06).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `document_key` | VARCHAR(255) | Não | — | — | Chave do documento no armazenamento |
+| `document_filename` | VARCHAR(255) | Não | — | — | Nome original do arquivo enviado |
+| `mime_type` | VARCHAR(100) | Não | — | — | Tipo do arquivo (PDF, JPEG ou PNG) |
+| `size_bytes` | INT | Não | — | — | Tamanho do arquivo em bytes |
+| `status` | ENUM('under_review', 'approved', 'rejected') | Não | under_review | — | Situação do registro |
+| `submitted_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora do envio |
+| `review_started_at` | DATETIME | Sim | NULL | — | Quando a análise começou |
+| `decided_at` | DATETIME | Sim | NULL | — | Data e hora da decisão |
+| `decided_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
+| `decision_summary` | TEXT | Sim | NULL | — | Resumo da decisão |
+| `decision_detail` | TEXT | Sim | NULL | — | Detalhe da decisão para o cuidador |
+
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (decided_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
+
+### favorite_caregivers
+
+Cuidadores favoritados pelo tutor.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `tutor_id` | CHAR(36) | Não | — | PK, FK | Referência a `users.id` |
+| `caregiver_id` | CHAR(36) | Não | — | PK, FK | Referência a `caregiver_profiles.user_id` |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* Chave primária composta: (tutor_id, caregiver_id).
+* FK (tutor_id) → `users` (id), ao excluir: CASCADE.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+
+### compat_block_attempts
+
+Tentativas de solicitação barradas por incompatibilidade do pet com os filtros do cuidador (RN04).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `pet_id` | CHAR(36) | Não | — | FK | Referência a `pets.id` |
+| `restrictions` | JSON | Não | — | — | Filtros que barraram o pedido (JSON) |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (tutor_id) → `users` (id), ao excluir: CASCADE.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
+* FK (pet_id) → `pets` (id), ao excluir: CASCADE.
+
+### service_types
+
+Tipos de serviço oferecidos (hospedagem, passeio, visita, busca e entrega).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | SMALLINT | Não | — | PK | Identificador único (autoincremento) |
+| `code` | VARCHAR(100) | Não | — | UK | Código interno único |
+| `name_pt` | VARCHAR(255) | Não | — | — | Nome exibido em português |
+| `description` | TEXT | Sim | NULL | — | Descrição |
+| `default_granularity` | ENUM('hour', 'day', 'week') | Não | — | — | Granularidade padrão da agenda |
+| `active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+| `sort_order` | SMALLINT | Não | 0 | — | Ordem de exibição |
+
+### staff_users
+
+Equipe interna da plataforma que analisa selos, denúncias e disputas.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `name` | VARCHAR(255) | Não | — | — | Nome |
+| `email` | VARCHAR(255) | Não | — | UK | E-mail |
+| `role` | ENUM('analyst', 'support', 'admin') | Não | analyst | — | Papel |
+| `active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+## Serviço e chat
+
+### conversations
+
+Conversa do chat entre um tutor e um cuidador (uma por par).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `tutor_id` | CHAR(36) | Não | — | FK, UK* | Referência a `users.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK, UK* | Referência a `caregiver_profiles.user_id` |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `last_message_at` | DATETIME | Sim | NULL | — | Data da última mensagem (atualizada por trigger) |
+
+* Único composto: (tutor_id, caregiver_id).
+* FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+
+### messages
+
+Mensagens do chat: texto (criptografado), foto ou cartão de solicitação de serviço.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `conversation_id` | CHAR(36) | Não | — | FK, UK* | Referência a `conversations.id` |
+| `sender_id` | CHAR(36) | Não | — | FK, UK* | Referência a `users.id` |
+| `kind` | ENUM('text', 'photo', 'service_request') | Não | text | — | Tipo do registro |
+| `body_encrypted` | BLOB | Sim | NULL | — | Texto da mensagem (criptografado) |
+| `photo_url` | VARCHAR(500) | Sim | NULL | — | Endereço (URL) da foto |
+| `service_id` | CHAR(36) | Sim | NULL | FK | Referência a `services.id` |
+| `client_message_id` | CHAR(36) | Sim | NULL | UK* | Identificador gerado no aparelho, evita mensagem duplicada no reenvio |
+| `sent_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora do envio |
+| `delivered_at` | DATETIME | Sim | NULL | — | Quando a mensagem foi entregue |
+| `read_at` | DATETIME | Sim | NULL | — | Quando foi lida |
+
+* Único composto: (conversation_id, sender_id, client_message_id).
+* FK (conversation_id) → `conversations` (id), ao excluir: RESTRICT.
+* FK (sender_id) → `users` (id), ao excluir: RESTRICT.
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* Trigger `trg_messages_touch_conversation` (AFTER INSERT).
+
+### services
+
+Solicitação de serviço e todo o seu ciclo de vida, do pedido à conclusão.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `conversation_id` | CHAR(36) | Não | — | FK | Referência a `conversations.id` |
+| `service_type_id` | SMALLINT | Não | — | FK | Referência a `service_types.id` |
+| `status` | ENUM('pending', 'accepted', 'refused', 'cancelled', 'expired', 'confirmed', 'in_progress', 'completed') | Não | pending | — | Situação do registro |
+| `request_origin` | ENUM('tutor', 'caregiver') | Não | tutor | — | Quem iniciou o pedido (tutor ou cuidador) |
+| `start_at` | DATETIME | Não | — | — | Início do serviço |
+| `end_at` | DATETIME | Não | — | — | Fim do serviço |
+| `duration_minutes` | SMALLINT | Sim | NULL | — | Duração em minutos (passeio ou visita) |
+| `daily_start_time` | TIME | Sim | NULL | — | Horário diário de início (passeio ou visita) |
+| `price_unit` | ENUM('hour', 'day') | Sim | NULL | — | Unidade de cobrança (hora ou diária) |
+| `unit_price_cents` | INT | Sim | NULL | — | Preço da unidade em centavos |
+| `units` | SMALLINT | Sim | NULL | — | Quantidade de unidades (horas ou diárias) |
+| `pickup_mode` | ENUM('caregiver_pickup', 'tutor_dropoff') | Não | tutor_dropoff | — | Quem leva o pet (cuidador busca ou tutor entrega) |
+| `total_amount_cents` | INT | Sim | NULL | — | Valor total combinado, em centavos |
+| `expires_at` | DATETIME | Sim | NULL | — | Data e hora de expiração |
+| `accepted_at` | DATETIME | Sim | NULL | — | Data e hora do aceite |
+| `refused_at` | DATETIME | Sim | NULL | — | Data e hora da recusa |
+| `refusal_reason_code` | ENUM('schedule_full', 'pet_incompatible', 'other') | Sim | NULL | — | Motivo da recusa (lista fechada) |
+| `refusal_note` | TEXT | Sim | NULL | — | Observação da recusa |
+| `cancelled_at` | DATETIME | Sim | NULL | — | Data e hora do cancelamento |
+| `cancelled_by` | CHAR(36) | Sim | NULL | FK | Referência a `users.id` |
+| `cancellation_origin` | ENUM('tutor', 'caregiver', 'platform') | Sim | NULL | — | Quem cancelou (tutor, cuidador ou plataforma) |
+| `cancellation_reason_code` | ENUM('trip_postponed', 'found_other_caregiver', 'other') | Sim | NULL | — | Motivo do cancelamento (lista fechada) |
+| `cancellation_reason` | TEXT | Sim | NULL | — | Motivo do cancelamento em texto livre |
+| `confirmed_at` | DATETIME | Sim | NULL | — | Data e hora da confirmação (após os dois aceites do termo) |
+| `pet_received_at` | DATETIME | Sim | NULL | — | Quando o cuidador recebeu o pet |
+| `pet_returned_at` | DATETIME | Sim | NULL | — | Quando o pet foi devolvido |
+| `caregiver_completed_at` | DATETIME | Sim | NULL | — | Quando o cuidador marcou o serviço como concluído |
+| `tutor_completed_at` | DATETIME | Sim | NULL | — | Quando o tutor confirmou a conclusão |
+| `completed_at` | DATETIME | Sim | NULL | — | Data e hora da conclusão |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+
+* FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+* FK (conversation_id) → `conversations` (id), ao excluir: RESTRICT.
+* FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
+* FK (cancelled_by) → `users` (id), ao excluir: RESTRICT (padrão).
+* Trigger `trg_services_status_history_insert` (AFTER INSERT).
+* Trigger `trg_services_status_history_update` (AFTER UPDATE).
+
+### service_pets
+
+Pets incluídos em cada serviço, com uma cópia (snapshot) dos dados do pet no momento do pedido.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `service_id` | CHAR(36) | Não | — | PK, FK | Referência a `services.id` |
+| `pet_id` | CHAR(36) | Não | — | PK, FK | Referência a `pets.id` |
+| `pet_snapshot` | JSON | Não | — | — | Cópia dos dados do pet no momento do pedido (JSON) |
+
+* Chave primária composta: (service_id, pet_id).
+* FK (service_id) → `services` (id), ao excluir: CASCADE.
+* FK (pet_id) → `pets` (id), ao excluir: RESTRICT.
+
+### service_status_history
+
+Histórico de mudanças de status do serviço, gravado por trigger.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | BIGINT | Não | — | PK | Identificador único (autoincremento) |
+| `service_id` | CHAR(36) | Não | — | FK | Referência a `services.id` |
+| `from_status` | ENUM('pending', 'accepted', 'refused', 'cancelled', 'expired', 'confirmed', 'in_progress', 'completed') | Sim | NULL | — | Status anterior |
+| `to_status` | ENUM('pending', 'accepted', 'refused', 'cancelled', 'expired', 'confirmed', 'in_progress', 'completed') | Não | — | — | Novo status |
+| `actor_id` | CHAR(36) | Sim | NULL | FK | Referência a `users.id` |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (service_id) → `services` (id), ao excluir: CASCADE.
+* FK (actor_id) → `users` (id), ao excluir: RESTRICT (padrão).
+
+### service_term_acceptances
+
+Aceite do termo de serviço por tutor e cuidador antes da confirmação (RN02). Registro imutável.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK, UK* | Referência a `services.id` |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `party` | ENUM('tutor', 'caregiver') | Não | — | UK* | Parte que aceitou (tutor ou cuidador) |
+| `terms_version_id` | CHAR(36) | Não | — | FK | Referência a `terms_versions.id` |
+| `read_completed_at` | DATETIME | Não | — | — | Quando a pessoa terminou de rolar o texto do termo |
+| `accepted_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora do aceite |
+| `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
+
+* Único composto: (service_id, party).
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (user_id) → `users` (id), ao excluir: RESTRICT.
+* FK (terms_version_id) → `terms_versions` (id), ao excluir: RESTRICT (padrão).
+* Trigger `trg_term_acceptances_no_delete` (BEFORE DELETE).
+* Trigger `trg_term_acceptances_no_update` (BEFORE UPDATE).
+* Trigger `trg_check_service_term_acceptance` (BEFORE INSERT).
+
+### service_pet_reports
+
+Retorno do cuidador sobre o pet ao fim do serviço: alimentação, comportamento e medicação (RF47).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK, UK | Referência a `services.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `feeding_notes` | TEXT | Sim | NULL | — | Observações sobre a alimentação |
+| `behavior_notes` | TEXT | Sim | NULL | — | Observações sobre o comportamento do pet |
+| `medication_notes` | TEXT | Sim | NULL | — | Observações sobre a medicação |
+| `photo_url` | VARCHAR(500) | Sim | NULL | — | Endereço (URL) da foto |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+
+### address_access_logs
+
+Registro de quem viu o endereço exato de quem, em qual serviço (LGPD). Registro imutável.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `owner_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `viewer_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `service_id` | CHAR(36) | Não | — | FK | Referência a `services.id` |
+| `address_id` | CHAR(36) | Não | — | FK | Referência a `user_addresses.id` |
+| `accessed_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora em que o endereço foi visto |
+
+* FK (owner_id) → `users` (id), ao excluir: RESTRICT.
+* FK (viewer_id) → `users` (id), ao excluir: RESTRICT.
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (address_id) → `user_addresses` (id), ao excluir: RESTRICT.
+* Trigger `trg_address_access_no_delete` (BEFORE DELETE).
+* Trigger `trg_address_access_no_update` (BEFORE UPDATE).
+
+## Avaliações
+
+### caregiver_reviews
+
+Avaliação do cuidador feita pelo tutor (nota de 1 a 5 e comentário).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK, UK | Referência a `services.id` |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `rating` | SMALLINT | Não | — | — | Nota de 1 a 5 |
+| `comment` | TEXT | Sim | NULL | — | Comentário livre |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+* Trigger `trg_check_caregiver_review` (BEFORE INSERT).
+
+### caregiver_review_tags
+
+Marcadores de destaque escolhidos na avaliação do cuidador.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `review_id` | CHAR(36) | Não | — | PK, FK | Referência a `caregiver_reviews.id` |
+| `tag_id` | SMALLINT | Não | — | PK, FK | Referência a `review_tags.id` |
+
+* Chave primária composta: (review_id, tag_id).
+* FK (review_id) → `caregiver_reviews` (id), ao excluir: CASCADE.
+* FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
+* Trigger `trg_check_caregiver_review_tag` (BEFORE INSERT).
+
+### tutor_reviews
+
+Avaliação do tutor feita pelo cuidador.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK, UK | Referência a `services.id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `tutor_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `rating` | SMALLINT | Não | — | — | Nota de 1 a 5 |
+| `comment` | TEXT | Sim | NULL | — | Comentário livre |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+* FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
+* Trigger `trg_check_tutor_review` (BEFORE INSERT).
+
+### tutor_review_tags
+
+Categorias de problema marcadas na avaliação do tutor (RF45), com texto livre quando é "Outro".
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `review_id` | CHAR(36) | Não | — | PK, FK | Referência a `tutor_reviews.id` |
+| `tag_id` | SMALLINT | Não | — | PK, FK | Referência a `review_tags.id` |
+| `free_text` | TEXT | Sim | NULL | — | Texto livre (obrigatório no marcador "Outro") |
+
+* Chave primária composta: (review_id, tag_id).
+* FK (review_id) → `tutor_reviews` (id), ao excluir: CASCADE.
+* FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
+* Trigger `trg_check_tutor_review_tag` (BEFORE INSERT).
+
+### pet_reviews
+
+Avaliação do comportamento de cada pet do serviço, feita pelo cuidador.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK, UK* | Referência a `service_pets.service_id` |
+| `pet_id` | CHAR(36) | Não | — | FK, UK* | Referência a `service_pets.pet_id` |
+| `caregiver_id` | CHAR(36) | Não | — | FK | Referência a `caregiver_profiles.user_id` |
+| `rating` | SMALLINT | Não | — | — | Nota de 1 a 5 |
+| `comment` | TEXT | Sim | NULL | — | Comentário livre |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* Único composto: (service_id, pet_id).
+* FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
+* FK (service_id, pet_id) → `service_pets` (service_id, pet_id), ao excluir: RESTRICT.
+* Trigger `trg_check_pet_review` (BEFORE INSERT).
+
+### pet_review_tags
+
+Marcadores de comportamento escolhidos na avaliação do pet.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `review_id` | CHAR(36) | Não | — | PK, FK | Referência a `pet_reviews.id` |
+| `tag_id` | SMALLINT | Não | — | PK, FK | Referência a `review_tags.id` |
+
+* Chave primária composta: (review_id, tag_id).
+* FK (review_id) → `pet_reviews` (id), ao excluir: CASCADE.
+* FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
+* Trigger `trg_check_pet_review_tag` (BEFORE INSERT).
+
+### review_tags
+
+Catálogo de marcadores de avaliação, separados por escopo (cuidador, tutor ou pet).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | SMALLINT | Não | — | PK | Identificador único (autoincremento) |
+| `scope` | ENUM('caregiver_highlight', 'tutor_issue', 'pet_behavior') | Não | — | UK* | Escopo de uso do marcador |
+| `code` | VARCHAR(100) | Não | — | UK* | Código interno único |
+| `label_pt` | VARCHAR(255) | Não | — | — | Rótulo exibido em português |
+| `requires_text` | BOOLEAN (TINYINT(1)) | Não | 0 | — | Exige texto livre quando escolhido |
+| `sort_order` | SMALLINT | Não | 0 | — | Ordem de exibição |
+| `active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
+
+* Único composto: (scope, code).
+
+## Moderação, disputas e notificações
+
+### reports
+
+Denúncias de um usuário contra outro, com protocolo e decisão da equipe (RF51).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `protocol` | VARCHAR(50) | Não | — | UK | Número de protocolo exibido ao usuário |
+| `reporter_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `reported_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `conversation_id` | CHAR(36) | Sim | NULL | FK | Referência a `conversations.id` |
+| `parent_report_id` | CHAR(36) | Sim | NULL | FK | Referência a `reports.id` |
+| `reason` | ENUM('threat_or_abuse', 'pet_at_risk', 'scam_or_fraud', 'inappropriate_content', 'spam', 'other') | Não | — | — | Motivo |
+| `description` | TEXT | Não | — | — | Descrição |
+| `status` | ENUM('under_review', 'upheld', 'dismissed') | Não | under_review | — | Situação do registro |
+| `handled_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
+| `handled_at` | DATETIME | Sim | NULL | — | Quando a equipe tratou a denúncia |
+| `resolution_notes` | TEXT | Sim | NULL | — | Anotações da decisão |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (reporter_id) → `users` (id), ao excluir: RESTRICT.
+* FK (reported_id) → `users` (id), ao excluir: RESTRICT.
+* FK (conversation_id) → `conversations` (id), ao excluir: SET NULL.
+* FK (parent_report_id) → `reports` (id), ao excluir: SET NULL.
+* FK (handled_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
+
+### report_evidence
+
+Provas anexadas à denúncia: mensagem do chat ou arquivo.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `report_id` | CHAR(36) | Não | — | FK | Referência a `reports.id` |
+| `message_id` | CHAR(36) | Sim | NULL | FK | Referência a `messages.id` |
+| `file_key` | VARCHAR(255) | Sim | NULL | — | Chave do arquivo no armazenamento |
+| `mime_type` | VARCHAR(100) | Sim | NULL | — | Tipo do arquivo (PDF, JPEG ou PNG) |
+| `size_bytes` | INT | Sim | NULL | — | Tamanho do arquivo em bytes |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (report_id) → `reports` (id), ao excluir: CASCADE.
+* FK (message_id) → `messages` (id), ao excluir: RESTRICT.
+
+### account_blocks
+
+Bloqueios de conta aplicados pela equipe e a eventual liberação (RF52).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `reason` | TEXT | Não | — | — | Motivo |
+| `report_id` | CHAR(36) | Sim | NULL | FK | Referência a `reports.id` |
+| `applied_by` | CHAR(36) | Não | — | FK | Referência a `staff_users.id` |
+| `applied_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora em que o bloqueio foi aplicado |
+| `lifted_at` | DATETIME | Sim | NULL | — | Quando o bloqueio foi retirado |
+| `lifted_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
+| `lift_reason` | TEXT | Sim | NULL | — | Motivo da liberação |
+
+* FK (user_id) → `users` (id), ao excluir: RESTRICT.
+* FK (report_id) → `reports` (id), ao excluir: SET NULL.
+* FK (applied_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
+* FK (lifted_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
+
+### disputes
+
+Disputas abertas sobre um serviço, com prazo de decisão e resultado.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `service_id` | CHAR(36) | Não | — | FK | Referência a `services.id` |
+| `opened_by` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `origin` | ENUM('service_completion', 'other') | Não | — | — | Origem da disputa |
+| `statement` | TEXT | Não | — | — | Relato inicial |
+| `status` | ENUM('open', 'under_review', 'resolved_for_tutor', 'resolved_for_caregiver', 'settled', 'cancelled') | Não | open | — | Situação do registro |
+| `opened_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de abertura |
+| `decision_due_at` | DATETIME | Sim | NULL | — | Prazo para a equipe decidir |
+| `resolved_at` | DATETIME | Sim | NULL | — | Data e hora da decisão |
+| `resolved_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
+| `resolution_notes` | TEXT | Sim | NULL | — | Anotações da decisão |
+
+* FK (service_id) → `services` (id), ao excluir: RESTRICT.
+* FK (opened_by) → `users` (id), ao excluir: RESTRICT (padrão).
+* FK (resolved_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
+
+### dispute_entries
+
+Manifestações, respostas e provas enviadas dentro de uma disputa.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `dispute_id` | CHAR(36) | Não | — | FK | Referência a `disputes.id` |
+| `author_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `kind` | ENUM('statement', 'reply', 'evidence') | Não | — | — | Tipo do registro |
+| `body` | TEXT | Sim | NULL | — | Texto do conteúdo |
+| `file_key` | VARCHAR(255) | Sim | NULL | — | Chave do arquivo no armazenamento |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+
+* FK (dispute_id) → `disputes` (id), ao excluir: CASCADE.
+* FK (author_id) → `users` (id), ao excluir: RESTRICT (padrão).
+
+### notifications
+
+Notificações enviadas ao usuário (mensagens, aceite/recusa, avaliações).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `id` | CHAR(36) | Não | uuid() | PK | Identificador único (UUID) |
+| `user_id` | CHAR(36) | Não | — | FK | Referência a `users.id` |
+| `type_code` | VARCHAR(100) | Não | — | FK | Referência a `notification_types.code` |
+| `title` | VARCHAR(255) | Não | — | — | Título |
+| `body` | TEXT | Sim | NULL | — | Texto do conteúdo |
+| `service_id` | CHAR(36) | Sim | NULL | FK | Referência a `services.id` |
+| `conversation_id` | CHAR(36) | Sim | NULL | FK | Referência a `conversations.id` |
+| `payload` | JSON | Sim | NULL | — | Dados complementares em JSON |
+| `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
+| `read_at` | DATETIME | Sim | NULL | — | Quando foi lida |
+| `push_sent_at` | DATETIME | Sim | NULL | — | Quando o push foi enviado |
+
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+* FK (type_code) → `notification_types` (code), ao excluir: RESTRICT (padrão).
+* FK (service_id) → `services` (id), ao excluir: CASCADE.
+* FK (conversation_id) → `conversations` (id), ao excluir: CASCADE.
+
+### notification_types
+
+Catálogo de tipos de notificação, marcando quais são essenciais.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `code` | VARCHAR(100) | Não | — | PK | Código interno único |
+| `label_pt` | VARCHAR(255) | Não | — | — | Rótulo exibido em português |
+| `is_essential` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Notificação essencial (não pode ser desligada) |
+
+### notification_preferences
+
+Preferências do usuário por tipo e canal de notificação. As essenciais não podem ser desligadas.
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `user_id` | CHAR(36) | Não | — | PK, FK | Referência a `users.id` |
+| `type_code` | VARCHAR(100) | Não | — | PK, FK | Referência a `notification_types.code` |
+| `channel` | ENUM('push', 'email') | Não | push | PK | Canal de envio |
+| `enabled` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ligado |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+
+* Chave primária composta: (user_id, type_code, channel).
+* FK (user_id) → `users` (id), ao excluir: CASCADE.
+* FK (type_code) → `notification_types` (code), ao excluir: RESTRICT (padrão).
+* Trigger `trg_guard_essential_notifications_insert` (BEFORE INSERT).
+* Trigger `trg_guard_essential_notifications_update` (BEFORE UPDATE).
+
+### platform_settings
+
+Parâmetros numéricos da plataforma (prazos, limites, raios padrão).
+
+| Coluna | Tipo | Nulo | Padrão | Chave | Descrição |
+|:---|:---|:---:|:---|:---:|:---|
+| `key` | VARCHAR(100) | Não | — | PK | Nome do parâmetro |
+| `value` | DECIMAL(15,2) | Sim | NULL | — | Valor numérico do parâmetro |
+| `unit` | VARCHAR(50) | Sim | NULL | — | Unidade do valor |
+| `description` | TEXT | Não | — | — | Descrição |
+| `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
+
+## Triggers
+
+Regras que o banco garante sozinho, mesmo se a aplicação falhar.
+
+| Trigger | Quando | Tabela | O que faz |
+|:---|:---|:---|:---|
+| `trg_address_access_no_delete` | BEFORE DELETE | `address_access_logs` | Bloqueia a operação: "A tabela address_access_logs é imutável (DELETE não permitido)." |
+| `trg_address_access_no_update` | BEFORE UPDATE | `address_access_logs` | Bloqueia a operação: "A tabela address_access_logs é imutável (UPDATE não permitido)." |
+| `trg_check_caregiver_profile_insert` | BEFORE INSERT | `caregiver_profiles` | Bloqueia a operação: "O perfil de cuidador exige o papel caregiver (RF-02)." |
+| `trg_check_caregiver_profile_update` | BEFORE UPDATE | `caregiver_profiles` | Bloqueia a operação: "O perfil de cuidador exige o papel caregiver (RF-02)." |
+| `trg_check_caregiver_review_tag` | BEFORE INSERT | `caregiver_review_tags` | Bloqueia a operação: "Marcador não pertence ao escopo caregiver_highlight." |
+| `trg_check_caregiver_review` | BEFORE INSERT | `caregiver_reviews` | Bloqueia a operação: "A nota da avaliação vai de 1 a 5 (RF-43)." |
+| `trg_messages_touch_conversation` | AFTER INSERT | `messages` | Atualiza `conversations.last_message_at` com a data da nova mensagem. |
+| `trg_guard_essential_notifications_insert` | BEFORE INSERT | `notification_preferences` | Bloqueia a operação: "A notificação é essencial e não pode ser desligada (US-097)." |
+| `trg_guard_essential_notifications_update` | BEFORE UPDATE | `notification_preferences` | Bloqueia a operação: "A notificação é essencial e não pode ser desligada (US-097)." |
+| `trg_check_pet_review_tag` | BEFORE INSERT | `pet_review_tags` | Bloqueia a operação: "Marcador não pertence ao escopo pet_behavior." |
+| `trg_check_pet_review` | BEFORE INSERT | `pet_reviews` | Bloqueia a operação: "A nota da avaliação vai de 1 a 5 (RF-44)." |
+| `trg_term_acceptances_no_delete` | BEFORE DELETE | `service_term_acceptances` | Bloqueia a operação: "A tabela service_term_acceptances é imutável (DELETE não permitido)." |
+| `trg_term_acceptances_no_update` | BEFORE UPDATE | `service_term_acceptances` | Bloqueia a operação: "A tabela service_term_acceptances é imutável (UPDATE não permitido)." |
+| `trg_check_service_term_acceptance` | BEFORE INSERT | `service_term_acceptances` | Bloqueia a operação: "O aceite do serviço precisa ser de uma versão do termo de serviço (RF-40)." |
+| `trg_services_status_history_insert` | AFTER INSERT | `services` | Grava a mudança de status em `service_status_history`. |
+| `trg_services_status_history_update` | AFTER UPDATE | `services` | Grava a mudança de status em `service_status_history`. |
+| `trg_check_tutor_review_tag` | BEFORE INSERT | `tutor_review_tags` | Bloqueia a operação: "Marcador não pertence ao escopo tutor_issue." |
+| `trg_check_tutor_review` | BEFORE INSERT | `tutor_reviews` | Bloqueia a operação: "A nota da avaliação vai de 1 a 5 (RF-44)." |
+| `trg_check_user_term_acceptance` | BEFORE INSERT | `user_term_acceptances` | Bloqueia a operação: "O aceite do cadastro precisa ser de uma versão dos termos de uso (RF-02)." |
+| `trg_user_term_acceptances_no_update` | BEFORE UPDATE | `user_term_acceptances` | Bloqueia a operação: "A tabela user_term_acceptances é imutável (UPDATE não permitido)." |
+| `trg_user_term_acceptances_no_delete` | BEFORE DELETE | `user_term_acceptances` | Bloqueia a operação: "A tabela user_term_acceptances é imutável (DELETE não permitido)." |

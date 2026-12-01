@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1576" height="884" viewBox="0 0 1576 884">
+<rect width="1576" height="884" fill="#FFFFFF"/>
+<polyline points="323.6,423.0 215.7,423.0 215.7,689.3 136.6,689.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="323.6,395.0 221.8,395.0 221.8,222.0 193.6,222.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="426.4,513.0 426.4,482.0 417.3,482.0 417.3,451.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="323.6,599.0 228.0,599.0 228.0,766.7 136.6,766.7" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="529.1,599.0 559.1,599.0 559.1,560.0 659.1,560.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="659.1,630.0 573.1,630.0 573.1,80.0 234.1,80.0 234.1,728.0 136.6,728.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="659.1,350.0 587.1,350.0 587.1,87.0 240.2,87.0 240.2,254.0 193.6,254.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="659.1,420.0 601.1,420.0 601.1,409.0 511.0,409.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="659.1,490.0 615.1,490.0 615.1,94.0 246.3,94.0 246.3,428.0 157.6,428.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="659.1,700.0 629.1,700.0 629.1,101.0 252.5,101.0 252.5,747.3 136.6,747.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,358.3 902.5,358.3 902.5,361.7 876.7,361.7" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,339.7 912.3,339.7 912.3,108.0 258.6,108.0 258.6,344.0 136.6,344.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,473.7 922.1,473.7 922.1,525.0 876.7,525.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,506.3 931.9,506.3 931.9,115.0 264.7,115.0 264.7,708.7 136.6,708.7" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,666.0 941.7,666.0 941.7,688.3 876.7,688.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,697.5 951.5,697.5 951.5,122.0 270.9,122.0 270.9,824.7 136.6,824.7" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1006.7,634.5 961.3,634.5 961.3,129.0 277.0,129.0 277.0,512.0 164.8,512.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,465.0 1248.2,465.0 1248.2,136.0 971.1,136.0 971.1,443.3 876.7,443.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,423.0 1262.2,423.0 1262.2,143.0 283.1,143.0 283.1,238.0 193.6,238.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,629.8 1276.2,629.8 1276.2,150.0 289.2,150.0 289.2,786.0 136.6,786.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,649.4 1290.2,649.4 1290.2,157.0 295.4,157.0 295.4,805.3 136.6,805.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,590.6 1304.2,590.6 1304.2,164.0 980.9,164.0 980.9,606.7 876.7,606.7" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="1348.2,610.2 1318.2,610.2 1318.2,171.0 301.5,171.0 301.5,596.0 164.8,596.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="40.0" y="199.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">caregiver_profiles</text>
+<rect x="40.0" y="204.0" width="153.6" height="66.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="220.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">user_id: CHAR(36) (FK)</text>
+<text x="40.0" y="327.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">pets</text>
+<rect x="40.0" y="332.0" width="96.6" height="22.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<text x="40.0" y="411.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">service_types</text>
+<rect x="40.0" y="416.0" width="117.6" height="22.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="432.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: SMALLINT</text>
+<text x="40.0" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">terms_versions</text>
+<rect x="40.0" y="500.0" width="124.8" height="22.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="516.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<text x="40.0" y="579.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">user_addresses</text>
+<rect x="40.0" y="584.0" width="124.8" height="22.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="600.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<text x="40.0" y="663.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">users</text>
+<rect x="40.0" y="668.0" width="96.6" height="176.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="48.0" y="684.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36) (FK)</text>
+<text x="323.6" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">conversations</text>
+<rect x="323.6" y="365.0" width="187.4" height="86.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="331.6" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="323.6" y1="387.0" x2="511.0" y2="387.0" stroke="#000000" stroke-width="1"/>
+<text x="331.6" y="403.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">tutor_id: CHAR(36) (FK)</text>
+<text x="331.6" y="417.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">caregiver_id: CHAR(36) (FK)</text>
+<text x="331.6" y="431.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">created_at: DATETIME</text>
+<text x="331.6" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">last_message_at: DATETIME</text>
+<text x="323.6" y="508.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">messages</text>
+<rect x="323.6" y="513.0" width="205.5" height="170.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="331.6" y="529.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="323.6" y1="535.0" x2="529.1" y2="535.0" stroke="#000000" stroke-width="1"/>
+<text x="331.6" y="551.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">conversation_id: CHAR(36) (FK)</text>
+<text x="331.6" y="565.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">sender_id: CHAR(36) (FK)</text>
+<text x="331.6" y="579.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">kind: ENUM</text>
+<text x="331.6" y="593.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">body_encrypted: BLOB</text>
+<text x="331.6" y="607.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">photo_url: VARCHAR(500)</text>
+<text x="331.6" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="331.6" y="635.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">client_message_id: CHAR(36)</text>
+<text x="331.6" y="649.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">sent_at: DATETIME</text>
+<text x="331.6" y="663.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">delivered_at: DATETIME</text>
+<text x="331.6" y="677.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">read_at: DATETIME</text>
+<text x="659.1" y="273.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">services</text>
+<rect x="659.1" y="278.0" width="217.6" height="492.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="667.1" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="659.1" y1="300.0" x2="876.7" y2="300.0" stroke="#000000" stroke-width="1"/>
+<text x="667.1" y="316.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">tutor_id: CHAR(36) (FK)</text>
+<text x="667.1" y="330.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">caregiver_id: CHAR(36) (FK)</text>
+<text x="667.1" y="344.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">conversation_id: CHAR(36) (FK)</text>
+<text x="667.1" y="358.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_type_id: SMALLINT (FK)</text>
+<text x="667.1" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">status: ENUM</text>
+<text x="667.1" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">request_origin: ENUM</text>
+<text x="667.1" y="400.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">start_at: DATETIME</text>
+<text x="667.1" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">end_at: DATETIME</text>
+<text x="667.1" y="428.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">duration_minutes: SMALLINT</text>
+<text x="667.1" y="442.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">daily_start_time: TIME</text>
+<text x="667.1" y="456.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">price_unit: ENUM</text>
+<text x="667.1" y="470.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">unit_price_cents: INT</text>
+<text x="667.1" y="484.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">units: SMALLINT</text>
+<text x="667.1" y="498.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pickup_mode: ENUM</text>
+<text x="667.1" y="512.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">total_amount_cents: INT</text>
+<text x="667.1" y="526.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">expires_at: DATETIME</text>
+<text x="667.1" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">accepted_at: DATETIME</text>
+<text x="667.1" y="554.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">refused_at: DATETIME</text>
+<text x="667.1" y="568.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">refusal_reason_code: ENUM</text>
+<text x="667.1" y="582.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">refusal_note: TEXT</text>
+<text x="667.1" y="596.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cancelled_at: DATETIME</text>
+<text x="667.1" y="610.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cancelled_by: CHAR(36) (FK)</text>
+<text x="667.1" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cancellation_origin: ENUM</text>
+<text x="667.1" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cancellation_reason_code: ENUM</text>
+<text x="667.1" y="652.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cancellation_reason: TEXT</text>
+<text x="667.1" y="666.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">confirmed_at: DATETIME</text>
+<text x="667.1" y="680.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pet_received_at: DATETIME</text>
+<text x="667.1" y="694.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pet_returned_at: DATETIME</text>
+<text x="667.1" y="708.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">caregiver_completed_at: DATETIME</text>
+<text x="667.1" y="722.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">tutor_completed_at: DATETIME</text>
+<text x="667.1" y="736.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">completed_at: DATETIME</text>
+<text x="667.1" y="750.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">created_at: DATETIME</text>
+<text x="667.1" y="764.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">updated_at: DATETIME</text>
+<text x="1006.7" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">service_pets</text>
+<rect x="1006.7" y="319.0" width="145.0" height="58.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="335.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pet_id: CHAR(36) (FK)</text>
+<line x1="1006.7" y1="355.0" x2="1151.7" y2="355.0" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="371.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pet_snapshot: JSON</text>
+<text x="1006.7" y="434.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">service_status_history</text>
+<rect x="1006.7" y="439.0" width="182.4" height="100.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="455.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: BIGINT</text>
+<line x1="1006.7" y1="461.0" x2="1189.1" y2="461.0" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="477.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="491.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">from_status: ENUM</text>
+<text x="1014.7" y="505.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">to_status: ENUM</text>
+<text x="1014.7" y="519.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">actor_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="533.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">created_at: DATETIME</text>
+<text x="1006.7" y="596.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">service_term_acceptances</text>
+<rect x="1006.7" y="601.0" width="211.6" height="128.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="617.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="1006.7" y1="623.0" x2="1218.2" y2="623.0" stroke="#000000" stroke-width="1"/>
+<text x="1014.7" y="639.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="653.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">user_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="667.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">party: ENUM</text>
+<text x="1014.7" y="681.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">terms_version_id: CHAR(36) (FK)</text>
+<text x="1014.7" y="695.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">read_completed_at: DATETIME</text>
+<text x="1014.7" y="709.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">accepted_at: DATETIME</text>
+<text x="1014.7" y="723.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">ip_address: VARCHAR(45)</text>
+<text x="1348.2" y="374.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">service_pet_reports</text>
+<rect x="1348.2" y="379.0" width="187.4" height="128.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1356.2" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="1348.2" y1="401.0" x2="1535.6" y2="401.0" stroke="#000000" stroke-width="1"/>
+<text x="1356.2" y="417.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="431.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">caregiver_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">feeding_notes: TEXT</text>
+<text x="1356.2" y="459.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">behavior_notes: TEXT</text>
+<text x="1356.2" y="473.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">medication_notes: TEXT</text>
+<text x="1356.2" y="487.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">photo_url: VARCHAR(500)</text>
+<text x="1356.2" y="501.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">created_at: DATETIME</text>
+<text x="1348.2" y="564.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">address_access_logs</text>
+<rect x="1348.2" y="569.0" width="175.2" height="100.0" rx="3" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1356.2" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">id: CHAR(36)</text>
+<line x1="1348.2" y1="591.0" x2="1523.5" y2="591.0" stroke="#000000" stroke-width="1"/>
+<text x="1356.2" y="607.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">owner_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">viewer_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="635.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">service_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="649.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">address_id: CHAR(36) (FK)</text>
+<text x="1356.2" y="663.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">accessed_at: DATETIME</text>
+<line x1="311.6" y1="423.0" x2="323.6" y2="430.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="423.0" x2="323.6" y2="416.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="423.0" x2="323.6" y2="423.0" stroke="#000000" stroke-width="1"/>
+<circle cx="305.6" cy="423.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="683.3" x2="144.6" y2="695.3" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="683.3" x2="154.6" y2="695.3" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="395.0" x2="323.6" y2="402.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="395.0" x2="323.6" y2="388.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="395.0" x2="323.6" y2="395.0" stroke="#000000" stroke-width="1"/>
+<circle cx="305.6" cy="395.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="201.6" y1="216.0" x2="201.6" y2="228.0" stroke="#000000" stroke-width="1"/>
+<line x1="211.6" y1="216.0" x2="211.6" y2="228.0" stroke="#000000" stroke-width="1"/>
+<line x1="426.4" y1="501.0" x2="419.4" y2="513.0" stroke="#000000" stroke-width="1"/>
+<line x1="426.4" y1="501.0" x2="433.4" y2="513.0" stroke="#000000" stroke-width="1"/>
+<line x1="426.4" y1="501.0" x2="426.4" y2="513.0" stroke="#000000" stroke-width="1"/>
+<circle cx="426.4" cy="495.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="423.3" y1="459.0" x2="411.3" y2="459.0" stroke="#000000" stroke-width="1"/>
+<line x1="423.3" y1="469.0" x2="411.3" y2="469.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="599.0" x2="323.6" y2="606.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="599.0" x2="323.6" y2="592.0" stroke="#000000" stroke-width="1"/>
+<line x1="311.6" y1="599.0" x2="323.6" y2="599.0" stroke="#000000" stroke-width="1"/>
+<circle cx="305.6" cy="599.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="760.7" x2="144.6" y2="772.7" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="760.7" x2="154.6" y2="772.7" stroke="#000000" stroke-width="1"/>
+<line x1="541.1" y1="599.0" x2="529.1" y2="592.0" stroke="#000000" stroke-width="1"/>
+<line x1="541.1" y1="599.0" x2="529.1" y2="606.0" stroke="#000000" stroke-width="1"/>
+<line x1="541.1" y1="599.0" x2="529.1" y2="599.0" stroke="#000000" stroke-width="1"/>
+<circle cx="547.1" cy="599.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="651.1" y1="566.0" x2="651.1" y2="554.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="560.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="647.1" y1="630.0" x2="659.1" y2="637.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="630.0" x2="659.1" y2="623.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="630.0" x2="659.1" y2="630.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="630.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="722.0" x2="144.6" y2="734.0" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="722.0" x2="154.6" y2="734.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="350.0" x2="659.1" y2="357.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="350.0" x2="659.1" y2="343.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="350.0" x2="659.1" y2="350.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="350.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="201.6" y1="248.0" x2="201.6" y2="260.0" stroke="#000000" stroke-width="1"/>
+<line x1="211.6" y1="248.0" x2="211.6" y2="260.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="420.0" x2="659.1" y2="427.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="420.0" x2="659.1" y2="413.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="420.0" x2="659.1" y2="420.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="420.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="519.0" y1="403.0" x2="519.0" y2="415.0" stroke="#000000" stroke-width="1"/>
+<line x1="529.0" y1="403.0" x2="529.0" y2="415.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="490.0" x2="659.1" y2="497.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="490.0" x2="659.1" y2="483.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="490.0" x2="659.1" y2="490.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="490.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="165.6" y1="422.0" x2="165.6" y2="434.0" stroke="#000000" stroke-width="1"/>
+<line x1="175.6" y1="422.0" x2="175.6" y2="434.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="700.0" x2="659.1" y2="707.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="700.0" x2="659.1" y2="693.0" stroke="#000000" stroke-width="1"/>
+<line x1="647.1" y1="700.0" x2="659.1" y2="700.0" stroke="#000000" stroke-width="1"/>
+<circle cx="641.1" cy="700.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="741.3" x2="144.6" y2="753.3" stroke="#000000" stroke-width="1"/>
+<circle cx="154.6" cy="747.3" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="994.7" y1="358.3" x2="1006.7" y2="365.3" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="358.3" x2="1006.7" y2="351.3" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="358.3" x2="1006.7" y2="358.3" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="358.3" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="884.7" y1="355.7" x2="884.7" y2="367.7" stroke="#000000" stroke-width="1"/>
+<line x1="894.7" y1="355.7" x2="894.7" y2="367.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="339.7" x2="1006.7" y2="346.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="339.7" x2="1006.7" y2="332.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="339.7" x2="1006.7" y2="339.7" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="339.7" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="338.0" x2="144.6" y2="350.0" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="338.0" x2="154.6" y2="350.0" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="473.7" x2="1006.7" y2="480.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="473.7" x2="1006.7" y2="466.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="473.7" x2="1006.7" y2="473.7" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="473.7" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="884.7" y1="519.0" x2="884.7" y2="531.0" stroke="#000000" stroke-width="1"/>
+<line x1="894.7" y1="519.0" x2="894.7" y2="531.0" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="506.3" x2="1006.7" y2="513.3" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="506.3" x2="1006.7" y2="499.3" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="506.3" x2="1006.7" y2="506.3" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="506.3" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="702.7" x2="144.6" y2="714.7" stroke="#000000" stroke-width="1"/>
+<circle cx="154.6" cy="708.7" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="994.7" y1="666.0" x2="1006.7" y2="673.0" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="666.0" x2="1006.7" y2="659.0" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="666.0" x2="1006.7" y2="666.0" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="666.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="884.7" y1="682.3" x2="884.7" y2="694.3" stroke="#000000" stroke-width="1"/>
+<line x1="894.7" y1="682.3" x2="894.7" y2="694.3" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="697.5" x2="1006.7" y2="704.5" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="697.5" x2="1006.7" y2="690.5" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="697.5" x2="1006.7" y2="697.5" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="697.5" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="818.7" x2="144.6" y2="830.7" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="818.7" x2="154.6" y2="830.7" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="634.5" x2="1006.7" y2="641.5" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="634.5" x2="1006.7" y2="627.5" stroke="#000000" stroke-width="1"/>
+<line x1="994.7" y1="634.5" x2="1006.7" y2="634.5" stroke="#000000" stroke-width="1"/>
+<circle cx="988.7" cy="634.5" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="172.8" y1="506.0" x2="172.8" y2="518.0" stroke="#000000" stroke-width="1"/>
+<line x1="182.8" y1="506.0" x2="182.8" y2="518.0" stroke="#000000" stroke-width="1"/>
+<line x1="1340.2" y1="471.0" x2="1340.2" y2="459.0" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="465.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="884.7" y1="437.3" x2="884.7" y2="449.3" stroke="#000000" stroke-width="1"/>
+<line x1="894.7" y1="437.3" x2="894.7" y2="449.3" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="423.0" x2="1348.2" y2="430.0" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="423.0" x2="1348.2" y2="416.0" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="423.0" x2="1348.2" y2="423.0" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="423.0" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="201.6" y1="232.0" x2="201.6" y2="244.0" stroke="#000000" stroke-width="1"/>
+<line x1="211.6" y1="232.0" x2="211.6" y2="244.0" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="629.8" x2="1348.2" y2="636.8" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="629.8" x2="1348.2" y2="622.8" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="629.8" x2="1348.2" y2="629.8" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="629.8" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="780.0" x2="144.6" y2="792.0" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="780.0" x2="154.6" y2="792.0" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="649.4" x2="1348.2" y2="656.4" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="649.4" x2="1348.2" y2="642.4" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="649.4" x2="1348.2" y2="649.4" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="649.4" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="144.6" y1="799.3" x2="144.6" y2="811.3" stroke="#000000" stroke-width="1"/>
+<line x1="154.6" y1="799.3" x2="154.6" y2="811.3" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="590.6" x2="1348.2" y2="597.6" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="590.6" x2="1348.2" y2="583.6" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="590.6" x2="1348.2" y2="590.6" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="590.6" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="884.7" y1="600.7" x2="884.7" y2="612.7" stroke="#000000" stroke-width="1"/>
+<line x1="894.7" y1="600.7" x2="894.7" y2="612.7" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="610.2" x2="1348.2" y2="617.2" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="610.2" x2="1348.2" y2="603.2" stroke="#000000" stroke-width="1"/>
+<line x1="1336.2" y1="610.2" x2="1348.2" y2="610.2" stroke="#000000" stroke-width="1"/>
+<circle cx="1330.2" cy="610.2" r="4" fill="#FFFFFF" stroke="#000000"/>
+<line x1="172.8" y1="590.0" x2="172.8" y2="602.0" stroke="#000000" stroke-width="1"/>
+<line x1="182.8" y1="590.0" x2="182.8" y2="602.0" stroke="#000000" stroke-width="1"/>
+<text x="40.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#555555" style="font-style:italic">De outras áreas:</text>
+<rect x="10.0" y="10.0" width="1545.6" height="854.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 158.8,32.0 168.8,22.0 168.8,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 168.79999999999998,10 168.79999999999998,22 158.79999999999998,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">er</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Serviço e chat]</text>
+</svg>
