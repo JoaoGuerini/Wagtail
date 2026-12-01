@@ -55,6 +55,7 @@ Conta única de cada pessoa na plataforma, com dados de contato, CPF criptografa
 | `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
 | `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
 
+* Índice `id` (id, active_role).
 * FK (id, active_role) → `user_roles` (user_id, role), ao excluir: RESTRICT.
 
 ### user_roles
@@ -88,6 +89,7 @@ Sessões de login abertas por dispositivo, com token de renovação guardado só
 | `expires_at` | DATETIME | Não | — | — | Data e hora de expiração |
 | `revoked_at` | DATETIME | Sim | NULL | — | Quando a sessão foi encerrada |
 
+* Índice `user_id` (user_id, revoked_at, expires_at).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 
 ### verification_codes
@@ -107,6 +109,7 @@ Códigos de verificação enviados por e-mail ou SMS para recuperar senha, troca
 | `expires_at` | DATETIME | Não | — | — | Data e hora de expiração |
 | `consumed_at` | DATETIME | Sim | NULL | — | Quando o código foi usado |
 
+* Índice `user_id` (user_id, purpose, consumed_at).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 
 ### user_addresses
@@ -131,6 +134,8 @@ Endereços do usuário. Rua, número, complemento e CEP ficam criptografados; ba
 | `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
 | `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
 
+* Índice `user_id` (user_id, deleted_at).
+* Índice `latitude` (latitude, longitude).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 
 ### push_devices
@@ -147,6 +152,7 @@ Aparelhos cadastrados para receber notificações push.
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 | `last_seen_at` | DATETIME | Sim | NULL | — | Último uso registrado |
 
+* Índice `user_id` (user_id).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 
 ### data_deletion_requests
@@ -163,6 +169,8 @@ Pedidos de exclusão de conta e de dados (LGPD), com prazo e o que precisou ser 
 | `completed_at` | DATETIME | Sim | NULL | — | Data e hora da conclusão |
 | `retained_note` | TEXT | Sim | NULL | — | Dados que precisaram ser mantidos e por quê |
 
+* Índice `user_id` (user_id).
+* Índice `status` (status, due_at).
 * FK (user_id) → `users` (id), ao excluir: RESTRICT.
 
 ### terms_versions
@@ -207,6 +215,7 @@ Aceite dos termos de uso no cadastro. Registro imutável.
 | `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
 
 * Único composto: (user_id, terms_version_id).
+* Índice `terms_version_id` (terms_version_id).
 * FK (user_id) → `users` (id), ao excluir: RESTRICT.
 * FK (terms_version_id) → `terms_versions` (id), ao excluir: RESTRICT.
 * Trigger `trg_check_user_term_acceptance` (BEFORE INSERT).
@@ -224,6 +233,7 @@ Bloqueios feitos por um usuário contra outro (um não vê nem fala mais com o o
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
 * Chave primária composta: (blocker_id, blocked_id).
+* Índice `blocked_id` (blocked_id).
 * FK (blocker_id) → `users` (id), ao excluir: CASCADE.
 * FK (blocked_id) → `users` (id), ao excluir: CASCADE.
 
@@ -238,6 +248,7 @@ CPFs banidos pela política de banimento (RN05), guardados só como hash.
 | `reason` | TEXT | Sim | NULL | — | Motivo |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `source_user_id` (source_user_id).
 * FK (source_user_id) → `users` (id), ao excluir: SET NULL.
 
 ### banned_cpf_attempts
@@ -252,6 +263,7 @@ Tentativas de cadastro com CPF banido (RN08).
 | `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
 | `attempted_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora da tentativa |
 
+* Índice `cpf_hash` (cpf_hash).
 * FK (cpf_hash) → `banned_cpfs` (cpf_hash), ao excluir: CASCADE.
 
 ## Pets do tutor
@@ -276,6 +288,8 @@ Pets cadastrados pelo tutor. Óbito e exclusão são marcados por data, sem apag
 | `deceased_at` | DATETIME | Sim | NULL | — | Data do óbito declarado (perfil arquivado, RF19) |
 | `deleted_at` | DATETIME | Sim | NULL | — | Data e hora da exclusão lógica (nulo = ativo) |
 
+* Índice `tutor_id` (tutor_id, deleted_at).
+* Índice `species_id` (species_id).
 * FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
 * FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
 
@@ -302,6 +316,7 @@ Alergias do pet, em lista ordenada.
 | `description` | VARCHAR(500) | Não | — | — | Descrição |
 | `position` | SMALLINT | Não | 0 | — | Ordem de exibição na lista |
 
+* Índice `pet_id` (pet_id).
 * FK (pet_id) → `pets` (id), ao excluir: CASCADE.
 
 ### pet_medications
@@ -315,6 +330,7 @@ Medicações de uso do pet, em lista ordenada.
 | `description` | VARCHAR(500) | Não | — | — | Descrição |
 | `position` | SMALLINT | Não | 0 | — | Ordem de exibição na lista |
 
+* Índice `pet_id` (pet_id).
 * FK (pet_id) → `pets` (id), ao excluir: CASCADE.
 
 ### species
@@ -346,6 +362,10 @@ Alertas de busca: o tutor pede para ser avisado quando aparecer cuidador compat�
 | `notified_at` | DATETIME | Sim | NULL | — | Quando o tutor foi avisado |
 | `cancelled_at` | DATETIME | Sim | NULL | — | Data e hora do cancelamento |
 
+* Índice `tutor_id` (tutor_id).
+* Índice `pet_id` (pet_id).
+* Índice `species_id` (species_id, cancelled_at, notified_at).
+* Índice `service_type_id` (service_type_id).
 * FK (tutor_id) → `users` (id), ao excluir: CASCADE.
 * FK (pet_id) → `pets` (id), ao excluir: CASCADE.
 * FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
@@ -371,6 +391,7 @@ Perfil de oferta do cuidador: apresentação, pausa, filtros de aceite e busca/e
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 | `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
 
+* Índice `user_id` (user_id, role).
 * FK (user_id, role) → `user_roles` (user_id, role), ao excluir: RESTRICT.
 * Trigger `trg_check_caregiver_profile_insert` (BEFORE INSERT).
 * Trigger `trg_check_caregiver_profile_update` (BEFORE UPDATE).
@@ -391,6 +412,7 @@ Serviços que o cuidador oferece, com preço, unidade de cobrança e granularida
 | `is_active` | BOOLEAN (TINYINT(1)) | Não | 1 | — | Indica se está ativo |
 
 * Único composto: (caregiver_id, service_type_id).
+* Índice `service_type_id` (service_type_id).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
 
@@ -405,6 +427,7 @@ Espécies que o cuidador aceita, com descrição da experiência.
 | `experience_description` | TEXT | Sim | NULL | — | Experiência do cuidador com a espécie |
 
 * Chave primária composta: (caregiver_id, species_id).
+* Índice `species_id` (species_id).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (species_id) → `species` (id), ao excluir: RESTRICT (padrão).
 
@@ -433,6 +456,8 @@ Disponibilidade semanal do cuidador por dia da semana e faixa de horário.
 | `start_time` | TIME | Sim | NULL | — | Horário de início |
 | `end_time` | TIME | Sim | NULL | — | Horário de término |
 
+* Índice `caregiver_id` (caregiver_id, weekday).
+* Índice `service_type_id` (service_type_id).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
 
@@ -450,6 +475,8 @@ Períodos em que o cuidador fica indisponível (férias, compromissos).
 | `reason` | TEXT | Sim | NULL | — | Motivo |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `caregiver_id` (caregiver_id, starts_at, ends_at).
+* Índice `service_type_id` (service_type_id).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (service_type_id) → `service_types` (id), ao excluir: RESTRICT (padrão).
 
@@ -473,6 +500,9 @@ Pedidos de selo de profissional capacitado, com documento enviado e decisão da 
 | `decision_summary` | TEXT | Sim | NULL | — | Resumo da decisão |
 | `decision_detail` | TEXT | Sim | NULL | — | Detalhe da decisão para o cuidador |
 
+* Índice `caregiver_id` (caregiver_id, status).
+* Índice `decided_by` (decided_by).
+* Índice `status` (status, submitted_at).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (decided_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
 
@@ -487,6 +517,7 @@ Cuidadores favoritados pelo tutor.
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
 * Chave primária composta: (tutor_id, caregiver_id).
+* Índice `caregiver_id` (caregiver_id).
 * FK (tutor_id) → `users` (id), ao excluir: CASCADE.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 
@@ -503,6 +534,9 @@ Tentativas de solicitação barradas por incompatibilidade do pet com os filtros
 | `restrictions` | JSON | Não | — | — | Filtros que barraram o pedido (JSON) |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `tutor_id` (tutor_id).
+* Índice `caregiver_id` (caregiver_id).
+* Índice `pet_id` (pet_id).
 * FK (tutor_id) → `users` (id), ao excluir: CASCADE.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: CASCADE.
 * FK (pet_id) → `pets` (id), ao excluir: CASCADE.
@@ -549,6 +583,7 @@ Conversa do chat entre um tutor e um cuidador (uma por par).
 | `last_message_at` | DATETIME | Sim | NULL | — | Data da última mensagem (atualizada por trigger) |
 
 * Único composto: (tutor_id, caregiver_id).
+* Índice `caregiver_id` (caregiver_id).
 * FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
 
@@ -571,6 +606,9 @@ Mensagens do chat: texto (criptografado), foto ou cartão de solicitação de se
 | `read_at` | DATETIME | Sim | NULL | — | Quando foi lida |
 
 * Único composto: (conversation_id, sender_id, client_message_id).
+* Índice `sender_id` (sender_id).
+* Índice `service_id` (service_id).
+* Índice `conversation_id` (conversation_id, sent_at).
 * FK (conversation_id) → `conversations` (id), ao excluir: RESTRICT.
 * FK (sender_id) → `users` (id), ao excluir: RESTRICT.
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
@@ -617,6 +655,12 @@ Solicitação de serviço e todo o seu ciclo de vida, do pedido à conclusão.
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 | `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
 
+* Índice `tutor_id` (tutor_id, status, start_at).
+* Índice `caregiver_id` (caregiver_id, status, start_at).
+* Índice `conversation_id` (conversation_id).
+* Índice `service_type_id` (service_type_id).
+* Índice `cancelled_by` (cancelled_by).
+* Índice `status` (status, expires_at).
 * FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
 * FK (conversation_id) → `conversations` (id), ao excluir: RESTRICT.
@@ -636,6 +680,7 @@ Pets incluídos em cada serviço, com uma cópia (snapshot) dos dados do pet no 
 | `pet_snapshot` | JSON | Não | — | — | Cópia dos dados do pet no momento do pedido (JSON) |
 
 * Chave primária composta: (service_id, pet_id).
+* Índice `pet_id` (pet_id).
 * FK (service_id) → `services` (id), ao excluir: CASCADE.
 * FK (pet_id) → `pets` (id), ao excluir: RESTRICT.
 
@@ -652,6 +697,8 @@ Histórico de mudanças de status do serviço, gravado por trigger.
 | `actor_id` | CHAR(36) | Sim | NULL | FK | Referência a `users.id` |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `service_id` (service_id, created_at).
+* Índice `actor_id` (actor_id).
 * FK (service_id) → `services` (id), ao excluir: CASCADE.
 * FK (actor_id) → `users` (id), ao excluir: RESTRICT (padrão).
 
@@ -671,6 +718,8 @@ Aceite do termo de serviço por tutor e cuidador antes da confirmação (RN02). 
 | `ip_address` | VARCHAR(45) | Sim | NULL | — | Endereço IP de origem |
 
 * Único composto: (service_id, party).
+* Índice `user_id` (user_id).
+* Índice `terms_version_id` (terms_version_id).
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
 * FK (user_id) → `users` (id), ao excluir: RESTRICT.
 * FK (terms_version_id) → `terms_versions` (id), ao excluir: RESTRICT (padrão).
@@ -693,6 +742,7 @@ Retorno do cuidador sobre o pet ao fim do serviço: alimentação, comportamento
 | `photo_url` | VARCHAR(500) | Sim | NULL | — | Endereço (URL) da foto |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `caregiver_id` (caregiver_id).
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
 
@@ -709,6 +759,10 @@ Registro de quem viu o endereço exato de quem, em qual serviço (LGPD). Registr
 | `address_id` | CHAR(36) | Não | — | FK | Referência a `user_addresses.id` |
 | `accessed_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora em que o endereço foi visto |
 
+* Índice `owner_id` (owner_id, accessed_at).
+* Índice `viewer_id` (viewer_id).
+* Índice `service_id` (service_id).
+* Índice `address_id` (address_id).
 * FK (owner_id) → `users` (id), ao excluir: RESTRICT.
 * FK (viewer_id) → `users` (id), ao excluir: RESTRICT.
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
@@ -732,6 +786,8 @@ Avaliação do cuidador feita pelo tutor (nota de 1 a 5 e comentário).
 | `comment` | TEXT | Sim | NULL | — | Comentário livre |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `tutor_id` (tutor_id).
+* Índice `caregiver_id` (caregiver_id, created_at, rating).
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
 * FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
@@ -747,6 +803,7 @@ Marcadores de destaque escolhidos na avaliação do cuidador.
 | `tag_id` | SMALLINT | Não | — | PK, FK | Referência a `review_tags.id` |
 
 * Chave primária composta: (review_id, tag_id).
+* Índice `tag_id` (tag_id).
 * FK (review_id) → `caregiver_reviews` (id), ao excluir: CASCADE.
 * FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
 * Trigger `trg_check_caregiver_review_tag` (BEFORE INSERT).
@@ -765,6 +822,8 @@ Avaliação do tutor feita pelo cuidador.
 | `comment` | TEXT | Sim | NULL | — | Comentário livre |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `caregiver_id` (caregiver_id).
+* Índice `tutor_id` (tutor_id, created_at, rating).
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
 * FK (tutor_id) → `users` (id), ao excluir: RESTRICT.
@@ -781,6 +840,7 @@ Categorias de problema marcadas na avaliação do tutor (RF45), com texto livre 
 | `free_text` | TEXT | Sim | NULL | — | Texto livre (obrigatório no marcador "Outro") |
 
 * Chave primária composta: (review_id, tag_id).
+* Índice `tag_id` (tag_id).
 * FK (review_id) → `tutor_reviews` (id), ao excluir: CASCADE.
 * FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
 * Trigger `trg_check_tutor_review_tag` (BEFORE INSERT).
@@ -800,6 +860,7 @@ Avaliação do comportamento de cada pet do serviço, feita pelo cuidador.
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
 * Único composto: (service_id, pet_id).
+* Índice `caregiver_id` (caregiver_id, created_at).
 * FK (caregiver_id) → `caregiver_profiles` (user_id), ao excluir: RESTRICT.
 * FK (service_id, pet_id) → `service_pets` (service_id, pet_id), ao excluir: RESTRICT.
 * Trigger `trg_check_pet_review` (BEFORE INSERT).
@@ -814,6 +875,7 @@ Marcadores de comportamento escolhidos na avaliação do pet.
 | `tag_id` | SMALLINT | Não | — | PK, FK | Referência a `review_tags.id` |
 
 * Chave primária composta: (review_id, tag_id).
+* Índice `tag_id` (tag_id).
 * FK (review_id) → `pet_reviews` (id), ao excluir: CASCADE.
 * FK (tag_id) → `review_tags` (id), ao excluir: RESTRICT (padrão).
 * Trigger `trg_check_pet_review_tag` (BEFORE INSERT).
@@ -856,6 +918,12 @@ Denúncias de um usuário contra outro, com protocolo e decisão da equipe (RF51
 | `resolution_notes` | TEXT | Sim | NULL | — | Anotações da decisão |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `reporter_id` (reporter_id).
+* Índice `reported_id` (reported_id, status).
+* Índice `conversation_id` (conversation_id).
+* Índice `parent_report_id` (parent_report_id).
+* Índice `handled_by` (handled_by).
+* Índice `status` (status, created_at).
 * FK (reporter_id) → `users` (id), ao excluir: RESTRICT.
 * FK (reported_id) → `users` (id), ao excluir: RESTRICT.
 * FK (conversation_id) → `conversations` (id), ao excluir: SET NULL.
@@ -876,6 +944,8 @@ Provas anexadas à denúncia: mensagem do chat ou arquivo.
 | `size_bytes` | INT | Sim | NULL | — | Tamanho do arquivo em bytes |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `report_id` (report_id).
+* Índice `message_id` (message_id).
 * FK (report_id) → `reports` (id), ao excluir: CASCADE.
 * FK (message_id) → `messages` (id), ao excluir: RESTRICT.
 
@@ -895,6 +965,10 @@ Bloqueios de conta aplicados pela equipe e a eventual liberação (RF52).
 | `lifted_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
 | `lift_reason` | TEXT | Sim | NULL | — | Motivo da liberação |
 
+* Índice `user_id` (user_id, lifted_at).
+* Índice `report_id` (report_id).
+* Índice `applied_by` (applied_by).
+* Índice `lifted_by` (lifted_by).
 * FK (user_id) → `users` (id), ao excluir: RESTRICT.
 * FK (report_id) → `reports` (id), ao excluir: SET NULL.
 * FK (applied_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
@@ -918,6 +992,9 @@ Disputas abertas sobre um serviço, com prazo de decisão e resultado.
 | `resolved_by` | CHAR(36) | Sim | NULL | FK | Referência a `staff_users.id` |
 | `resolution_notes` | TEXT | Sim | NULL | — | Anotações da decisão |
 
+* Índice `service_id` (service_id, status).
+* Índice `opened_by` (opened_by).
+* Índice `resolved_by` (resolved_by).
 * FK (service_id) → `services` (id), ao excluir: RESTRICT.
 * FK (opened_by) → `users` (id), ao excluir: RESTRICT (padrão).
 * FK (resolved_by) → `staff_users` (id), ao excluir: RESTRICT (padrão).
@@ -936,6 +1013,8 @@ Manifestações, respostas e provas enviadas dentro de uma disputa.
 | `file_key` | VARCHAR(255) | Sim | NULL | — | Chave do arquivo no armazenamento |
 | `created_at` | DATETIME | Não | CURRENT_TIMESTAMP | — | Data e hora de criação do registro |
 
+* Índice `dispute_id` (dispute_id).
+* Índice `author_id` (author_id).
 * FK (dispute_id) → `disputes` (id), ao excluir: CASCADE.
 * FK (author_id) → `users` (id), ao excluir: RESTRICT (padrão).
 
@@ -957,6 +1036,11 @@ Notificações enviadas ao usuário (mensagens, aceite/recusa, avaliações).
 | `read_at` | DATETIME | Sim | NULL | — | Quando foi lida |
 | `push_sent_at` | DATETIME | Sim | NULL | — | Quando o push foi enviado |
 
+* Índice `user_id` (user_id, created_at).
+* Índice `type_code` (type_code).
+* Índice `service_id` (service_id).
+* Índice `conversation_id` (conversation_id).
+* Índice `user_id_2` (user_id, read_at).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 * FK (type_code) → `notification_types` (code), ao excluir: RESTRICT (padrão).
 * FK (service_id) → `services` (id), ao excluir: CASCADE.
@@ -985,6 +1069,7 @@ Preferências do usuário por tipo e canal de notificação. As essenciais não 
 | `updated_at` | DATETIME | Não | CURRENT_TIMESTAMP (atualiza sozinho) | — | Data e hora da última alteração |
 
 * Chave primária composta: (user_id, type_code, channel).
+* Índice `type_code` (type_code).
 * FK (user_id) → `users` (id), ao excluir: CASCADE.
 * FK (type_code) → `notification_types` (code), ao excluir: RESTRICT (padrão).
 * Trigger `trg_guard_essential_notifications_insert` (BEFORE INSERT).
