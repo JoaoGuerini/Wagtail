@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HERA</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='%232F6FED'%3E%3Crect%20x='3'%20y='3'%20width='7'%20height='9'%20rx='1.5'/%3E%3Crect%20x='14'%20y='3'%20width='7'%20height='5'%20rx='1.5'/%3E%3Crect%20x='14'%20y='12'%20width='7'%20height='9'%20rx='1.5'/%3E%3Crect%20x='3'%20y='16'%20width='7'%20height='5'%20rx='1.5'/%3E%3C/svg%3E">
+<title>Project Model Canvas — Wagtail (Petsitter)</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20fill='%23C26183'%3E%3Crect%20x='3'%20y='3'%20width='7'%20height='9'%20rx='1.5'/%3E%3Crect%20x='14'%20y='3'%20width='7'%20height='5'%20rx='1.5'/%3E%3Crect%20x='14'%20y='12'%20width='7'%20height='9'%20rx='1.5'/%3E%3Crect%20x='3'%20y='16'%20width='7'%20height='5'%20rx='1.5'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #101826;
-    --accent: #2F6FED;
-    --accent-dark: #163E85;
-    --accent-bg: #E7EEFD;
+    --ink: #1A1518;
+    --accent: #C26183;
+    --accent-dark: #8C3B58;
+    --accent-bg: #FBEAF0;
     --paper: #FFFFFF;
-    --muted: #5B6472;
-    --line: #DDE3EF;
-    --page-bg: #EEF2F9;
-    --footer-text: #BFD3FA;
-    --backdrop: #0B0F1A;
+    --muted: #6B5E63;
+    --line: #E5DCE0;
+    --page-bg: #F7F2F4;
+    --footer-text: #D6BEC8;
+    --backdrop: #120E10;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -435,7 +435,7 @@
 <div class="backdrop" aria-hidden="true"></div>
 <button class="slide-close" id="slideClose" aria-label="Sair da tela cheia" title="Sair (Esc)">✕</button>
 <div>
-<main class="sheet" id="sheet" aria-label="Project Model Canvas do projeto HERA">
+<main class="sheet" id="sheet" aria-label="Project Model Canvas do projeto Wagtail (Petsitter)">
   <div class="grid">
 
     <section class="block b-justificativas">
@@ -444,7 +444,11 @@
         <h2>Justificativas <small>Passado</small></h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Necessidade de uma aplicação mais amigável, intuitiva e acessível aos usuários.</li><li class="open">Existência de diversos locatários que realizam seus processos de gerenciamento de forma manual, dificultando a organização e aumentando a possibilidade de erros.</li></ul>
+        <ul>
+          <li>Tutores não têm com quem deixar o pet ao viajar ou trabalhar</li>
+          <li>Combinação atual é informal (conhecidos, grupos de bairro)</li>
+          <li>Sem avaliação, filtro de compatibilidade ou termo de responsabilidade</li>
+        </ul>
       </div>
     </section>
 
@@ -454,7 +458,9 @@
         <h2>Obj SMART</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">S: Criar um protótipo aplicação web de hospedagem com pesquisa, filtros, visualização, cadastro e gerenciamento de acomodações</li><li class="open">M: Implementar e validar as principais funcionalidades propostas para o sistema.</li><li class="open">A: Desenvolver o sistema utilizando os recursos, conhecimentos e tecnologias disponíveis para a equipe.</li><li class="open">R: Facilitar a busca por hospedagens e melhorar a organização e o gerenciamento das informações.</li><li class="open">T: Concluir o desenvolvimento da aplicação dentro do prazo estabelecido no cronograma do projeto.</li></ul>
+        <ul>
+          <li>Entregar até 08/12/2026 o protótipo do sistema que permita ao tutor cadastrar pets e solicitar serviços</li>
+        </ul>
       </div>
     </section>
 
@@ -464,7 +470,11 @@
         <h2>Benefícios <small>Futuro</small></h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Centralização das informações das hospedagens, facilitando o acesso aos usuários.</li><li class="open">Busca por hospedagens mais rápida e prática, proporcionando melhor experiência ao usuário.</li><li class="open">Melhor organização de reservas, taxas e histórico de locatários.</li><li class="open">Contribuição para o desenvolvimento e fortalecimento do turismo local.</li></ul>
+        <ul>
+          <li>Facilidade e agilidade na busca por profissionais capacitados, para os tutores</li>
+          <li>Visibilidade e renda extra para os cuidadores</li>
+          <li>Segurança: termos, CPF, avaliação mútua e selo profissional</li>
+        </ul>
       </div>
     </section>
 
@@ -474,7 +484,11 @@
         <h2>Produto</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Protótipo de uma aplicação web de hospedagem que centraliza e facilita a busca, visualização e gerenciamento de acomodações, permitindo aos usuários encontrar hospedagens de forma rápida e intuitiva e aos responsáveis realizar o cadastro e gerenciamento de seus imóveis, reservas e informações relacionadas.</li></ul>
+        <ul>
+          <li>Plataforma com perfis separados de Tutor e Cuidador</li>
+          <li>Serviços: hospedagem, passeio e busca/entrega</li>
+          <li class="open">Formato em aberto: app nativo ou site responsivo</li>
+        </ul>
       </div>
     </section>
 
@@ -484,17 +498,37 @@
         <h2>Requisitos</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Cadastro e gerenciamento de clientes, proprietários e acomodações.</li><li class="open">Pesquisa, filtros e visualização de hospedagens, preços, fotos, características e avaliações.</li><li class="open">Criação, edição, cancelamento e acompanhamento de reservas e disponibilidade.</li><li class="open">Gerenciamento de contratos e registro do aceite dos clientes.</li><li class="open">Sistema de avaliações entre clientes e proprietários.</li><li class="open">Relatórios de reservas, ocupação e ganhos dos proprietários.</li><li class="open">Interface intuitiva, responsiva, segura e compatível com os principais navegadores.</li><li class="open">Garantia de integridade, persistência, disponibilidade e backup dos dados.</li></ul>
+        <ul>
+          <li>Cadastro com CPF obrigatório, em fluxos separados de Tutor e Cuidador (RF01–RF07)</li>
+          <li>Cadastro de pets com perfil de saúde e temperamento (RF14)</li>
+          <li>Busca geolocalizada por proximidade, filtrada por compatibilidade com o pet (RF20–RF24)</li>
+          <li>Configuração de perfil, agenda e filtros de aceite do cuidador (RF25–RF32)</li>
+          <li>Chat em tempo real com solicitação formal de serviço (RF35–RF36)</li>
+          <li>Aceite de termos pelos dois lados antes da confirmação (RF40–RF42)</li>
+          <li>Avaliação mútua com categorias e retorno sobre o pet (RF43–RF47)</li>
+          <li>Denúncia e bloqueio de usuários com histórico grave (RF51–RF52)</li>
+        </ul>
       </div>
     </section>
 
     <section class="block b-stakeholders">
       <header>
         <svg class="ico" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        <h2>Stakeholders <small>&amp; fatores externos</small></h2>
+        <h2>Stakeholders externos <small>&amp; fatores externos</small></h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Hóspedes (clientes)</li><li class="open">Proprietários de hospedagens</li><li class="open">Administradores</li><li class="open">Cliente: Taline França</li><li class="open">Professor orientador</li><li class="open">Equipe de desenvolvimento</li><li class="open">Aplicativos concorrentes</li><li class="open">LGPD (Lei Geral de Proteção de Dados)</li><li class="open">Serviços externos (login Google e e-mail)</li></ul>
+        <ul>
+          <li>Cliente do projeto: Matheus</li>
+          <li>Orientação da disciplina (mentoria e avaliação)</li>
+          <li>Usuários finais: tutores e cuidadores de Vilhena</li>
+          <li>Próximo grupo que pode herdar o projeto</li>
+        </ul>
+        <div class="sub">Concorrentes</div>
+        <ul>
+          <li>Plataformas nacionais: DogHero e PetBacker</li>
+          <li>Locais: hotéis pra pets, creches e veterinárias com hospedagem</li>
+          <li>Informais: grupos de WhatsApp/Facebook e conhecidos (grátis, mas sem avaliação nem respaldo)</li>
+        </ul>
       </div>
     </section>
 
@@ -504,7 +538,13 @@
         <h2>Equipe</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Analista de Requisitos</li><li class="open">Designer / UX/UI</li><li class="open">Desenvolvedor / Administrador de Banco de Dados</li><li class="open">Documentador</li></ul>
+        <ul>
+          <li>Amara, Erick, João G. e Mariana</li>
+        </ul>
+        <div class="sub">Papéis</div>
+        <ul>
+          <li>Todos atuando na elicitação de requisitos, modelagem de dados e produção de wireframes</li>
+        </ul>
       </div>
     </section>
 
@@ -514,7 +554,10 @@
         <h2>Restrições</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Equipe com quantidade limitada de integrantes.</li><li class="open">Orçamento limitado</li><li class="open">Recursos tecnológicos disponíveis limitados.</li><li class="open">Necessidade de acesso à internet para utilização do sistema.</li><li class="open">Tempo limitado para testes e correções</li><li class="open">Cumprimento dos requisitos definidos pelo projeto.</li></ul>
+        <ul>
+          <li>Prazo limitado ao calendário da disciplina</li>
+          <li>Orçamento fixo de R$ 12.613,20 para equipe e ferramenta de IA</li>
+        </ul>
       </div>
     </section>
 
@@ -524,7 +567,11 @@
         <h2>Premissas</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">A equipe estará disponível durante o período de desenvolvimento.</li><li class="open">Os usuários terão acesso à internet para utilizar o sistema.</li><li class="open">Os recursos tecnológicos necessários estarão disponíveis.</li><li class="open">As informações das hospedagens serão fornecidas corretamente.</li><li class="open">O sistema será desenvolvido dentro do prazo estabelecido.</li></ul>
+        <ul>
+          <li>Cliente (Matheus) estará disponível para validar decisões ao longo do projeto</li>
+          <li>Há demanda real de tutores e cuidadores em Vilhena dispostos a usar a plataforma</li>
+          <li>Usuários finais têm smartphone com navegador atualizado e GPS habilitado</li>
+        </ul>
       </div>
     </section>
 
@@ -534,7 +581,11 @@
         <h2>Grupo de entregas</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Grupo de Entrega 1 — 15/09  PM Canvas Requisitos Métricas do Processo</li><li class="open">Grupo de Entrega 2 — 20/10  Wireframes Protótipos Site Map</li><li class="open">Grupo de Entrega 3 — 08/12  Modelagem do banco de dados</li></ul>
+        <ul>
+          <li>E1: PM Canvas, requisitos e métricas</li>
+          <li>E2: wireframes, protótipos e site map no Figma</li>
+          <li>E3: modelagem do banco de dados</li>
+        </ul>
       </div>
     </section>
 
@@ -544,27 +595,41 @@
         <h2>Riscos</h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Requisitos mal compreendidos</li><li class="open">Mudanças nos requisitos durante o desenvolvimento</li><li class="open">Atraso no desenvolvimento</li><li class="open">Baixa participação do cliente</li><li class="open">Falta de tempo para revisão das entregas</li></ul>
+        <ul>
+          <li>Complexidade do chat em tempo real</li>
+          <li>Banimento por CPF contornado com documento de terceiro</li>
+          <li>Troca de grupo entre fases perder contexto</li>
+          <li>Exposição de dados sensíveis (LGPD)</li>
+        </ul>
       </div>
     </section>
 
     <section class="block b-tempo">
       <header>
         <svg class="ico" viewBox="0 0 24 24"><path d="M18 6H5a1 1 0 0 0-1 1v4a1 1 0 0 0 1 1h13l3-3z"/><path d="M12 3v3"/><path d="M12 12v9"/></svg>
-        <h2>Linha do tempo</h2>
+        <h2>Linha do tempo <small>21 encontros · terças · 4h</small></h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">21/07Desenvolvimento do produto · AVA</li><li class="open">28/07Distribuição dos grupos e oficinas</li><li class="open">04/08 – 01/09Desenvolvimento do produto</li><li class="open">08/09Monitoria 1</li><li class="open">15/09Milestone 1</li><li class="open">22/09 – 29/09Desenvolvimento do produto</li><li class="open">13/10Monitoria 2</li><li class="open">20/10Milestone 2</li><li class="open">27/10 – 24/11Desenvolvimento do produto</li><li class="open">01/12Monitoria 3</li><li class="open">08/12Milestone 3 (Final)</li><li class="open">15/12Avaliação da Fábrica    </li></ul>
+        <ul>
+          <li>15/09 · Milestone 1 — PM Canvas, requisitos e métricas</li>
+          <li>20/10 · Milestone 2 — wireframes, protótipos e site map</li>
+          <li>08/12 · Milestone 3 — modelagem do banco</li>
+          <li>15/12 · Avaliação da Fábrica</li>
+        </ul>
       </div>
     </section>
 
     <section class="block b-custos">
       <header>
         <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"/><path d="M12 18V6"/></svg>
-        <h2>Custos</h2>
+        <h2>Custos <small>6 meses · elicitação de requisitos e prototipação · média 6h/semana</small></h2>
       </header>
       <div class="block-summary">
-        <ul><li class="open">Mão de obra Pró-labore/equipe 4 pessoas × 84h R$ 30/h (R$ 10.080)</li><li class="open">Equipamentos Notebook 4 R$ 3.500 (R$ 14.000)</li><li class="open">Equipamentos Mouse 4 R$ 80 (R$ 320)</li><li class="open">Equipamentos Monitor adicional 4 R$ 800 (R$ 3.200)</li><li class="open">Infraestrutura Internet 5 meses R$ 120/mês (R$ 600)</li><li class="open">Infraestrutura Energia elétrica 5 meses R$ 150/mês (R$ 750)</li><li class="open">Custo total estimado: R$ 28.950</li></ul>
+        <ul>
+          <li>R$ 3.000,00 por colaborador (4 pessoas) — 150h a R$ 20,00/hora = R$ 12.000,00</li>
+          <li>Plano de IA: Claude Pro, 6 meses (US$ 20,00/mês): R$ 613,20</li>
+          <li>Total do projeto: R$ 12.613,20</li>
+        </ul>
       </div>
     </section>
   </div>
@@ -574,7 +639,7 @@
       Project Model Canvas
       <svg viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M9 21H3v-6"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg>
     </button>
-    <span class="meta"></span>
+    <span class="meta">Fábrica de Software I · IFRO Campus Vilhena · 2026/2</span>
   </div>
 </main>
 </div>

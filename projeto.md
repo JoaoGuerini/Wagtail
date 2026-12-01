@@ -109,53 +109,46 @@ O sistema é viável porque resolve um problema concreto da cliente (o controle 
 
 # PM CANVAS
 
-O Project Model Canvas foi elaborado no Milestone 1 para organizar a concepção do projeto em uma única página. Ele reúne a justificativa, o objetivo, os benefícios, o produto, os requisitos, os stakeholders, a equipe, as premissas, os riscos, as restrições, as entregas, a linha do tempo e os custos.
+O Project Model Canvas foi elaborado no Milestone 1 para organizar a concepção do projeto em uma única página. Ele reúne as justificativas, o objetivo SMART, os benefícios, o produto, os requisitos, os stakeholders externos e fatores externos, a equipe, as premissas, os riscos, as restrições, o grupo de entregas, a linha do tempo e os custos.
 
-![PM Canvas do projeto HERA](img/pm_canvas.png)
+![PM Canvas do projeto Wagtail (Petsitter)](img/pm_canvas.png)
 
-## Justificativa
+Versão interativa: [arquivos/pm_canvas.html](arquivos/pm_canvas.html)
 
-* Necessidade de uma aplicação de hospedagem mais amigável, intuitiva e acessível aos usuários.
-* Existência de diversos locatários que gerenciam seus processos de forma manual, o que dificulta a organização e aumenta a possibilidade de erros.
+## Justificativas
+
+*Passado*
+
+* Tutores não têm com quem deixar o pet ao viajar ou trabalhar.
+* Combinação atual é informal (conhecidos, grupos de bairro).
+* Sem avaliação, filtro de compatibilidade ou termo de responsabilidade.
 
 ## Objetivo SMART
 
-| | OBJETIVO |
-|:---:|:---|
-| **S** (específico) | Criar um protótipo de aplicação web de hospedagem com pesquisa, filtros, visualização, cadastro e gerenciamento de acomodações. |
-| **M** (mensurável) | Implementar e validar as principais funcionalidades propostas para o sistema. |
-| **A** (atingível) | Desenvolver o sistema com os recursos, conhecimentos e tecnologias disponíveis para a equipe. |
-| **R** (relevante) | Facilitar a busca por hospedagens e melhorar a organização e o gerenciamento das informações. |
-| **T** (temporal) | Concluir o desenvolvimento dentro do prazo do cronograma do projeto (08/12/2026). |
+* Entregar até 08/12/2026 o protótipo do sistema que permita ao tutor cadastrar pets e solicitar serviços.
 
 ## Benefícios
 
-* Centralização das informações das hospedagens, facilitando o acesso dos usuários.
-* Busca por hospedagens mais rápida e prática, com melhor experiência para o usuário.
-* Melhor organização de reservas, taxas e histórico de locatários.
-* Contribuição para o desenvolvimento e o fortalecimento do turismo local.
+*Futuro*
+
+* Facilidade e agilidade na busca por profissionais capacitados, para os tutores.
+* Visibilidade e renda extra para os cuidadores.
+* Segurança: termos, CPF, avaliação mútua e selo profissional.
 
 ## Demais blocos do Canvas
 
 | BLOCO | RESUMO |
 |:---|:---|
-| Produto | Protótipo de aplicação web que centraliza a busca, a visualização e o gerenciamento de acomodações, reservas e informações relacionadas. |
-| Stakeholders e fatores externos | Hóspedes (clientes), proprietários de hospedagens, administradores, a cliente Taline França, o professor orientador, a equipe de desenvolvimento e aplicativos concorrentes. Como fatores externos, a LGPD e os serviços externos de login Google e envio de e-mail. |
-| Equipe | Analista de requisitos, designer UX/UI, desenvolvedor e administrador de banco de dados, e documentador. |
-| Premissas | Equipe disponível durante o projeto, usuários com acesso à internet, recursos tecnológicos disponíveis e informações das hospedagens fornecidas corretamente. |
-| Riscos | Requisitos mal compreendidos, mudanças nos requisitos, atraso no desenvolvimento, baixa participação da cliente e falta de tempo para revisão das entregas. |
-| Restrições | Equipe pequena, orçamento e recursos tecnológicos limitados, dependência de internet, pouco tempo para testes e cumprimento dos requisitos definidos. |
-| Entregas | Milestone 1 (15/09): PM Canvas, requisitos e métricas · Milestone 2 (20/10): wireframes, protótipos e site map · Milestone 3 (08/12): modelagem do banco de dados. |
-| Custos | Custo total estimado de R$ 28.950: mão de obra (4 pessoas × 84 h × R$ 30/h = R$ 10.080), equipamentos (notebooks, mouses e monitores = R$ 17.520) e infraestrutura (internet e energia = R$ 1.350). |
-
-## Alterações em relação à primeira versão
-
-Na revisão feita no Milestone 3, o Canvas recebeu as seguintes correções:
-
-* Remoção do item de custo "Equipamentos – Mouse", que estava duplicado.
-* Correção do custo total estimado, de R$ 30.050 para R$ 28.950, conforme a soma dos itens.
-* Correção de erros de digitação nos blocos Produto, Objetivo SMART e Premissas.
-* Revisão dos stakeholders: separação entre a cliente (Taline França) e o professor orientador, troca de "Hóspedes/Usuários" por "Hóspedes (clientes)" e inclusão da LGPD e dos serviços externos (login Google e e-mail) como fatores externos.
+| Produto | Plataforma com perfis separados de Tutor e Cuidador · Serviços: hospedagem, passeio e busca/entrega · *Formato em aberto: app nativo ou site responsivo*. |
+| Requisitos | Cadastro com CPF obrigatório, em fluxos separados de Tutor e Cuidador (RF01–RF07) · Cadastro de pets com perfil de saúde e temperamento (RF14) · Busca geolocalizada por proximidade, filtrada por compatibilidade com o pet (RF20–RF24) · Configuração de perfil, agenda e filtros de aceite do cuidador (RF25–RF32) · Chat em tempo real com solicitação formal de serviço (RF35–RF36) · Aceite de termos pelos dois lados antes da confirmação (RF40–RF42) · Avaliação mútua com categorias e retorno sobre o pet (RF43–RF47) · Denúncia e bloqueio de usuários com histórico grave (RF51–RF52). |
+| Stakeholders externos e fatores externos | Cliente do projeto: Matheus · Orientação da disciplina (mentoria e avaliação) · Usuários finais: tutores e cuidadores de Vilhena · Próximo grupo que pode herdar o projeto. **Concorrentes:** Plataformas nacionais: DogHero e PetBacker · Locais: hotéis pra pets, creches e veterinárias com hospedagem · Informais: grupos de WhatsApp/Facebook e conhecidos (grátis, mas sem avaliação nem respaldo). |
+| Equipe | Amara, Erick, João G. e Mariana · **Papéis:** Todos atuando na elicitação de requisitos, modelagem de dados e produção de wireframes. |
+| Premissas | Cliente (Matheus) estará disponível para validar decisões ao longo do projeto · Há demanda real de tutores e cuidadores em Vilhena dispostos a usar a plataforma · Usuários finais têm smartphone com navegador atualizado e GPS habilitado. |
+| Riscos | Complexidade do chat em tempo real · Banimento por CPF contornado com documento de terceiro · Troca de grupo entre fases perder contexto · Exposição de dados sensíveis (LGPD). |
+| Restrições | Prazo limitado ao calendário da disciplina · Orçamento fixo de R$ 12.613,20 para equipe e ferramenta de IA. |
+| Grupo de entregas | E1: PM Canvas, requisitos e métricas · E2: wireframes, protótipos e site map no Figma · E3: modelagem do banco de dados. |
+| Linha do tempo | *21 encontros · terças · 4h* — 15/09 · Milestone 1 — PM Canvas, requisitos e métricas · 20/10 · Milestone 2 — wireframes, protótipos e site map · 08/12 · Milestone 3 — modelagem do banco · 15/12 · Avaliação da Fábrica. |
+| Custos | *6 meses · elicitação de requisitos e prototipação · média 6h/semana* — R$ 3.000,00 por colaborador (4 pessoas) — 150h a R$ 20,00/hora = R$ 12.000,00 · Plano de IA: Claude Pro, 6 meses (US$ 20,00/mês): R$ 613,20 · Total do projeto: R$ 12.613,20. |
 
 [ [INÍCIO](#projeto-de-software) ]
 
