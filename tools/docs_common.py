@@ -8,11 +8,11 @@ FIGMA = "https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-P
 BOARD = "https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto7"
 CANVAS = "https://fspet-kappa.vercel.app/"
 
-TEAM = [  # nome, usuário no GitLab, frentes registradas no board
+TEAM = [  # nome, usuário no GitLab, frentes registradas no board (cards guarda-chuva DC e fluxos de protótipo PT)
     ("Amara Liz", "amara-liz", "Banco de dados (DC-01) e protótipo de conta e oferta do cuidador (PT-01 a PT-04)"),
-    ("Erick", "erik-beatto", "Protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08)"),
-    ("João G.", "joao-pasquali", "README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12)"),
-    ("Mariana", "mariana-zorzi", "Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16)"),
+    ("Erik Vinícius", "erik-beatto", "Diagramas UML (DC-02) e protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08)"),
+    ("João Guerini", "joao-pasquali", "README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12)"),
+    ("Mariana Zorzi", "mariana-zorzi", "Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16)"),
 ]
 NAME_OF = {u: n for n, u, _ in TEAM}
 
@@ -26,6 +26,40 @@ EPIC_ORDER = ["Conta e Acesso", "Meus Pets", "Descoberta", "Oferta de Serviço",
               "Acompanhamento", "Conformidade", "Pagamentos", "Experiência"]
 
 ORIGEM_GITLAB = {"RF-34"} | {f"RF-{n}" for n in range(54, 62)}
+
+# Requisitos fora do escopo pela ADR-002 (pagamento combinado no chat) e requisito adaptado
+FORA_ESCOPO = {f"RF-{n}" for n in range(54, 62)} | {"RNF-06"}
+ADAPTADO = {"RF-34": "Adaptado (ADR-002): a taxa de busca e entrega aparece só como valor de referência combinado no chat"}
+
+
+def situacao_req(code):
+    if code in FORA_ESCOPO:
+        return "Fora do escopo (ADR-002)"
+    if code in ADAPTADO:
+        return "Adaptado (ADR-002)"
+    return "Ativo"
+
+
+# Cards da M3 que não vieram no export JSON das issues (tools/gitlab.json). Fonte: catálogo dos painéis do GitLab
+# exportados em HTML (02-processo/tickets.md da branch _v01_guerini, 01/12/2026). Sem datas de Doing e Closed,
+# por isso não entram no cálculo das métricas.
+M3_EXTRA = [
+    ("DC-02", "Diagramas UML: casos de uso, classes, sequência e atividades", "erik-beatto", "P1", "L", "05-modelagem/README.md"),
+    ("DI-006", "Diagrama de casos de uso", "erik-beatto", "—", "M", "05-modelagem/casos-de-uso.md"),
+    ("DI-007", "Diagrama de classes", "erik-beatto", "—", "L", "05-modelagem/README.md#classes"),
+    ("DI-008", "Diagrama de sequência: fluxo de contratação de serviço", "erik-beatto", "—", "M", "05-modelagem/README.md#sequência"),
+    ("DI-009", "Diagrama de atividades: processo de pagamento (adaptado para o ciclo do serviço sem pagamento, ADR-002)", "erik-beatto", "—", "M", "05-modelagem/README.md#atividades-e-estados"),
+    ("DI-010", "Revisão de consistência dos diagramas UML", "erik-beatto", "—", "S", "05-modelagem/ocl/divergencias-m2.md"),
+]
+# Onde cada card da M3 do export é atendido nesta documentação
+M3_ONDE = {
+    "DC-01": "06-banco-de-dados/README.md", "DI-001": "06-banco-de-dados/modelo-conceitual.svg", "DI-002": "06-banco-de-dados/schema.sql",
+    "DI-003": "06-banco-de-dados/dicionario-de-dados.md", "DI-004": "06-banco-de-dados/README.md#triggers",
+    "DI-005": "06-banco-de-dados/README.md#índices-de-performance", "DC-03": "README.md", "DI-011": "README.md",
+    "DI-012": "03-requisitos/README.md", "DI-013": "04-prototipo/guia-de-uso.md", "DI-014": "04-prototipo/catalogo-telas.md",
+    "DC-04": "04-prototipo/site-map.md", "DI-016": "04-prototipo/site-map.md", "DI-017": "01-visao/glossario.md",
+    "DI-018": "09-entregas/milestone-3.md",
+}
 
 # Regras de negócio (PM Canvas, numeração original)
 RNS = [

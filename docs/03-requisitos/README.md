@@ -11,6 +11,14 @@ A especificação segue as recomendações da IEEE Std 830-1998. Os requisitos e
 | Requisitos não funcionais | 6 | [requisitos-nao-funcionais.md](requisitos-nao-funcionais.md) |
 | Histórias de usuário | 135, com critérios de aceite em Gherkin | [historias-de-usuario.md](historias-de-usuario.md) |
 | Backlog (prioridade e tamanho) | Requisitos, histórias e cards da M3 | [backlog.md](backlog.md) |
+| Características dos requisitos | Critérios da IEEE 830 e onde cada um é atendido | [caracteristicas-requisitos.md](caracteristicas-requisitos.md) |
+| Personas | 2 (tutor e cuidadora) | [personas/](personas/README.md) |
+| Mapas de empatia | 2 (tutor e cuidador) | [mapa-de-empatia/](mapa-de-empatia/README.md) |
+| Mapa de experiência | 5 fases do serviço | [mapa-de-experiencia/](mapa-de-experiencia/README.md) |
+| Jornadas dos usuários | Tutor e cuidador | [jornadas-dos-usuarios/](jornadas-dos-usuarios/README.md) |
+
+**Escopo:** 53 RF e 5 RNF ativos. RF-54 a RF-61 e RNF-06 (pagamento) estão fora do escopo pela [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), e o RF-34 foi adaptado: a taxa de busca e entrega é só um valor de referência. Eles continuam listados para manter a numeração do board.
+
 
 ## Minimundo
 

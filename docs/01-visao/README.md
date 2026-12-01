@@ -54,5 +54,5 @@ DogHero, PetBacker, hotéis para pets, creches e clínicas com hospedagem, e gru
 | Arquivo | Conteúdo |
 |:---|:---|
 | [rfp.md](rfp.md) | Pedido do cliente reconstruído a partir do PM Canvas |
-| [pm-canvas.md](pm-canvas.md) · [pm-canvas.svg](pm-canvas.svg) | Project Model Canvas da Milestone 1 |
+| [pm-canvas.md](pm-canvas.md) · [pm-canvas.svg](pm-canvas.svg) · [pm-canvas.html](pm-canvas.html) · [pm-canvas.png](pm-canvas.png) | Project Model Canvas da Milestone 1 (resumo, diagrama, página interativa e captura) |
 | [glossario.md](glossario.md) | Termos do domínio com o nome usado no banco v5 |

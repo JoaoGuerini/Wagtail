@@ -6,69 +6,69 @@ RF-01 a RF-53 estão no PM Canvas (Milestone 1). RF-34 e RF-54 a RF-61 foram inc
 
 ## Resumo
 
-| ID | Nome | Épico | Prioridade | UC | Histórias | Telas (ML3) | Telas planejadas (M2) |
-|:---|:---|:---|:---|:---|:---|:---|:---|
-| [RF-01](#rf-01--criação-de-conta) | Criação de conta | Conta e Acesso | Essencial | UC-12 | US-001, US-002 | T-PUB-05, T-PUB-07, T-PUB-08, T-PUB-16, T-PUB-17 | — |
-| [RF-02](#rf-02--tipo-de-conta-no-cadastro) | Tipo de conta no cadastro | Conta e Acesso | Essencial | UC-12 | US-003, US-004 | T-PUB-04, T-PUB-17 | TP-002 |
-| [RF-03](#rf-03--login) | Login | Conta e Acesso | Essencial | UC-12 | US-005, US-006 | T-PUB-09 | TP-005 |
-| [RF-04](#rf-04--recuperação-de-senha) | Recuperação de senha | Conta e Acesso | Importante | UC-12 | US-007, US-008 | T-PUB-10, T-PUB-11, T-PUB-12, T-PUB-13 | TP-006, TP-007, TP-008 |
-| [RF-05](#rf-05--logout) | Logout | Conta e Acesso | Desejável | UC-12 | US-009, US-010 | T-TUT-15, T-TUT-16, T-TUT-17, T-CUI-18 | TP-009, TP-010 |
-| [RF-06](#rf-06--tela-de-boas-vindas) | Tela de boas-vindas | Conta e Acesso | Desejável | UC-12 | US-011, US-012 | T-PUB-01, T-PUB-02, T-PUB-03, T-PUB-04 | TP-001 |
-| [RF-07](#rf-07--cpf-no-cadastro) | CPF no cadastro | Conta e Acesso | Essencial | UC-12 | US-013, US-014 | T-PUB-06, T-PUB-14, T-PUB-15 | — |
-| [RF-08](#rf-08--visualização-dos-dados-da-conta) | Visualização dos dados da conta | Conta e Acesso | Importante | UC-13 | US-104, US-105 | T-TUT-04, T-TUT-09 | TP-061 |
-| [RF-09](#rf-09--edição-dos-dados-da-conta) | Edição dos dados da conta | Conta e Acesso | Importante | UC-13 | US-106, US-107 | T-TUT-10, T-TUT-20 | TP-062 |
-| [RF-10](#rf-10--foto-de-perfil) | Foto de perfil | Conta e Acesso | Desejável | UC-13 | US-108, US-109 | T-TUT-08 | TP-063 |
-| [RF-11](#rf-11--troca-de-senha) | Troca de senha | Conta e Acesso | Importante | UC-13 | US-110, US-111 | T-TUT-13, T-TUT-14 | TP-064 |
-| [RF-12](#rf-12--exclusão-de-conta) | Exclusão de conta | Conta e Acesso | Importante | UC-13 | US-112, US-113 | T-TUT-18, T-TUT-19, T-TUT-60 | TP-065 |
-| [RF-13](#rf-13--endereço-de-referência) | Endereço de referência | Conta e Acesso | Importante | UC-13 | US-114, US-115 | T-TUT-11, T-TUT-44 | TP-066 |
-| [RF-14](#rf-14--cadastro-de-pet) | Cadastro de pet | Meus Pets | Essencial | UC-01 | US-070, US-071 | T-TUT-23, T-TUT-24, T-TUT-25, T-TUT-26, T-TUT-27, T-TUT-28, T-TUT-29, T-TUT-30 | TP-041, TP-042, TP-043, TP-044, TP-045 |
-| [RF-15](#rf-15--listagem-de-pets) | Listagem de pets | Meus Pets | Importante | UC-01 | US-072, US-073 | T-TUT-21 | TP-046 |
-| [RF-16](#rf-16--detalhes-do-pet) | Detalhes do pet | Meus Pets | Importante | UC-01 | US-074, US-075 | T-TUT-22 | TP-047 |
-| [RF-17](#rf-17--edição-de-pet) | Edição de pet | Meus Pets | Importante | UC-01 | US-076, US-077 | T-TUT-31, T-TUT-32, T-TUT-33, T-TUT-34 | TP-048 |
-| [RF-18](#rf-18--remoção-de-pet) | Remoção de pet | Meus Pets | Importante | UC-01 | US-078, US-079 | T-TUT-35, T-TUT-36, T-TUT-37 | TP-049 |
-| [RF-19](#rf-19--óbito-do-pet) | Óbito do pet | Meus Pets | Desejável | UC-01 | US-080, US-081 | T-TUT-35, T-TUT-38, T-TUT-39 | TP-050 |
-| [RF-20](#rf-20--busca-por-período) | Busca por período | Descoberta | Essencial | UC-02 | US-116, US-117 | T-TUT-42 | TP-067 |
-| [RF-21](#rf-21--ordenação-por-proximidade) | Ordenação por proximidade | Descoberta | Essencial | UC-02 | US-118, US-119 | T-TUT-43, T-TUT-46, T-TUT-48, T-TUT-57 | TP-068 |
-| [RF-22](#rf-22--filtro-de-compatibilidade) | Filtro de compatibilidade | Descoberta | Essencial | UC-02 | US-120, US-121 | T-TUT-49, T-TUT-50, T-TUT-55, T-TUT-56 | TP-071, TP-072 |
-| [RF-23](#rf-23--dados-do-resultado-da-busca) | Dados do resultado da busca | Descoberta | Importante | UC-02 | US-122, US-123 | T-TUT-46, T-TUT-47, T-TUT-50 | TP-073 |
-| [RF-24](#rf-24--perfil-público-do-cuidador) | Perfil público do cuidador | Descoberta | Importante | UC-02 | US-124, US-125 | T-TUT-51, T-TUT-52, T-TUT-54 | TP-074, TP-075 |
-| [RF-25](#rf-25--valor-do-serviço) | Valor do serviço | Oferta de Serviço | Importante | UC-05 | US-015, US-016 | T-CUI-11 | TP-011 |
-| [RF-26](#rf-26--dias-de-atendimento) | Dias de atendimento | Oferta de Serviço | Essencial | UC-05 | US-017, US-018 | T-CUI-12 | TP-012 |
-| [RF-27](#rf-27--filtros-de-aceite) | Filtros de aceite | Oferta de Serviço | Essencial | UC-05 | US-019, US-020 | T-CUI-16 | TP-015 |
-| [RF-28](#rf-28--solicitação-do-selo) | Solicitação do selo | Confiança | Importante | UC-14 | US-035, US-036 | T-CUI-19, T-CUI-20, T-CUI-21, T-CUI-22, T-CUI-24, T-CUI-26 | TP-021, TP-022 |
-| [RF-29](#rf-29--exibição-do-selo) | Exibição do selo | Confiança | Importante | UC-14 | US-037, US-038 | T-TUT-47, T-TUT-52, T-TUT-53, T-CUI-23 | TP-023 |
-| [RF-30](#rf-30--edição-do-perfil-do-cuidador) | Edição do perfil do cuidador | Oferta de Serviço | Importante | UC-05 | US-021, US-022 | T-CUI-10, T-CUI-17 | TP-016 |
-| [RF-31](#rf-31--espécies-atendidas) | Espécies atendidas | Oferta de Serviço | Essencial | UC-05 | US-023, US-024 | T-CUI-15 | TP-014 |
-| [RF-32](#rf-32--granularidade-da-disponibilidade) | Granularidade da disponibilidade | Oferta de Serviço | Essencial | UC-05 | US-025, US-026 | T-CUI-13, T-CUI-14 | TP-013 |
-| [RF-33](#rf-33--tipos-de-serviço) | Tipos de serviço | Negociação | Essencial | UC-03 | US-027, US-028 | T-TUT-40, T-TUT-41, T-TUT-61 | TP-017 |
-| [RF-34](#rf-34--taxa-de-busca-e-entrega) | Taxa de busca e entrega | Pagamentos | Importante | UC-10 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 |
-| [RF-35](#rf-35--chat-interno) | Chat interno | Negociação | Essencial | UC-03 | US-039, US-040, US-041 | T-TUT-03, T-TUT-34, T-TUT-58, T-TUT-59, T-TUT-60, T-CUI-06, T-CUI-07, T-CUI-08 | TP-024, TP-025 |
-| [RF-36](#rf-36--envio-da-solicitação) | Envio da solicitação | Negociação | Essencial | UC-03 | US-042, US-043 | T-TUT-61, T-TUT-64, T-TUT-65, T-TUT-68, T-TUT-69 | TP-026, TP-027 |
-| [RF-37](#rf-37--aceite-ou-recusa-da-solicitação) | Aceite ou recusa da solicitação | Negociação | Essencial | UC-06 | US-044, US-045 | T-TUT-70, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29 | TP-029 |
-| [RF-38](#rf-38--indicação-de-compatibilidade) | Indicação de compatibilidade | Negociação | Essencial | UC-03 | US-046, US-047 | T-TUT-62, T-TUT-63 | TP-028 |
-| [RF-39](#rf-39--cancelamento-da-solicitação) | Cancelamento da solicitação | Negociação | Importante | UC-03 | US-048, US-049 | T-TUT-66, T-TUT-71, T-CUI-42 | TP-030 |
-| [RF-40](#rf-40--aceite-dos-termos) | Aceite dos termos | Negociação | Essencial | UC-08 | US-050, US-051 | T-TUT-72, T-TUT-73, T-TUT-74, T-TUT-75, T-TUT-86, T-CUI-30, T-CUI-31, T-CUI-32 | TP-031, TP-032 |
-| [RF-41](#rf-41--confirmação-do-serviço) | Confirmação do serviço | Negociação | Essencial | UC-08 | US-052, US-053 | T-TUT-72, T-TUT-76, T-CUI-30, T-CUI-33 | TP-033 |
-| [RF-42](#rf-42--tela-de-confirmação) | Tela de confirmação | Negociação | Importante | UC-08 | US-054, US-055 | T-TUT-76, T-TUT-85, T-CUI-33 | TP-034, TP-035 |
-| [RF-43](#rf-43--avaliação-do-cuidador) | Avaliação do cuidador | Confiança | Essencial | UC-04 | US-082, US-083 | T-TUT-81, T-TUT-82, T-TUT-83, T-TUT-84 | TP-051 |
-| [RF-44](#rf-44--avaliação-do-tutor-e-do-pet) | Avaliação do tutor e do pet | Confiança | Essencial | UC-07 | US-084, US-085 | T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | TP-052 |
-| [RF-45](#rf-45--categorias-de-avaliação) | Categorias de avaliação | Confiança | Importante | UC-07 | US-086, US-087 | T-CUI-38, T-CUI-39 | TP-053 |
-| [RF-46](#rf-46--reputação-do-cuidador) | Reputação do cuidador | Confiança | Importante | UC-04 | US-088, US-089 | T-TUT-51, T-TUT-54 | TP-054 |
-| [RF-47](#rf-47--retorno-sobre-o-pet) | Retorno sobre o pet | Confiança | Desejável | UC-07 | US-090, US-091 | T-CUI-36 | TP-055 |
-| [RF-48](#rf-48--tela-inicial-do-tutor) | Tela inicial do tutor | Acompanhamento | Essencial | UC-15 | US-092, US-093 | T-TUT-01, T-TUT-02, T-TUT-69, T-TUT-79, T-TUT-80 | TP-056 |
-| [RF-49](#rf-49--agenda-do-cuidador) | Agenda do cuidador | Acompanhamento | Essencial | UC-06 | US-094, US-095 | T-CUI-01, T-CUI-02, T-CUI-03, T-CUI-04, T-CUI-05, T-CUI-25, T-CUI-34, T-CUI-35 | TP-057 |
-| [RF-50](#rf-50--notificações) | Notificações | Acompanhamento | Importante | UC-15 | US-096, US-097 | T-TUT-05, T-TUT-06, T-TUT-07, T-CUI-09 | TP-058 |
-| [RF-51](#rf-51--denúncia-de-usuário) | Denúncia de usuário | Conformidade | Essencial | UC-16 | US-126, US-127 | T-TUT-87, T-TUT-88, T-TUT-89, T-TUT-90, T-TUT-99, T-TUT-100 | TP-076, TP-077 |
-| [RF-52](#rf-52--bloqueio-de-usuário) | Bloqueio de usuário | Conformidade | Essencial | UC-17 | US-128, US-129 | T-PUB-15, T-TUT-94, T-TUT-95, T-TUT-96, T-TUT-97, T-CUI-08 | TP-078 |
-| [RF-53](#rf-53--proteção-de-dados-sensíveis) | Proteção de dados sensíveis | Conformidade | Essencial | UC-08 | US-130, US-131 | T-TUT-12, T-TUT-91, T-TUT-92, T-TUT-93 | TP-079 |
-| [RF-54](#rf-54--forma-de-pagamento-do-tutor) | Forma de pagamento do tutor | Pagamentos | Essencial | UC-09 | US-031, US-032 | — | TP-019 |
-| [RF-55](#rf-55--pagamento-do-serviço) | Pagamento do serviço | Pagamentos | Essencial | UC-10 | US-056, US-057 | — | — |
-| [RF-56](#rf-56--repasse-ao-cuidador) | Repasse ao cuidador | Pagamentos | Essencial | UC-11 | US-058, US-059 | — | TP-038 |
-| [RF-57](#rf-57--comprovante-de-transação) | Comprovante de transação | Pagamentos | Importante | UC-10 | US-060, US-061 | — | — |
-| [RF-58](#rf-58--estorno) | Estorno | Pagamentos | Essencial | UC-10 | US-062, US-063 | — | TP-039 |
-| [RF-59](#rf-59--cobrança-extra) | Cobrança extra | Pagamentos | Importante | UC-10 | US-064, US-065 | — | TP-040 |
-| [RF-60](#rf-60--histórico-financeiro) | Histórico financeiro | Pagamentos | Importante | UC-10 | US-066, US-067 | — | — |
-| [RF-61](#rf-61--dados-de-recebimento) | Dados de recebimento | Pagamentos | Essencial | UC-11 | US-033, US-034 | — | TP-020 |
+| ID | Nome | Situação | Épico | Prioridade | UC | Histórias | Telas (ML3) | Telas planejadas (M2) |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| [RF-01](#rf-01--criação-de-conta) | Criação de conta | Ativo | Conta e Acesso | Essencial | UC-12 | US-001, US-002 | T-PUB-05, T-PUB-07, T-PUB-08, T-PUB-16, T-PUB-17 | — |
+| [RF-02](#rf-02--tipo-de-conta-no-cadastro) | Tipo de conta no cadastro | Ativo | Conta e Acesso | Essencial | UC-12 | US-003, US-004 | T-PUB-04, T-PUB-17 | TP-002 |
+| [RF-03](#rf-03--login) | Login | Ativo | Conta e Acesso | Essencial | UC-12 | US-005, US-006 | T-PUB-09 | TP-005 |
+| [RF-04](#rf-04--recuperação-de-senha) | Recuperação de senha | Ativo | Conta e Acesso | Importante | UC-12 | US-007, US-008 | T-PUB-10, T-PUB-11, T-PUB-12, T-PUB-13 | TP-006, TP-007, TP-008 |
+| [RF-05](#rf-05--logout) | Logout | Ativo | Conta e Acesso | Desejável | UC-12 | US-009, US-010 | T-TUT-15, T-TUT-16, T-TUT-17, T-CUI-18 | TP-009, TP-010 |
+| [RF-06](#rf-06--tela-de-boas-vindas) | Tela de boas-vindas | Ativo | Conta e Acesso | Desejável | UC-12 | US-011, US-012 | T-PUB-01, T-PUB-02, T-PUB-03, T-PUB-04 | TP-001 |
+| [RF-07](#rf-07--cpf-no-cadastro) | CPF no cadastro | Ativo | Conta e Acesso | Essencial | UC-12 | US-013, US-014 | T-PUB-06, T-PUB-14, T-PUB-15 | — |
+| [RF-08](#rf-08--visualização-dos-dados-da-conta) | Visualização dos dados da conta | Ativo | Conta e Acesso | Importante | UC-13 | US-104, US-105 | T-TUT-04, T-TUT-09 | TP-061 |
+| [RF-09](#rf-09--edição-dos-dados-da-conta) | Edição dos dados da conta | Ativo | Conta e Acesso | Importante | UC-13 | US-106, US-107 | T-TUT-10, T-TUT-20 | TP-062 |
+| [RF-10](#rf-10--foto-de-perfil) | Foto de perfil | Ativo | Conta e Acesso | Desejável | UC-13 | US-108, US-109 | T-TUT-08 | TP-063 |
+| [RF-11](#rf-11--troca-de-senha) | Troca de senha | Ativo | Conta e Acesso | Importante | UC-13 | US-110, US-111 | T-TUT-13, T-TUT-14 | TP-064 |
+| [RF-12](#rf-12--exclusão-de-conta) | Exclusão de conta | Ativo | Conta e Acesso | Importante | UC-13 | US-112, US-113 | T-TUT-18, T-TUT-19, T-TUT-60 | TP-065 |
+| [RF-13](#rf-13--endereço-de-referência) | Endereço de referência | Ativo | Conta e Acesso | Importante | UC-13 | US-114, US-115 | T-TUT-11, T-TUT-44 | TP-066 |
+| [RF-14](#rf-14--cadastro-de-pet) | Cadastro de pet | Ativo | Meus Pets | Essencial | UC-01 | US-070, US-071 | T-TUT-23, T-TUT-24, T-TUT-25, T-TUT-26, T-TUT-27, T-TUT-28, T-TUT-29, T-TUT-30 | TP-041, TP-042, TP-043, TP-044, TP-045 |
+| [RF-15](#rf-15--listagem-de-pets) | Listagem de pets | Ativo | Meus Pets | Importante | UC-01 | US-072, US-073 | T-TUT-21 | TP-046 |
+| [RF-16](#rf-16--detalhes-do-pet) | Detalhes do pet | Ativo | Meus Pets | Importante | UC-01 | US-074, US-075 | T-TUT-22 | TP-047 |
+| [RF-17](#rf-17--edição-de-pet) | Edição de pet | Ativo | Meus Pets | Importante | UC-01 | US-076, US-077 | T-TUT-31, T-TUT-32, T-TUT-33, T-TUT-34 | TP-048 |
+| [RF-18](#rf-18--remoção-de-pet) | Remoção de pet | Ativo | Meus Pets | Importante | UC-01 | US-078, US-079 | T-TUT-35, T-TUT-36, T-TUT-37 | TP-049 |
+| [RF-19](#rf-19--óbito-do-pet) | Óbito do pet | Ativo | Meus Pets | Desejável | UC-01 | US-080, US-081 | T-TUT-35, T-TUT-38, T-TUT-39 | TP-050 |
+| [RF-20](#rf-20--busca-por-período) | Busca por período | Ativo | Descoberta | Essencial | UC-02 | US-116, US-117 | T-TUT-42 | TP-067 |
+| [RF-21](#rf-21--ordenação-por-proximidade) | Ordenação por proximidade | Ativo | Descoberta | Essencial | UC-02 | US-118, US-119 | T-TUT-43, T-TUT-46, T-TUT-48, T-TUT-57 | TP-068 |
+| [RF-22](#rf-22--filtro-de-compatibilidade) | Filtro de compatibilidade | Ativo | Descoberta | Essencial | UC-02 | US-120, US-121 | T-TUT-49, T-TUT-50, T-TUT-55, T-TUT-56 | TP-071, TP-072 |
+| [RF-23](#rf-23--dados-do-resultado-da-busca) | Dados do resultado da busca | Ativo | Descoberta | Importante | UC-02 | US-122, US-123 | T-TUT-46, T-TUT-47, T-TUT-50 | TP-073 |
+| [RF-24](#rf-24--perfil-público-do-cuidador) | Perfil público do cuidador | Ativo | Descoberta | Importante | UC-02 | US-124, US-125 | T-TUT-51, T-TUT-52, T-TUT-54 | TP-074, TP-075 |
+| [RF-25](#rf-25--valor-do-serviço) | Valor do serviço | Ativo | Oferta de Serviço | Importante | UC-05 | US-015, US-016 | T-CUI-11 | TP-011 |
+| [RF-26](#rf-26--dias-de-atendimento) | Dias de atendimento | Ativo | Oferta de Serviço | Essencial | UC-05 | US-017, US-018 | T-CUI-12 | TP-012 |
+| [RF-27](#rf-27--filtros-de-aceite) | Filtros de aceite | Ativo | Oferta de Serviço | Essencial | UC-05 | US-019, US-020 | T-CUI-16 | TP-015 |
+| [RF-28](#rf-28--solicitação-do-selo) | Solicitação do selo | Ativo | Confiança | Importante | UC-14 | US-035, US-036 | T-CUI-19, T-CUI-20, T-CUI-21, T-CUI-22, T-CUI-24, T-CUI-26 | TP-021, TP-022 |
+| [RF-29](#rf-29--exibição-do-selo) | Exibição do selo | Ativo | Confiança | Importante | UC-14 | US-037, US-038 | T-TUT-47, T-TUT-52, T-TUT-53, T-CUI-23 | TP-023 |
+| [RF-30](#rf-30--edição-do-perfil-do-cuidador) | Edição do perfil do cuidador | Ativo | Oferta de Serviço | Importante | UC-05 | US-021, US-022 | T-CUI-10, T-CUI-17 | TP-016 |
+| [RF-31](#rf-31--espécies-atendidas) | Espécies atendidas | Ativo | Oferta de Serviço | Essencial | UC-05 | US-023, US-024 | T-CUI-15 | TP-014 |
+| [RF-32](#rf-32--granularidade-da-disponibilidade) | Granularidade da disponibilidade | Ativo | Oferta de Serviço | Essencial | UC-05 | US-025, US-026 | T-CUI-13, T-CUI-14 | TP-013 |
+| [RF-33](#rf-33--tipos-de-serviço) | Tipos de serviço | Ativo | Negociação | Essencial | UC-03 | US-027, US-028 | T-TUT-40, T-TUT-41, T-TUT-61 | TP-017 |
+| [RF-34](#rf-34--taxa-de-busca-e-entrega) | Taxa de busca e entrega | Adaptado (ADR-002) | Pagamentos | Importante | UC-10 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 |
+| [RF-35](#rf-35--chat-interno) | Chat interno | Ativo | Negociação | Essencial | UC-03 | US-039, US-040, US-041 | T-TUT-03, T-TUT-34, T-TUT-58, T-TUT-59, T-TUT-60, T-CUI-06, T-CUI-07, T-CUI-08 | TP-024, TP-025 |
+| [RF-36](#rf-36--envio-da-solicitação) | Envio da solicitação | Ativo | Negociação | Essencial | UC-03 | US-042, US-043 | T-TUT-61, T-TUT-64, T-TUT-65, T-TUT-68, T-TUT-69 | TP-026, TP-027 |
+| [RF-37](#rf-37--aceite-ou-recusa-da-solicitação) | Aceite ou recusa da solicitação | Ativo | Negociação | Essencial | UC-06 | US-044, US-045 | T-TUT-70, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29 | TP-029 |
+| [RF-38](#rf-38--indicação-de-compatibilidade) | Indicação de compatibilidade | Ativo | Negociação | Essencial | UC-03 | US-046, US-047 | T-TUT-62, T-TUT-63 | TP-028 |
+| [RF-39](#rf-39--cancelamento-da-solicitação) | Cancelamento da solicitação | Ativo | Negociação | Importante | UC-03 | US-048, US-049 | T-TUT-66, T-TUT-71, T-CUI-42 | TP-030 |
+| [RF-40](#rf-40--aceite-dos-termos) | Aceite dos termos | Ativo | Negociação | Essencial | UC-08 | US-050, US-051 | T-TUT-72, T-TUT-73, T-TUT-74, T-TUT-75, T-TUT-86, T-CUI-30, T-CUI-31, T-CUI-32 | TP-031, TP-032 |
+| [RF-41](#rf-41--confirmação-do-serviço) | Confirmação do serviço | Ativo | Negociação | Essencial | UC-08 | US-052, US-053 | T-TUT-72, T-TUT-76, T-CUI-30, T-CUI-33 | TP-033 |
+| [RF-42](#rf-42--tela-de-confirmação) | Tela de confirmação | Ativo | Negociação | Importante | UC-08 | US-054, US-055 | T-TUT-76, T-TUT-85, T-CUI-33 | TP-034, TP-035 |
+| [RF-43](#rf-43--avaliação-do-cuidador) | Avaliação do cuidador | Ativo | Confiança | Essencial | UC-04 | US-082, US-083 | T-TUT-81, T-TUT-82, T-TUT-83, T-TUT-84 | TP-051 |
+| [RF-44](#rf-44--avaliação-do-tutor-e-do-pet) | Avaliação do tutor e do pet | Ativo | Confiança | Essencial | UC-07 | US-084, US-085 | T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | TP-052 |
+| [RF-45](#rf-45--categorias-de-avaliação) | Categorias de avaliação | Ativo | Confiança | Importante | UC-07 | US-086, US-087 | T-CUI-38, T-CUI-39 | TP-053 |
+| [RF-46](#rf-46--reputação-do-cuidador) | Reputação do cuidador | Ativo | Confiança | Importante | UC-04 | US-088, US-089 | T-TUT-51, T-TUT-54 | TP-054 |
+| [RF-47](#rf-47--retorno-sobre-o-pet) | Retorno sobre o pet | Ativo | Confiança | Desejável | UC-07 | US-090, US-091 | T-CUI-36 | TP-055 |
+| [RF-48](#rf-48--tela-inicial-do-tutor) | Tela inicial do tutor | Ativo | Acompanhamento | Essencial | UC-15 | US-092, US-093 | T-TUT-01, T-TUT-02, T-TUT-69, T-TUT-79, T-TUT-80 | TP-056 |
+| [RF-49](#rf-49--agenda-do-cuidador) | Agenda do cuidador | Ativo | Acompanhamento | Essencial | UC-06 | US-094, US-095 | T-CUI-01, T-CUI-02, T-CUI-03, T-CUI-04, T-CUI-05, T-CUI-25, T-CUI-34, T-CUI-35 | TP-057 |
+| [RF-50](#rf-50--notificações) | Notificações | Ativo | Acompanhamento | Importante | UC-15 | US-096, US-097 | T-TUT-05, T-TUT-06, T-TUT-07, T-CUI-09 | TP-058 |
+| [RF-51](#rf-51--denúncia-de-usuário) | Denúncia de usuário | Ativo | Conformidade | Essencial | UC-16 | US-126, US-127 | T-TUT-87, T-TUT-88, T-TUT-89, T-TUT-90, T-TUT-99, T-TUT-100 | TP-076, TP-077 |
+| [RF-52](#rf-52--bloqueio-de-usuário) | Bloqueio de usuário | Ativo | Conformidade | Essencial | UC-17 | US-128, US-129 | T-PUB-15, T-TUT-94, T-TUT-95, T-TUT-96, T-TUT-97, T-CUI-08 | TP-078 |
+| [RF-53](#rf-53--proteção-de-dados-sensíveis) | Proteção de dados sensíveis | Ativo | Conformidade | Essencial | UC-08 | US-130, US-131 | T-TUT-12, T-TUT-91, T-TUT-92, T-TUT-93 | TP-079 |
+| [RF-54](#rf-54--forma-de-pagamento-do-tutor) | Forma de pagamento do tutor | Fora do escopo (ADR-002) | Pagamentos | Essencial | UC-09 | US-031, US-032 | — | TP-019 |
+| [RF-55](#rf-55--pagamento-do-serviço) | Pagamento do serviço | Fora do escopo (ADR-002) | Pagamentos | Essencial | UC-10 | US-056, US-057 | — | — |
+| [RF-56](#rf-56--repasse-ao-cuidador) | Repasse ao cuidador | Fora do escopo (ADR-002) | Pagamentos | Essencial | UC-11 | US-058, US-059 | — | TP-038 |
+| [RF-57](#rf-57--comprovante-de-transação) | Comprovante de transação | Fora do escopo (ADR-002) | Pagamentos | Importante | UC-10 | US-060, US-061 | — | — |
+| [RF-58](#rf-58--estorno) | Estorno | Fora do escopo (ADR-002) | Pagamentos | Essencial | UC-10 | US-062, US-063 | — | TP-039 |
+| [RF-59](#rf-59--cobrança-extra) | Cobrança extra | Fora do escopo (ADR-002) | Pagamentos | Importante | UC-10 | US-064, US-065 | — | TP-040 |
+| [RF-60](#rf-60--histórico-financeiro) | Histórico financeiro | Fora do escopo (ADR-002) | Pagamentos | Importante | UC-10 | US-066, US-067 | — | — |
+| [RF-61](#rf-61--dados-de-recebimento) | Dados de recebimento | Fora do escopo (ADR-002) | Pagamentos | Essencial | UC-11 | US-033, US-034 | — | TP-020 |
 
 ## Detalhamento
 
@@ -78,6 +78,7 @@ O visitante deve poder criar uma conta informando nome, e-mail ou telefone, senh
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -93,6 +94,7 @@ O visitante deve escolher o tipo de conta — Tutor ou Cuidador — no momento d
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -108,6 +110,7 @@ O usuário cadastrado deve poder entrar informando e-mail ou telefone e senha. C
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -123,6 +126,7 @@ O usuário deve poder solicitar a redefinição de senha pelo contato cadastrado
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -138,6 +142,7 @@ O usuário deve poder encerrar a sessão a qualquer momento. Após o logout, nen
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Desejável (`P3`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -153,6 +158,7 @@ O sistema deve exibir uma tela de boas-vindas antes do cadastro, apresentando o 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Desejável (`P3`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -168,6 +174,7 @@ O cadastro deve exigir CPF, único no sistema. CPF vinculado a conta banida impe
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -183,6 +190,7 @@ O usuário deve poder visualizar os dados da própria conta — nome, foto, tipo
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -198,6 +206,7 @@ O usuário deve poder editar nome, e-mail e telefone. A alteração de contato e
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -213,6 +222,7 @@ O usuário deve poder trocar a foto de perfil pela câmera ou pela galeria.
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Desejável (`P3`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -228,6 +238,7 @@ O usuário deve poder trocar a senha informando a senha atual e a nova senha com
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -243,6 +254,7 @@ O usuário deve poder excluir a conta permanentemente, com confirmação explíc
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -258,6 +270,7 @@ O usuário deve poder informar e editar o endereço de referência usado na busc
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
@@ -273,6 +286,7 @@ O tutor deve poder cadastrar um pet informando nome, espécie, porte, idade, ale
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -288,6 +302,7 @@ O tutor deve poder visualizar seus pets em cards, organizados em grade de dois p
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -303,6 +318,7 @@ O tutor deve poder abrir os detalhes de um pet em um painel deslizante, ao tocar
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -318,6 +334,7 @@ O tutor deve poder editar os dados de um pet cadastrado. Alterações que tornem
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -333,6 +350,7 @@ O tutor deve poder remover definitivamente o cadastro de um pet. Pet com serviç
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -348,6 +366,7 @@ O tutor deve poder declarar o óbito do pet como alternativa à remoção. Nesse
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Desejável (`P3`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Meus Pets |
@@ -363,6 +382,7 @@ O tutor deve poder buscar cuidadores informando o período desejado, com data de
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Descoberta |
@@ -378,6 +398,7 @@ O sistema deve ordenar os resultados por proximidade, usando a geolocalização 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Descoberta |
@@ -393,6 +414,7 @@ O sistema deve exibir apenas cuidadores compatíveis com o perfil do pet selecio
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Descoberta |
@@ -408,6 +430,7 @@ Cada resultado da busca deve exibir foto, nome, distância aproximada, preço e 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Descoberta |
@@ -423,6 +446,7 @@ O tutor deve poder abrir o perfil completo do cuidador, com avaliações recebid
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Descoberta |
@@ -438,6 +462,7 @@ O cuidador deve poder definir valor por hora ou por diária. O campo é opcional
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -453,6 +478,7 @@ O cuidador deve poder marcar os dias da semana em que atende. Dias não marcados
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -468,6 +494,7 @@ O cuidador deve poder definir filtros restritivos de aceite — espécie, porte,
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -483,6 +510,7 @@ O cuidador deve poder anexar comprovação de formação técnica para solicitar
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -498,6 +526,7 @@ O sistema deve exibir o selo no perfil e nos resultados de busca dos cuidadores 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -513,6 +542,7 @@ O cuidador deve poder editar ou remover qualquer configuração do perfil a qual
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -528,6 +558,7 @@ O cuidador deve poder indicar quais espécies atende, incluindo espécies além 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -543,6 +574,7 @@ O cuidador deve poder configurar a disponibilidade em horas, dias ou semanas, co
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Oferta de Serviço |
@@ -558,6 +590,7 @@ O sistema deve tratar separadamente os tipos de serviço — hospedagem, passeio
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -573,6 +606,7 @@ A solicitação de busca/entrega do pet deve poder incluir uma taxa adicional, i
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Adaptado (ADR-002): a taxa de busca e entrega aparece só como valor de referência combinado no chat |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
@@ -588,6 +622,7 @@ O tutor e o cuidador devem poder trocar mensagens em um chat interno, em tempo r
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -603,6 +638,7 @@ O tutor deve poder enviar, a partir do chat, uma solicitação formal informando
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -618,6 +654,7 @@ O cuidador deve poder aceitar ou recusar cada solicitação recebida. A recusa e
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -633,6 +670,7 @@ A solicitação deve indicar se o perfil do pet é compatível com os filtros de
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -648,6 +686,7 @@ O tutor deve poder cancelar a solicitação enquanto ela não estiver confirmada
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -663,6 +702,7 @@ O sistema deve exigir o aceite dos termos de responsabilidade pelo tutor e pelo 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -678,6 +718,7 @@ A solicitação só assume o status “Confirmado” quando as duas partes regis
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -693,6 +734,7 @@ O sistema deve exibir uma tela de confirmação com os dados combinados — tipo
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Negociação |
@@ -708,6 +750,7 @@ O tutor deve poder avaliar o cuidador com nota e comentário após a conclusão 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -723,6 +766,7 @@ O cuidador deve poder avaliar o tutor e o comportamento do pet após a conclusã
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -738,6 +782,7 @@ A avaliação do tutor deve usar categorias objetivas — atrasou, não avisou, 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -753,6 +798,7 @@ O sistema deve exibir no perfil do cuidador a nota média e o número de avalia�
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -768,6 +814,7 @@ O cuidador deve poder enviar um retorno opcional sobre o pet ao encerrar o servi
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Desejável (`P3`, tamanho `S`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Confiança |
@@ -783,6 +830,7 @@ A tela inicial do tutor deve exibir os pets cadastrados e as solicitações em a
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Acompanhamento |
@@ -798,6 +846,7 @@ A tela inicial do cuidador deve funcionar como agenda, listando por dia os pets 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Acompanhamento |
@@ -813,6 +862,7 @@ O sistema deve notificar o usuário sobre novas mensagens, aceite ou recusa de s
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Acompanhamento |
@@ -828,6 +878,7 @@ O usuário deve poder denunciar outro usuário a partir do chat ou do perfil, in
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conformidade |
@@ -843,6 +894,7 @@ O sistema deve permitir o bloqueio de usuários com denúncias graves ou reincid
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conformidade |
@@ -858,6 +910,7 @@ Dados sensíveis — CPF, endereço exato e histórico de conversas — devem se
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Ativo |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | PM Canvas (Milestone 1) · LGPD (Lei nº 13.709/2018) · reforçado na reunião 01 |
 | Épico | Conformidade |
@@ -873,13 +926,14 @@ O tutor deve poder cadastrar e gerenciar formas de pagamento (cartão ou Pix) po
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-09](../05-modelagem/casos-de-uso.md#uc-09--cadastrar-forma-de-pagamento) |
 | Histórias | [US-031](../03-requisitos/historias-de-usuario.md#us-031--cadastrar-minha-forma-de-pagamento), [US-032](../03-requisitos/historias-de-usuario.md#us-032--trocar-a-forma-de-pagamento-padrão) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Cadastrar um cartão e conferir que a plataforma exibe apenas os últimos dígitos e a bandeira, sem o número completo em nenhuma tela ou registro. |
 
 ### RF-55 · Pagamento do serviço
@@ -888,13 +942,14 @@ O pagamento do serviço deve ser realizado pelo tutor na plataforma após a conf
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `L`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
 | Histórias | [US-056](../03-requisitos/historias-de-usuario.md#us-056--pagar-o-serviço-pela-plataforma), [US-057](../03-requisitos/historias-de-usuario.md#us-057--saber-que-o-valor-está-garantido-antes-de-receber-o-pet) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Confirmar um serviço, efetuar o pagamento e verificar que o status muda para “Pago — em retenção” para as duas partes, sem repasse antes da conclusão. |
 
 ### RF-56 · Repasse ao cuidador
@@ -903,13 +958,14 @@ Após a conclusão do serviço, a plataforma deve solicitar à API de pagamento 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `L`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-11](../05-modelagem/casos-de-uso.md#uc-11--liquidar-e-repassar-ao-cuidador) |
 | Histórias | [US-058](../03-requisitos/historias-de-usuario.md#us-058--receber-o-repasse-ao-concluir-o-serviço), [US-059](../03-requisitos/historias-de-usuario.md#us-059--entender-quanto-foi-descontado-do-meu-valor) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Concluir um serviço e conferir que o repasse é solicitado; abrir uma disputa em outro serviço e verificar que o repasse fica suspenso. |
 
 ### RF-57 · Comprovante de transação
@@ -918,13 +974,14 @@ A plataforma deve emitir um comprovante para cada transação concluída, conten
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
 | Histórias | [US-060](../03-requisitos/historias-de-usuario.md#us-060--acessar-o-comprovante-da-transação), [US-061](../03-requisitos/historias-de-usuario.md#us-061--compartilhar-o-comprovante) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Concluir um pagamento e conferir que o comprovante traz todos os campos e o mesmo identificador retornado pelo provedor. |
 
 ### RF-58 · Estorno
@@ -933,13 +990,14 @@ O sistema deve permitir o estorno do valor retido quando o serviço for cancelad
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `L`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — política de prazos a definir com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
 | Histórias | [US-062](../03-requisitos/historias-de-usuario.md#us-062--receber-o-estorno-do-serviço-cancelado), [US-063](../03-requisitos/historias-de-usuario.md#us-063--acompanhar-até-o-dinheiro-voltar) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Cancelar um serviço pago antes da execução e acompanhar o estorno até o status final retornado pelo provedor. |
 
 ### RF-59 · Cobrança extra
@@ -948,13 +1006,14 @@ A plataforma deve permitir o registro de cobranças extras após o serviço — 
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `L`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
 | Histórias | [US-064](../03-requisitos/historias-de-usuario.md#us-064--cobrar-por-um-dano-causado-durante-a-hospedagem), [US-065](../03-requisitos/historias-de-usuario.md#us-065--contestar-uma-cobrança-que-considero-indevida) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Registrar uma cobrança extra, recusá-la como tutor e conferir que ela não é processada e que a disputa é aberta. |
 
 ### RF-60 · Histórico financeiro
@@ -963,13 +1022,14 @@ O usuário deve poder consultar o histórico financeiro dos seus serviços — v
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
 | Histórias | [US-066](../03-requisitos/historias-de-usuario.md#us-066--consultar-meu-histórico-financeiro), [US-067](../03-requisitos/historias-de-usuario.md#us-067--exportar-meu-histórico-financeiro) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Realizar dois pagamentos e conferir que ambos aparecem no histórico com valores e status corretos, sem possibilidade de edição. |
 
 ### RF-61 · Dados de recebimento
@@ -978,13 +1038,14 @@ O cuidador deve poder cadastrar os dados de recebimento (chave Pix ou conta banc
 
 | Campo | Valor |
 |:---|:---|
+| Situação | Fora do escopo (ADR-002) |
 | Tipo · prioridade | Funcional · Essencial (`P1`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Pagamentos |
 | Casos de uso | [UC-11](../05-modelagem/casos-de-uso.md#uc-11--liquidar-e-repassar-ao-cuidador) |
 | Histórias | [US-033](../03-requisitos/historias-de-usuario.md#us-033--cadastrar-meus-dados-de-recebimento), [US-034](../03-requisitos/historias-de-usuario.md#us-034--corrigir-meus-dados-de-recebimento) |
 | Telas | — |
-| Tabelas do banco | Nenhuma no banco v5 (pendência P1) |
+| Tabelas do banco | Nenhuma: fora do escopo (ADR-002) |
 | Como se prova | Tentar confirmar um serviço com um cuidador sem dados de recebimento e conferir que o sistema bloqueia, indicando o que falta. |
 
 ## Regras de negócio

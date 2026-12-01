@@ -86,7 +86,7 @@ def pm_canvas():
         ("QUEM?", "#E7F6EF", [
             ("Stakeholders e fatores externos", ["Cliente: Matheus.", "Orientação da disciplina.", "Tutores e cuidadores de Vilhena.", "Próximo grupo que pode herdar o projeto.",
                                                  "Concorrentes: DogHero, PetBacker, hotéis para pets e grupos informais."], 330),
-            ("Equipe", ["Amara Liz", "Erick", "João G.", "Mariana", "Todos na elicitação de requisitos, na modelagem de dados e nos wireframes."], 270)]),
+            ("Equipe", ["Amara Liz", "Erik Vinícius", "João Guerini", "Mariana Zorzi", "Todos na elicitação de requisitos, na modelagem de dados e nos wireframes."], 270)]),
         ("COMO?", "#FDF6E0", [
             ("Premissas", ["Cliente disponível para validar decisões.", "Demanda real em Vilhena.", "Usuários com smartphone, navegador atualizado e GPS."], 200),
             ("Grupo de entregas", ["E1 (15/09): PM Canvas, requisitos e métricas.", "E2 (20/10): wireframes, protótipos e site map.", "E3 (08/12): modelagem do banco de dados."], 210),

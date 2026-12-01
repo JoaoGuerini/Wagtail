@@ -4,7 +4,7 @@ Plataforma que liga tutores de pets a cuidadores do bairro: hospedagem, passeio 
 
 _Fábrica de Software I · IFRO Campus Vilhena · 2026/2_
 
-**Equipe:** Amara Liz, Erick, João G. e Mariana · **Cliente:** Matheus
+**Equipe:** Amara Liz, Erik Vinícius, João Guerini e Mariana Zorzi · **Cliente:** Matheus
 
 ## Documentação
 
@@ -14,7 +14,7 @@ Toda a documentação está em **[docs/](docs/README.md)**, na estrutura de past
 |:---|:---|
 | [01-visao](docs/01-visao/README.md) | Visão do produto, pedido do cliente (RFP), PM Canvas e glossário |
 | [02-processo](docs/02-processo/README.md) | Kanban, fluxo do processo, BPMN do processo atual e métricas |
-| [03-requisitos](docs/03-requisitos/README.md) | RF-01 a RF-61, RNF-01 a RNF-06, regras de negócio, 135 histórias de usuário e backlog |
+| [03-requisitos](docs/03-requisitos/README.md) | RF-01 a RF-61, RNF-01 a RNF-06, regras de negócio, 135 histórias de usuário, backlog e Design Thinking (personas, mapas de empatia, mapa de experiência e jornadas) |
 | [04-prototipo](docs/04-prototipo/README.md) | Wireframes, site map, modelos IFML e guia de uso |
 | [05-modelagem](docs/05-modelagem/README.md) | Diagramas UML (UC-01 a UC-17, classes, sequência, atividades, estados) e OCL |
 | [06-banco-de-dados](docs/06-banco-de-dados/README.md) | Script MySQL 8 (v5), dicionário de dados, modelos conceitual e lógico |

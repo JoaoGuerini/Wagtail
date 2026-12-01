@@ -16,16 +16,40 @@ Métricas do Kanban calculadas a partir do export das issues do board (`tools/gi
 | WIP | Cards em `workflow::Doing` ao mesmo tempo (pico diário) |
 | Retrabalho | Cards que entraram em `workflow::Doing` mais de uma vez |
 
+## Números apresentados nos slides
+
+Os slides de cada milestone usaram a leitura das colunas do board e o painel FSLab da disciplina. Esses são os números oficiais das apresentações; as tabelas mais abaixo recalculam as métricas a partir do export das issues.
+
+| Métrica | Milestone 1 | Milestone 2 |
+|:---|:---|:---|
+| Período | Board lido desde 22/06/2026 (203 issues) | 15/09 a 20/10/2026 |
+| Throughput | 196 issues entregues | 147 entregas |
+| Lead time (média, criação até Closed) | 15,8 dias | 10,7 dias |
+| Lead time no FSLab | Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09 | — |
+| Cycle time (mediana, FSLab) | 1 h | Menos de 1 h |
+| WIP | 0 | 6 (todas com o Erik, há 0,7 dia) |
+| Retrabalho (FSLab) | 1% voltou ao quadro | — |
+| Entregas por pessoa (issues · peso) | Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78 | Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18 |
+
+O painel FSQA da M1 marcou só 1 entrega porque conta o fechamento da issue, e a equipe registrava o andamento movendo os cards entre colunas. Na M2 o cycle time ficou abaixo de 1 h porque as labels de conclusão foram aplicadas em lote no fim.
+
+![Slide de métricas da Milestone 1](slides-m1.png)
+
+![Painéis FSQA e FSLab da Milestone 1](paineis-m1.png)
+
+![Slide de métricas da Milestone 2](slides-m2.png)
+
+
 ## Board completo
 
-314 issues: 307 em `workflow::Closed`, 5 em Doing e 2 em Opened (98% concluídas).
+314 issues no export JSON: 307 em `workflow::Closed`, 5 em Doing e 2 em Opened (98% concluídas). O catálogo dos painéis tem 319 cards ativos: o export não traz DC-02 e DI-006 a DI-010 (ver [backlog](../../03-requisitos/backlog.md#cards-da-milestone-3)) e inclui um card antigo de rascunho, "[RF] Cadastro e edição de pets" (#2), que ficou em Opened.
 
 | Responsável | Issues | Concluídas |
 |:---|:---:|:---:|
 | Amara Liz (`amara-liz`) | 81 | 79 |
-| Erick (`erik-beatto`) | 76 | 76 |
-| João G. (`joao-pasquali`) | 81 | 77 |
-| Mariana (`mariana-zorzi`) | 76 | 75 |
+| Erik Vinícius (`erik-beatto`) | 76 | 76 |
+| João Guerini (`joao-pasquali`) | 81 | 77 |
+| Mariana Zorzi (`mariana-zorzi`) | 76 | 75 |
 
 ## Comparativo das milestones
 
@@ -64,6 +88,7 @@ Tabela com os mesmos números do gráfico:
 | Arquivo | Conteúdo |
 |:---|:---|
 | [export-gitlab-m2.csv](export-gitlab-m2.csv) | 96 cards da Milestone 2 (PT e TP) |
-| [export-gitlab-m3.csv](export-gitlab-m3.csv) | 15 cards da Milestone 3 (DC e DI) |
+| [export-gitlab-m3.csv](export-gitlab-m3.csv) | 15 cards da Milestone 3 (DC e DI) que vieram no export |
+| [slides-m1.png](slides-m1.png), [paineis-m1.png](paineis-m1.png), [slides-m2.png](slides-m2.png) | Slides de métricas apresentados na M1 e na M2 (exportados do Figma) |
 
 Colunas dos CSV: `id` (número da issue), `titulo`, `label` (prioridade e tamanho), `criado`, `iniciado` (primeira entrada em Doing), `fechado` (última entrada em Closed) e `responsavel`.

@@ -9,7 +9,8 @@ import wdata as w
 import gen_metrics as gm
 from docs_common import *
 from docs_uc import UC_SPECS, UC_OLD_TO_NEW, PAY_NOTE
-from telas_ml3 import SEM_RF_MOTIVO
+from telas_ml3 import SEM_RF_MOTIVO, TP_TELAS, TP_SITUACAO
+import docs_design as DD
 from docs_text import GLOSSARIO, ADRS, OCL_RULES, SWEBOK
 
 OUT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "..", "docs"))
@@ -127,7 +128,11 @@ def readme():
         ["Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21)", "Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10)", "As duas leituras estão registradas", "[metricas](02-processo/metricas/README.md)"],
         ["RF-43 aparece duas vezes no PM Canvas", "Pendência P5", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["O export do board não traz DC-02, DI-006 a DI-010 nem DI-015", "Numeração com saltos, a confirmar no board", "[backlog.md](03-requisitos/backlog.md)"],
+        ["O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido", "Incluídos no backlog, sem datas (fora das métricas)", "[backlog.md](03-requisitos/backlog.md#cards-da-milestone-3)"],
+        ["Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra \"São Paulo, SP\", mas o projeto é de Vilhena", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
+        ["Rascunho dos cards DI-012 e DI-019 citava \"Daniele\" como cliente; o cliente é o Matheus", "Corrigir no card", "[backlog.md](03-requisitos/backlog.md#cards-da-milestone-3)"],
+        ["O board é lido desde 22/06/2026 (criação do projeto no GitLab); as aulas e o PM Canvas começam em 21/07/2026", "As duas datas estão registradas", "[metricas](02-processo/metricas/README.md)"],
+        ["Nome do integrante aparece como \"Erick\" nos materiais da M1 e como \"Erik Vinicius\" no Figma e no GitLab (`erik-beatto`)", "A documentação usa Erik Vinícius", "[09-entregas](09-entregas/README.md)"],
     ]))
     L.append("\n## Como os arquivos são gerados\n")
     L.append("Tabelas, matrizes e diagramas saem dos scripts de [`tools/`](../tools/README.md), a partir do export do board "
@@ -138,6 +143,11 @@ def readme():
 def changelog():
     L = [head("Histórico de versões", "Milestone 3 (Final)", "CHANGELOG"),
          "Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.\n"]
+    L.append("## 2026-12-01 · Conteúdo da branch _v01_guerini incorporado\n")
+    L += ["* Design Thinking: personas, mapas de empatia, mapa de experiência e jornadas, com as telas do protótipo final.",
+          "* Características dos requisitos (IEEE 830), catálogo dos cards TP-001 a TP-080 ligados às telas finais e cards DC-02 e DI-006 a DI-010 no backlog.",
+          "* Métricas apresentadas nos slides da M1 e da M2, IFML e site map da M2 exportados do Figma e versão interativa do PM Canvas.",
+          "* RF-54 a RF-61, RNF-06 e as histórias deles marcados como fora do escopo (ADR-002); RF-34 marcado como adaptado.\n"]
     L.append("## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO - SD\n")
     L += [f"* As {len(w.TELAS)} telas da página ML3 - FLUXO - SD (fluxo final, sem pagamento) substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.",
           "* Requisitos, histórias, casos de uso, matriz, site map, IFML e guia de uso regenerados com as telas novas.",
@@ -229,7 +239,7 @@ def visao():
          "## Nesta pasta\n",
          table(["Arquivo", "Conteúdo"], [
              ["[rfp.md](rfp.md)", "Pedido do cliente reconstruído a partir do PM Canvas"],
-             ["[pm-canvas.md](pm-canvas.md) · [pm-canvas.svg](pm-canvas.svg)", "Project Model Canvas da Milestone 1"],
+             ["[pm-canvas.md](pm-canvas.md) · [pm-canvas.svg](pm-canvas.svg) · [pm-canvas.html](pm-canvas.html) · [pm-canvas.png](pm-canvas.png)", "Project Model Canvas da Milestone 1 (resumo, diagrama, página interativa e captura)"],
              ["[glossario.md](glossario.md)", "Termos do domínio com o nome usado no banco v5"],
          ])]
     wr("01-visao/README.md", "\n".join(L))
@@ -277,6 +287,7 @@ def visao():
     C = [head("PM Canvas", "Milestone 1", "Visão"),
          f"Project Model Canvas elaborado na Milestone 1 e publicado em [fspet-kappa.vercel.app]({CANVAS}).\n",
          "![PM Canvas do Wagtail](pm-canvas.svg)\n",
+         "Versão publicada: [pm-canvas.png](pm-canvas.png) (captura) e [pm-canvas.html](pm-canvas.html) (página interativa da M1, como foi entregue).\n",
          "## Por quê\n",
          "**Justificativa**\n",
          "* Tutores não têm com quem deixar o pet ao viajar ou trabalhar.",
@@ -403,8 +414,28 @@ def processo():
              ["WIP", "Cards em `workflow::Doing` ao mesmo tempo (pico diário)"],
              ["Retrabalho", "Cards que entraram em `workflow::Doing` mais de uma vez"],
          ]),
+         "\n## Números apresentados nos slides\n",
+         "Os slides de cada milestone usaram a leitura das colunas do board e o painel FSLab da disciplina. Esses são os números oficiais das apresentações; "
+         "as tabelas mais abaixo recalculam as métricas a partir do export das issues.\n",
+         table(["Métrica", "Milestone 1", "Milestone 2"], [
+             ["Período", "Board lido desde 22/06/2026 (203 issues)", "15/09 a 20/10/2026"],
+             ["Throughput", "196 issues entregues", "147 entregas"],
+             ["Lead time (média, criação até Closed)", "15,8 dias", "10,7 dias"],
+             ["Lead time no FSLab", "Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09", "—"],
+             ["Cycle time (mediana, FSLab)", "1 h", "Menos de 1 h"],
+             ["WIP", "0", "6 (todas com o Erik, há 0,7 dia)"],
+             ["Retrabalho (FSLab)", "1% voltou ao quadro", "—"],
+             ["Entregas por pessoa (issues · peso)", "Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78", "Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18"],
+         ], [":---", ":---", ":---"]),
+         "\nO painel FSQA da M1 marcou só 1 entrega porque conta o fechamento da issue, e a equipe registrava o andamento movendo os cards entre colunas. "
+         "Na M2 o cycle time ficou abaixo de 1 h porque as labels de conclusão foram aplicadas em lote no fim.\n",
+         "![Slide de métricas da Milestone 1](slides-m1.png)\n",
+         "![Painéis FSQA e FSLab da Milestone 1](paineis-m1.png)\n",
+         "![Slide de métricas da Milestone 2](slides-m2.png)\n",
          f"\n## Board completo\n",
-         f"{total} issues: {closed} em `workflow::Closed`, {doing} em Doing e {opened} em Opened ({round(100 * closed / total)}% concluídas).\n",
+         f"{total} issues no export JSON: {closed} em `workflow::Closed`, {doing} em Doing e {opened} em Opened ({round(100 * closed / total)}% concluídas). "
+         "O catálogo dos painéis tem 319 cards ativos: o export não traz DC-02 e DI-006 a DI-010 (ver [backlog](../../03-requisitos/backlog.md#cards-da-milestone-3)) "
+         "e inclui um card antigo de rascunho, \"[RF] Cadastro e edição de pets\" (#2), que ficou em Opened.\n",
          table(["Responsável", "Issues", "Concluídas"], pp, [":---", ":---:", ":---:"]),
          "\n## Comparativo das milestones\n",
          table(["Métrica", "Milestone 1", "Milestone 2", "Milestone 3"], [
@@ -437,7 +468,8 @@ def processo():
     M += ["\n## Arquivos\n",
           table(["Arquivo", "Conteúdo"], [
               ["[export-gitlab-m2.csv](export-gitlab-m2.csv)", f"{S2['total']} cards da Milestone 2 (PT e TP)"],
-              ["[export-gitlab-m3.csv](export-gitlab-m3.csv)", f"{S3['total']} cards da Milestone 3 (DC e DI)"],
+              ["[export-gitlab-m3.csv](export-gitlab-m3.csv)", f"{S3['total']} cards da Milestone 3 (DC e DI) que vieram no export"],
+              ["[slides-m1.png](slides-m1.png), [paineis-m1.png](paineis-m1.png), [slides-m2.png](slides-m2.png)", "Slides de métricas apresentados na M1 e na M2 (exportados do Figma)"],
           ]),
           "\nColunas dos CSV: `id` (número da issue), `titulo`, `label` (prioridade e tamanho), `criado`, `iniciado` (primeira entrada em Doing), `fechado` (última entrada em Closed) e `responsavel`."]
     wr("02-processo/metricas/README.md", "\n".join(M))
@@ -457,7 +489,15 @@ def requisitos():
              ["Requisitos não funcionais", f"{len(RNF)}", "[requisitos-nao-funcionais.md](requisitos-nao-funcionais.md)"],
              ["Histórias de usuário", f"{len(USS)}, com critérios de aceite em Gherkin", "[historias-de-usuario.md](historias-de-usuario.md)"],
              ["Backlog (prioridade e tamanho)", "Requisitos, histórias e cards da M3", "[backlog.md](backlog.md)"],
+             ["Características dos requisitos", "Critérios da IEEE 830 e onde cada um é atendido", "[caracteristicas-requisitos.md](caracteristicas-requisitos.md)"],
+             ["Personas", "2 (tutor e cuidadora)", "[personas/](personas/README.md)"],
+             ["Mapas de empatia", "2 (tutor e cuidador)", "[mapa-de-empatia/](mapa-de-empatia/README.md)"],
+             ["Mapa de experiência", "5 fases do serviço", "[mapa-de-experiencia/](mapa-de-experiencia/README.md)"],
+             ["Jornadas dos usuários", "Tutor e cuidador", "[jornadas-dos-usuarios/](jornadas-dos-usuarios/README.md)"],
          ]),
+         f"\n**Escopo:** {len([r for r in RF if r not in FORA_ESCOPO])} RF e {len([r for r in RNF if r not in FORA_ESCOPO])} RNF ativos. "
+         "RF-54 a RF-61 e RNF-06 (pagamento) estão fora do escopo pela [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), "
+         "e o RF-34 foi adaptado: a taxa de busca e entrega é só um valor de referência. Eles continuam listados para manter a numeração do board.\n",
          "\n## Minimundo\n",
          "Uma plataforma conecta tutores de pets a cuidadores do mesmo bairro. Cada pessoa tem uma conta com CPF, telefone e, opcionalmente, e-mail, e atua como tutor, "
          "como cuidador ou nos dois papéis. O endereço de referência guarda bairro, cidade e coordenadas abertos para a busca, e rua, número, complemento e CEP criptografados.\n",
@@ -491,9 +531,9 @@ def requisitos():
     rows = []
     for rf in RF:
         r = REQS[rf]
-        rows.append([f"[{rf}](#{anchor(rf + ' · ' + r['name'])})", r["name"], r["epico"], r["prio"], ", ".join(ucs_of_req(rf)) or "—",
+        rows.append([f"[{rf}](#{anchor(rf + ' · ' + r['name'])})", r["name"], situacao_req(rf), r["epico"], r["prio"], ", ".join(ucs_of_req(rf)) or "—",
                      ", ".join(w.US_OF_REQ.get(rf, [])), ", ".join(w.TELAS_OF_RF.get(rf, [])) or "—", ", ".join(TP_OF_RF.get(rf, [])) or "—"])
-    F.append(table(["ID", "Nome", "Épico", "Prioridade", "UC", "Histórias", "Telas (ML3)", "Telas planejadas (M2)"], rows))
+    F.append(table(["ID", "Nome", "Situação", "Épico", "Prioridade", "UC", "Histórias", "Telas (ML3)", "Telas planejadas (M2)"], rows))
     F.append("\n## Detalhamento\n")
     for rf in RF:
         r = REQS[rf]
@@ -501,13 +541,14 @@ def requisitos():
         F.append(r["desc"] + "\n")
         tabs = w.TABLES_OF_RF.get(rf, [])
         F.append(table(["Campo", "Valor"], [
+            ["Situação", ADAPTADO.get(rf, situacao_req(rf))],
             ["Tipo · prioridade", f"{r['tipo']} · {r['prio']} (`{label(r, 'prio')}`, tamanho `{label(r, 'size')}`)"],
             ["Origem", f"{origem(rf)} · {r['origem']}"],
             ["Épico", r["epico"]],
             ["Casos de uso", ", ".join(link_uc(u, "../") for u in ucs_of_req(rf)) or "—"],
             ["Histórias", ", ".join(link_us(u, "../") for u in w.US_OF_REQ.get(rf, []))],
             ["Telas", ", ".join(link_tela(t, "../") for t in w.TELAS_OF_RF.get(rf, [])) or "—"],
-            ["Tabelas do banco", ", ".join(f"`{t}`" for t in tabs) if tabs else "Nenhuma no banco v5 (pendência P1)"],
+            ["Tabelas do banco", ", ".join(f"`{t}`" for t in tabs) if tabs else "Nenhuma: fora do escopo (ADR-002)"],
             ["Como se prova", r["prova"] or "—"],
         ]))
         F.append("")
@@ -519,7 +560,7 @@ def requisitos():
     # ---- RNF
     N = [head("Requisitos não funcionais", "Milestone 1", "Requisitos"),
          "Requisitos de qualidade do Wagtail. Os dados vêm das issues RNF-01 a RNF-06 do board.\n",
-         table(["ID", "Nome", "Épico", "Prioridade", "Histórias"], [[f"[{c}](#{anchor(c + ' · ' + REQS[c]['name'])})", REQS[c]["name"], REQS[c]["epico"], REQS[c]["prio"],
+         table(["ID", "Nome", "Situação", "Épico", "Prioridade", "Histórias"], [[f"[{c}](#{anchor(c + ' · ' + REQS[c]['name'])})", REQS[c]["name"], situacao_req(c), REQS[c]["epico"], REQS[c]["prio"],
                                                                      ", ".join(w.US_OF_REQ.get(c, []))] for c in RNF]), ""]
     notas = {"RNF-01": "O protótipo foi desenhado em telas de 393×852. A decisão entre app nativo e site responsivo segue em aberto ([ADR-008](../adr/ADR-008-site-responsivo-ou-app-nativo.md)).",
              "RNF-02": "O protótipo usa roxo para o papel de tutor e verde para o de cuidador.",
@@ -546,8 +587,9 @@ def requisitos():
          "Cada história segue o formato \"Como [perfil], quero [ação], para [benefício]\" e tem critérios de aceite em Gherkin (Dado / Quando / Então), "
          "com ao menos um cenário de exceção.\n",
          "## Índice\n",
-         table(["ID", "História", "Requisito", "Prioridade", "Tamanho"],
-               [[f"[{u['code']}](#{anchor(u['code'] + ' · ' + u['title'])})", u["title"], u["req"], u["prio"], u["tam"]] for u in USS]), ""]
+         f"As histórias de RF-54 a RF-61 e RNF-06 ({sum(1 for u in USS if u['req'] in FORA_ESCOPO)}) estão fora do escopo pela ADR-002 e ficam listadas para manter a numeração do board.\n",
+         table(["ID", "História", "Requisito", "Situação", "Prioridade", "Tamanho"],
+               [[f"[{u['code']}](#{anchor(u['code'] + ' · ' + u['title'])})", u["title"], u["req"], situacao_req(u["req"]), u["prio"], u["tam"]] for u in USS]), ""]
     order = {}
     for ep in EPIC_ORDER:
         for c in sorted(REQS, key=lambda x: (x.startswith("RNF"), w.rnum(x))):
@@ -560,7 +602,7 @@ def requisitos():
                 u = US[code]
                 telas = [t[0] for t in w.TELAS if code in t[4]]
                 H.append(f"### {code} · {u['title']}\n")
-                H.append(f"**Requisito:** {link_rf(c, '../')} {REQS[c]['name']} · **Prioridade:** {u['prio']} · **Tamanho:** {u['tam']}"
+                H.append(f"**Requisito:** {link_rf(c, '../')} {REQS[c]['name']} · **Situação:** {situacao_req(c)} · **Prioridade:** {u['prio']} · **Tamanho:** {u['tam']}"
                          + (f" · **Telas:** {', '.join(link_tela(t, '../') for t in telas)}" if telas else "") + "\n")
                 H.append(u["story"] + "\n")
                 if u["gherkin"]:
@@ -589,14 +631,19 @@ def requisitos():
                 for n, it in (("Requisitos (RF e RNF)", reqi), ("Histórias de usuário", usi), ("Cards da M3 (DC e DI)", m3))],
                [":---"] + [":---:"] * 9),
          "\n## Requisitos\n",
-         table(["ID", "Nome", "Prioridade (label)", "Prioridade (issue)", "Tamanho", "Situação", "Milestone"],
-               [[c, REQS[c]["name"], label(REQS[c], "prio"), REQS[c]["prio"], label(REQS[c], "size"), label(REQS[c], "workflow"), REQS[c]["milestone"] or "—"]
+         table(["ID", "Nome", "Escopo", "Prioridade (label)", "Prioridade (issue)", "Tamanho", "Coluna no board", "Milestone"],
+               [[c, REQS[c]["name"], situacao_req(c), label(REQS[c], "prio"), REQS[c]["prio"], label(REQS[c], "size"), label(REQS[c], "workflow"), REQS[c]["milestone"] or "—"]
                 for c in sorted(REQS, key=lambda x: (x.startswith("RNF"), w.rnum(x)))]),
          "\n## Cards da Milestone 3\n",
          "Cards `DC` são guarda-chuvas (não contam no WIP); cards `DI` são os itens de trabalho.\n",
-         table(["Card", "Responsável", "Prioridade", "Tamanho", "Situação"],
-               [[i["title"], NAME_OF.get(i["assignee"], i["assignee"] or "—"), lab(i, "prio"), lab(i, "size"), lab(i, "workflow")] for i in m3]),
-         "\nO export não traz DC-02, DI-006 a DI-010 nem DI-015; os números podem ter sido pulados ou os cards estar em outro projeto. Confirmar no board.\n",
+         table(["Card", "Responsável", "Prioridade", "Tamanho", "Coluna no board", "Onde está nesta documentação"],
+               sorted([[i["title"], NAME_OF.get(i["assignee"], i["assignee"] or "—"), lab(i, "prio"), lab(i, "size"), lab(i, "workflow"),
+                        f"[{M3_ONDE[i['title'].split(' ·')[0]]}](../{M3_ONDE[i['title'].split(' ·')[0]]})"] for i in m3]
+                      + [[f"{c} · {n}", NAME_OF[u], pr, sz, "— (fora do export)", f"[{onde}](../{onde})"] for c, n, u, pr, sz, onde in M3_EXTRA],
+                      key=lambda r: (r[0][:2], r[0][:6]))),
+         "\n**Fontes:** os cards com coluna vieram do export JSON das issues (`tools/gitlab.json`). DC-02 e DI-006 a DI-010 não vieram nesse export e foram tirados do "
+         "catálogo dos painéis do GitLab (export em HTML); por isso não têm coluna nem datas e não entram nas métricas. DI-015 não existe na numeração e DI-019 "
+         "(nota do cliente) foi removido do board. O rascunho dos cards DI-012 e DI-019 citava \"Daniele\" como cliente; o cliente do projeto é o Matheus.\n",
          "## Histórias de usuário\n",
          table(["ID", "Título", "Requisito", "Prioridade (label)", "Tamanho", "Situação"],
                [[u["code"], u["title"], u["req"], next((l.split('::')[1] for l in u["labels"] if l.startswith('prio::')), '—'),
@@ -642,18 +689,22 @@ def prototipo():
          table(["Página", "Uso"], [
              [f"[ML3 - FLUXO]({figma_node('2725:4')}) e [ML3 - FLUXO - BACKUP]({figma_node('2775:363')})", "Versão anterior do fluxo, com pagamento pela plataforma (31 telas a mais). Não é a fonte das telas"],
              [f"[FLUXO COMPLETO · PADRÃO]({figma_node('963:131')}), [com divisórias]({figma_node('1156:4')}) e [TODAS AQUI]({figma_node('1510:2')})", "Versões anteriores do fluxo (até a M2). Não são mais a fonte das telas"],
-             ["Site Map · Fluxo principal e Site Map · Modelo do professor", "Mapa do site apresentado na M2"],
+             ["Site Map · Fluxo principal e Site Map · Modelo do professor", "Rascunhos do mapa do site na M2 (ainda com pagamento). O mapa apresentado está em [m2/site-map-m2.png](m2/site-map-m2.png)"],
+             ["ES-03 de Amara Liz, João Guerini e Mariana Zorzi", "Site map, componentes e um modelo IFML de cada integrante (ver [ifml/](ifml/README.md))"],
              [f"[SLIDES MILESTONE 3]({figma_node('2814:122')}) e SLIDES MILESTONE 2", "Apresentações das entregas"],
          ]),
          "\n## Fluxos planejados na Milestone 2\n",
-         "Na M2 cada fluxo (card PT) agrupou cinco telas (cards TP). As telas da ML3 cobrem esses fluxos e acrescentam estados de exceção.\n",
+         "Na M2 cada fluxo (card PT) agrupou cinco telas (cards TP). As telas do fluxo final cobrem esses fluxos e acrescentam estados de exceção. "
+         "A ligação de cada card TP com as telas finais está em [catalogo-telas.md](catalogo-telas.md).\n",
          table(["Fluxo", "Nome", "Épico", "Requisitos", "Telas", "Responsável"],
                [[p["code"], p["name"], p["epic"], ", ".join(p["rfs"]), f"{p['tps'][0]} a {p['tps'][-1]}", NAME_OF.get(p["assignee"], p["assignee"])] for p in PTS]),
          "\n## Nesta pasta\n",
          table(["Arquivo", "Conteúdo"], [
+             ["[catalogo-telas.md](catalogo-telas.md)", "Cards PT-01 a PT-16 e TP-001 a TP-080 ligados às telas do fluxo final (DI-014)"],
              ["[conferencia-ml3.md](conferencia-ml3.md)", "Conferência da documentação com a página ML3 - FLUXO - SD (01/12/2026)"],
+             ["[m2/](m2/site-map-m2.png)", "Material apresentado na M2: [site map](m2/site-map-m2.png), [componentes](m2/componentes.png), [fluxo principal](m2/fluxo-principal.png) e [cadastro do pet em 7 passos](m2/cadastro-pet-7-passos.png)"],
              ["[site-map.md](site-map.md) · [site-map.svg](site-map.svg)", "Mapa de navegação por perfil e seção, com os RF de cada tela"],
-             ["[ifml/](ifml/README.md)", "Dois modelos IFML: solicitar serviço (tutor) e responder pedido (cuidador)"],
+             ["[ifml/](ifml/README.md)", "Modelos IFML: os três da M2 (Figma) e dois do fluxo final"],
              ["[wireframes/](wireframes/README.md)", f"As {len(w.TELAS)} telas da ML3, por perfil"],
              ["[guia-de-uso.md](guia-de-uso.md)", "Fluxos principais do tutor e do cuidador narrados em passos (DI-013)"],
          ])]
@@ -693,6 +744,8 @@ def prototipo():
              ["5", f"Tela de recusa do pedido ({tel('REQ_RECUSAR')}) na seção do chat do tutor", "A recusa é do cuidador (RF-37)", "Documentada no perfil do cuidador"],
              ["6", f"Central de suporte ({tel('SUP01')})", "Nenhum RF cobre suporte", "Lacuna L-10"],
              ["7", "Disputas", "O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela no fluxo final", "Lacuna L-06"],
+             ["8", f"Tutor do Rex com dois nomes: João Pedro ({tel('C03')}, {tel('CH_C01')}) e Carlos ({tel('RET01')}, {tel('C01')})", "Dado de exemplo inconsistente entre telas", "Usar um só nome no Figma"],
+             ["9", f"Perfil da Marina Rocha em \"São Paulo, SP\" ({tel('B07b')})", "O projeto é para Vilhena (RO)", "Corrigir o texto no Figma"],
          ]),
          "\n## Telas antigas e equivalentes no fluxo final\n",
          "Semelhança: proporção de textos iguais entre a tela antiga e a equivalente (1,00 = mesmos textos).\n",
@@ -725,11 +778,14 @@ def prototipo():
               ["Cuidador", "Início · Agenda · Mensagens · Perfil", f"{tel('C01')}, {tel('C02')}, {tel('C03')}, {tel('C04')}"],
           ]),
           "\n* **Tutor:** do início saem a busca (tipo de serviço → período → localização → resultados → perfil do cuidador → chat → solicitação), "
-          "os pets (lista → cadastro em 7 passos → ficha → edição, remoção ou óbito) e cada serviço, que segue as seis etapas da seção 06 "
-          "(pedido, termos, pagamento, execução, conclusão e avaliação, com disputa, cobrança extra e estorno). Conta, notificações e privacidade ficam na seção 02.",
-          "* **Cuidador:** do início (agenda de hoje) saem a agenda mensal, as mensagens, o perfil de oferta (preços, agenda semanal, granularidade, espécies, filtros, "
-          "dados de recebimento, pausa), o selo e o financeiro (seção 08). Cada pedido segue o ciclo da seção 07: responder, aceitar os termos, executar, enviar o retorno sobre o pet, avaliar e receber o repasse.",
+          "os pets (lista → cadastro em 7 passos → ficha → edição, remoção ou óbito) e cada serviço, que segue as cinco etapas da seção 06 "
+          "(pedido, termos, confirmação com pagamento combinado no chat, execução e conclusão com avaliação). Conta, notificações e privacidade ficam na seção 02.",
+          "* **Cuidador:** do início (agenda de hoje) saem a agenda mensal, as mensagens, o perfil de oferta (preços de referência, agenda semanal, granularidade, espécies, filtros, "
+          "pausa) e o selo (seção 08). Cada pedido segue o ciclo da seção 07: responder, aceitar os termos, executar, enviar o retorno sobre o pet e avaliar.",
           "* **Comum:** denúncia, bloqueio, endereço protegido e suporte (seção 09) abrem a partir do chat e do perfil.\n",
+          "## Site map apresentado na Milestone 2\n",
+          "Versão dos slides da M2 (exportada do Figma). O mapa acima é o do fluxo final.\n",
+          "![Site map da Milestone 2](m2/site-map-m2.png)\n",
           "## Perfil → seção → tela\n",
           table(["Perfil", "Seção", "Tela", "Código no Figma", "Nome", "Requisitos"], rows)]
     wr("04-prototipo/site-map.md", "\n".join(SM))
@@ -757,8 +813,45 @@ def prototipo():
           "Da agenda à resposta (UC-06; RF-37, RF-49).\n",
           "![IFML: cuidador responde pedido](ifml-cuidador-responder-pedido.svg)\n",
           f"Telas: {tel('C01', '../')} → {tel('SV01c', '../')} → (aceitar) {tel('SV05c', '../')}, ou {tel('REQ_RECUSAR', '../')} (recusar com motivo) → {tel('SV02c', '../')}. "
-          "As ações \"Aceitar pedido\" e \"Recusar pedido\" mudam o status do serviço e notificam o tutor."]
+          "As ações \"Aceitar pedido\" e \"Recusar pedido\" mudam o status do serviço e notificam o tutor.\n",
+          "## Modelos IFML da Milestone 2 (Figma)\n",
+          "Cada integrante modelou um trecho do protótipo na atividade ES-03, nas páginas individuais do Figma. As imagens são exportações dessas páginas.\n",
+          table(["Integrante", "Trecho", "Telas equivalentes no fluxo final", "Figma"], [
+              ["Amara Liz", "Cuidadores por perto → Solicitação do serviço", f"{tel('B06', '../')} → {tel('REQ01', '../')}", f"[ES-03 · Amara Liz]({figma_node('1219:127')})"],
+              ["João Guerini", "Cadastro do pet → Meus pets", f"{tel('P09', '../')} → {tel('P01', '../')}", f"[ES-03 · João Guerini]({figma_node('1279:35')})"],
+              ["Mariana Zorzi", "Escolher endereço de referência → Editar endereço", f"{tel('B02b', '../')} → {tel('T_END', '../')}", f"[ES-03 · Mariana Zorzi]({figma_node('1235:37')})"],
+          ]),
+          "\n![IFML da M2: busca e solicitação (Amara Liz)](ifml-m2-amara-busca-solicitacao.png)\n",
+          "![IFML da M2: cadastro do pet (João Guerini)](ifml-m2-joao-cadastro-pet.png)\n",
+          "![IFML da M2: endereço de referência (Mariana Zorzi)](ifml-m2-mariana-endereco.png)\n",
+          "No modelo da Mariana, o componente da tela \"Escolher referência\" está rotulado como «List» Lista de pedidos, mas mostra endereços; o rótulo certo seria Lista de endereços."]
     wr("04-prototipo/ifml/README.md", "\n".join(IF))
+
+    # ---- catálogo dos cards PT/TP
+    TPI = {}
+    for i in w.ISSUES:
+        if re.match(r"TP-\d+ ·", i["title"]):
+            TPI[i["title"].split(" ·")[0]] = i
+    CT = [head("Catálogo de telas por card", "Milestone 3 (Final)", "Protótipo"),
+          "Cada card de tela da Milestone 2 (TP-001 a TP-080, agrupados nos fluxos PT-01 a PT-16) ligado às telas que o atendem no fluxo final "
+          f"(página [ML3 - FLUXO - SD]({figma_node('2787:363')})). Os títulos, os requisitos e os responsáveis vêm dos cards do board.\n",
+          table(["Situação", "Cards"], [
+              ["Atendido no fluxo final", sum(1 for k, v in TP_TELAS.items() if v and k not in TP_SITUACAO)],
+              ["Adaptado", sum(1 for k in TP_SITUACAO if TP_SITUACAO[k].startswith("Adaptado"))],
+              ["Padrão visual (sem tela própria)", sum(1 for k in TP_SITUACAO if TP_SITUACAO[k].startswith("Padrão"))],
+              ["Fora do escopo (pagamento, ADR-002)", sum(1 for k in TP_SITUACAO if TP_SITUACAO[k].startswith("Fora"))],
+          ], [":---", ":---:"]), ""]
+    for pt in PTS:
+        CT.append(f"## {pt['code']} · {pt['name']}\n")
+        CT.append(f"**Épico:** {pt['epic']} · **Requisitos:** {', '.join(pt['rfs'])} · **Responsável:** {NAME_OF.get(pt['assignee'], pt['assignee'])}\n")
+        rows = []
+        for tp in pt["tps"]:
+            info = TPS[tp]
+            telas = ", ".join(tel(c) for c in TP_TELAS[tp]) or "—"
+            rows.append([tp, info["name"], info["rf"], telas, TP_SITUACAO.get(tp, "Atendido")])
+        CT.append(table(["Card", "Tela planejada", "Requisito", "Telas no fluxo final", "Situação"], rows))
+        CT.append("")
+    wr("04-prototipo/catalogo-telas.md", "\n".join(CT))
 
     # ---- wireframes
     WI = [head("Wireframes", "Milestone 3 (Final)", "Protótipo"),
@@ -1008,7 +1101,7 @@ def rastreabilidade():
          table(["Ligação", "Cobertos", "Total"], [
              ["RF com caso de uso", sum(1 for r in RF if ucs_of_req(r)), len(RF)],
              ["RF com histórias", sum(1 for r in RF if w.US_OF_REQ.get(r)), len(RF)],
-             ["RF com tabela no banco v5", sum(1 for r in RF if w.TABLES_OF_RF.get(r)), len(RF)],
+             ["RF ativos com tabela no banco v5", sum(1 for r in RF if w.TABLES_OF_RF.get(r) and r not in FORA_ESCOPO), sum(1 for r in RF if r not in FORA_ESCOPO)],
              ["RF com tela no protótipo (T-*)", sum(1 for r in RF if w.TELAS_OF_RF.get(r)), len(RF)],
              ["RF com tela planejada na M2 (TP)", sum(1 for r in RF if TP_OF_RF.get(r)), len(RF)],
              ["Tabelas citadas por algum RF", sum(1 for t in sch_tables if t in used), len(sch_tables)],
@@ -1063,7 +1156,7 @@ def rastreabilidade():
           "Lista gerada a partir da matriz: o que falta ligar e o que precisa de decisão. Cada lacuna tem um ID L-NN.\n",
           "## Lacunas\n",
           table(["ID", "Lacuna", "Itens", "Encaminhamento"], [
-              ["L-01", "Requisito sem tabela no banco v5", ", ".join(r for r in RF if not w.TABLES_OF_RF.get(r)), "Pendência P1 (pagamento fora da plataforma)"],
+              ["L-01", "Requisito sem tabela no banco v5 (todos fora do escopo)", ", ".join(r for r in RF if not w.TABLES_OF_RF.get(r)), "Marcar como fora do escopo no board e no PM Canvas (P1, ADR-002)"],
               ["L-02", f"Requisito sem tela na ML3 ({len(sem_tela)})", ", ".join(sem_tela) or "—", "Desenhar no Figma ou registrar como fora do escopo"],
               ["L-03", f"Requisito sem tela planejada na M2 ({len(sem_tp)})", ", ".join(sem_tp) or "—", "Conferir no Figma (página TODAS AQUI)"],
               ["L-04", f"Caso de uso sem diagrama de sequência ({len(sem_seq)})", ", ".join(sem_seq), "Prioridade sugerida: UC-02 (busca) e UC-17 (moderação)"],
@@ -1176,9 +1269,13 @@ def entregas():
             ["Lead time (média · mediana)", f"{dias(s['lead'][0])} · {dias(s['lead'][1])} dias"],
             ["Throughput", f"{dias(s['vazao'])} cards por semana"], ["WIP (pico diário)", s["wip_pico"]],
             ["Rework rate", f"{s['retrabalho']} de {s['total']} cards voltaram para Doing ({round(100 * s['retrabalho'] / s['total'])}%)"]])]
+        if n == 1:
+            out.append("\nNúmeros apresentados nos slides (leitura das colunas do board e painel FSLab): throughput de 196 issues, lead time médio de 15,8 dias, "
+                       "cycle time mediano de 1 h, WIP 0 e 1% de retrabalho. Entregas por pessoa: Erik Vinícius 52, Amara Liz 51, Mariana Zorzi 48 e João Guerini 45.")
         if n == 2:
             out.append("\nNúmeros apresentados nos slides (painel do FSLab): throughput de 147 entregas, lead time médio de 10,7 dias, WIP de 6 no dia da apresentação e "
-                       "cycle time mediano abaixo de 1 hora. O export mostra que os 96 cards de protótipo foram criados e fechados em lote em 12 e 13/10.")
+                       "cycle time mediano abaixo de 1 hora. Entregas por pessoa: Amara Liz 59, João Guerini 56, Mariana Zorzi 26 e Erik Vinícius 6. "
+                       "O export mostra que os 96 cards de protótipo foram criados e fechados em lote em 12 e 13/10.")
         out.append("\nFonte e definições: [02-processo/metricas](../02-processo/metricas/README.md).")
         return "\n".join(out)
 
@@ -1192,12 +1289,14 @@ def entregas():
             ("Auto-avaliação", 5, False, "_a preencher_"), ("Nota do Cliente", 5, False, "_a preencher_")],
         2: [("Modelagem do Banco de Dados", 15, True, "Primeira versão (56 tabelas); versão atual em [06-banco-de-dados](../06-banco-de-dados/README.md)"),
             ("Diagramas UML", 20, None, "Feitos na Milestone 3 ([05-modelagem](../05-modelagem/README.md))"),
-            ("Protótipos", 25, True, "[04-prototipo](../04-prototipo/README.md): PT-01 a PT-16 e TP-001 a TP-080 no Figma"),
+            ("Protótipos", 25, True, "[04-prototipo](../04-prototipo/README.md): PT-01 a PT-16 e TP-001 a TP-080 no Figma ([catálogo](../04-prototipo/catalogo-telas.md)), "
+             "IFML ([ifml](../04-prototipo/ifml/README.md)) e Design Thinking: [personas](../03-requisitos/personas/README.md), [mapas de empatia](../03-requisitos/mapa-de-empatia/README.md), "
+             "[jornadas](../03-requisitos/jornadas-dos-usuarios/README.md) e [mapa de experiência](../03-requisitos/mapa-de-experiencia/README.md)"),
             ("Métricas do Processo", 15, True, "[02-processo/metricas](../02-processo/metricas/README.md)"),
             ("Apresentação", 15, True, "Página SLIDES MILESTONE 2 do Figma"),
             ("Auto-avaliação", 5, False, "_a preencher_"), ("Nota do Cliente", 5, False, "_a preencher_")],
         3: [("Modelagem do Banco de Dados", 10, True, "[06-banco-de-dados](../06-banco-de-dados/README.md): script v5, dicionário, modelos conceitual e lógico (DC-01)"),
-            ("Diagramas UML", 20, True, "[05-modelagem](../05-modelagem/README.md): casos de uso, classes, sequência, atividades, estados e OCL"),
+            ("Diagramas UML", 20, True, "[05-modelagem](../05-modelagem/README.md): casos de uso, classes, sequência, atividades, estados e OCL (DC-02, DI-006 a DI-010)"),
             ("Processos", 5, True, "[02-processo](../02-processo/README.md): fluxo do processo e BPMN as-is"),
             ("Documentação do Projeto", 40, True, "Esta pasta `docs/` (índice em [README.md](../README.md)); requisitos (DI-012) e guia de uso (DI-013)"),
             ("Apresentação", 15, False, "Página SLIDES MILESTONE 3 do Figma (DI-018 em andamento)"),
@@ -1416,7 +1515,54 @@ Conteúdo. Use os IDs fixos (ACT, UC, RF, RNF, RN, US, T-*) e links relativos pa
     wr("templates/README.md", "\n".join(T_))
 
 
+
+
+# ====================================================================== Design Thinking (03-requisitos)
+def design_thinking():
+    def telas(codes, base="../../"):
+        return ", ".join(tel(c, base + "04-prototipo/") for c in codes)
+    P = [head("Personas", "Milestone 2", "Design Thinking"),
+         "Duas personas, uma por perfil, montadas a partir do problema levantado com o cliente (Matheus) e dos usuários de exemplo do protótipo final "
+         "(página ML3 - FLUXO - SD). Cada item aponta as telas que atendem a persona.\n"]
+    for pe in DD.PERSONAS:
+        P.append(f"## {pe['titulo']}: {pe['nome']}\n")
+        P.append(f"{pe['perfil']} (telas {telas(pe['telas_perfil'])})\n")
+        P.append(table(["", "Descrição", "Telas"], [[f"**{k}**", v, telas(c) or "—"] for k, v, c in pe["itens"]]))
+        P.append("")
+    P.append("As dores das duas personas aparecem no [processo atual (BPMN as-is)](../../02-processo/bpmn/README.md).")
+    wr("03-requisitos/personas/README.md", "\n".join(P))
+
+    E = [head("Mapas de empatia", "Milestone 2", "Design Thinking"),
+         "O que tutor e cuidador pensam, ouvem, veem e fazem antes do Wagtail, e o que ganham com ele. As personas estão em [personas](../personas/README.md).\n"]
+    for nome, rows in DD.EMPATIA:
+        E.append(f"## {nome}\n")
+        E.append(table(["Quadrante", "Descrição"], [[f"**{k}**", v] for k, v in rows]))
+        E.append("")
+    wr("03-requisitos/mapa-de-empatia/README.md", "\n".join(E))
+
+    X = [head("Mapa de experiência", "Milestone 2", "Design Thinking"),
+         "Tutor e cuidador nas cinco fases do serviço no Wagtail, com o pagamento combinado no chat (ADR-002). A última coluna traz as telas do protótipo final de cada fase.\n",
+         table(["Fase", "Tutor", "Cuidador", "Ponto de atenção", "Como o Wagtail responde", "Telas"],
+               [[f"**{f}**", a, b, c, d, telas(cs)] for f, a, b, c, d, cs in DD.EXPERIENCIA])]
+    wr("03-requisitos/mapa-de-experiencia/README.md", "\n".join(X))
+
+    J = [head("Jornadas dos usuários", "Milestone 2", "Design Thinking"),
+         "Etapas do tutor e do cuidador no fluxo principal do protótipo final, com as telas de cada etapa. O guia de uso narra os mesmos passos em "
+         "[04-prototipo/guia-de-uso.md](../../04-prototipo/guia-de-uso.md).\n"]
+    for nome, obj, etapas in DD.JORNADAS:
+        J.append(f"## {nome}\n")
+        J.append(f"**Objetivo:** {obj}\n")
+        J.append(table(["Etapa", "O que acontece", "Telas"], [[f"{i}. **{e}**", d, telas(cs)] for i, (e, d, cs) in enumerate(etapas, 1)]))
+        J.append("")
+    wr("03-requisitos/jornadas-dos-usuarios/README.md", "\n".join(J))
+
+    C = [head("Características dos requisitos", "Milestone 1", "Requisitos"),
+         "A especificação segue a IEEE Std 830-1998. Cada requisito funcional (RF), não funcional (RNF) e regra de negócio (RN) deve ter as características abaixo.\n",
+         table(["Característica", "Como o Wagtail atende", "Onde conferir"], [[f"**{a}**", b, c] for a, b, c in DD.CARACTERISTICAS])]
+    wr("03-requisitos/caracteristicas-requisitos.md", "\n".join(C))
+
+
 if __name__ == "__main__":
     readme(); changelog(); contributing(); visao(); processo(); requisitos(); prototipo(); modelagem(); banco()
-    rastreabilidade(); qualidade(); entregas(); adr(); templates()
+    rastreabilidade(); qualidade(); entregas(); adr(); templates(); design_thinking()
     print(len(WRITTEN), "arquivos gerados em", OUT)

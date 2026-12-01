@@ -4,14 +4,14 @@ Fábrica de Software I · Milestone 1 · Requisitos
 
 Requisitos de qualidade do Wagtail. Os dados vêm das issues RNF-01 a RNF-06 do board.
 
-| ID | Nome | Épico | Prioridade | Histórias |
-|:---|:---|:---|:---|:---|
-| [RNF-01](#rnf-01--usabilidade-mobile-first) | Usabilidade mobile-first | Experiência | Essencial | US-098, US-099 |
-| [RNF-02](#rnf-02--identidade-visual) | Identidade visual | Experiência | Desejável | US-100, US-101 |
-| [RNF-03](#rnf-03--geolocalização) | Geolocalização | Descoberta | Essencial | US-132, US-133 |
-| [RNF-04](#rnf-04--chat-em-tempo-real) | Chat em tempo real | Negociação | Importante | US-134, US-135 |
-| [RNF-05](#rnf-05--privacidade-e-lgpd) | Privacidade e LGPD | Conformidade | Essencial | US-102, US-103 |
-| [RNF-06](#rnf-06--segurança-de-pagamento) | Segurança de pagamento | Conformidade | Essencial | US-068, US-069 |
+| ID | Nome | Situação | Épico | Prioridade | Histórias |
+|:---|:---|:---|:---|:---|:---|
+| [RNF-01](#rnf-01--usabilidade-mobile-first) | Usabilidade mobile-first | Ativo | Experiência | Essencial | US-098, US-099 |
+| [RNF-02](#rnf-02--identidade-visual) | Identidade visual | Ativo | Experiência | Desejável | US-100, US-101 |
+| [RNF-03](#rnf-03--geolocalização) | Geolocalização | Ativo | Descoberta | Essencial | US-132, US-133 |
+| [RNF-04](#rnf-04--chat-em-tempo-real) | Chat em tempo real | Ativo | Negociação | Importante | US-134, US-135 |
+| [RNF-05](#rnf-05--privacidade-e-lgpd) | Privacidade e LGPD | Ativo | Conformidade | Essencial | US-102, US-103 |
+| [RNF-06](#rnf-06--segurança-de-pagamento) | Segurança de pagamento | Fora do escopo (ADR-002) | Conformidade | Essencial | US-068, US-069 |
 
 ## RNF-01 · Usabilidade mobile-first
 

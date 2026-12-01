@@ -4,7 +4,7 @@ Fábrica de Software I · Milestone 1 · Visão
 
 > Documento reconstruído pela equipe a partir do [PM Canvas](https://fspet-kappa.vercel.app/) e das reuniões com o cliente registradas nos requisitos do board. Não é um documento escrito pelo cliente. Onde o requisito diz "a validar", a validação com o cliente ainda não foi registrada.
 
-**Cliente:** Matheus · **Equipe:** Amara Liz, Erick, João G., Mariana · **Data de referência:** Milestone 1 (15/09/2026)
+**Cliente:** Matheus · **Equipe:** Amara Liz, Erik Vinícius, João Guerini, Mariana Zorzi · **Data de referência:** Milestone 1 (15/09/2026)
 
 ## 1. Contexto
 

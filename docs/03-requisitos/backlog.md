@@ -14,99 +14,105 @@ Prioridade (`prio::`) e tamanho (`size::`) de cada item, como estão nas labels 
 
 ## Requisitos
 
-| ID | Nome | Prioridade (label) | Prioridade (issue) | Tamanho | Situação | Milestone |
-|:---|:---|:---|:---|:---|:---|:---|
-| RF-01 | Criação de conta | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-02 | Tipo de conta no cadastro | P1 | Essencial | S | Closed | Milestone 1 |
-| RF-03 | Login | P1 | Essencial | S | Closed | Milestone 1 |
-| RF-04 | Recuperação de senha | P2 | Importante | M | Closed | Milestone 1 |
-| RF-05 | Logout | P3 | Desejável | S | Closed | Milestone 1 |
-| RF-06 | Tela de boas-vindas | P3 | Desejável | S | Closed | Milestone 1 |
-| RF-07 | CPF no cadastro | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-08 | Visualização dos dados da conta | P2 | Importante | S | Closed | Milestone 1 |
-| RF-09 | Edição dos dados da conta | P2 | Importante | S | Closed | Milestone 1 |
-| RF-10 | Foto de perfil | P3 | Desejável | S | Closed | Milestone 1 |
-| RF-11 | Troca de senha | P2 | Importante | S | Closed | Milestone 1 |
-| RF-12 | Exclusão de conta | P2 | Importante | M | Closed | Milestone 1 |
-| RF-13 | Endereço de referência | P2 | Importante | M | Closed | Milestone 1 |
-| RF-14 | Cadastro de pet | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-15 | Listagem de pets | P2 | Importante | S | Closed | Milestone 1 |
-| RF-16 | Detalhes do pet | P2 | Importante | S | Closed | Milestone 1 |
-| RF-17 | Edição de pet | P2 | Importante | S | Closed | Milestone 1 |
-| RF-18 | Remoção de pet | P2 | Importante | S | Closed | Milestone 1 |
-| RF-19 | Óbito do pet | P3 | Desejável | M | Closed | Milestone 1 |
-| RF-20 | Busca por período | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-21 | Ordenação por proximidade | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-22 | Filtro de compatibilidade | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-23 | Dados do resultado da busca | P2 | Importante | S | Closed | Milestone 1 |
-| RF-24 | Perfil público do cuidador | P2 | Importante | M | Closed | Milestone 1 |
-| RF-25 | Valor do serviço | P2 | Importante | S | Closed | Milestone 1 |
-| RF-26 | Dias de atendimento | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-27 | Filtros de aceite | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-28 | Solicitação do selo | P2 | Importante | M | Closed | Milestone 1 |
-| RF-29 | Exibição do selo | P2 | Importante | S | Closed | Milestone 1 |
-| RF-30 | Edição do perfil do cuidador | P2 | Importante | M | Closed | Milestone 1 |
-| RF-31 | Espécies atendidas | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-32 | Granularidade da disponibilidade | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-33 | Tipos de serviço | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-34 | Taxa de busca e entrega | P2 | Importante | M | Closed | Milestone 1 |
-| RF-35 | Chat interno | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-36 | Envio da solicitação | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-37 | Aceite ou recusa da solicitação | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-38 | Indicação de compatibilidade | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-39 | Cancelamento da solicitação | P2 | Importante | S | Closed | Milestone 1 |
-| RF-40 | Aceite dos termos | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-41 | Confirmação do serviço | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-42 | Tela de confirmação | P2 | Importante | S | Closed | Milestone 1 |
-| RF-43 | Avaliação do cuidador | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-44 | Avaliação do tutor e do pet | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-45 | Categorias de avaliação | P2 | Importante | S | Closed | Milestone 1 |
-| RF-46 | Reputação do cuidador | P2 | Importante | S | Closed | Milestone 1 |
-| RF-47 | Retorno sobre o pet | P3 | Desejável | S | Closed | Milestone 1 |
-| RF-48 | Tela inicial do tutor | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-49 | Agenda do cuidador | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-50 | Notificações | P2 | Importante | M | Closed | Milestone 1 |
-| RF-51 | Denúncia de usuário | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-52 | Bloqueio de usuário | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-53 | Proteção de dados sensíveis | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-54 | Forma de pagamento do tutor | P1 | Essencial | M | Closed | Milestone 1 |
-| RF-55 | Pagamento do serviço | P1 | Essencial | L | Closed | Milestone 1 |
-| RF-56 | Repasse ao cuidador | P1 | Essencial | L | Closed | Milestone 1 |
-| RF-57 | Comprovante de transação | P2 | Importante | M | Closed | Milestone 1 |
-| RF-58 | Estorno | P1 | Essencial | L | Closed | Milestone 1 |
-| RF-59 | Cobrança extra | P2 | Importante | L | Closed | Milestone 1 |
-| RF-60 | Histórico financeiro | P2 | Importante | M | Closed | Milestone 1 |
-| RF-61 | Dados de recebimento | P1 | Essencial | M | Closed | Milestone 1 |
-| RNF-01 | Usabilidade mobile-first | P1 | Essencial | M | Closed | Milestone 1 |
-| RNF-02 | Identidade visual | P3 | Desejável | S | Closed | Milestone 1 |
-| RNF-03 | Geolocalização | P1 | Essencial | M | Closed | Milestone 1 |
-| RNF-04 | Chat em tempo real | P2 | Importante | M | Closed | Milestone 1 |
-| RNF-05 | Privacidade e LGPD | P1 | Essencial | M | Closed | Milestone 1 |
-| RNF-06 | Segurança de pagamento | P1 | Essencial | L | Closed | Milestone 1 |
+| ID | Nome | Escopo | Prioridade (label) | Prioridade (issue) | Tamanho | Coluna no board | Milestone |
+|:---|:---|:---|:---|:---|:---|:---|:---|
+| RF-01 | Criação de conta | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-02 | Tipo de conta no cadastro | Ativo | P1 | Essencial | S | Closed | Milestone 1 |
+| RF-03 | Login | Ativo | P1 | Essencial | S | Closed | Milestone 1 |
+| RF-04 | Recuperação de senha | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-05 | Logout | Ativo | P3 | Desejável | S | Closed | Milestone 1 |
+| RF-06 | Tela de boas-vindas | Ativo | P3 | Desejável | S | Closed | Milestone 1 |
+| RF-07 | CPF no cadastro | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-08 | Visualização dos dados da conta | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-09 | Edição dos dados da conta | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-10 | Foto de perfil | Ativo | P3 | Desejável | S | Closed | Milestone 1 |
+| RF-11 | Troca de senha | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-12 | Exclusão de conta | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-13 | Endereço de referência | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-14 | Cadastro de pet | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-15 | Listagem de pets | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-16 | Detalhes do pet | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-17 | Edição de pet | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-18 | Remoção de pet | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-19 | Óbito do pet | Ativo | P3 | Desejável | M | Closed | Milestone 1 |
+| RF-20 | Busca por período | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-21 | Ordenação por proximidade | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-22 | Filtro de compatibilidade | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-23 | Dados do resultado da busca | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-24 | Perfil público do cuidador | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-25 | Valor do serviço | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-26 | Dias de atendimento | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-27 | Filtros de aceite | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-28 | Solicitação do selo | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-29 | Exibição do selo | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-30 | Edição do perfil do cuidador | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-31 | Espécies atendidas | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-32 | Granularidade da disponibilidade | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-33 | Tipos de serviço | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-34 | Taxa de busca e entrega | Adaptado (ADR-002) | P2 | Importante | M | Closed | Milestone 1 |
+| RF-35 | Chat interno | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-36 | Envio da solicitação | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-37 | Aceite ou recusa da solicitação | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-38 | Indicação de compatibilidade | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-39 | Cancelamento da solicitação | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-40 | Aceite dos termos | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-41 | Confirmação do serviço | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-42 | Tela de confirmação | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-43 | Avaliação do cuidador | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-44 | Avaliação do tutor e do pet | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-45 | Categorias de avaliação | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-46 | Reputação do cuidador | Ativo | P2 | Importante | S | Closed | Milestone 1 |
+| RF-47 | Retorno sobre o pet | Ativo | P3 | Desejável | S | Closed | Milestone 1 |
+| RF-48 | Tela inicial do tutor | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-49 | Agenda do cuidador | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-50 | Notificações | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RF-51 | Denúncia de usuário | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-52 | Bloqueio de usuário | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-53 | Proteção de dados sensíveis | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-54 | Forma de pagamento do tutor | Fora do escopo (ADR-002) | P1 | Essencial | M | Closed | Milestone 1 |
+| RF-55 | Pagamento do serviço | Fora do escopo (ADR-002) | P1 | Essencial | L | Closed | Milestone 1 |
+| RF-56 | Repasse ao cuidador | Fora do escopo (ADR-002) | P1 | Essencial | L | Closed | Milestone 1 |
+| RF-57 | Comprovante de transação | Fora do escopo (ADR-002) | P2 | Importante | M | Closed | Milestone 1 |
+| RF-58 | Estorno | Fora do escopo (ADR-002) | P1 | Essencial | L | Closed | Milestone 1 |
+| RF-59 | Cobrança extra | Fora do escopo (ADR-002) | P2 | Importante | L | Closed | Milestone 1 |
+| RF-60 | Histórico financeiro | Fora do escopo (ADR-002) | P2 | Importante | M | Closed | Milestone 1 |
+| RF-61 | Dados de recebimento | Fora do escopo (ADR-002) | P1 | Essencial | M | Closed | Milestone 1 |
+| RNF-01 | Usabilidade mobile-first | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RNF-02 | Identidade visual | Ativo | P3 | Desejável | S | Closed | Milestone 1 |
+| RNF-03 | Geolocalização | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RNF-04 | Chat em tempo real | Ativo | P2 | Importante | M | Closed | Milestone 1 |
+| RNF-05 | Privacidade e LGPD | Ativo | P1 | Essencial | M | Closed | Milestone 1 |
+| RNF-06 | Segurança de pagamento | Fora do escopo (ADR-002) | P1 | Essencial | L | Closed | Milestone 1 |
 
 ## Cards da Milestone 3
 
 Cards `DC` são guarda-chuvas (não contam no WIP); cards `DI` são os itens de trabalho.
 
-| Card | Responsável | Prioridade | Tamanho | Situação |
-|:---|:---|:---|:---|:---|
-| DC-01 · Modelagem do banco de dados: DER, modelo relacional e dicionário | Amara Liz | P1 | M | Doing |
-| DC-03 · README, requisitos consolidados e guia de uso | João G. | P1 | L | Opened |
-| DC-04 · Site map, glossário, slides e nota do cliente | Mariana | P1 | L | Closed |
-| DI-001 · DER: Diagrama de Entidade-Relacionamento atualizado | Amara Liz | P1 | M | Closed |
-| DI-002 · Modelo relacional completo | Amara Liz | P1 | M | Closed |
-| DI-003 · Dicionário de dados das tabelas principais | Amara Liz | P1 | M | Closed |
-| DI-004 · Documentação dos triggers e ajustes da v2 | Amara Liz | P1 | M | Closed |
-| DI-005 · Índices de performance: documentação dos ajustes da v3 | Amara Liz | P1 | M | Doing |
-| DI-011 · README principal do repositório | João G. | P1 | M | Doing |
-| DI-012 · Requisitos consolidados — RF-01 a RF-61 e RNF-01 a RNF-06 | João G. | P1 | L | Doing |
-| DI-013 · Guia de uso — fluxos principais do tutor e do cuidador | João G. | P1 | M | Closed |
-| DI-014 · Documentação dos wireframes e protótipos | João G. | P1 | M | Closed |
-| DI-016 · Site map documentado — versão final publicada no repositório | Mariana | P1 | M | Closed |
-| DI-017 · Glossário do produto | Mariana | P1 | S | Closed |
-| DI-018 · Slides de apresentação - Milestone 3 | Mariana | P1 | L | Doing |
+| Card | Responsável | Prioridade | Tamanho | Coluna no board | Onde está nesta documentação |
+|:---|:---|:---|:---|:---|:---|
+| DC-01 · Modelagem do banco de dados: DER, modelo relacional e dicionário | Amara Liz | P1 | M | Doing | [06-banco-de-dados/README.md](../06-banco-de-dados/README.md) |
+| DC-02 · Diagramas UML: casos de uso, classes, sequência e atividades | Erik Vinícius | P1 | L | — (fora do export) | [05-modelagem/README.md](../05-modelagem/README.md) |
+| DC-03 · README, requisitos consolidados e guia de uso | João Guerini | P1 | L | Opened | [README.md](../README.md) |
+| DC-04 · Site map, glossário, slides e nota do cliente | Mariana Zorzi | P1 | L | Closed | [04-prototipo/site-map.md](../04-prototipo/site-map.md) |
+| DI-001 · DER: Diagrama de Entidade-Relacionamento atualizado | Amara Liz | P1 | M | Closed | [06-banco-de-dados/modelo-conceitual.svg](../06-banco-de-dados/modelo-conceitual.svg) |
+| DI-002 · Modelo relacional completo | Amara Liz | P1 | M | Closed | [06-banco-de-dados/schema.sql](../06-banco-de-dados/schema.sql) |
+| DI-003 · Dicionário de dados das tabelas principais | Amara Liz | P1 | M | Closed | [06-banco-de-dados/dicionario-de-dados.md](../06-banco-de-dados/dicionario-de-dados.md) |
+| DI-004 · Documentação dos triggers e ajustes da v2 | Amara Liz | P1 | M | Closed | [06-banco-de-dados/README.md#triggers](../06-banco-de-dados/README.md#triggers) |
+| DI-005 · Índices de performance: documentação dos ajustes da v3 | Amara Liz | P1 | M | Doing | [06-banco-de-dados/README.md#índices-de-performance](../06-banco-de-dados/README.md#índices-de-performance) |
+| DI-006 · Diagrama de casos de uso | Erik Vinícius | — | M | — (fora do export) | [05-modelagem/casos-de-uso.md](../05-modelagem/casos-de-uso.md) |
+| DI-007 · Diagrama de classes | Erik Vinícius | — | L | — (fora do export) | [05-modelagem/README.md#classes](../05-modelagem/README.md#classes) |
+| DI-008 · Diagrama de sequência: fluxo de contratação de serviço | Erik Vinícius | — | M | — (fora do export) | [05-modelagem/README.md#sequência](../05-modelagem/README.md#sequência) |
+| DI-009 · Diagrama de atividades: processo de pagamento (adaptado para o ciclo do serviço sem pagamento, ADR-002) | Erik Vinícius | — | M | — (fora do export) | [05-modelagem/README.md#atividades-e-estados](../05-modelagem/README.md#atividades-e-estados) |
+| DI-010 · Revisão de consistência dos diagramas UML | Erik Vinícius | — | S | — (fora do export) | [05-modelagem/ocl/divergencias-m2.md](../05-modelagem/ocl/divergencias-m2.md) |
+| DI-011 · README principal do repositório | João Guerini | P1 | M | Doing | [README.md](../README.md) |
+| DI-012 · Requisitos consolidados — RF-01 a RF-61 e RNF-01 a RNF-06 | João Guerini | P1 | L | Doing | [03-requisitos/README.md](../03-requisitos/README.md) |
+| DI-013 · Guia de uso — fluxos principais do tutor e do cuidador | João Guerini | P1 | M | Closed | [04-prototipo/guia-de-uso.md](../04-prototipo/guia-de-uso.md) |
+| DI-014 · Documentação dos wireframes e protótipos | João Guerini | P1 | M | Closed | [04-prototipo/catalogo-telas.md](../04-prototipo/catalogo-telas.md) |
+| DI-016 · Site map documentado — versão final publicada no repositório | Mariana Zorzi | P1 | M | Closed | [04-prototipo/site-map.md](../04-prototipo/site-map.md) |
+| DI-017 · Glossário do produto | Mariana Zorzi | P1 | S | Closed | [01-visao/glossario.md](../01-visao/glossario.md) |
+| DI-018 · Slides de apresentação - Milestone 3 | Mariana Zorzi | P1 | L | Doing | [09-entregas/milestone-3.md](../09-entregas/milestone-3.md) |
 
-O export não traz DC-02, DI-006 a DI-010 nem DI-015; os números podem ter sido pulados ou os cards estar em outro projeto. Confirmar no board.
+**Fontes:** os cards com coluna vieram do export JSON das issues (`tools/gitlab.json`). DC-02 e DI-006 a DI-010 não vieram nesse export e foram tirados do catálogo dos painéis do GitLab (export em HTML); por isso não têm coluna nem datas e não entram nas métricas. DI-015 não existe na numeração e DI-019 (nota do cliente) foi removido do board. O rascunho dos cards DI-012 e DI-019 citava "Daniele" como cliente; o cliente do projeto é o Matheus.
 
 ## Histórias de usuário
 

@@ -8,7 +8,7 @@ Lista gerada a partir da matriz: o que falta ligar e o que precisa de decisão. 
 
 | ID | Lacuna | Itens | Encaminhamento |
 |:---|:---|:---|:---|
-| L-01 | Requisito sem tabela no banco v5 | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | Pendência P1 (pagamento fora da plataforma) |
+| L-01 | Requisito sem tabela no banco v5 (todos fora do escopo) | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | Marcar como fora do escopo no board e no PM Canvas (P1, ADR-002) |
 | L-02 | Requisito sem tela na ML3 (8) | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | Desenhar no Figma ou registrar como fora do escopo |
 | L-03 | Requisito sem tela planejada na M2 (5) | RF-01, RF-07, RF-55, RF-57, RF-60 | Conferir no Figma (página TODAS AQUI) |
 | L-04 | Caso de uso sem diagrama de sequência (10) | UC-01, UC-02, UC-04, UC-05, UC-07, UC-13, UC-14, UC-15, UC-16, UC-17 | Prioridade sugerida: UC-02 (busca) e UC-17 (moderação) |

@@ -1,16 +1,16 @@
 id,titulo,label,criado,iniciado,fechado,responsavel
-338,"DC-04 - Site map, glossário, slides e nota do cliente",P1;L,2026-10-14,2026-11-16,2026-11-26,Mariana
-339,DI-016 - Site map documentado — versão final publicada no repositório,P1;M,2026-10-14,2026-10-14,2026-10-28,Mariana
-340,DI-017 - Glossário do produto,P1;S,2026-10-14,2026-10-28,2026-11-16,Mariana
-341,DI-018 - Slides de apresentação - Milestone 3,P1;L,2026-10-14,2026-11-26,,Mariana
+338,"DC-04 - Site map, glossário, slides e nota do cliente",P1;L,2026-10-14,2026-11-16,2026-11-26,Mariana Zorzi
+339,DI-016 - Site map documentado — versão final publicada no repositório,P1;M,2026-10-14,2026-10-14,2026-10-28,Mariana Zorzi
+340,DI-017 - Glossário do produto,P1;S,2026-10-14,2026-10-28,2026-11-16,Mariana Zorzi
+341,DI-018 - Slides de apresentação - Milestone 3,P1;L,2026-10-14,2026-11-26,,Mariana Zorzi
 342,"DC-01 - Modelagem do banco de dados: DER, modelo relacional e dicionário",P1;M,2026-11-17,2026-11-17,,Amara Liz
 343,DI-001 - DER: Diagrama de Entidade-Relacionamento atualizado,P1;M,2026-11-17,2026-11-17,2026-11-19,Amara Liz
 344,DI-002 - Modelo relacional completo,P1;M,2026-11-17,2026-11-19,2026-11-23,Amara Liz
 345,DI-003 - Dicionário de dados das tabelas principais,P1;M,2026-11-17,2026-11-23,2026-11-26,Amara Liz
 346,DI-004 - Documentação dos triggers e ajustes da v2,P1;M,2026-11-17,2026-11-26,2026-11-30,Amara Liz
 347,DI-005 - Índices de performance: documentação dos ajustes da v3,P1;M,2026-11-17,2026-11-30,,Amara Liz
-348,"DC-03 - README, requisitos consolidados e guia de uso",P1;L,2026-11-19,,,João G.
-350,DI-011 - README principal do repositório,P1;M,2026-11-19,2026-11-29,,João G.
-351,DI-012 - Requisitos consolidados — RF-01 a RF-61 e RNF-01 a RNF-06,P1;L,2026-11-19,2026-11-29,,João G.
-352,DI-013 - Guia de uso — fluxos principais do tutor e do cuidador,P1;M,2026-11-19,2026-11-24,2026-11-29,João G.
-353,DI-014 - Documentação dos wireframes e protótipos,P1;M,2026-11-19,2026-11-24,2026-11-29,João G.
+348,"DC-03 - README, requisitos consolidados e guia de uso",P1;L,2026-11-19,,,João Guerini
+350,DI-011 - README principal do repositório,P1;M,2026-11-19,2026-11-29,,João Guerini
+351,DI-012 - Requisitos consolidados — RF-01 a RF-61 e RNF-01 a RNF-06,P1;L,2026-11-19,2026-11-29,,João Guerini
+352,DI-013 - Guia de uso — fluxos principais do tutor e do cuidador,P1;M,2026-11-19,2026-11-24,2026-11-29,João Guerini
+353,DI-014 - Documentação dos wireframes e protótipos,P1;M,2026-11-19,2026-11-24,2026-11-29,João Guerini

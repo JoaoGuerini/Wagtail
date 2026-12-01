@@ -22,6 +22,8 @@ Conferência feita em 01/12/2026 entre a documentação e as telas da página [M
 | 5 | Tela de recusa do pedido ([T-CUI-28 · REQ_RECUSAR](wireframes/cuidador/28-req-recusar-recusar-com-motivo.png)) na seção do chat do tutor | A recusa é do cuidador (RF-37) | Documentada no perfil do cuidador |
 | 6 | Central de suporte ([T-TUT-98 · SUP01](wireframes/tutor/98-sup01-central-de-suporte-wagtail.png)) | Nenhum RF cobre suporte | Lacuna L-10 |
 | 7 | Disputas | O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela no fluxo final | Lacuna L-06 |
+| 8 | Tutor do Rex com dois nomes: João Pedro ([T-CUI-06 · C03](wireframes/cuidador/06-c03-mensagens-conversas-cuidador.png), [T-CUI-07 · CH_C01](wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png)) e Carlos ([T-CUI-36 · RET01](wireframes/cuidador/36-ret01-enviar-retorno-sobre-o-rex.png), [T-CUI-01 · C01](wireframes/cuidador/01-c01-home-cuidador-agenda-de-hoje.png)) | Dado de exemplo inconsistente entre telas | Usar um só nome no Figma |
+| 9 | Perfil da Marina Rocha em "São Paulo, SP" ([T-TUT-52 · B07b](wireframes/tutor/52-b07b-perfil-com-selo-marina-rocha.png)) | O projeto é para Vilhena (RO) | Corrigir o texto no Figma |
 
 ## Telas antigas e equivalentes no fluxo final
 

@@ -14,9 +14,15 @@ Mapa de navegação do Wagtail a partir da página ML3 - FLUXO - SD. A entrada �
 | Tutor | Início · Agenda · Mensagens · Pets | [T-TUT-01 · T01](wireframes/tutor/01-t01-inicio-tutor.png), [T-TUT-02 · T02](wireframes/tutor/02-t02-agenda-meus-pedidos-tutor.png), [T-TUT-03 · T03](wireframes/tutor/03-t03-mensagens-conversas-tutor.png), [T-TUT-21 · P01](wireframes/tutor/21-p01-meus-pets-lista.png) |
 | Cuidador | Início · Agenda · Mensagens · Perfil | [T-CUI-01 · C01](wireframes/cuidador/01-c01-home-cuidador-agenda-de-hoje.png), [T-CUI-02 · C02](wireframes/cuidador/02-c02-minha-agenda-mes-completo.png), [T-CUI-06 · C03](wireframes/cuidador/06-c03-mensagens-conversas-cuidador.png), [T-CUI-10 · C04](wireframes/cuidador/10-c04-meu-perfil-e-oferta-cuidador.png) |
 
-* **Tutor:** do início saem a busca (tipo de serviço → período → localização → resultados → perfil do cuidador → chat → solicitação), os pets (lista → cadastro em 7 passos → ficha → edição, remoção ou óbito) e cada serviço, que segue as seis etapas da seção 06 (pedido, termos, pagamento, execução, conclusão e avaliação, com disputa, cobrança extra e estorno). Conta, notificações e privacidade ficam na seção 02.
-* **Cuidador:** do início (agenda de hoje) saem a agenda mensal, as mensagens, o perfil de oferta (preços, agenda semanal, granularidade, espécies, filtros, dados de recebimento, pausa), o selo e o financeiro (seção 08). Cada pedido segue o ciclo da seção 07: responder, aceitar os termos, executar, enviar o retorno sobre o pet, avaliar e receber o repasse.
+* **Tutor:** do início saem a busca (tipo de serviço → período → localização → resultados → perfil do cuidador → chat → solicitação), os pets (lista → cadastro em 7 passos → ficha → edição, remoção ou óbito) e cada serviço, que segue as cinco etapas da seção 06 (pedido, termos, confirmação com pagamento combinado no chat, execução e conclusão com avaliação). Conta, notificações e privacidade ficam na seção 02.
+* **Cuidador:** do início (agenda de hoje) saem a agenda mensal, as mensagens, o perfil de oferta (preços de referência, agenda semanal, granularidade, espécies, filtros, pausa) e o selo (seção 08). Cada pedido segue o ciclo da seção 07: responder, aceitar os termos, executar, enviar o retorno sobre o pet e avaliar.
 * **Comum:** denúncia, bloqueio, endereço protegido e suporte (seção 09) abrem a partir do chat e do perfil.
+
+## Site map apresentado na Milestone 2
+
+Versão dos slides da M2 (exportada do Figma). O mapa acima é o do fluxo final.
+
+![Site map da Milestone 2](m2/site-map-m2.png)
 
 ## Perfil → seção → tela
 

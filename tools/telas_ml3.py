@@ -95,3 +95,38 @@ RF_US = {
 
 # telas sem requisito que as cubra (funcionalidade desenhada sem RF)
 SEM_RF_MOTIVO = {"SUP01": "suporte"}
+
+# Cards de tela da M2 (TP-001 a TP-080) -> telas do fluxo final (códigos do Figma).
+# Lista vazia: o card não tem tela própria no fluxo final (ver TP_SITUACAO).
+TP_TELAS = {
+    "TP-001": ["A01", "A02", "A03"], "TP-002": ["A04", "A08c"], "TP-003": ["A05", "A06", "A07"],
+    "TP-004": ["A06_ERR", "A07_ERR", "BLK05"], "TP-005": ["A09"], "TP-006": ["A10"], "TP-007": ["A11"],
+    "TP-008": ["A12", "A13"], "TP-009": ["T_SAIR", "C_SAIR"], "TP-010": ["T_DEV1", "T_DEV2"],
+    "TP-011": ["CO01"], "TP-012": ["CO02"], "TP-013": ["CO03", "CO03b"], "TP-014": ["CO04"], "TP-015": ["CO05"],
+    "TP-016": ["C04", "CO07"], "TP-017": ["B00", "B00b"], "TP-018": ["SV09t", "SV10t"], "TP-019": [], "TP-020": [],
+    "TP-021": ["SELO01", "SELO02", "SELO03"], "TP-022": ["SELO04", "SELO05", "SELO06", "SELO_MOTIVO"],
+    "TP-023": ["B03_SELO", "B07b", "B08"], "TP-024": ["T03", "C03"], "TP-025": ["CH01", "CH_C01", "CH_OFFLINE"],
+    "TP-026": ["REQ01"], "TP-027": ["REQ03", "REQ_EDIT"], "TP-028": ["REQ02", "REQ02b"], "TP-029": ["SV01c", "REQ_RECUSAR"],
+    "TP-030": ["REQ_CANCEL", "SV03t"], "TP-031": ["SV06t", "TERM_OK", "SV06c"], "TP-032": ["SV07t", "TERM_FULL", "SV07c"],
+    "TP-033": ["SV04t", "SV05c"], "TP-034": ["SV08t", "SV08c"], "TP-035": ["SHARE_RES"],
+    "TP-036": [], "TP-037": [], "TP-038": [], "TP-039": [], "TP-040": [],
+    "TP-041": ["P03"], "TP-042": ["P04", "P05"], "TP-043": ["P06"], "TP-044": ["P07", "P08"], "TP-045": ["P09", "P10"],
+    "TP-046": ["P01"], "TP-047": ["P02"], "TP-048": ["P11", "P11_REV", "P12", "P12_CHAT"], "TP-049": ["P13", "P14", "P15"],
+    "TP-050": ["P16", "P17"], "TP-051": ["AV01", "AV02"], "TP-052": ["AV03", "AV04"], "TP-053": ["AV03"], "TP-054": ["B07", "B09"],
+    "TP-055": ["RET01"], "TP-056": ["T01", "T02"], "TP-057": ["C01", "C02"], "TP-058": ["T_NOTIF", "C_NOTIF"], "TP-059": [],
+    "TP-060": ["T_CONTA", "T_EXCL1"], "TP-061": ["T_CONTA", "T_DADOS1"], "TP-062": ["T_DADOS_EDIT", "T_DADOS2"], "TP-063": ["T_FOTO"],
+    "TP-064": ["T_SENHA1", "T_SENHA2"], "TP-065": ["T_EXCL1", "T_EXCL2"], "TP-066": ["T_END"], "TP-067": ["B01"],
+    "TP-068": ["B03", "B04", "B06"], "TP-069": ["B02c"], "TP-070": ["B02", "B02b"], "TP-071": ["B_PICK_PET", "B05", "B06"],
+    "TP-072": ["B_EMPTY"], "TP-073": ["B03"], "TP-074": ["B07"], "TP-075": ["B09"], "TP-076": ["SEC01", "SEC02"],
+    "TP-077": ["SEC03", "SEC04"], "TP-078": ["BLK01", "BLK02", "BLK03"], "TP-079": ["SEC_ADDR01", "SEC_ADDR02", "T_ACESSOS"],
+    "TP-080": ["CH01", "CH_OFFLINE"],
+}
+TP_SITUACAO = {
+    "TP-018": "Adaptado: a taxa aparece como valor de referência no resumo (ADR-002)",
+    "TP-019": "Fora do escopo (ADR-002): forma de pagamento",
+    "TP-020": "Fora do escopo (ADR-002): dados de recebimento",
+    "TP-036": "Fora do escopo (ADR-002): pagamento", "TP-037": "Fora do escopo (ADR-002): comprovante e histórico financeiro",
+    "TP-038": "Fora do escopo (ADR-002): repasse", "TP-039": "Fora do escopo (ADR-002): estorno",
+    "TP-040": "Fora do escopo (ADR-002): cobrança extra",
+    "TP-059": "Padrão visual aplicado a todas as telas (393×852, roxo para tutor, verde para cuidador)",
+}

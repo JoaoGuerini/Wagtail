@@ -46,9 +46,9 @@ Preencher coletivamente (modelo em [templates/autoavaliacao-360.md](../templates
 | Integrante | Contribuição | Observações |
 |:---|:---|:---|
 | Amara Liz | _a preencher_ | _a preencher_ |
-| Erick | _a preencher_ | _a preencher_ |
-| João G. | _a preencher_ | _a preencher_ |
-| Mariana | _a preencher_ | _a preencher_ |
+| Erik Vinícius | _a preencher_ | _a preencher_ |
+| João Guerini | _a preencher_ | _a preencher_ |
+| Mariana Zorzi | _a preencher_ | _a preencher_ |
 
 ## Nota do cliente
 

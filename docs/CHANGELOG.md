@@ -4,6 +4,13 @@ Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
 
 Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
 
+## 2026-12-01 · Conteúdo da branch _v01_guerini incorporado
+
+* Design Thinking: personas, mapas de empatia, mapa de experiência e jornadas, com as telas do protótipo final.
+* Características dos requisitos (IEEE 830), catálogo dos cards TP-001 a TP-080 ligados às telas finais e cards DC-02 e DI-006 a DI-010 no backlog.
+* Métricas apresentadas nos slides da M1 e da M2, IFML e site map da M2 exportados do Figma e versão interativa do PM Canvas.
+* RF-54 a RF-61, RNF-06 e as histórias deles marcados como fora do escopo (ADR-002); RF-34 marcado como adaptado.
+
 ## 2026-12-01 · Protótipo conferido com a página ML3 - FLUXO - SD
 
 * As 159 telas da página ML3 - FLUXO - SD (fluxo final, sem pagamento) substituem as 35 telas exportadas de páginas antigas; os IDs T-* foram refeitos.

@@ -6,6 +6,8 @@ Project Model Canvas elaborado na Milestone 1 e publicado em [fspet-kappa.vercel
 
 ![PM Canvas do Wagtail](pm-canvas.svg)
 
+Versão publicada: [pm-canvas.png](pm-canvas.png) (captura) e [pm-canvas.html](pm-canvas.html) (página interativa da M1, como foi entregue).
+
 ## Por quê
 
 **Justificativa**
@@ -32,7 +34,7 @@ Project Model Canvas elaborado na Milestone 1 e publicado em [fspet-kappa.vercel
 
 **Stakeholders e fatores externos:** cliente (Matheus), orientação da disciplina, usuários finais (tutores e cuidadores de Vilhena) e o próximo grupo que pode herdar o projeto. Concorrentes: DogHero, PetBacker, hotéis para pets e grupos informais.
 
-**Equipe:** Amara Liz, Erick, João G., Mariana, todos atuando na elicitação de requisitos, na modelagem de dados e nos wireframes.
+**Equipe:** Amara Liz, Erik Vinícius, João Guerini, Mariana Zorzi, todos atuando na elicitação de requisitos, na modelagem de dados e nos wireframes.
 
 ## Como
 

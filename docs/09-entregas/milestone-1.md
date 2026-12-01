@@ -29,9 +29,9 @@ O Wagtail liga tutores de pets a cuidadores do bairro, do primeiro contato ao fi
 | Integrante | Usuário | Frentes no board |
 |:---|:---|:---|
 | Amara Liz | `amara-liz` | Banco de dados (DC-01) e protótipo de conta e oferta do cuidador (PT-01 a PT-04) |
-| Erick | `erik-beatto` | Protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08) |
-| João G. | `joao-pasquali` | README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12) |
-| Mariana | `mariana-zorzi` | Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16) |
+| Erik Vinícius | `erik-beatto` | Diagramas UML (DC-02) e protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08) |
+| João Guerini | `joao-pasquali` | README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12) |
+| Mariana Zorzi | `mariana-zorzi` | Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16) |
 
 ## Métricas do processo (Kanban)
 
@@ -44,6 +44,8 @@ O Wagtail liga tutores de pets a cuidadores do bairro, do primeiro contato ao fi
 | Throughput | 41,6 cards por semana |
 | WIP (pico diário) | 60 |
 | Rework rate | 52 de 203 cards voltaram para Doing (26%) |
+
+Números apresentados nos slides (leitura das colunas do board e painel FSLab): throughput de 196 issues, lead time médio de 15,8 dias, cycle time mediano de 1 h, WIP 0 e 1% de retrabalho. Entregas por pessoa: Erik Vinícius 52, Amara Liz 51, Mariana Zorzi 48 e João Guerini 45.
 
 Fonte e definições: [02-processo/metricas](../02-processo/metricas/README.md).
 

@@ -4,7 +4,7 @@ Fábrica de Software I · Milestone 3 (Final) · Índice da documentação
 
 Plataforma que liga tutores de pets a cuidadores do bairro: hospedagem, passeio e busca/entrega, com chat, termo de serviço aceito pelos dois lados e avaliação nos dois sentidos.
 
-**Equipe:** Amara Liz, Erick, João G., Mariana · **Cliente:** Matheus · **Curso:** Fábrica de Software I, IFRO Campus Vilhena, 2026/2
+**Equipe:** Amara Liz, Erik Vinícius, João Guerini, Mariana Zorzi · **Cliente:** Matheus · **Curso:** Fábrica de Software I, IFRO Campus Vilhena, 2026/2
 
 **Links:** [Protótipo no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow) · [PM Canvas](https://fspet-kappa.vercel.app/) · [Board Kanban no GitLab](https://gitlab.fslab.dev/fabrica-de-software-i-2026/projeto7)
 
@@ -94,7 +94,11 @@ Pontos em que as fontes do projeto não batem. Estão registrados para decisão 
 | Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21) | Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10) | As duas leituras estão registradas | [metricas](02-processo/metricas/README.md) |
 | RF-43 aparece duas vezes no PM Canvas | Pendência P5 | [lacunas.md](07-rastreabilidade/lacunas.md) |
-| O export do board não traz DC-02, DI-006 a DI-010 nem DI-015 | Numeração com saltos, a confirmar no board | [backlog.md](03-requisitos/backlog.md) |
+| O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido | Incluídos no backlog, sem datas (fora das métricas) | [backlog.md](03-requisitos/backlog.md#cards-da-milestone-3) |
+| Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra "São Paulo, SP", mas o projeto é de Vilhena | Corrigir no Figma | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
+| Rascunho dos cards DI-012 e DI-019 citava "Daniele" como cliente; o cliente é o Matheus | Corrigir no card | [backlog.md](03-requisitos/backlog.md#cards-da-milestone-3) |
+| O board é lido desde 22/06/2026 (criação do projeto no GitLab); as aulas e o PM Canvas começam em 21/07/2026 | As duas datas estão registradas | [metricas](02-processo/metricas/README.md) |
+| Nome do integrante aparece como "Erick" nos materiais da M1 e como "Erik Vinicius" no Figma e no GitLab (`erik-beatto`) | A documentação usa Erik Vinícius | [09-entregas](09-entregas/README.md) |
 
 ## Como os arquivos são gerados
 

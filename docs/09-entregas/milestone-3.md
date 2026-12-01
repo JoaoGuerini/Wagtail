@@ -10,7 +10,7 @@ Fábrica de Software I · Milestone 3 (Final) · Entregas
 ## Checklist de entrega
 
 - [x] Modelagem do Banco de Dados (10 pts): [06-banco-de-dados](../06-banco-de-dados/README.md): script v5, dicionário, modelos conceitual e lógico (DC-01)
-- [x] Diagramas UML (20 pts): [05-modelagem](../05-modelagem/README.md): casos de uso, classes, sequência, atividades, estados e OCL
+- [x] Diagramas UML (20 pts): [05-modelagem](../05-modelagem/README.md): casos de uso, classes, sequência, atividades, estados e OCL (DC-02, DI-006 a DI-010)
 - [x] Processos (5 pts): [02-processo](../02-processo/README.md): fluxo do processo e BPMN as-is
 - [x] Documentação do Projeto (40 pts): Esta pasta `docs/` (índice em [README.md](../README.md)); requisitos (DI-012) e guia de uso (DI-013)
 - [ ] Apresentação (15 pts): Página SLIDES MILESTONE 3 do Figma (DI-018 em andamento)
@@ -26,9 +26,9 @@ O Wagtail liga tutores de pets a cuidadores do bairro, do primeiro contato ao fi
 | Integrante | Usuário | Frentes no board |
 |:---|:---|:---|
 | Amara Liz | `amara-liz` | Banco de dados (DC-01) e protótipo de conta e oferta do cuidador (PT-01 a PT-04) |
-| Erick | `erik-beatto` | Protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08) |
-| João G. | `joao-pasquali` | README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12) |
-| Mariana | `mariana-zorzi` | Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16) |
+| Erik Vinícius | `erik-beatto` | Diagramas UML (DC-02) e protótipo de selo, chat, solicitação, termos e pagamento (PT-05 a PT-08) |
+| João Guerini | `joao-pasquali` | README, requisitos consolidados e guia de uso (DC-03) e protótipo de pets, avaliações e acompanhamento (PT-09 a PT-12) |
+| Mariana Zorzi | `mariana-zorzi` | Site map, glossário e slides (DC-04) e protótipo de conta, busca e segurança (PT-13 a PT-16) |
 
 ## Métricas do processo (Kanban)
 
