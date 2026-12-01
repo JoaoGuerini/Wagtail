@@ -88,14 +88,14 @@ Pontos em que as fontes do projeto não batem. Estão registrados para decisão 
 |:---|:---|:---|
 | Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO - SD (159 telas, sem pagamento) | Corrigido em 01/12/2026 | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | RF-54 a RF-61 e RNF-06 (pagamento) ainda constam como ativos no board e no PM Canvas; banco e protótipo final já não têm pagamento | Pendência P1, ADR-002 | [lacunas.md](07-rastreabilidade/lacunas.md) |
-| Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis | Decidido: uma conta por CPF (ADR-001, P2 encerrada); falta ajustar o texto da tela A04 no Figma | [lacunas.md](07-rastreabilidade/lacunas.md) |
-| Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas | Corrigir no Figma | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
+| Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis | Decidido: uma conta por CPF (ADR-001, P2 encerrada); texto da tela A04 corrigido no Figma | [lacunas.md](07-rastreabilidade/lacunas.md) |
+| Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas | Corrigido no Figma em 01/12/2026 | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3 | Diagramas refeitos com UC-01 a UC-17 | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21) | Contagens da v5 valem; os 21 triggers e os 26 índices da v5 consolidam DI-004 e DI-005 (L-08 encerrada); arquivos das versões v2 e v3 não estão no repositório | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10) | As duas leituras estão registradas | [metricas](02-processo/metricas/README.md) |
 | RF-43 aparece duas vezes no PM Canvas | Pendência P5 | [lacunas.md](07-rastreabilidade/lacunas.md) |
 | O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido | Incluídos no backlog, sem datas (fora das métricas) | [backlog.md](03-requisitos/backlog.md#cards-da-milestone-3) |
-| Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra "São Paulo, SP", mas o projeto é de Vilhena | Corrigir no Figma | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
+| Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra "São Paulo, SP", mas o projeto é de Vilhena | Corrigido no Figma em 01/12/2026 | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | Rascunho dos cards DI-012 e DI-019 citava "Daniele" como cliente; o cliente é o Matheus | Corrigir no card | [backlog.md](03-requisitos/backlog.md#cards-da-milestone-3) |
 | O board é lido desde 22/06/2026 (criação do projeto no GitLab); as aulas e o PM Canvas começam em 21/07/2026 | As duas datas estão registradas | [metricas](02-processo/metricas/README.md) |
 | Nome do integrante aparece como "Erick" nos materiais da M1 e como "Erik Vinicius" no Figma e no GitLab (`erik-beatto`) | A documentação usa Erik Vinícius | [09-entregas](09-entregas/README.md) |

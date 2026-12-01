@@ -80,7 +80,7 @@ PENDENCIAS = [
      "Marcar RF-54 a RF-61 e RNF-06 como fora do escopo no board e no PM Canvas, com o cliente.", "Aberta (board e PM Canvas)"),
     ("P2", "Contas separadas para tutor e cuidador", "RN07, RF-02, US-003, US-004",
      "Uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF.",
-     "Decidido pela equipe: vale o modelo do banco (ADR-001). RN07, RF-02, US-003 e US-004 foram reescritos com a troca de papel na mesma conta; falta só ajustar o texto da tela A04 no Figma.",
+     "Decidido pela equipe: vale o modelo do banco (ADR-001). RN07, RF-02, US-003 e US-004 foram reescritos com a troca de papel na mesma conta, e o texto da tela A04 foi corrigido no Figma.",
      "Encerrada em 01/12/2026"),
     ("P3", "Taxa de busca e entrega", "RF-34, US-029, US-030",
      "`caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` indicam se há busca e entrega; o valor fica só em `total_amount_cents`, sem coluna própria para a taxa.",

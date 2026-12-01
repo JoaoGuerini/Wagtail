@@ -17,4 +17,4 @@ O banco usa uma conta por CPF (`users.cpf_hash` único). Os papéis ficam em `us
 
 * O banimento por CPF vale para os dois papéis de uma vez.
 * Em 01/12/2026 a equipe decidiu manter o modelo do banco: RN07, RF-02, US-003 e US-004 passaram a descrever a troca de papel na mesma conta.
-* O texto da tela A04 ("cada um é uma conta separada") ainda precisa ser ajustado no Figma.
+* O texto da tela A04 foi corrigido no Figma em 01/12/2026 ("Dá para ter os dois papéis na mesma conta").

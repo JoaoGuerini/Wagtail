@@ -4,6 +4,11 @@ Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
 
 Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
 
+## 2026-12-01 · Correções no Figma (ML3 - FLUXO - SD)
+
+* Tela A04 fala em dois papéis na mesma conta; rótulos de RF das seções 02 e 04 corrigidos; tutor do Rex é Carlos em todas as telas; Marina Rocha e o endereço de referência em Vilhena (RO).
+* As capturas em `04-prototipo/wireframes/` são de antes dessas correções; exportar de novo as telas A04, B02, B02b, B02c, B06, B07b, B_EMPTY, C03 e CH_C01 quando possível.
+
 ## 2026-12-01 · Decisões finais da revisão da Milestone 3
 
 * P2 encerrada: vale uma conta por CPF com os dois papéis (ADR-001). RN07, RF-02, US-003 e US-004 reescritos com a troca de papel na mesma conta.

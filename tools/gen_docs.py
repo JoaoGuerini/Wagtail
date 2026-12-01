@@ -137,14 +137,14 @@ def readme():
     L.append(table(["Divergência", "Situação", "Detalhes"], [
         [f"Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO - SD ({len(w.TELAS)} telas, sem pagamento)", "Corrigido em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["RF-54 a RF-61 e RNF-06 (pagamento) ainda constam como ativos no board e no PM Canvas; banco e protótipo final já não têm pagamento", "Pendência P1, ADR-002", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis", "Decidido: uma conta por CPF (ADR-001, P2 encerrada); falta ajustar o texto da tela A04 no Figma", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
+        ["Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis", "Decidido: uma conta por CPF (ADR-001, P2 encerrada); texto da tela A04 corrigido no Figma", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
+        ["Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas", "Corrigido no Figma em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3", "Diagramas refeitos com UC-01 a UC-17", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21)", "Contagens da v5 valem; os 21 triggers e os 26 índices da v5 consolidam DI-004 e DI-005 (L-08 encerrada); arquivos das versões v2 e v3 não estão no repositório", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10)", "As duas leituras estão registradas", "[metricas](02-processo/metricas/README.md)"],
         ["RF-43 aparece duas vezes no PM Canvas", "Pendência P5", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
         ["O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido", "Incluídos no backlog, sem datas (fora das métricas)", "[backlog.md](03-requisitos/backlog.md#cards-da-milestone-3)"],
-        ["Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra \"São Paulo, SP\", mas o projeto é de Vilhena", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
+        ["Dados de exemplo das telas: o tutor do Rex aparece como João Pedro (C03, CH_C01) e como Carlos (RET01, C01); o perfil da Marina Rocha mostra \"São Paulo, SP\", mas o projeto é de Vilhena", "Corrigido no Figma em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["Rascunho dos cards DI-012 e DI-019 citava \"Daniele\" como cliente; o cliente é o Matheus", "Corrigir no card", "[backlog.md](03-requisitos/backlog.md#cards-da-milestone-3)"],
         ["O board é lido desde 22/06/2026 (criação do projeto no GitLab); as aulas e o PM Canvas começam em 21/07/2026", "As duas datas estão registradas", "[metricas](02-processo/metricas/README.md)"],
         ["Nome do integrante aparece como \"Erick\" nos materiais da M1 e como \"Erik Vinicius\" no Figma e no GitLab (`erik-beatto`)", "A documentação usa Erik Vinícius", "[09-entregas](09-entregas/README.md)"],
@@ -158,6 +158,9 @@ def readme():
 def changelog():
     L = [head("Histórico de versões", "Milestone 3 (Final)", "CHANGELOG"),
          "Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.\n"]
+    L.append("## 2026-12-01 · Correções no Figma (ML3 - FLUXO - SD)\n")
+    L += ["* Tela A04 fala em dois papéis na mesma conta; rótulos de RF das seções 02 e 04 corrigidos; tutor do Rex é Carlos em todas as telas; Marina Rocha e o endereço de referência em Vilhena (RO).",
+          "* As capturas em `04-prototipo/wireframes/` são de antes dessas correções; exportar de novo as telas A04, B02, B02b, B02c, B06, B07b, B_EMPTY, C03 e CH_C01 quando possível.\n"]
     L.append("## 2026-12-01 · Decisões finais da revisão da Milestone 3\n")
     L += ["* P2 encerrada: vale uma conta por CPF com os dois papéis (ADR-001). RN07, RF-02, US-003 e US-004 reescritos com a troca de papel na mesma conta.",
           "* P3 encerrada: a taxa de busca e entrega entra no total do serviço, sem coluna nova (RF-34).",
@@ -762,16 +765,16 @@ def prototipo():
          "## Divergências de conteúdo encontradas\n",
          table(["#", "O que o protótipo mostra", "O que a documentação ou o banco diz", "Encaminhamento"], [
              ["1", f"Contas separadas: \"Dá para ter os dois, mas cada um é uma conta separada\" ({tel('A04')})",
-              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "Decidido: vale o banco (P2 encerrada). Ajustar o texto da A04 no Figma"],
+              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "Decidido: vale o banco (P2 encerrada). Texto da A04 corrigido no Figma em 01/12/2026"],
              ["2", f"Taxa de busca e entrega como valor de referência no resumo ({tel('SV08t')}, {tel('SV09t')})", "O banco v5 não tem coluna para a taxa", "Decidido: a taxa entra no total do serviço, sem coluna nova (P3 encerrada)"],
              ["3", "Seção 04 rotulada \"RF-10, RF-11, RF-24, RF-29, RF-33, RF-38\"", "RF-10 e RF-11 são foto de perfil e troca de senha; as telas da seção cobrem RF-20 a RF-24, RF-29, RF-33 e RNF-03",
-              "Corrigir o rótulo no Figma"],
-             ["4", "Seção 02 rotulada \"RF-48, RF-50, RF-53\"", "A seção também cobre a conta (RF-05, RF-08 a RF-13)", "Corrigir o rótulo no Figma"],
+              "Corrigido no Figma em 01/12/2026 (RF-20 a RF-24, RF-29, RF-33, RNF-03)"],
+             ["4", "Seção 02 rotulada \"RF-48, RF-50, RF-53\"", "A seção também cobre a conta (RF-05, RF-08 a RF-13)", "Corrigido no Figma em 01/12/2026"],
              ["5", f"Tela de recusa do pedido ({tel('REQ_RECUSAR')}) na seção do chat do tutor", "A recusa é do cuidador (RF-37)", "Documentada no perfil do cuidador"],
              ["6", f"Central de suporte ({tel('SUP01')})", "Nenhum RF cobre suporte", "Registrada como suporte operacional da mediação (UC-17); L-10 encerrada"],
              ["7", "Disputas", "O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela própria no fluxo final", "Mantidas como suporte operacional da mediação (UC-17, SUP01); L-06 encerrada"],
-             ["8", f"Tutor do Rex com dois nomes: João Pedro ({tel('C03')}, {tel('CH_C01')}) e Carlos ({tel('RET01')}, {tel('C01')})", "Dado de exemplo inconsistente entre telas", "Usar um só nome no Figma"],
-             ["9", f"Perfil da Marina Rocha em \"São Paulo, SP\" ({tel('B07b')})", "O projeto é para Vilhena (RO)", "Corrigir o texto no Figma"],
+             ["8", f"Tutor do Rex com dois nomes: João Pedro ({tel('C03')}, {tel('CH_C01')}) e Carlos ({tel('RET01')}, {tel('C01')})", "Dado de exemplo inconsistente entre telas", "Corrigido no Figma em 01/12/2026: Carlos em todas as telas"],
+             ["9", f"Perfil da Marina Rocha em \"São Paulo, SP\" ({tel('B07b')})", "O projeto é para Vilhena (RO)", "Corrigido no Figma em 01/12/2026, junto com o endereço de referência das telas de busca"],
          ]),
          "\n## Telas antigas e equivalentes no fluxo final\n",
          "Semelhança: proporção de textos iguais entre a tela antiga e a equivalente (1,00 = mesmos textos).\n",
