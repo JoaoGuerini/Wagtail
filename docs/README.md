@@ -71,7 +71,7 @@ Os mesmos IDs aparecem em todos os documentos, no board e no Figma.
 | RNF-NN | Requisito não funcional | RNF-05 Privacidade e LGPD | [03-requisitos/requisitos-nao-funcionais.md](03-requisitos/requisitos-nao-funcionais.md) |
 | RNNN | Regra de negócio (numeração do PM Canvas, sem hífen) | RN04 Restrição de capacidade e saúde | [03-requisitos/requisitos-funcionais.md](03-requisitos/requisitos-funcionais.md#regras-de-negócio) |
 | US-NNN | História de usuário (duas por requisito) | US-042 | [03-requisitos/historias-de-usuario.md](03-requisitos/historias-de-usuario.md) |
-| T-PUB-NN, T-TUT-NN, T-CUI-NN | Tela exportada do Figma (público, tutor, cuidador) | T-TUT-10 Montar a solicitação | [04-prototipo/wireframes](04-prototipo/wireframes/README.md) |
+| T-PUB-NN, T-TUT-NN, T-CUI-NN | Tela da página ML3 - FLUXO do Figma (público, tutor, cuidador), com o código do Figma ao lado | T-TUT-63 · REQ01 Solicitar serviço | [04-prototipo/wireframes](04-prototipo/wireframes/README.md) |
 | PT-NN, TP-NNN | Fluxo e tela de protótipo planejados na M2 (cards do board) | PT-06, TP-026 | [04-prototipo/README.md](04-prototipo/README.md) |
 | DC-NN, DI-NNN | Card guarda-chuva e item de trabalho da M3 | DC-01, DI-005 | [03-requisitos/backlog.md](03-requisitos/backlog.md) |
 | ADR-NNN | Registro de decisão | ADR-002 Pagamento fora da plataforma | [adr](adr/README.md) |
@@ -86,8 +86,10 @@ Pontos em que as fontes do projeto não batem. Estão registrados para decisão 
 
 | Divergência | Situação | Detalhes |
 |:---|:---|:---|
-| Pagamento pela plataforma (RF-54 a RF-61) sem tabelas no banco v5 | Pendência P1, ADR-002 | [lacunas.md](07-rastreabilidade/lacunas.md) |
-| RN07 pede contas separadas; o banco usa uma conta por CPF com dois papéis | Pendência P2, ADR-001 | [lacunas.md](07-rastreabilidade/lacunas.md) |
+| Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO (190 telas) | Corrigido em 01/12/2026 | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
+| O protótipo da M3 desenha pagamento pela plataforma; o banco v5 não tem tabelas e a ADR-002 dizia pagamento combinado no chat | Pendência P1, ADR-002 em revisão | [lacunas.md](07-rastreabilidade/lacunas.md) |
+| RN07 e o protótipo (tela A04) pedem contas separadas; o banco usa uma conta por CPF com dois papéis | Pendência P2, ADR-001 | [lacunas.md](07-rastreabilidade/lacunas.md) |
+| Rótulos de RF das seções 02 e 04 da página ML3 não batem com as telas | Corrigir no Figma | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3 | Diagramas refeitos com UC-01 a UC-17 | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21) | Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10) | As duas leituras estão registradas | [metricas](02-processo/metricas/README.md) |

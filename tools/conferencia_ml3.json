@@ -1,0 +1,501 @@
+{
+ "note": "Conferência de 01/12/2026: as 35 telas exportadas antes (páginas FLUXO COMPLETO · PADRÃO, com divisórias e TODAS AQUI) comparadas com a página ML3 - FLUXO. similarity = proporção de textos iguais (Jaccard) entre a tela antiga e a tela equivalente da ML3.",
+ "items": [
+  {
+   "old_id": "T-PUB-01",
+   "old_name": "Boas-vindas",
+   "old_rfs": [
+    "RF-06"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:133",
+   "old_figma_name": "RF-06a · Boas-vindas (1 de 3)",
+   "ml3_code": "A01",
+   "similarity": 0.62,
+   "auto_best": "A01",
+   "auto_sim": 0.62
+  },
+  {
+   "old_id": "T-PUB-02",
+   "old_name": "Escolha do perfil no onboarding",
+   "old_rfs": [
+    "RF-06"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:201",
+   "old_figma_name": "RF-06d · Escolha do perfil (US-011)",
+   "ml3_code": "A04",
+   "similarity": 0.42,
+   "auto_best": "A04",
+   "auto_sim": 0.42
+  },
+  {
+   "old_id": "T-PUB-03",
+   "old_name": "Criar conta · passo 1 (dados)",
+   "old_rfs": [
+    "RF-01"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:251",
+   "old_figma_name": "RF-01a · Criar conta — passo 1 de 4 · dados (US-001)",
+   "ml3_code": "A05",
+   "similarity": 0.6,
+   "auto_best": "A05",
+   "auto_sim": 0.6
+  },
+  {
+   "old_id": "T-PUB-04",
+   "old_name": "Criar conta · passo 2 (CPF)",
+   "old_rfs": [
+    "RF-07"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:285",
+   "old_figma_name": "RF-01b · Criar conta — passo 2 de 4 · CPF (US-013)",
+   "ml3_code": "A06",
+   "similarity": 0.54,
+   "auto_best": "A06",
+   "auto_sim": 0.54
+  },
+  {
+   "old_id": "T-PUB-05",
+   "old_name": "Escolha do tipo de conta",
+   "old_rfs": [
+    "RF-02"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:401",
+   "old_figma_name": "RF-02 · Escolha do tipo de conta (US-003) · MUDANÇA DE ESCOPO: pode trocar o tipo depois, diferente da RN07",
+   "ml3_code": null,
+   "similarity": null,
+   "auto_best": "A13",
+   "auto_sim": 0.07
+  },
+  {
+   "old_id": "T-PUB-06",
+   "old_name": "Conta criada",
+   "old_rfs": [
+    "RF-01"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO",
+   "old_node": "963:437",
+   "old_figma_name": "RF-01e · Conta criada (US-001)",
+   "ml3_code": "A08",
+   "similarity": 0.5,
+   "auto_best": "A08",
+   "auto_sim": 0.5
+  },
+  {
+   "old_id": "T-PUB-07",
+   "old_name": "Entrar por telefone ou e-mail",
+   "old_rfs": [
+    "RF-03"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:6",
+   "old_figma_name": "RF-03 · Entrar por telefone ou e-mail (US-005 / US-006)",
+   "ml3_code": "A09",
+   "similarity": 0.69,
+   "auto_best": "A09",
+   "auto_sim": 0.69
+  },
+  {
+   "old_id": "T-PUB-08",
+   "old_name": "Esqueci a senha",
+   "old_rfs": [
+    "RF-04"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:66",
+   "old_figma_name": "RF-04a · Esqueci a senha — informar contato (US-007)",
+   "ml3_code": "A10",
+   "similarity": 0.73,
+   "auto_best": "A10",
+   "auto_sim": 0.73
+  },
+  {
+   "old_id": "T-PUB-09",
+   "old_name": "Definir nova senha",
+   "old_rfs": [
+    "RF-04"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:117",
+   "old_figma_name": "RF-04c · Definir nova senha (US-007)",
+   "ml3_code": "A12",
+   "similarity": 0.75,
+   "auto_best": "A12",
+   "auto_sim": 0.75
+  },
+  {
+   "old_id": "T-PUB-10",
+   "old_name": "CPF impedido no cadastro",
+   "old_rfs": [
+    "RF-07",
+    "RF-52"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:1307",
+   "old_figma_name": "RF-52c · Exceção — CPF impedido no cadastro (US-128)",
+   "ml3_code": "BLK05",
+   "similarity": 0.85,
+   "auto_best": "BLK05",
+   "auto_sim": 0.85
+  },
+  {
+   "old_id": "T-TUT-01",
+   "old_name": "Início do tutor",
+   "old_rfs": [
+    "RF-48"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:2254",
+   "old_figma_name": "Início do tutor · v2 glass card · RF a confirmar",
+   "ml3_code": "T01",
+   "similarity": 0.4,
+   "auto_best": "T01",
+   "auto_sim": 0.4
+  },
+  {
+   "old_id": "T-TUT-02",
+   "old_name": "Definir o período da busca",
+   "old_rfs": [
+    "RF-20"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:3534",
+   "old_figma_name": "1 · Tutor abre o app e define o período",
+   "ml3_code": "B01",
+   "similarity": 0.02,
+   "auto_best": "T01",
+   "auto_sim": 0.4
+  },
+  {
+   "old_id": "T-TUT-03",
+   "old_name": "Cuidadores por perto",
+   "old_rfs": [
+    "RF-21",
+    "RF-23"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:2859",
+   "old_figma_name": "2 · Vê quem atende perto, com nota e preço",
+   "ml3_code": "B03",
+   "similarity": 0.02,
+   "auto_best": "T01",
+   "auto_sim": 0.14
+  },
+  {
+   "old_id": "T-TUT-04",
+   "old_name": "Perfil completo do cuidador",
+   "old_rfs": [
+    "RF-24",
+    "RF-46"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:5115",
+   "old_figma_name": "RF-24a · Perfil completo do cuidador (US-124)",
+   "ml3_code": "B07",
+   "similarity": 0.87,
+   "auto_best": "B07",
+   "auto_sim": 0.87
+  },
+  {
+   "old_id": "T-TUT-05",
+   "old_name": "Meus pets (sem pet cadastrado)",
+   "old_rfs": [
+    "RF-15",
+    "RF-14"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:3915",
+   "old_figma_name": "RF-15 · Meus pets em grade",
+   "ml3_code": "P01",
+   "similarity": 0.0,
+   "auto_best": "A01",
+   "auto_sim": 0.0
+  },
+  {
+   "old_id": "T-TUT-06",
+   "old_name": "Cadastrar pet · passo 1 (foto e nome)",
+   "old_rfs": [
+    "RF-14"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:3600",
+   "old_figma_name": "RF-14 · Cadastro passo 1 · foto e nome (US-071)",
+   "ml3_code": "P03",
+   "similarity": 0.7,
+   "auto_best": "P03",
+   "auto_sim": 0.7
+  },
+  {
+   "old_id": "T-TUT-07",
+   "old_name": "Ficha do pet",
+   "old_rfs": [
+    "RF-16"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:3951",
+   "old_figma_name": "RF-16 · Ficha do pet (US-074)",
+   "ml3_code": "P02",
+   "similarity": 0.83,
+   "auto_best": "P02",
+   "auto_sim": 0.83
+  },
+  {
+   "old_id": "T-TUT-08",
+   "old_name": "Declarar óbito (memorial)",
+   "old_rfs": [
+    "RF-19"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:4200",
+   "old_figma_name": "RF-19 · Declarar óbito · memorial (US-079)",
+   "ml3_code": "P17",
+   "similarity": 0.87,
+   "auto_best": "P17",
+   "auto_sim": 0.87
+  },
+  {
+   "old_id": "T-TUT-09",
+   "old_name": "Chat com a cuidadora",
+   "old_rfs": [
+    "RF-35"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:5355",
+   "old_figma_name": "RF-35a · Conversa com a cuidadora (US-039)",
+   "ml3_code": "CH01",
+   "similarity": 0.04,
+   "auto_best": "BLK04",
+   "auto_sim": 0.11
+  },
+  {
+   "old_id": "T-TUT-10",
+   "old_name": "Montar a solicitação",
+   "old_rfs": [
+    "RF-36",
+    "RF-33"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:5490",
+   "old_figma_name": "RF-36a · Montar a solicitação (US-042)",
+   "ml3_code": "REQ01",
+   "similarity": 0.14,
+   "auto_best": "REQ03",
+   "auto_sim": 0.21
+  },
+  {
+   "old_id": "T-TUT-11",
+   "old_name": "Revisar antes de enviar",
+   "old_rfs": [
+    "RF-36"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:5526",
+   "old_figma_name": "RF-36b · Revisar antes de enviar (US-043)",
+   "ml3_code": "REQ03",
+   "similarity": 0.26,
+   "auto_best": "REQ03",
+   "auto_sim": 0.26
+  },
+  {
+   "old_id": "T-TUT-12",
+   "old_name": "Cancelar pedido pendente",
+   "old_rfs": [
+    "RF-39"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:1392",
+   "old_figma_name": "RF-39a · Cancelar pedido pendente (US-048)",
+   "ml3_code": "REQ_CANCEL",
+   "similarity": 0.11,
+   "auto_best": "SV04t",
+   "auto_sim": 0.16
+  },
+  {
+   "old_id": "T-TUT-13",
+   "old_name": "Ler e aceitar os termos",
+   "old_rfs": [
+    "RF-40"
+   ],
+   "old_page": "TODAS AQUI",
+   "old_node": "1883:1511",
+   "old_figma_name": "RF-40 · Lendo os termos (US-050)",
+   "ml3_code": "TERM_OK",
+   "similarity": 0.25,
+   "auto_best": "TERM_OK",
+   "auto_sim": 0.25
+  },
+  {
+   "old_id": "T-TUT-14",
+   "old_name": "Serviço confirmado",
+   "old_rfs": [
+    "RF-42"
+   ],
+   "old_page": "TODAS AQUI",
+   "old_node": "1883:1806",
+   "old_figma_name": "RF-42 · Tela de confirmação simples (US-054)",
+   "ml3_code": "SV08t",
+   "similarity": 0.05,
+   "auto_best": "REQ03",
+   "auto_sim": 0.17
+  },
+  {
+   "old_id": "T-TUT-15",
+   "old_name": "Avaliar a cuidadora",
+   "old_rfs": [
+    "RF-43"
+   ],
+   "old_page": "TODAS AQUI",
+   "old_node": "1543:2091",
+   "old_figma_name": "rf-43a-avaliar-cuidador",
+   "ml3_code": "AV01",
+   "similarity": 0.89,
+   "auto_best": "AV01",
+   "auto_sim": 0.89
+  },
+  {
+   "old_id": "T-TUT-16",
+   "old_name": "Denunciar usuário · motivo",
+   "old_rfs": [
+    "RF-51"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:1130",
+   "old_figma_name": "RF-51b · Motivo da denúncia (US-126)",
+   "ml3_code": "SEC02",
+   "similarity": 0.88,
+   "auto_best": "SEC02",
+   "auto_sim": 0.88
+  },
+  {
+   "old_id": "T-CUI-01",
+   "old_name": "Início do cuidador · agenda de hoje",
+   "old_rfs": [
+    "RF-49"
+   ],
+   "old_page": "TODAS AQUI",
+   "old_node": "1543:2738",
+   "old_figma_name": "RF-49a · Home do cuidador — agenda de hoje (US-094)",
+   "ml3_code": "C01",
+   "similarity": 0.93,
+   "auto_best": "C01",
+   "auto_sim": 0.93
+  },
+  {
+   "old_id": "T-CUI-02",
+   "old_name": "Agenda da semana",
+   "old_rfs": [
+    "RF-26"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:2320",
+   "old_figma_name": "RF-26a · Minha agenda da semana (US-017)",
+   "ml3_code": "CO02",
+   "similarity": 0.63,
+   "auto_best": "CO02",
+   "auto_sim": 0.63
+  },
+  {
+   "old_id": "T-CUI-03",
+   "old_name": "Meus preços",
+   "old_rfs": [
+    "RF-25"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:535",
+   "old_figma_name": "RF-25a · Meus preços — um serviço (US-015)",
+   "ml3_code": "CO01",
+   "similarity": 0.26,
+   "auto_best": "CO01",
+   "auto_sim": 0.26
+  },
+  {
+   "old_id": "T-CUI-04",
+   "old_name": "Espécies que atendo",
+   "old_rfs": [
+    "RF-31"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:444",
+   "old_figma_name": "RF-31a · Espécies que atendo (US-023)",
+   "ml3_code": "CO04",
+   "similarity": 0.5,
+   "auto_best": "CO04",
+   "auto_sim": 0.5
+  },
+  {
+   "old_id": "T-CUI-05",
+   "old_name": "Filtros de aceite",
+   "old_rfs": [
+    "RF-27"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:316",
+   "old_figma_name": "RF-27a · Quem eu aceito (US-019)",
+   "ml3_code": "CO05",
+   "similarity": 0.74,
+   "auto_best": "CO05",
+   "auto_sim": 0.74
+  },
+  {
+   "old_id": "T-CUI-06",
+   "old_name": "Pausar o perfil",
+   "old_rfs": [
+    "RF-30"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:780",
+   "old_figma_name": "RF-30c · Pausar meu perfil (US-022)",
+   "ml3_code": "CO07",
+   "similarity": 0.86,
+   "auto_best": "CO07",
+   "auto_sim": 0.86
+  },
+  {
+   "old_id": "T-CUI-07",
+   "old_name": "Pedido recebido",
+   "old_rfs": [
+    "RF-37"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:2622",
+   "old_figma_name": "RF-37a · Pedido recebido (US-044)",
+   "ml3_code": "SV01c",
+   "similarity": 0.14,
+   "auto_best": "SV05c",
+   "auto_sim": 0.18
+  },
+  {
+   "old_id": "T-CUI-08",
+   "old_name": "Recusar com motivo",
+   "old_rfs": [
+    "RF-37"
+   ],
+   "old_page": "FLUXO COMPLETO · PADRÃO · com divisórias",
+   "old_node": "1156:2661",
+   "old_figma_name": "RF-37b · Recusa com motivo (US-044)",
+   "ml3_code": "REQ_RECUSAR",
+   "similarity": 0.04,
+   "auto_best": "B_PICK_PET",
+   "auto_sim": 0.07
+  },
+  {
+   "old_id": "T-CUI-09",
+   "old_name": "Avaliar tutor e pet",
+   "old_rfs": [
+    "RF-44",
+    "RF-45"
+   ],
+   "old_page": "TODAS AQUI",
+   "old_node": "1543:2203",
+   "old_figma_name": "rf-44a-avaliar-tutor",
+   "ml3_code": "AV03",
+   "similarity": 0.88,
+   "auto_best": "AV03",
+   "auto_sim": 0.88
+  }
+ ]
+}

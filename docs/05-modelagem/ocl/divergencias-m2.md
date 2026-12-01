@@ -56,4 +56,4 @@ Os diagramas feitos no início da M3 usaram a numeração UC01 a UC21. Pela [ADR
 
 ## Protótipo
 
-Na M2 foram planejadas 80 telas (TP-001 a TP-080). Desde então, o fluxo padrão do Figma passou a ser a fonte única e 35 telas foram exportadas (T-*). As telas de pagamento (parte de PT-04 e todo o PT-08) continuam no Figma, mas não têm tabela no banco.
+Na M2 foram planejadas 80 telas (TP-001 a TP-080). A fonte atual é a página ML3 - FLUXO, com 190 telas (T-*). Ela desenha o pagamento pela plataforma (retenção, repasse, estorno, cobrança extra e disputa), que não tem tabela no banco v5 (P1).

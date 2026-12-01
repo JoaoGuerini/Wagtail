@@ -1,65 +1,113 @@
 # Wireframes · Público (visitante)
 
-Fábrica de Software I · Milestone 2 · Protótipo
+Fábrica de Software I · Milestone 3 (Final) · Protótipo
 
-10 telas. Voltar ao [índice dos wireframes](../README.md).
+17 telas da página ML3 - FLUXO. Voltar ao [índice dos wireframes](../README.md).
 
-## T-PUB-01 · Boas-vindas
+## Seção 01 · Boas-vindas, Cadastro e Login
 
-**Requisitos:** RF-06 · **Histórias:** US-011 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-133)
+### T-PUB-01 · A01 · Boas-vindas (1 de 3)
 
-<img src="01-boas-vindas.png" alt="T-PUB-01 Boas-vindas" width="300">
+**Requisitos:** RF-06 · **Histórias:** US-011 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-7)
 
-## T-PUB-02 · Escolha do perfil no onboarding
+<img src="01-a01-boas-vindas-1-de-3.png" alt="T-PUB-01 Boas-vindas (1 de 3)" width="260">
 
-**Requisitos:** RF-06 · **Histórias:** US-011 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-201)
+### T-PUB-02 · A02 · O que faz o tutor (2 de 3)
 
-<img src="02-escolha-do-perfil.png" alt="T-PUB-02 Escolha do perfil no onboarding" width="300">
+**Requisitos:** RF-06 · **Histórias:** US-011 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-29)
 
-## T-PUB-03 · Criar conta · passo 1 (dados)
+<img src="02-a02-o-que-faz-o-tutor-2-de-3.png" alt="T-PUB-02 O que faz o tutor (2 de 3)" width="260">
 
-**Requisitos:** RF-01 · **Histórias:** US-001 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-251)
+### T-PUB-03 · A03 · O que faz o cuidador (3 de 3)
 
-<img src="03-criar-conta-dados.png" alt="T-PUB-03 Criar conta · passo 1 (dados)" width="300">
+**Requisitos:** RF-06 · **Histórias:** US-011 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-52)
 
-## T-PUB-04 · Criar conta · passo 2 (CPF)
+<img src="03-a03-o-que-faz-o-cuidador-3-de-3.png" alt="T-PUB-03 O que faz o cuidador (3 de 3)" width="260">
 
-**Requisitos:** RF-07 · **Histórias:** US-013 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-285)
+### T-PUB-04 · A04 · Escolha do perfil
 
-<img src="04-criar-conta-cpf.png" alt="T-PUB-04 Criar conta · passo 2 (CPF)" width="300">
+**Requisitos:** RF-02, RF-06 · **Histórias:** US-003, US-004 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-75)
 
-## T-PUB-05 · Escolha do tipo de conta
+<img src="04-a04-escolha-do-perfil.png" alt="T-PUB-04 Escolha do perfil" width="260">
 
-**Requisitos:** RF-02 · **Histórias:** US-003 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-401)
+### T-PUB-05 · A05 · Cadastro Passo 1 (dados)
 
-<img src="05-tipo-de-conta.png" alt="T-PUB-05 Escolha do tipo de conta" width="300">
+**Requisitos:** RF-01 · **Histórias:** US-001 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-101)
 
-## T-PUB-06 · Conta criada
+<img src="05-a05-cadastro-passo-1-dados.png" alt="T-PUB-05 Cadastro Passo 1 (dados)" width="260">
 
-**Requisitos:** RF-01 · **Histórias:** US-001 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=963-437)
+### T-PUB-06 · A06 · Cadastro Passo 2 (CPF)
 
-<img src="06-conta-criada.png" alt="T-PUB-06 Conta criada" width="300">
+**Requisitos:** RF-07 · **Histórias:** US-013 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-134)
 
-## T-PUB-07 · Entrar por telefone ou e-mail
+<img src="06-a06-cadastro-passo-2-cpf.png" alt="T-PUB-06 Cadastro Passo 2 (CPF)" width="260">
 
-**Requisitos:** RF-03 · **Histórias:** US-005, US-006 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1156-6)
+### T-PUB-07 · A07 · Cadastro Passo 3 (senha)
 
-<img src="07-entrar.png" alt="T-PUB-07 Entrar por telefone ou e-mail" width="300">
+**Requisitos:** RF-01 · **Histórias:** US-001 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-164)
 
-## T-PUB-08 · Esqueci a senha
+<img src="07-a07-cadastro-passo-3-senha.png" alt="T-PUB-07 Cadastro Passo 3 (senha)" width="260">
 
-**Requisitos:** RF-04 · **Histórias:** US-007 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1156-66)
+### T-PUB-08 · A08 · Conta criada com sucesso
 
-<img src="08-esqueci-a-senha.png" alt="T-PUB-08 Esqueci a senha" width="300">
+**Requisitos:** RF-01 · **Histórias:** US-001 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-204)
 
-## T-PUB-09 · Definir nova senha
+<img src="08-a08-conta-criada-com-sucesso.png" alt="T-PUB-08 Conta criada com sucesso" width="260">
 
-**Requisitos:** RF-04 · **Histórias:** US-007 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1156-117)
+### T-PUB-09 · A09 · Login (Entrar)
 
-<img src="09-nova-senha.png" alt="T-PUB-09 Definir nova senha" width="300">
+**Requisitos:** RF-03 · **Histórias:** US-005, US-006 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-232)
 
-## T-PUB-10 · CPF impedido no cadastro
+<img src="09-a09-login-entrar.png" alt="T-PUB-09 Login (Entrar)" width="260">
 
-**Requisitos:** RF-07, RF-52 · **Histórias:** US-014, US-128 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=1156-1307)
+### T-PUB-10 · A10 · Esqueci a senha
 
-<img src="10-cpf-impedido.png" alt="T-PUB-10 CPF impedido no cadastro" width="300">
+**Requisitos:** RF-04 · **Histórias:** US-007 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-263)
+
+<img src="10-a10-esqueci-a-senha.png" alt="T-PUB-10 Esqueci a senha" width="260">
+
+### T-PUB-11 · A11 · Link de redefinição enviado
+
+**Requisitos:** RF-04 · **Histórias:** US-008 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-287)
+
+<img src="11-a11-link-de-redefinicao-enviado.png" alt="T-PUB-11 Link de redefinição enviado" width="260">
+
+### T-PUB-12 · A12 · Definir nova senha
+
+**Requisitos:** RF-04 · **Histórias:** US-007 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-314)
+
+<img src="12-a12-definir-nova-senha.png" alt="T-PUB-12 Definir nova senha" width="260">
+
+### T-PUB-13 · A13 · Senha redefinida
+
+**Requisitos:** RF-04 · **Histórias:** — · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2731-349)
+
+<img src="13-a13-senha-redefinida.png" alt="T-PUB-13 Senha redefinida" width="260">
+
+### T-PUB-14 · A06_ERR · CPF Inválido (Exceção)
+
+**Requisitos:** RF-07 · **Histórias:** US-013 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2747-367)
+
+<img src="14-a06-err-cpf-invalido-excecao.png" alt="T-PUB-14 CPF Inválido (Exceção)" width="260">
+
+## Seção 09 · Segurança, Denúncia, Bloqueio e LGPD
+
+### T-PUB-15 · BLK05 · CPF Impedido no Cadastro
+
+**Requisitos:** RF-07, RF-52 · **Histórias:** US-014 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2733-1795)
+
+<img src="15-blk05-cpf-impedido-no-cadastro.png" alt="T-PUB-15 CPF Impedido no Cadastro" width="260">
+
+## Seção 01 · Boas-vindas, Cadastro e Login
+
+### T-PUB-16 · A07_ERR · Senha Não Confere (Exceção)
+
+**Requisitos:** RF-01 · **Histórias:** US-002 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2747-401)
+
+<img src="16-a07-err-senha-nao-confere-excecao.png" alt="T-PUB-16 Senha Não Confere (Exceção)" width="260">
+
+### T-PUB-17 · A08c · Conta de Cuidador Criada
+
+**Requisitos:** RF-01, RF-02 · **Histórias:** US-003 · [abrir no Figma](https://www.figma.com/design/wsRPSWLGJeuN1d69uD3qlr/Wagtail-%E2%80%94-Petsitter-Flow?node-id=2747-445)
+
+<img src="17-a08c-conta-de-cuidador-criada.png" alt="T-PUB-17 Conta de Cuidador Criada" width="260">

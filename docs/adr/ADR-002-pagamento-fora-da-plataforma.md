@@ -2,7 +2,7 @@
 
 Fábrica de Software I · Milestone 2 · Decisões
 
-**Status:** Aceita (slides da Milestone 2) · RF de pagamento aguardam retirada formal (P1)  
+**Status:** Em revisão: o protótipo da M3 desenha o pagamento pela plataforma (P1)  
 **Rastreabilidade:** RF-54 a RF-61, RNF-06, UC-09 a UC-11, P1
 
 ## Contexto
@@ -15,6 +15,6 @@ O pagamento é combinado direto no chat entre tutor e cuidador. O banco v5 não 
 
 ## Consequências
 
-* UC-09, UC-10 e UC-11 ficam sem especificação detalhada e marcados como fora do banco v5.
-* As telas de pagamento desenhadas na M2 (PT-04 em parte e PT-08) ficam como referência.
-* Os RF de pagamento precisam ser retirados ou marcados como fora do escopo com o cliente.
+* O protótipo da M3 (página ML3 - FLUXO, seções 06 a 08) voltou a desenhar o pagamento pela plataforma: cartão e Pix, valor retido até a conclusão, repasse, estorno, cobrança extra, disputa e histórico financeiro. Protótipo e banco discordam.
+* UC-09, UC-10 e UC-11 têm fluxo e telas no protótipo, mas nenhuma tabela no banco v5.
+* É preciso decidir com o cliente entre criar as tabelas de pagamento no banco ou retirar as telas e os RF de pagamento.

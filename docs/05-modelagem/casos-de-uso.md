@@ -50,7 +50,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A4: Campo obrigatório em branco:* |
 | 1. O sistema indica o campo pendente e mantém o que já foi preenchido (US-070). |
 
-**Telas:** [T-TUT-05](../04-prototipo/wireframes/tutor/05-meus-pets.png), [T-TUT-06](../04-prototipo/wireframes/tutor/06-cadastrar-pet.png), [T-TUT-07](../04-prototipo/wireframes/tutor/07-ficha-do-pet.png), [T-TUT-08](../04-prototipo/wireframes/tutor/08-declarar-obito.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg) · **Tabelas:** `pets`, `pet_temperaments`, `pet_allergies`, `pet_medications`, `species`, `service_pets`
+**Telas:** [T-TUT-23](../04-prototipo/wireframes/tutor/23-p01-meus-pets-lista.png), [T-TUT-24](../04-prototipo/wireframes/tutor/24-p02-detalhes-do-pet.png), [T-TUT-25](../04-prototipo/wireframes/tutor/25-p03-cadastrar-pet-passo-1-foto-e-nome.png), [T-TUT-26](../04-prototipo/wireframes/tutor/26-p04-cadastrar-pet-passo-2-idade-e-especie.png), [T-TUT-27](../04-prototipo/wireframes/tutor/27-p05-cadastrar-pet-passo-3-raca-e-porte.png), [T-TUT-28](../04-prototipo/wireframes/tutor/28-p06-cadastrar-pet-passo-4-temperamento.png), [T-TUT-29](../04-prototipo/wireframes/tutor/29-p07-cadastrar-pet-passo-5-alergias.png), [T-TUT-30](../04-prototipo/wireframes/tutor/30-p08-cadastrar-pet-passo-6-medicacoes.png), [T-TUT-31](../04-prototipo/wireframes/tutor/31-p09-cadastrar-pet-passo-7-revisao.png), [T-TUT-32](../04-prototipo/wireframes/tutor/32-p10-pet-cadastrado-com-sucesso.png), [T-TUT-33](../04-prototipo/wireframes/tutor/33-p11-editar-pet-passo-1.png), [T-TUT-34](../04-prototipo/wireframes/tutor/34-p11-rev-editar-pet-revisao.png), [T-TUT-35](../04-prototipo/wireframes/tutor/35-p12-pet-atualizado-com-sucesso.png), [T-TUT-36](../04-prototipo/wireframes/tutor/36-p12-chat-aviso-automatico-no-chat.png), [T-TUT-37](../04-prototipo/wireframes/tutor/37-p13-escolher-remover-ou-declarar-obito.png), [T-TUT-38](../04-prototipo/wireframes/tutor/38-p14-confirmar-remocao-de-cadastro.png), [T-TUT-39](../04-prototipo/wireframes/tutor/39-p15-pet-removido-da-lista.png), [T-TUT-40](../04-prototipo/wireframes/tutor/40-p16-declarar-obito-confirmacao.png), [T-TUT-41](../04-prototipo/wireframes/tutor/41-p17-memorial-do-pet-obito-declarado.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg) · **Tabelas:** `pets`, `pet_temperaments`, `pet_allergies`, `pet_medications`, `species`, `service_pets`
 
 ## UC-02 · Buscar cuidadores
 
@@ -74,7 +74,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A3: Favoritar:* |
 | 1. Tutor marca o cuidador como favorito (`favorite_caregivers`). |
 
-**Telas:** [T-TUT-02](../04-prototipo/wireframes/tutor/02-definir-periodo.png), [T-TUT-03](../04-prototipo/wireframes/tutor/03-cuidadores-por-perto.png), [T-TUT-04](../04-prototipo/wireframes/tutor/04-perfil-do-cuidador.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `caregiver_weekly_availability`, `caregiver_unavailability`, `search_alerts`, `user_addresses`, `caregiver_species`, `caregiver_sizes`, `caregiver_profiles`, `caregiver_services`, `caregiver_reviews`, `badge_requests`
+**Telas:** [T-TUT-44](../04-prototipo/wireframes/tutor/44-b01-periodo-da-busca.png), [T-TUT-45](../04-prototipo/wireframes/tutor/45-b02-localizacao-atual.png), [T-TUT-48](../04-prototipo/wireframes/tutor/48-b03-cuidadores-disponiveis.png), [T-TUT-49](../04-prototipo/wireframes/tutor/49-b03-selo-resultados-com-selo-certificado.png), [T-TUT-50](../04-prototipo/wireframes/tutor/50-b04-buscar-por-raio.png), [T-TUT-51](../04-prototipo/wireframes/tutor/51-b05-filtros-de-compatibilidade.png), [T-TUT-52](../04-prototipo/wireframes/tutor/52-b06-resultados-compativeis.png), [T-TUT-53](../04-prototipo/wireframes/tutor/53-b07-perfil-completo-priya-r.png), [T-TUT-54](../04-prototipo/wireframes/tutor/54-b07b-perfil-com-selo-marina-rocha.png), [T-TUT-56](../04-prototipo/wireframes/tutor/56-b09-todas-as-avaliacoes.png), [T-TUT-57](../04-prototipo/wireframes/tutor/57-b-empty-nenhum-cuidador-compativel.png), [T-TUT-58](../04-prototipo/wireframes/tutor/58-b-pick-pet-selecionar-pet-na-busca.png), [T-TUT-59](../04-prototipo/wireframes/tutor/59-map01-visualizar-localizacao-no-mapa.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `caregiver_weekly_availability`, `caregiver_unavailability`, `search_alerts`, `user_addresses`, `caregiver_species`, `caregiver_sizes`, `caregiver_profiles`, `caregiver_services`, `caregiver_reviews`, `badge_requests`
 
 ## UC-03 · Solicitar serviço via chat
 
@@ -102,7 +102,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | 1. O aparelho reenvia a mesma mensagem. |
 | 2. O índice único com `client_message_id` impede a duplicidade (RNF-04). |
 
-**Telas:** [T-TUT-09](../04-prototipo/wireframes/tutor/09-chat.png), [T-TUT-10](../04-prototipo/wireframes/tutor/10-montar-solicitacao.png), [T-TUT-11](../04-prototipo/wireframes/tutor/11-revisar-solicitacao.png), [T-TUT-12](../04-prototipo/wireframes/tutor/12-cancelar-pedido.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-solicitar-servico.svg](seq-solicitar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `service_types`, `services`, `conversations`, `messages`, `service_pets`, `compat_block_attempts`, `service_status_history`
+**Telas:** [T-CUI-06](../04-prototipo/wireframes/cuidador/06-c03-mensagens-conversas-cuidador.png), [T-CUI-07](../04-prototipo/wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png), [T-CUI-08](../04-prototipo/wireframes/cuidador/08-ch-c02-chat-tutor-banido-excecao.png), [T-CUI-52](../04-prototipo/wireframes/cuidador/52-sv21c-cuidador-cancelado-antes-da-execucao.png), [T-TUT-03](../04-prototipo/wireframes/tutor/03-t03-mensagens-conversas-tutor.png), [T-TUT-36](../04-prototipo/wireframes/tutor/36-p12-chat-aviso-automatico-no-chat.png), [T-TUT-42](../04-prototipo/wireframes/tutor/42-b00-escolher-tipo-de-servico.png), [T-TUT-43](../04-prototipo/wireframes/tutor/43-b00b-o-que-cada-servico-inclui.png), [T-TUT-60](../04-prototipo/wireframes/tutor/60-ch01-chat-com-marina-rocha.png), [T-TUT-61](../04-prototipo/wireframes/tutor/61-ch02-chat-durante-o-passeio.png), [T-TUT-62](../04-prototipo/wireframes/tutor/62-ch03-chat-conta-encerrada-somente-leitura.png), [T-TUT-63](../04-prototipo/wireframes/tutor/63-req01-solicitar-servico.png), [T-TUT-64](../04-prototipo/wireframes/tutor/64-req02-pet-incompativel.png), [T-TUT-65](../04-prototipo/wireframes/tutor/65-req02b-detalhe-da-restricao.png), [T-TUT-66](../04-prototipo/wireframes/tutor/66-req03-revisar-solicitacao.png), [T-TUT-67](../04-prototipo/wireframes/tutor/67-req04-solicitacao-enviada-no-chat.png), [T-TUT-68](../04-prototipo/wireframes/tutor/68-req-cancel-cancelar-solicitacao.png), [T-TUT-70](../04-prototipo/wireframes/tutor/70-req-edit-corrigir-solicitacao.png), [T-TUT-71](../04-prototipo/wireframes/tutor/71-sv01t-tutor-pedido-pendente.png), [T-TUT-73](../04-prototipo/wireframes/tutor/73-sv03t-tutor-pedido-cancelado.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-solicitar-servico.svg](seq-solicitar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `service_types`, `services`, `conversations`, `messages`, `service_pets`, `compat_block_attempts`, `service_status_history`
 
 ## UC-04 · Avaliar prestação de serviço
 
@@ -123,7 +123,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A2: Serviço já avaliado:* |
 | 1. O índice único em `caregiver_reviews (service_id)` impede uma segunda avaliação do mesmo serviço. |
 
-**Telas:** [T-TUT-04](../04-prototipo/wireframes/tutor/04-perfil-do-cuidador.png), [T-TUT-15](../04-prototipo/wireframes/tutor/15-avaliar-cuidador.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `caregiver_reviews`, `caregiver_review_tags`, `review_tags`
+**Telas:** [T-TUT-53](../04-prototipo/wireframes/tutor/53-b07-perfil-completo-priya-r.png), [T-TUT-56](../04-prototipo/wireframes/tutor/56-b09-todas-as-avaliacoes.png), [T-TUT-86](../04-prototipo/wireframes/tutor/86-sv15t-tutor-concluido-avaliar.png), [T-TUT-87](../04-prototipo/wireframes/tutor/87-av01-avaliar-o-cuidador.png), [T-TUT-88](../04-prototipo/wireframes/tutor/88-av02-avaliacao-enviada.png), [T-TUT-89](../04-prototipo/wireframes/tutor/89-sv16t-tutor-concluido-e-avaliado.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `caregiver_reviews`, `caregiver_review_tags`, `review_tags`
 
 ## UC-05 · Configurar perfil e agenda
 
@@ -148,7 +148,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A3: Editar ou remover configuração:* |
 | 1. Cuidador altera ou remove qualquer item a qualquer momento (RF-30). |
 
-**Telas:** [T-CUI-02](../04-prototipo/wireframes/cuidador/02-agenda-da-semana.png), [T-CUI-03](../04-prototipo/wireframes/cuidador/03-meus-precos.png), [T-CUI-04](../04-prototipo/wireframes/cuidador/04-especies-que-atendo.png), [T-CUI-05](../04-prototipo/wireframes/cuidador/05-filtros-de-aceite.png), [T-CUI-06](../04-prototipo/wireframes/cuidador/06-pausar-perfil.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg) · **Tabelas:** `caregiver_services`, `caregiver_weekly_availability`, `caregiver_profiles`, `caregiver_sizes`, `caregiver_species`, `caregiver_unavailability`, `species`
+**Telas:** [T-CUI-10](../04-prototipo/wireframes/cuidador/10-c04-meu-perfil-e-oferta-cuidador.png), [T-CUI-11](../04-prototipo/wireframes/cuidador/11-co01-meus-precos.png), [T-CUI-12](../04-prototipo/wireframes/cuidador/12-co02-agenda-semanal.png), [T-CUI-13](../04-prototipo/wireframes/cuidador/13-co03-granularidade-por-servico.png), [T-CUI-14](../04-prototipo/wireframes/cuidador/14-co03b-bloqueios-dentro-do-dia.png), [T-CUI-15](../04-prototipo/wireframes/cuidador/15-co04-especies-que-atendo.png), [T-CUI-16](../04-prototipo/wireframes/cuidador/16-co05-filtros-de-aceite.png), [T-CUI-18](../04-prototipo/wireframes/cuidador/18-co07-pausar-meu-perfil.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg) · **Tabelas:** `caregiver_services`, `caregiver_weekly_availability`, `caregiver_profiles`, `caregiver_sizes`, `caregiver_species`, `caregiver_unavailability`, `species`
 
 ## UC-06 · Gerenciar solicitações
 
@@ -171,7 +171,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A2: Prazo vencido:* |
 | 1. Sem resposta até `expires_at`, o serviço passa para `expired`. |
 
-**Telas:** [T-CUI-01](../04-prototipo/wireframes/cuidador/01-inicio-agenda-de-hoje.png), [T-CUI-07](../04-prototipo/wireframes/cuidador/07-pedido-recebido.png), [T-CUI-08](../04-prototipo/wireframes/cuidador/08-recusar-com-motivo.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `services`, `service_status_history`
+**Telas:** [T-CUI-01](../04-prototipo/wireframes/cuidador/01-c01-home-cuidador-agenda-de-hoje.png), [T-CUI-02](../04-prototipo/wireframes/cuidador/02-c02-minha-agenda-mes-completo.png), [T-CUI-03](../04-prototipo/wireframes/cuidador/03-c02b-escolher-mes-e-ano.png), [T-CUI-04](../04-prototipo/wireframes/cuidador/04-c02c-outro-mes-outubro.png), [T-CUI-05](../04-prototipo/wireframes/cuidador/05-c02d-dia-livre-sem-compromissos.png), [T-CUI-29](../04-prototipo/wireframes/cuidador/29-c02-pedidos-meus-servicos-e-ocorrencias-cuidador.png), [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv01c-cuidador-pedido-pendente.png), [T-CUI-32](../04-prototipo/wireframes/cuidador/32-req-recusar-recusar-com-motivo.png), [T-CUI-33](../04-prototipo/wireframes/cuidador/33-sv02c-cuidador-pedido-recusado.png), [T-CUI-39](../04-prototipo/wireframes/cuidador/39-sv13c-cuidador-em-andamento.png), [T-CUI-40](../04-prototipo/wireframes/cuidador/40-sv14c-cuidador-aguardando-tutor-concluir.png), [T-TUT-72](../04-prototipo/wireframes/tutor/72-sv02t-tutor-pedido-recusado.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `services`, `service_status_history`
 
 ## UC-07 · Avaliar tutor e pet
 
@@ -192,7 +192,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A2: Tutor com avaliações baixas:* |
 | 1. A reputação do tutor fica visível para outros cuidadores, sem bloqueio automático (RN11). |
 
-**Telas:** [T-CUI-09](../04-prototipo/wireframes/cuidador/09-avaliar-tutor-e-pet.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `tutor_reviews`, `pet_reviews`, `tutor_review_tags`, `review_tags`, `service_pet_reports`
+**Telas:** [T-CUI-41](../04-prototipo/wireframes/cuidador/41-ret01-enviar-retorno-sobre-o-rex.png), [T-CUI-43](../04-prototipo/wireframes/cuidador/43-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png), [T-CUI-44](../04-prototipo/wireframes/cuidador/44-av04-avaliar-o-pet-passo-2-de-2-rf-44-45.png), [T-CUI-45](../04-prototipo/wireframes/cuidador/45-av05-avaliacoes-enviadas-cuidador.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg) · **Tabelas:** `tutor_reviews`, `pet_reviews`, `tutor_review_tags`, `review_tags`, `service_pet_reports`
 
 ## UC-08 · Assinar termos de responsabilidade
 
@@ -214,7 +214,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A2: Aceite duplicado:* |
 | 1. O índice único `service_term_acceptances (service_id, party)` impede um segundo aceite da mesma parte. |
 
-**Telas:** [T-TUT-13](../04-prototipo/wireframes/tutor/13-ler-termos.png), [T-TUT-14](../04-prototipo/wireframes/tutor/14-servico-confirmado.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `service_term_acceptances`, `terms_versions`, `terms_sections`, `services`, `user_addresses`, `address_access_logs`, `messages`, `users`
+**Telas:** [T-CUI-34](../04-prototipo/wireframes/cuidador/34-sv05c-cuidador-aceita-falta-seu-aceite.png), [T-CUI-35](../04-prototipo/wireframes/cuidador/35-sv06c-cuidador-termos-leitura-incompleta.png), [T-CUI-36](../04-prototipo/wireframes/cuidador/36-sv07c-cuidador-termos-aceitos-consulta.png), [T-CUI-37](../04-prototipo/wireframes/cuidador/37-sv08c-cuidador-confirmado-pag-pendente.png), [T-TUT-100](../04-prototipo/wireframes/tutor/100-share-res-resumo-compartilhavel.png), [T-TUT-102](../04-prototipo/wireframes/tutor/102-term-full-texto-completo-dos-termos-aceitos.png), [T-TUT-109](../04-prototipo/wireframes/tutor/109-sec-addr01-perfil-tutor-endereco-oculto.png), [T-TUT-110](../04-prototipo/wireframes/tutor/110-sec-addr-exc-excecao-endereco-oculto.png), [T-TUT-111](../04-prototipo/wireframes/tutor/111-sec-addr02-endereco-liberado-log.png), [T-TUT-14](../04-prototipo/wireframes/tutor/14-t-acessos-quem-acessou-meu-endereco.png), [T-TUT-74](../04-prototipo/wireframes/tutor/74-sv04t-tutor-aceita-falta-seu-aceite.png), [T-TUT-75](../04-prototipo/wireframes/tutor/75-sv06t-tutor-termos-leitura-incompleta.png), [T-TUT-76](../04-prototipo/wireframes/tutor/76-term-ok-termos-lidos-ate-o-fim.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv07t-tutor-termos-aceitos-consulta.png), [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv08t-tutor-confirmado-aguarda-pagamento.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `service_term_acceptances`, `terms_versions`, `terms_sections`, `services`, `user_addresses`, `address_access_logs`, `messages`, `users`
 
 ## UC-09 · Cadastrar forma de pagamento
 
@@ -222,7 +222,18 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 |:---|
 | *Atores:* Tutor |
 | *Requisitos:* RF-54 |
-| *Situação:* Sem especificação detalhada: o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). Nos slides da Milestone 2 o pagamento passou a ser combinado direto no chat, fora da plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)). As telas planejadas estão nos fluxos PT-04 e PT-08 do Figma. |
+| *Situação:* O protótipo da M3 desenha este caso de uso, mas o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). A decisão entre criar as tabelas ou retirar o pagamento está na [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão. |
+| *Pré-condições:* Tutor autenticado. |
+| *Pós-condições:* Forma de pagamento salva, com só a bandeira e os últimos dígitos visíveis. |
+| *FLUXO PRINCIPAL:* |
+| 1. Tutor abre "Meus dados de pagamento" em Minha conta (tela T_PAG_SAVED). |
+| 2. Cadastra um cartão (tela T_PAG_ADD) (RF-54). |
+| 3. O sistema mostra só a bandeira e os últimos dígitos; o número completo não fica salvo (RNF-06). |
+| *FLUXOS ALTERNATIVOS / EXCEÇÕES:* |
+| *A1: Trocar a forma padrão:* |
+| 1. Tutor escolhe outra forma de pagamento como padrão (US-032). |
+
+**Telas:** [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-pag-saved-meus-dados-de-pagamento.png), [T-TUT-13](../04-prototipo/wireframes/tutor/13-t-pag-add-cadastrar-forma-de-pagamento.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pagamento.svg](casos-de-uso-pagamento.svg) · **Tabelas:** —
 
 ## UC-10 · Pagar serviço confirmado
 
@@ -230,7 +241,25 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 |:---|
 | *Atores:* Tutor |
 | *Requisitos:* RF-34, RF-55, RF-57, RF-58, RF-59, RF-60 |
-| *Situação:* Sem especificação detalhada: o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). Nos slides da Milestone 2 o pagamento passou a ser combinado direto no chat, fora da plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)). As telas planejadas estão nos fluxos PT-04 e PT-08 do Figma. |
+| *Situação:* O protótipo da M3 desenha este caso de uso, mas o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). A decisão entre criar as tabelas ou retirar o pagamento está na [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão. |
+| *Pré-condições:* Serviço confirmado, aguardando pagamento (tela SV08t). |
+| *Pós-condições:* Serviço pago, com o valor retido até a conclusão. |
+| *FLUXO PRINCIPAL:* |
+| 1. Tutor abre o pagamento do serviço e confere o total, com a taxa de busca e entrega quando houver (telas PAY01, SV09t) (RF-34, RF-55). |
+| 2. Paga com o cartão salvo ou com Pix (telas PAY01, PAY_PIX). |
+| 3. O sistema confirma o pagamento e retém o valor até a conclusão (tela SV12t). |
+| 4. O comprovante fica disponível no detalhe do serviço, em PDF (telas SV24t, COMP_PDF) (RF-57). |
+| *FLUXOS ALTERNATIVOS / EXCEÇÕES:* |
+| *A1: Pagamento recusado:* |
+| 1. O sistema avisa e mantém o serviço aguardando pagamento (tela SV11t). |
+| *A2: Serviço cancelado:* |
+| 1. O valor é estornado e o tutor acompanha até o dinheiro voltar (telas SV21t, SV22t) (RF-58). |
+| *A3: Cobrança extra:* |
+| 1. O cuidador registra um valor extra por dano; o tutor aceita ou recusa com motivo, e a recusa vira disputa (telas SV18t, COB02, SV20t) (RF-59). |
+| *A4: Histórico:* |
+| 1. Tutor consulta e exporta o histórico financeiro (RF-60). |
+
+**Telas:** [T-CUI-26](../04-prototipo/wireframes/cuidador/26-fin01-historico-financeiro.png), [T-CUI-27](../04-prototipo/wireframes/cuidador/27-fin02-exportar-periodo.png), [T-CUI-28](../04-prototipo/wireframes/cuidador/28-fin03-arquivo-exportado.png), [T-CUI-38](../04-prototipo/wireframes/cuidador/38-sv12c-cuidador-pago-valor-garantido.png), [T-CUI-48](../04-prototipo/wireframes/cuidador/48-cob01-registrar-cobranca-extra.png), [T-CUI-49](../04-prototipo/wireframes/cuidador/49-sv18c-cuidador-cobranca-extra-enviada.png), [T-CUI-50](../04-prototipo/wireframes/cuidador/50-sv19c-cuidador-cobranca-aceita.png), [T-CUI-51](../04-prototipo/wireframes/cuidador/51-sv20c-cuidador-cobranca-recusada-disputa.png), [T-CUI-53](../04-prototipo/wireframes/cuidador/53-sv22c-cuidador-cancelado-e-estornado.png), [T-CUI-54](../04-prototipo/wireframes/cuidador/54-sv24c-cuidador-detalhe-do-repasse.png), [T-TUT-101](../04-prototipo/wireframes/tutor/101-pay-pix-pagamento-via-pix.png), [T-TUT-113](../04-prototipo/wireframes/tutor/113-blk02-encaminhamento-e-reembolso.png), [T-TUT-79](../04-prototipo/wireframes/tutor/79-sv09t-tutor-nova-taxa-busca-entrega.png), [T-TUT-80](../04-prototipo/wireframes/tutor/80-sv10t-tutor-sem-busca-e-entrega.png), [T-TUT-81](../04-prototipo/wireframes/tutor/81-pay01-pagamento-do-servico.png), [T-TUT-82](../04-prototipo/wireframes/tutor/82-sv11t-tutor-pagamento-recusado.png), [T-TUT-83](../04-prototipo/wireframes/tutor/83-sv12t-tutor-pago-em-retencao.png), [T-TUT-91](../04-prototipo/wireframes/tutor/91-sv18t-tutor-cobranca-extra-decidir.png), [T-TUT-92](../04-prototipo/wireframes/tutor/92-sv19t-tutor-cobranca-extra-aceita.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-cob02-recusar-cobranca-com-motivo.png), [T-TUT-94](../04-prototipo/wireframes/tutor/94-sv20t-tutor-cobranca-recusada-disputa.png), [T-TUT-95](../04-prototipo/wireframes/tutor/95-sv21t-tutor-cancelado-estorno-em-andamento.png), [T-TUT-96](../04-prototipo/wireframes/tutor/96-sv22t-tutor-estornado.png), [T-TUT-97](../04-prototipo/wireframes/tutor/97-sv24t-tutor-comprovante-pago.png), [T-TUT-98](../04-prototipo/wireframes/tutor/98-sv26t-tutor-comprovante-estornado.png), [T-TUT-99](../04-prototipo/wireframes/tutor/99-comp-pdf-comprovante-gerado-pdf.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pagamento.svg](casos-de-uso-pagamento.svg) · **Tabelas:** `caregiver_profiles`, `services`
 
 ## UC-11 · Liquidar e repassar ao cuidador
 
@@ -238,7 +267,21 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 |:---|
 | *Atores:* Cuidador |
 | *Requisitos:* RF-56, RF-61 |
-| *Situação:* Sem especificação detalhada: o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). Nos slides da Milestone 2 o pagamento passou a ser combinado direto no chat, fora da plataforma ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)). As telas planejadas estão nos fluxos PT-04 e PT-08 do Figma. |
+| *Situação:* O protótipo da M3 desenha este caso de uso, mas o banco v5 não tem tabelas de pagamento, repasse, estorno nem cobrança extra (pendência P1). A decisão entre criar as tabelas ou retirar o pagamento está na [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md), em revisão. |
+| *Pré-condições:* Serviço concluído pelos dois lados. |
+| *Pós-condições:* Valor repassado ao cuidador. |
+| *FLUXO PRINCIPAL:* |
+| 1. Cuidador cadastra os dados de recebimento (tela CO06) (RF-61). |
+| 2. Ao concluir o serviço, o sistema solicita o repasse (tela SV15c) (RF-56). |
+| 3. O repasse é concluído e o cuidador vê o detalhe do valor e dos descontos (telas SV16c, SV24c) (US-059). |
+| 4. Cuidador consulta e exporta o histórico financeiro (telas FIN01 a FIN03) (RF-60). |
+| *FLUXOS ALTERNATIVOS / EXCEÇÕES:* |
+| *A1: Disputa aberta:* |
+| 1. O repasse fica suspenso até a decisão da equipe (tela SV17c). |
+| *A2: Cancelamento antes da execução:* |
+| 1. O serviço é cancelado e o valor estornado ao tutor (telas SV21c, SV22c). |
+
+**Telas:** [T-CUI-17](../04-prototipo/wireframes/cuidador/17-co06-dados-de-recebimento.png), [T-CUI-42](../04-prototipo/wireframes/cuidador/42-sv15c-cuidador-concluido-repasse-solicitado.png), [T-CUI-46](../04-prototipo/wireframes/cuidador/46-sv16c-cuidador-repasse-concluido.png), [T-CUI-47](../04-prototipo/wireframes/cuidador/47-sv17c-cuidador-repasse-suspenso-disputa.png), [T-CUI-54](../04-prototipo/wireframes/cuidador/54-sv24c-cuidador-detalhe-do-repasse.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pagamento.svg](casos-de-uso-pagamento.svg) · **Tabelas:** —
 
 ## UC-12 · Criar conta e acessar
 
@@ -271,7 +314,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | 1. Usuário sai da conta ou de todos os aparelhos (RF-05, US-010). |
 | 2. O sistema revoga a sessão ou todas as sessões (`revoked_at`). |
 
-**Telas:** [T-PUB-01](../04-prototipo/wireframes/pub/01-boas-vindas.png), [T-PUB-02](../04-prototipo/wireframes/pub/02-escolha-do-perfil.png), [T-PUB-03](../04-prototipo/wireframes/pub/03-criar-conta-dados.png), [T-PUB-04](../04-prototipo/wireframes/pub/04-criar-conta-cpf.png), [T-PUB-05](../04-prototipo/wireframes/pub/05-tipo-de-conta.png), [T-PUB-06](../04-prototipo/wireframes/pub/06-conta-criada.png), [T-PUB-07](../04-prototipo/wireframes/pub/07-entrar.png), [T-PUB-08](../04-prototipo/wireframes/pub/08-esqueci-a-senha.png), [T-PUB-09](../04-prototipo/wireframes/pub/09-nova-senha.png), [T-PUB-10](../04-prototipo/wireframes/pub/10-cpf-impedido.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg), [seq-criar-conta.svg](seq-criar-conta.svg) · **Tabelas:** `users`, `user_term_acceptances`, `user_roles`, `user_sessions`, `verification_codes`, `banned_cpfs`, `banned_cpf_attempts`
+**Telas:** [T-CUI-19](../04-prototipo/wireframes/cuidador/19-c-sair-confirmar-saida-cuidador.png), [T-PUB-01](../04-prototipo/wireframes/pub/01-a01-boas-vindas-1-de-3.png), [T-PUB-02](../04-prototipo/wireframes/pub/02-a02-o-que-faz-o-tutor-2-de-3.png), [T-PUB-03](../04-prototipo/wireframes/pub/03-a03-o-que-faz-o-cuidador-3-de-3.png), [T-PUB-04](../04-prototipo/wireframes/pub/04-a04-escolha-do-perfil.png), [T-PUB-05](../04-prototipo/wireframes/pub/05-a05-cadastro-passo-1-dados.png), [T-PUB-06](../04-prototipo/wireframes/pub/06-a06-cadastro-passo-2-cpf.png), [T-PUB-07](../04-prototipo/wireframes/pub/07-a07-cadastro-passo-3-senha.png), [T-PUB-08](../04-prototipo/wireframes/pub/08-a08-conta-criada-com-sucesso.png), [T-PUB-09](../04-prototipo/wireframes/pub/09-a09-login-entrar.png), [T-PUB-10](../04-prototipo/wireframes/pub/10-a10-esqueci-a-senha.png), [T-PUB-11](../04-prototipo/wireframes/pub/11-a11-link-de-redefinicao-enviado.png), [T-PUB-12](../04-prototipo/wireframes/pub/12-a12-definir-nova-senha.png), [T-PUB-13](../04-prototipo/wireframes/pub/13-a13-senha-redefinida.png), [T-PUB-14](../04-prototipo/wireframes/pub/14-a06-err-cpf-invalido-excecao.png), [T-PUB-15](../04-prototipo/wireframes/pub/15-blk05-cpf-impedido-no-cadastro.png), [T-PUB-16](../04-prototipo/wireframes/pub/16-a07-err-senha-nao-confere-excecao.png), [T-PUB-17](../04-prototipo/wireframes/pub/17-a08c-conta-de-cuidador-criada.png), [T-TUT-17](../04-prototipo/wireframes/tutor/17-t-dev1-aparelhos-conectados.png), [T-TUT-18](../04-prototipo/wireframes/tutor/18-t-dev2-confirmar-encerrar-sessoes.png), [T-TUT-19](../04-prototipo/wireframes/tutor/19-t-sair-confirmar-saida-da-conta.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg), [seq-criar-conta.svg](seq-criar-conta.svg) · **Tabelas:** `users`, `user_term_acceptances`, `user_roles`, `user_sessions`, `verification_codes`, `banned_cpfs`, `banned_cpf_attempts`
 
 ## UC-13 · Gerenciar a própria conta
 
@@ -296,7 +339,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | 1. Usuário confirma a exclusão e vê o que perde (RF-12, US-113). |
 | 2. O sistema registra o pedido em `data_deletion_requests` com prazo (`due_at`) e anota o que precisa ser retido por obrigação legal (`retained_note`). |
 
-**Telas:** — · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg) · **Tabelas:** `users`, `user_roles`, `verification_codes`, `data_deletion_requests`, `user_addresses`
+**Telas:** [T-TUT-04](../04-prototipo/wireframes/tutor/04-t-conta-minha-conta-e-privacidade-tutor.png), [T-TUT-08](../04-prototipo/wireframes/tutor/08-t-foto-foto-de-perfil-avatar.png), [T-TUT-09](../04-prototipo/wireframes/tutor/09-t-dados1-meus-dados-pessoais.png), [T-TUT-10](../04-prototipo/wireframes/tutor/10-t-dados2-dados-atualizados.png), [T-TUT-11](../04-prototipo/wireframes/tutor/11-t-end-editar-endereco-de-referencia.png), [T-TUT-15](../04-prototipo/wireframes/tutor/15-t-senha1-trocar-senha-verificar-e-mail.png), [T-TUT-16](../04-prototipo/wireframes/tutor/16-t-senha2-senha-alterada-com-sucesso.png), [T-TUT-20](../04-prototipo/wireframes/tutor/20-t-excl1-confirmar-exclusao-de-conta.png), [T-TUT-21](../04-prototipo/wireframes/tutor/21-t-excl2-conta-excluida-com-sucesso.png), [T-TUT-22](../04-prototipo/wireframes/tutor/22-t-dados-edit-editar-meus-dados.png), [T-TUT-46](../04-prototipo/wireframes/tutor/46-b02b-escolher-endereco-de-referencia.png), [T-TUT-62](../04-prototipo/wireframes/tutor/62-ch03-chat-conta-encerrada-somente-leitura.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg) · **Tabelas:** `users`, `user_roles`, `verification_codes`, `data_deletion_requests`, `user_addresses`
 
 ## UC-14 · Pedir selo de profissional
 
@@ -315,7 +358,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A1: Pedido recusado:* |
 | 1. O sistema mostra o resumo da decisão (`decision_summary`) e o cuidador pode enviar novo comprovante. |
 
-**Telas:** — · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg) · **Tabelas:** `badge_requests`
+**Telas:** [T-CUI-20](../04-prototipo/wireframes/cuidador/20-selo01-solicitar-selo-sem-anexo.png), [T-CUI-21](../04-prototipo/wireframes/cuidador/21-selo02-solicitar-selo-com-anexo.png), [T-CUI-22](../04-prototipo/wireframes/cuidador/22-selo03-solicitacao-enviada.png), [T-CUI-23](../04-prototipo/wireframes/cuidador/23-selo04-acompanhar-analise-do-selo.png), [T-CUI-24](../04-prototipo/wireframes/cuidador/24-selo05-selo-aprovado.png), [T-CUI-25](../04-prototipo/wireframes/cuidador/25-selo06-selo-nao-aprovado.png), [T-CUI-30](../04-prototipo/wireframes/cuidador/30-selo-motivo-motivo-detalhado-da-recusa.png), [T-TUT-49](../04-prototipo/wireframes/tutor/49-b03-selo-resultados-com-selo-certificado.png), [T-TUT-54](../04-prototipo/wireframes/tutor/54-b07b-perfil-com-selo-marina-rocha.png), [T-TUT-55](../04-prototipo/wireframes/tutor/55-b08-explicacao-do-selo-profissional.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg) · **Tabelas:** `badge_requests`
 
 ## UC-15 · Acompanhar serviços e notificações
 
@@ -333,7 +376,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A1: Desligar notificação essencial:* |
 | 1. O trigger `trg_guard_essential_notifications_*` recusa a preferência (US-097). |
 
-**Telas:** [T-TUT-01](../04-prototipo/wireframes/tutor/01-inicio-do-tutor.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg) · **Tabelas:** `pets`, `services`, `notifications`, `notification_types`, `notification_preferences`, `push_devices`
+**Telas:** [T-CUI-09](../04-prototipo/wireframes/cuidador/09-c-notif-notificacoes-do-cuidador.png), [T-TUT-01](../04-prototipo/wireframes/tutor/01-t01-inicio-tutor.png), [T-TUT-02](../04-prototipo/wireframes/tutor/02-t02-agenda-meus-pedidos-tutor.png), [T-TUT-05](../04-prototipo/wireframes/tutor/05-t-notif-central-de-notificacoes-tutor.png), [T-TUT-06](../04-prototipo/wireframes/tutor/06-t-notif-pref-preferencias-de-notificacao.png), [T-TUT-07](../04-prototipo/wireframes/tutor/07-t-notif-ess-aviso-essencial.png), [T-TUT-71](../04-prototipo/wireframes/tutor/71-sv01t-tutor-pedido-pendente.png), [T-TUT-84](../04-prototipo/wireframes/tutor/84-sv13t-tutor-em-andamento.png), [T-TUT-85](../04-prototipo/wireframes/tutor/85-sv14t-tutor-confirmar-conclusao.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg) · **Tabelas:** `pets`, `services`, `notifications`, `notification_types`, `notification_preferences`, `push_devices`
 
 ## UC-16 · Denunciar ou bloquear usuário
 
@@ -353,7 +396,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | 1. Usuário bloqueia o outro (`user_blocks`). |
 | 2. Os dois deixam de se ver na busca e no chat. |
 
-**Telas:** [T-TUT-16](../04-prototipo/wireframes/tutor/16-denunciar-usuario.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-denuncia.svg](ativ-denuncia.svg) · **Tabelas:** `reports`, `report_evidence`, `user_blocks`
+**Telas:** [T-TUT-105](../04-prototipo/wireframes/tutor/105-sec01-acoes-da-conversa.png), [T-TUT-106](../04-prototipo/wireframes/tutor/106-sec02-motivo-da-denuncia.png), [T-TUT-107](../04-prototipo/wireframes/tutor/107-sec03-anexar-evidencias.png), [T-TUT-108](../04-prototipo/wireframes/tutor/108-sec04-denuncia-enviada-protocolo.png), [T-TUT-117](../04-prototipo/wireframes/tutor/117-sec-blk-confirmar-bloqueio-de-usuario.png), [T-TUT-118](../04-prototipo/wireframes/tutor/118-sec-list-minhas-denuncias.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-denuncia.svg](ativ-denuncia.svg) · **Tabelas:** `reports`, `report_evidence`, `user_blocks`
 
 ## UC-17 · Moderar denúncias, selos e disputas
 
@@ -376,4 +419,4 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | *A3: Liberar bloqueio:* |
 | 1. A equipe registra a liberação com o motivo (`lifted_at`, `lift_reason`). |
 
-**Telas:** [T-PUB-10](../04-prototipo/wireframes/pub/10-cpf-impedido.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-denuncia.svg](ativ-denuncia.svg) · **Tabelas:** `account_blocks`, `banned_cpfs`, `reports`
+**Telas:** [T-CUI-08](../04-prototipo/wireframes/cuidador/08-ch-c02-chat-tutor-banido-excecao.png), [T-PUB-15](../04-prototipo/wireframes/pub/15-blk05-cpf-impedido-no-cadastro.png), [T-TUT-112](../04-prototipo/wireframes/tutor/112-blk01-aviso-cuidador-bloqueado.png), [T-TUT-113](../04-prototipo/wireframes/tutor/113-blk02-encaminhamento-e-reembolso.png), [T-TUT-114](../04-prototipo/wireframes/tutor/114-blk03-conta-bloqueada.png), [T-TUT-115](../04-prototipo/wireframes/tutor/115-blk04-mensagem-bloqueada.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg), [ativ-denuncia.svg](ativ-denuncia.svg) · **Tabelas:** `account_blocks`, `banned_cpfs`, `reports`

@@ -40,13 +40,16 @@ RNS = [
 
 PENDENCIAS = [
     ("P1", "Pagamento pela plataforma", "RF-54 a RF-61, RNF-06, UC-09 a UC-11",
-     "Não há tabelas de pagamento, repasse, estorno, cobrança extra nem dados de recebimento. Nos slides da Milestone 2 o pagamento foi definido como combinado direto no chat, fora da plataforma.",
-     "Retirar os RF de pagamento ou marcá-los como fora do escopo, com o cliente."),
+     "Não há tabelas de pagamento, repasse, estorno, cobrança extra nem dados de recebimento. Nos slides da Milestone 2 o pagamento foi definido como combinado direto no chat, "
+     "mas o protótipo da M3 (página ML3 - FLUXO, seções 06 a 08) desenha o pagamento pela plataforma, com valor retido até a conclusão, repasse, estorno, cobrança extra e disputa.",
+     "Decidir com o cliente: criar as tabelas de pagamento no banco ou retirar as telas e os RF de pagamento (ADR-002 em revisão)."),
     ("P2", "Contas separadas para tutor e cuidador", "RN07, RF-02, US-004",
-     "Uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF.",
-     "Validar com o cliente a troca de papel na mesma conta (ADR-001) e reescrever a RN07."),
+     "Uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF. "
+     "O protótipo da M3 segue a RN07: a tela A04 diz que cada perfil é uma conta separada.",
+     "Alinhar banco e protótipo: ou o banco aceita uma conta por papel, ou a RN07 e o protótipo passam a usar a troca de papel na mesma conta (ADR-001)."),
     ("P3", "Taxa de busca e entrega", "RF-34, US-029",
-     "`caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` existem, mas não há coluna de taxa. O valor fica só em `total_amount_cents`.",
+     "`caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` existem, mas não há coluna de taxa. O valor fica só em `total_amount_cents`. "
+     "O protótipo mostra a taxa como valor próprio no resumo do serviço (telas SV09t e SV12t).",
      "Criar a coluna da taxa ou registrar que ela entra no valor total."),
     ("P4", "Política de cancelamento", "RF-39, US-048, US-049",
      "Guarda quem cancelou, quando e o motivo, mas não há tabela de política (prazos e percentuais).",

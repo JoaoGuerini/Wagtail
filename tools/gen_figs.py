@@ -373,7 +373,7 @@ def rastreabilidade_requisitos():
     LW, CW, RH, X0, Y0 = 250, 30, 15, 30, 120
     NX = X0 + LW + CW * len(UCs) + 10
     svg.text(X0, 32, "Rastreabilidade · requisitos funcionais × casos de uso", 15, bold=True)
-    svg.text(X0, 52, "Célula marcada: o caso de uso realiza o requisito. À direita: histórias, telas exportadas (T-*) e tabelas do banco v5.", 11, color="#555555")
+    svg.text(X0, 52, "Célula marcada: o caso de uso realiza o requisito. À direita: histórias, telas da ML3 (T-*) e tabelas do banco v5.", 11, color="#555555")
     for j, u in enumerate(UCs):
         if u in w.PAYMENT_UCS:
             svg.rect(X0 + LW + j * CW, Y0 - 50, CW, 50 + RH * len(RF), fill="#F0F0F0", stroke="none")
@@ -411,54 +411,58 @@ PURPLE, PURPLE_F, GREEN, GREEN_F, GRAY, GRAY_F = "#6a4ce2", "#EFEAFD", "#008a17"
 
 
 def site_map():
-    TEL = {t[0]: t for t in w.TELAS}
-    grupos = [
-        ("Público", GRAY, GRAY_F, [("Entrada", ["T-PUB-01", "T-PUB-02"]), ("Cadastro", ["T-PUB-03", "T-PUB-04", "T-PUB-05", "T-PUB-06", "T-PUB-10"]), ("Acesso", ["T-PUB-07", "T-PUB-08", "T-PUB-09"])]),
-        ("Tutor", PURPLE, PURPLE_F, [("Início", ["T-TUT-01"]), ("Busca", ["T-TUT-02", "T-TUT-03", "T-TUT-04"]), ("Meus pets", ["T-TUT-05", "T-TUT-06", "T-TUT-07", "T-TUT-08"]),
-                                    ("Chat e solicitação", ["T-TUT-09", "T-TUT-10", "T-TUT-11", "T-TUT-12"]), ("Termos e confirmação", ["T-TUT-13", "T-TUT-14"]), ("Pós-serviço", ["T-TUT-15", "T-TUT-16"])]),
-        ("Cuidador", GREEN, GREEN_F, [("Início", ["T-CUI-01"]), ("Agenda", ["T-CUI-02"]), ("Perfil de oferta", ["T-CUI-03", "T-CUI-04", "T-CUI-05", "T-CUI-06"]),
-                                      ("Pedidos", ["T-CUI-07", "T-CUI-08"]), ("Pós-serviço", ["T-CUI-09"])]),
-    ]
+    from astah import tw as _tw
     svg = Svg()
-    svg.text(30, 32, "Wagtail · site map (telas exportadas do fluxo padrão)", 15, bold=True)
-    svg.text(30, 52, "Roxo: papel de tutor · verde: papel de cuidador · cinza: área pública. Entre parênteses, os requisitos de cada tela.", 11, color="#555555")
-    XR, XA, XS, XT, RH = 40, 200, 380, 590, 26
+    svg.text(30, 32, "Wagtail · site map (página ML3 - FLUXO do Figma)", 15, bold=True)
+    svg.text(30, 52, "Roxo: tutor · verde: cuidador · cinza: área pública. Cada caixa lista os códigos das telas da seção no Figma.", 11, color="#555555")
+    cores = {"pub": ("Público", GRAY, GRAY_F), "tutor": ("Tutor", PURPLE, PURPLE_F), "cuidador": ("Cuidador", GREEN, GREEN_F)}
+    secs = {s[0]: s for s in w.SECOES}
+    XR, XA, XS, XT, WT = 40, 200, 380, 600, 560
     y = 90
-    root_y = None
-    area_boxes = []
-    for area, st, fi, secs in grupos:
-        a_top = y
-        sec_boxes = []
-        for sec, ts in secs:
-            s_top = y
-            tb = []
-            for t in ts:
-                label = f"{t}  {TEL[t][2]}  ({', '.join(TEL[t][3])})"
-                w_ = tw(label, 11) + 20
-                svg.rect(XT, y, w_, 20, fill=fi, stroke=st, rx=4)
-                svg.text(XT + 10, y + 14, label, 11)
-                tb.append(y + 10)
-                y += RH
-            sy = (s_top + y - RH + 20) / 2
-            bw = 150
-            svg.rect(XS, sy - 13, bw, 26, fill="#FFFFFF", stroke=st, rx=6)
-            svg.text(XS + bw / 2, sy + 4, sec, 11, anchor="middle", bold=True)
-            for ty in tb:
-                svg.poly([(XS + bw, sy), (XS + bw + 25, sy), (XS + bw + 25, ty), (XT, ty)], stroke="#999999")
-            sec_boxes.append(sy)
-            y += 8
-        ay = (sec_boxes[0] + sec_boxes[-1]) / 2
-        svg.rect(XA, ay - 16, 130, 32, fill=fi, stroke=st, rx=8, sw=1.5)
-        svg.text(XA + 65, ay + 5, area, 12, anchor="middle", bold=True)
-        for sy in sec_boxes:
+    area_y = []
+    for p, (nome, st, fi) in cores.items():
+        ts = [t for t in w.TELAS if t[0].startswith({"pub": "T-PUB", "tutor": "T-TUT", "cuidador": "T-CUI"}[p])]
+        ordem = []
+        for t in ts:
+            if t[7] not in ordem:
+                ordem.append(t[7])
+        sec_y = []
+        for num in ordem:
+            codes = [t[6] for t in ts if t[7] == num]
+            lines, cur = [], ""
+            for c in codes:
+                nxt = (cur + " · " + c) if cur else c
+                if _tw(nxt, 10) > WT - 20:
+                    lines.append(cur); cur = c
+                else:
+                    cur = nxt
+            lines.append(cur)
+            h = 12 + 14 * len(lines)
+            svg.rect(XT, y, WT, h, fill=fi, stroke=st, rx=4)
+            for i, l in enumerate(lines):
+                svg.text(XT + 10, y + 17 + i * 14, l, 10)
+            cy = y + h / 2
+            label = f"{num} · {secs[num][1]}"
+            label = label if len(label) <= 30 else label[:29] + "…"
+            svg.rect(XS, cy - 16, 200, 32, fill="#FFFFFF", stroke=st, rx=6)
+            svg.text(XS + 100, cy - 2, label, 10, anchor="middle", bold=True)
+            svg.text(XS + 100, cy + 11, f"{len(codes)} telas", 10, anchor="middle", color="#555555")
+            svg.line(XS + 200, cy, XT, cy, color="#999999")
+            sec_y.append(cy)
+            y += h + 12
+        ay = (sec_y[0] + sec_y[-1]) / 2
+        svg.rect(XA, ay - 18, 130, 36, fill=fi, stroke=st, rx=8, sw=1.5)
+        svg.text(XA + 65, ay - 1, nome, 12, anchor="middle", bold=True)
+        svg.text(XA + 65, ay + 13, f"{len(ts)} telas", 10, anchor="middle", color="#555555")
+        for sy in sec_y:
             svg.poly([(XA + 130, ay), (XA + 150, ay), (XA + 150, sy), (XS, sy)], stroke="#999999")
-        area_boxes.append(ay)
-        y += 18
-    ry = (area_boxes[0] + area_boxes[-1]) / 2
+        area_y.append(ay)
+        y += 20
+    ry = (area_y[0] + area_y[-1]) / 2
     svg.rect(XR - 10, ry - 22, 140, 44, fill="#FFFFFF", stroke=STROKE, rx=8, sw=1.5)
     svg.text(XR + 60, ry - 3, "Wagtail", 12, anchor="middle", bold=True)
-    svg.text(XR + 60, ry + 12, "boas-vindas (T-PUB-01)", 10, anchor="middle")
-    for ay in area_boxes:
+    svg.text(XR + 60, ry + 12, "boas-vindas (A01)", 10, anchor="middle")
+    for ay in area_y:
         svg.poly([(XR + 130, ry), (XR + 145, ry), (XR + 145, ay), (XA, ay)], stroke="#999999")
     save("04-prototipo/site-map.svg", svg)
 
@@ -501,12 +505,12 @@ def ifml_tutor():
     svg = Svg()
     svg.text(30, 32, "IFML · Tutor solicita serviço (UC-02, UC-03)", 15, bold=True)
     W = 220
-    c1 = ifml_container(svg, 40, 70, W, "T-TUT-02 Definir período", [("Form", "Pet, serviço e período")], fill=PURPLE_F, stroke=PURPLE)
-    c2 = ifml_container(svg, 340, 70, W, "T-TUT-03 Cuidadores por perto", [("List", "Cuidadores compatíveis"), ("Details", "Distância, preço, nota, selo")], fill=PURPLE_F, stroke=PURPLE)
-    c3 = ifml_container(svg, 640, 70, W, "T-TUT-04 Perfil do cuidador", [("Details", "Perfil e restrições de aceite"), ("List", "Avaliações com comentários")], fill=PURPLE_F, stroke=PURPLE)
-    c4 = ifml_container(svg, 640, 300, W, "T-TUT-09 Chat", [("List", "Mensagens da conversa"), ("Form", "Nova mensagem")], fill=PURPLE_F, stroke=PURPLE)
-    c5 = ifml_container(svg, 340, 300, W, "T-TUT-10 Montar solicitação", [("Form", "Tipo, período, pets, quem leva")], fill=PURPLE_F, stroke=PURPLE)
-    c6 = ifml_container(svg, 40, 300, W, "T-TUT-11 Revisar antes de enviar", [("Details", "Resumo e valor")], fill=PURPLE_F, stroke=PURPLE)
+    c1 = ifml_container(svg, 40, 70, W, f"{w.TELA_DO_CODIGO['B01'][0]} B01 Período", [("Form", "Pet, serviço e período")], fill=PURPLE_F, stroke=PURPLE)
+    c2 = ifml_container(svg, 340, 70, W, f"{w.TELA_DO_CODIGO['B06'][0]} B06 Resultados", [("List", "Cuidadores compatíveis"), ("Details", "Distância, preço, nota, selo")], fill=PURPLE_F, stroke=PURPLE)
+    c3 = ifml_container(svg, 640, 70, W, f"{w.TELA_DO_CODIGO['B07'][0]} B07 Perfil", [("Details", "Perfil e restrições de aceite"), ("List", "Avaliações com comentários")], fill=PURPLE_F, stroke=PURPLE)
+    c4 = ifml_container(svg, 640, 300, W, f"{w.TELA_DO_CODIGO['CH01'][0]} CH01 Chat", [("List", "Mensagens da conversa"), ("Form", "Nova mensagem")], fill=PURPLE_F, stroke=PURPLE)
+    c5 = ifml_container(svg, 340, 300, W, f"{w.TELA_DO_CODIGO['REQ01'][0]} REQ01 Solicitar", [("Form", "Tipo, período, pets, quem leva")], fill=PURPLE_F, stroke=PURPLE)
+    c6 = ifml_container(svg, 40, 300, W, f"{w.TELA_DO_CODIGO['REQ03'][0]} REQ03 Revisar", [("Details", "Resumo e valor")], fill=PURPLE_F, stroke=PURPLE)
     a1 = ifml_action(svg, 300, 500, "Verificar compatibilidade (RN04)")
     a2 = ifml_action(svg, 600, 595, "Criar solicitação (pending)")
     e1 = ifml_event(svg, c1[0] + W, c1[1] + 50, "Buscar")
@@ -524,11 +528,11 @@ def ifml_tutor():
     svg.arrow([(a1[0], a1[1] + 17), (c6[0] + W / 2, a1[1] + 17), (c6[0] + W / 2, c6[1] + c6[3])], "open")
     svg.text(a1[0] - 70, a1[1] + 12, "[compatível]", 10)
     svg.arrow([(a1[0] + a1[2] / 2, a1[1] + a1[3]), (a1[0] + a1[2] / 2, a1[1] + a1[3] + 30), (c5[0] + W - 20, a1[1] + a1[3] + 30), (c5[0] + W - 20, c5[1] + c5[3])], "open")
-    svg.text(a1[0] + a1[2] / 2 + 6, a1[1] + a1[3] + 24, "[incompatível: mostra o motivo e registra a tentativa]", 10)
+    svg.text(a1[0] + a1[2] / 2 + 6, a1[1] + a1[3] + 24, "[incompatível: REQ02 mostra o motivo e registra a tentativa]", 10)
     e6 = ifml_event(svg, c6[0] + 30, c6[1] + c6[3], "Enviar", side="left")
     svg.arrow([(e6[0] + 6, e6[1] + 12), (e6[0] + 6, a2[1] + 17), (a2[0], a2[1] + 17)], "open")
     svg.arrow([(a2[0] + a2[2], a2[1] + 17), (c4[0] + W / 2, a2[1] + 17), (c4[0] + W / 2, c4[1] + c4[3])], "open")
-    svg.text(c4[0] + W / 2 + 6, a2[1] + 12, "cartão da solicitação no chat", 10)
+    svg.text(c4[0] + W / 2 + 6, a2[1] + 12, "cartão no chat (REQ04)", 10)
     svg.grow(c4[0] + W / 2 + 160, 0)
     legend(svg, 40, 670)
     save("04-prototipo/ifml/ifml-tutor-solicitar-servico.svg", svg)
@@ -538,10 +542,10 @@ def ifml_cuidador():
     svg = Svg()
     svg.text(30, 32, "IFML · Cuidador responde ao pedido (UC-06)", 15, bold=True)
     W = 230
-    c1 = ifml_container(svg, 40, 80, W, "T-CUI-01 Início · agenda de hoje", [("List", "Serviços do dia"), ("List", "Pedidos pendentes")], fill=GREEN_F, stroke=GREEN)
-    c2 = ifml_container(svg, 360, 80, W, "T-CUI-07 Pedido recebido", [("Details", "Pets, período e valor"), ("Details", "Compatibilidade do pet")], fill=GREEN_F, stroke=GREEN)
-    c3 = ifml_container(svg, 360, 330, W, "T-CUI-08 Recusar com motivo", [("Form", "Motivo da recusa")], fill=GREEN_F, stroke=GREEN)
-    c4 = ifml_container(svg, 840, 80, W, "Ler e aceitar os termos", [("Details", "Termo de serviço vigente"), ("Form", "Aceite")], fill=GREEN_F, stroke=GREEN)
+    c1 = ifml_container(svg, 40, 80, W, f"{w.TELA_DO_CODIGO['C01'][0]} C01 Agenda de hoje", [("List", "Serviços do dia"), ("List", "Pedidos pendentes")], fill=GREEN_F, stroke=GREEN)
+    c2 = ifml_container(svg, 360, 80, W, f"{w.TELA_DO_CODIGO['SV01c'][0]} SV01c Pedido pendente", [("Details", "Pets, período e valor"), ("Details", "Compatibilidade do pet")], fill=GREEN_F, stroke=GREEN)
+    c3 = ifml_container(svg, 360, 330, W, f"{w.TELA_DO_CODIGO['REQ_RECUSAR'][0]} REQ_RECUSAR Recusar", [("Form", "Motivo da recusa")], fill=GREEN_F, stroke=GREEN)
+    c4 = ifml_container(svg, 840, 80, W, f"{w.TELA_DO_CODIGO['SV05c'][0]} SV05c Aceitar termos", [("Details", "Termo de serviço vigente"), ("Form", "Aceite")], fill=GREEN_F, stroke=GREEN)
     a1 = ifml_action(svg, 715, 130, "Aceitar pedido")
     a2 = ifml_action(svg, 155, 400, "Recusar pedido")
     e1 = ifml_event(svg, c1[0] + W, c1[1] + 90, "Abrir pedido")
@@ -557,7 +561,7 @@ def ifml_cuidador():
     e4 = ifml_event(svg, c3[0], c3[1] + 50, "Confirmar", side="left")
     svg.arrow([(e4[0], e4[1] + 6), (a2[0] + a2[2], e4[1] + 6)], "open")
     svg.arrow([(a2[0] + a2[2] / 2, a2[1]), (a2[0] + a2[2] / 2, c1[1] + c1[3])], "open")
-    svg.text(a2[0] + a2[2] / 2 + 6, a2[1] - 20, "refused · notifica o tutor", 10)
+    svg.text(a2[0] + a2[2] / 2 + 6, a2[1] - 20, "refused · notifica o tutor (SV02c)", 10)
     legend(svg, 40, 500)
     save("04-prototipo/ifml/ifml-cuidador-responder-pedido.svg", svg)
 
@@ -636,7 +640,7 @@ def modelo_conceitual():
 def malha():
     svg = Svg()
     svg.text(30, 32, "Malha de rastreabilidade · atores → casos de uso → áreas do banco e diagramas", 15, bold=True)
-    svg.text(30, 52, "Cada caso de uso mostra quantos requisitos, histórias e telas exportadas ele cobre. Linhas tracejadas: casos de uso de pagamento (fora do banco v5).", 11, color="#555555")
+    svg.text(30, 52, "Cada caso de uso mostra quantos requisitos, histórias e telas ele cobre. Linhas tracejadas: casos de uso de pagamento (fora do banco v5).", 11, color="#555555")
     XA, XU, XB, XD = 40, 300, 760, 1100
     Y0, UH = 90, 46
     ucs = w.UCS

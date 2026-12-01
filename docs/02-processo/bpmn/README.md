@@ -15,4 +15,4 @@ Como tutores de Vilhena encontram alguém para cuidar do pet hoje, sem o Wagtail
 | Conversa no privado | Telefone pessoal exposto; nada fica registrado | Chat interno (RF-35, US-040) |
 | Saber se aceita o animal | Descoberto só na conversa | Filtros de aceite e compatibilidade (RF-22, RF-27, RN04) |
 | Combinar verbalmente | Sem termo de responsabilidade em caso de incidente | Termo aceito pelos dois lados (RF-40, RN02) |
-| Pagar | Combinado à parte | Continua fora da plataforma (P1, ADR-002) |
+| Pagar | Combinado à parte, sem garantia | Pagamento pela plataforma com valor retido até a conclusão, no protótipo (RF-55); sem tabelas no banco v5 (P1) |

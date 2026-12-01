@@ -1,164 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="969" height="1157" viewBox="0 0 969 1157">
-<rect width="969" height="1157" fill="#FFFFFF"/>
-<text x="30.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · site map (telas exportadas do fluxo padrão)</text>
-<text x="30.0" y="52.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#555555" style="">Roxo: papel de tutor · verde: papel de cuidador · cinza: área pública. Entre parênteses, os requisitos de cada tela.</text>
-<rect x="590.0" y="90.0" width="201.5" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-01  Boas-vindas  (RF-06)</text>
-<rect x="590.0" y="116.0" width="322.5" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-02  Escolha do perfil no onboarding  (RF-06)</text>
-<rect x="380.0" y="100.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
-<text x="455.0" y="117.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Entrada</text>
-<polyline points="530.0,113.0 555.0,113.0 555.0,100.0 590.0,100.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,113.0 555.0,113.0 555.0,126.0 590.0,126.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="150.0" width="310.4" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="164.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-03  Criar conta · passo 1 (dados)  (RF-01)</text>
-<rect x="590.0" y="176.0" width="298.3" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-04  Criar conta · passo 2 (CPF)  (RF-07)</text>
-<rect x="590.0" y="202.0" width="280.2" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-05  Escolha do tipo de conta  (RF-02)</text>
-<rect x="590.0" y="228.0" width="207.6" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-06  Conta criada  (RF-01)</text>
-<rect x="590.0" y="254.0" width="322.5" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-10  CPF impedido no cadastro  (RF-07, RF-52)</text>
-<rect x="380.0" y="199.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
-<text x="455.0" y="216.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Cadastro</text>
-<polyline points="530.0,212.0 555.0,212.0 555.0,160.0 590.0,160.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,212.0 555.0,212.0 555.0,186.0 590.0,186.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,212.0 555.0,212.0 555.0,212.0 590.0,212.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,212.0 555.0,212.0 555.0,238.0 590.0,238.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,212.0 555.0,212.0 555.0,264.0 590.0,264.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="288.0" width="310.4" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="302.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-07  Entrar por telefone ou e-mail  (RF-03)</text>
-<rect x="590.0" y="314.0" width="225.7" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-08  Esqueci a senha  (RF-04)</text>
-<rect x="590.0" y="340.0" width="243.9" height="20.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
-<text x="600.0" y="354.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-PUB-09  Definir nova senha  (RF-04)</text>
-<rect x="380.0" y="311.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
-<text x="455.0" y="328.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Acesso</text>
-<polyline points="530.0,324.0 555.0,324.0 555.0,298.0 590.0,298.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,324.0 555.0,324.0 555.0,324.0 590.0,324.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,324.0 555.0,324.0 555.0,350.0 590.0,350.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="200.0" y="202.5" width="130.0" height="32.0" rx="8" fill="#F2F2F2" stroke="#666666" stroke-width="1.5"/>
-<text x="265.0" y="223.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Público</text>
-<polyline points="330.0,218.5 350.0,218.5 350.0,113.0 380.0,113.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,218.5 350.0,218.5 350.0,212.0 380.0,212.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,218.5 350.0,218.5 350.0,324.0 380.0,324.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="392.0" width="225.7" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-01  Início do tutor  (RF-48)</text>
-<rect x="380.0" y="389.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="406.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Início</text>
-<polyline points="530.0,402.0 555.0,402.0 555.0,402.0 590.0,402.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="426.0" width="292.2" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-02  Definir o período da busca  (RF-20)</text>
-<rect x="590.0" y="452.0" width="298.3" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="466.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-03  Cuidadores por perto  (RF-21, RF-23)</text>
-<rect x="590.0" y="478.0" width="340.7" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-04  Perfil completo do cuidador  (RF-24, RF-46)</text>
-<rect x="380.0" y="449.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="466.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Busca</text>
-<polyline points="530.0,462.0 555.0,462.0 555.0,436.0 590.0,436.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,462.0 555.0,462.0 555.0,462.0 590.0,462.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,462.0 555.0,462.0 555.0,488.0 590.0,488.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="512.0" width="358.8" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="526.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-05  Meus pets (sem pet cadastrado)  (RF-15, RF-14)</text>
-<rect x="590.0" y="538.0" width="358.8" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="552.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-06  Cadastrar pet · passo 1 (foto e nome)  (RF-14)</text>
-<rect x="590.0" y="564.0" width="207.6" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="578.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-07  Ficha do pet  (RF-16)</text>
-<rect x="590.0" y="590.0" width="286.2" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-08  Declarar óbito (memorial)  (RF-19)</text>
-<rect x="380.0" y="548.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="565.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Meus pets</text>
-<polyline points="530.0,561.0 555.0,561.0 555.0,522.0 590.0,522.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,561.0 555.0,561.0 555.0,548.0 590.0,548.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,561.0 555.0,561.0 555.0,574.0 590.0,574.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,561.0 555.0,561.0 555.0,600.0 590.0,600.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="624.0" width="256.0" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-09  Chat com a cuidadora  (RF-35)</text>
-<rect x="590.0" y="650.0" width="298.3" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="664.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-10  Montar a solicitação  (RF-36, RF-33)</text>
-<rect x="590.0" y="676.0" width="274.1" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="690.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-11  Revisar antes de enviar  (RF-36)</text>
-<rect x="590.0" y="702.0" width="280.2" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="716.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-12  Cancelar pedido pendente  (RF-39)</text>
-<rect x="380.0" y="660.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="677.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Chat e solicitação</text>
-<polyline points="530.0,673.0 555.0,673.0 555.0,634.0 590.0,634.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,673.0 555.0,673.0 555.0,660.0 590.0,660.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,673.0 555.0,673.0 555.0,686.0 590.0,686.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,673.0 555.0,673.0 555.0,712.0 590.0,712.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="736.0" width="274.1" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="750.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-13  Ler e aceitar os termos  (RF-40)</text>
-<rect x="590.0" y="762.0" width="243.9" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="776.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-14  Serviço confirmado  (RF-42)</text>
-<rect x="380.0" y="746.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="763.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Termos e confirmação</text>
-<polyline points="530.0,759.0 555.0,759.0 555.0,746.0 590.0,746.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,759.0 555.0,759.0 555.0,772.0 590.0,772.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="796.0" width="249.9" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="810.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-15  Avaliar a cuidadora  (RF-43)</text>
-<rect x="590.0" y="822.0" width="292.2" height="20.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
-<text x="600.0" y="836.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-TUT-16  Denunciar usuário · motivo  (RF-51)</text>
-<rect x="380.0" y="806.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
-<text x="455.0" y="823.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Pós-serviço</text>
-<polyline points="530.0,819.0 555.0,819.0 555.0,806.0 590.0,806.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,819.0 555.0,819.0 555.0,832.0 590.0,832.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="200.0" y="594.5" width="130.0" height="32.0" rx="8" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
-<text x="265.0" y="615.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Tutor</text>
-<polyline points="330.0,610.5 350.0,610.5 350.0,402.0 380.0,402.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,610.5 350.0,610.5 350.0,462.0 380.0,462.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,610.5 350.0,610.5 350.0,561.0 380.0,561.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,610.5 350.0,610.5 350.0,673.0 380.0,673.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,610.5 350.0,610.5 350.0,759.0 380.0,759.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,610.5 350.0,610.5 350.0,819.0 380.0,819.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="874.0" width="346.7" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="888.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-01  Início do cuidador · agenda de hoje  (RF-49)</text>
-<rect x="380.0" y="871.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
-<text x="455.0" y="888.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Início</text>
-<polyline points="530.0,884.0 555.0,884.0 555.0,884.0 590.0,884.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="908.0" width="231.8" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="922.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-02  Agenda da semana  (RF-26)</text>
-<rect x="380.0" y="905.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
-<text x="455.0" y="922.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Agenda</text>
-<polyline points="530.0,918.0 555.0,918.0 555.0,918.0 590.0,918.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="942.0" width="201.5" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="956.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-03  Meus preços  (RF-25)</text>
-<rect x="590.0" y="968.0" width="249.9" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="982.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-04  Espécies que atendo  (RF-31)</text>
-<rect x="590.0" y="994.0" width="237.8" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="1008.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-05  Filtros de aceite  (RF-27)</text>
-<rect x="590.0" y="1020.0" width="225.7" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="1034.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-06  Pausar o perfil  (RF-30)</text>
-<rect x="380.0" y="978.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
-<text x="455.0" y="995.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Perfil de oferta</text>
-<polyline points="530.0,991.0 555.0,991.0 555.0,952.0 590.0,952.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,991.0 555.0,991.0 555.0,978.0 590.0,978.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,991.0 555.0,991.0 555.0,1004.0 590.0,1004.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,991.0 555.0,991.0 555.0,1030.0 590.0,1030.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="1054.0" width="225.7" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="1068.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-07  Pedido recebido  (RF-37)</text>
-<rect x="590.0" y="1080.0" width="243.9" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="1094.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-08  Recusar com motivo  (RF-37)</text>
-<rect x="380.0" y="1064.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
-<text x="455.0" y="1081.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Pedidos</text>
-<polyline points="530.0,1077.0 555.0,1077.0 555.0,1064.0 590.0,1064.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="530.0,1077.0 555.0,1077.0 555.0,1090.0 590.0,1090.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="590.0" y="1114.0" width="292.2" height="20.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
-<text x="600.0" y="1128.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">T-CUI-09  Avaliar tutor e pet  (RF-44, RF-45)</text>
-<rect x="380.0" y="1111.0" width="150.0" height="26.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
-<text x="455.0" y="1128.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">Pós-serviço</text>
-<polyline points="530.0,1124.0 555.0,1124.0 555.0,1124.0 590.0,1124.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="200.0" y="988.0" width="130.0" height="32.0" rx="8" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
-<text x="265.0" y="1009.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Cuidador</text>
-<polyline points="330.0,1004.0 350.0,1004.0 350.0,884.0 380.0,884.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,1004.0 350.0,1004.0 350.0,918.0 380.0,918.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,1004.0 350.0,1004.0 350.0,991.0 380.0,991.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,1004.0 350.0,1004.0 350.0,1077.0 380.0,1077.0" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="330.0,1004.0 350.0,1004.0 350.0,1124.0 380.0,1124.0" fill="none" stroke="#999999" stroke-width="1"/>
-<rect x="30.0" y="589.2" width="140.0" height="44.0" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
-<text x="100.0" y="608.2" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Wagtail</text>
-<text x="100.0" y="623.2" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">boas-vindas (T-PUB-01)</text>
-<polyline points="170.0,611.2 185.0,611.2 185.0,218.5 200.0,218.5" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="170.0,611.2 185.0,611.2 185.0,610.5 200.0,610.5" fill="none" stroke="#999999" stroke-width="1"/>
-<polyline points="170.0,611.2 185.0,611.2 185.0,1004.0 200.0,1004.0" fill="none" stroke="#999999" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="713" viewBox="0 0 1180 713">
+<rect width="1180" height="713" fill="#FFFFFF"/>
+<text x="30.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · site map (página ML3 - FLUXO do Figma)</text>
+<text x="30.0" y="52.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#555555" style="">Roxo: tutor · verde: cuidador · cinza: área pública. Cada caixa lista os códigos das telas da seção no Figma.</text>
+<rect x="600.0" y="90.0" width="560.0" height="40.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
+<text x="610.0" y="107.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">A01 · A02 · A03 · A04 · A05 · A06 · A07 · A08 · A09 · A10 · A11 · A12 · A13 · A06_ERR · A07_ERR</text>
+<text x="610.0" y="121.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">A08c</text>
+<rect x="380.0" y="94.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+<text x="480.0" y="108.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">01 · Boas-vindas, Cadastro e …</text>
+<text x="480.0" y="121.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">16 telas</text>
+<line x1="580.0" y1="110.0" x2="600.0" y2="110.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="142.0" width="560.0" height="26.0" rx="4" fill="#F2F2F2" stroke="#666666" stroke-width="1"/>
+<text x="610.0" y="159.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">BLK05</text>
+<rect x="380.0" y="139.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#666666" stroke-width="1"/>
+<text x="480.0" y="153.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">09 · Segurança, Denúncia, Blo…</text>
+<text x="480.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">1 telas</text>
+<line x1="580.0" y1="155.0" x2="600.0" y2="155.0" stroke="#999999" stroke-width="1"/>
+<rect x="200.0" y="114.5" width="130.0" height="36.0" rx="8" fill="#F2F2F2" stroke="#666666" stroke-width="1.5"/>
+<text x="265.0" y="131.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Público</text>
+<text x="265.0" y="145.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">17 telas</text>
+<polyline points="330.0,132.5 350.0,132.5 350.0,110.0 380.0,110.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,132.5 350.0,132.5 350.0,155.0 380.0,155.0" fill="none" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="200.0" width="560.0" height="54.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="217.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">T01 · T02 · T03 · T_CONTA · T_NOTIF · T_NOTIF_PREF · T_NOTIF_ESS · T_FOTO · T_DADOS1 · T_DADOS2</text>
+<text x="610.0" y="231.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">T_END · T_PAG_SAVED · T_PAG_ADD · T_ACESSOS · T_SENHA1 · T_SENHA2 · T_DEV1 · T_DEV2 · T_SAIR</text>
+<text x="610.0" y="245.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">T_EXCL1 · T_EXCL2 · T_DADOS_EDIT</text>
+<rect x="380.0" y="211.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="225.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">02 · Hubs do Tutor, Conta, No…</text>
+<text x="480.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">22 telas</text>
+<line x1="580.0" y1="227.0" x2="600.0" y2="227.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="266.0" width="560.0" height="40.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">P01 · P02 · P03 · P04 · P05 · P06 · P07 · P08 · P09 · P10 · P11 · P11_REV · P12 · P12_CHAT · P13</text>
+<text x="610.0" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">P14 · P15 · P16 · P17</text>
+<rect x="380.0" y="270.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="284.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">03 · Meus Pets — Cadastro, Ed…</text>
+<text x="480.0" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">19 telas</text>
+<line x1="580.0" y1="286.0" x2="600.0" y2="286.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="318.0" width="560.0" height="40.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="335.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">B00 · B00b · B01 · B02 · B02b · B02c · B03 · B03_SELO · B04 · B05 · B06 · B07 · B07b · B08 · B09</text>
+<text x="610.0" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">B_EMPTY · B_PICK_PET · MAP01</text>
+<rect x="380.0" y="322.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">04 · Busca, Localização, Filt…</text>
+<text x="480.0" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">18 telas</text>
+<line x1="580.0" y1="338.0" x2="600.0" y2="338.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="370.0" width="560.0" height="26.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="387.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">CH01 · CH02 · CH03 · REQ01 · REQ02 · REQ02b · REQ03 · REQ04 · REQ_CANCEL · CH_OFFLINE · REQ_EDIT</text>
+<rect x="380.0" y="367.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="381.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">05 · Chat Interno e Solicitaç…</text>
+<text x="480.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">11 telas</text>
+<line x1="580.0" y1="383.0" x2="600.0" y2="383.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="408.0" width="560.0" height="54.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="425.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">SV01t · SV02t · SV03t · SV04t · SV06t · TERM_OK · SV07t · SV08t · SV09t · SV10t · PAY01 · SV11t</text>
+<text x="610.0" y="439.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">SV12t · SV13t · SV14t · SV15t · AV01 · AV02 · SV16t · SV17t · SV18t · SV19t · COB02 · SV20t</text>
+<text x="610.0" y="453.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">SV21t · SV22t · SV24t · SV26t · COMP_PDF · SHARE_RES · PAY_PIX · TERM_FULL · DISP01 · DISP02</text>
+<rect x="380.0" y="419.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="433.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">06 · Ciclo de Vida do Serviço…</text>
+<text x="480.0" y="446.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">34 telas</text>
+<line x1="580.0" y1="435.0" x2="600.0" y2="435.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="474.0" width="560.0" height="40.0" rx="4" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1"/>
+<text x="610.0" y="491.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">SEC01 · SEC02 · SEC03 · SEC04 · SEC_ADDR01 · SEC_ADDR_EXC · SEC_ADDR02 · BLK01 · BLK02 · BLK03</text>
+<text x="610.0" y="505.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">BLK04 · SUP01 · SEC_BLK · SEC_LIST</text>
+<rect x="380.0" y="478.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#6a4ce2" stroke-width="1"/>
+<text x="480.0" y="492.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">09 · Segurança, Denúncia, Blo…</text>
+<text x="480.0" y="505.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">14 telas</text>
+<line x1="580.0" y1="494.0" x2="600.0" y2="494.0" stroke="#999999" stroke-width="1"/>
+<rect x="200.0" y="342.5" width="130.0" height="36.0" rx="8" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="265.0" y="359.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Tutor</text>
+<text x="265.0" y="373.5" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">118 telas</text>
+<polyline points="330.0,360.5 350.0,360.5 350.0,227.0 380.0,227.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,360.5 350.0,360.5 350.0,286.0 380.0,286.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,360.5 350.0,360.5 350.0,338.0 380.0,338.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,360.5 350.0,360.5 350.0,383.0 380.0,383.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,360.5 350.0,360.5 350.0,435.0 380.0,435.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,360.5 350.0,360.5 350.0,494.0 380.0,494.0" fill="none" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="546.0" width="560.0" height="54.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
+<text x="610.0" y="563.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">C01 · C02 · C02b · C02c · C02d · C03 · CH_C01 · CH_C02 · C_NOTIF · C04 · CO01 · CO02 · CO03</text>
+<text x="610.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">CO03b · CO04 · CO05 · CO06 · CO07 · C_SAIR · SELO01 · SELO02 · SELO03 · SELO04 · SELO05 · SELO06</text>
+<text x="610.0" y="591.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">FIN01 · FIN02 · FIN03 · C02_PEDIDOS · SELO_MOTIVO</text>
+<rect x="380.0" y="557.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
+<text x="480.0" y="571.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">08 · Hubs do Cuidador, Agenda…</text>
+<text x="480.0" y="584.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">30 telas</text>
+<line x1="580.0" y1="573.0" x2="600.0" y2="573.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="612.0" width="560.0" height="40.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
+<text x="610.0" y="629.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">SV01c · SV02c · SV05c · SV06c · SV07c · SV08c · SV12c · SV13c · SV14c · RET01 · SV15c · AV03</text>
+<text x="610.0" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">AV04 · AV05 · SV16c · SV17c · COB01 · SV18c · SV19c · SV20c · SV21c · SV22c · SV24c · DISP03</text>
+<rect x="380.0" y="616.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
+<text x="480.0" y="630.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">07 · Ciclo de Vida do Serviço…</text>
+<text x="480.0" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">24 telas</text>
+<line x1="580.0" y1="632.0" x2="600.0" y2="632.0" stroke="#999999" stroke-width="1"/>
+<rect x="600.0" y="664.0" width="560.0" height="26.0" rx="4" fill="#E6F4E8" stroke="#008a17" stroke-width="1"/>
+<text x="610.0" y="681.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">REQ_RECUSAR</text>
+<rect x="380.0" y="661.0" width="200.0" height="32.0" rx="6" fill="#FFFFFF" stroke="#008a17" stroke-width="1"/>
+<text x="480.0" y="675.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="font-weight:bold">05 · Chat Interno e Solicitaç…</text>
+<text x="480.0" y="688.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">1 telas</text>
+<line x1="580.0" y1="677.0" x2="600.0" y2="677.0" stroke="#999999" stroke-width="1"/>
+<rect x="200.0" y="607.0" width="130.0" height="36.0" rx="8" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
+<text x="265.0" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Cuidador</text>
+<text x="265.0" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#555555" style="">55 telas</text>
+<polyline points="330.0,625.0 350.0,625.0 350.0,573.0 380.0,573.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,625.0 350.0,625.0 350.0,632.0 380.0,632.0" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="330.0,625.0 350.0,625.0 350.0,677.0 380.0,677.0" fill="none" stroke="#999999" stroke-width="1"/>
+<rect x="30.0" y="356.8" width="140.0" height="44.0" rx="8" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="100.0" y="375.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Wagtail</text>
+<text x="100.0" y="390.8" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">boas-vindas (A01)</text>
+<polyline points="170.0,378.8 185.0,378.8 185.0,132.5 200.0,132.5" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="170.0,378.8 185.0,378.8 185.0,360.5 200.0,360.5" fill="none" stroke="#999999" stroke-width="1"/>
+<polyline points="170.0,378.8 185.0,378.8 185.0,625.0 200.0,625.0" fill="none" stroke="#999999" stroke-width="1"/>
 </svg>
