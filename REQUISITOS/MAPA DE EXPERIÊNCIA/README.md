@@ -1,7 +1,11 @@
-## Mapa de experiência
+# Mapa de Experiência — Wagtail (Petsitter de Bairro)
 
-O mapa reúne cliente e proprietário em quatro momentos: publicação e busca, reserva e pagamento, estadia e pós-estadia. Ele mostra o que cada perfil faz e sente em cada momento, onde estão as dores e quais são as oportunidades de melhoria.
+O mapa de experiência reúne **Tutor** e **Cuidador** em cinco momentos do ciclo de vida do serviço no **Wagtail** (sem intermediação financeira no aplicativo):
 
-![Mapa de experiência](img/mapa-experiencia.png)
-
-O momento mais crítico é a reserva e o pagamento, em que os dois perfis têm experiência negativa. Para o cliente, pesam o contrato longo e os valores divergentes entre as telas. Para o proprietário, pesa a falta de tela para acompanhar as reservas. As oportunidades de maior impacto são o resumo do contrato, o pagamento dividido e uma lista de reservas com filtros.
+| Fase | Ações do Tutor | Ações do Cuidador | Pontos de Atenção | Oportunidades / Soluções no Wagtail |
+|:---|:---|:---|:---|:---|
+| **1. Cadastro e Preparação** | Cria conta com CPF, endereço de referência e ficha do pet (saúde e temperamento) em 7 passos. | Cria conta com CPF, define preços, agenda semanal, filtros de aceite e solicita selo profissional. | Cadastro longo e receio com privacidade de CPF/endereço. | Progresso em passos claros, criptografia LGPD (`cpf_encrypted`, `user_addresses`) e endereço oculto até confirmação. |
+| **2. Descoberta e Busca** | Escolhe serviço, período, localização/raio e compara cuidadores compatíveis. | Aparece automaticamente nas buscas compatíveis com selo, nota e distância aproximada. | GPS negado ou ausência de cuidador no raio. | Fallback para endereço de referência (`RNF-03`), ampliação de raio e alertas em `search_alerts`. |
+| **3. Chat e Solicitação** | Conversa no chat interno e envia pedido formal com snapshot do pet. | Recebe notificação do pedido e decide aceitar ou recusar com motivo. | Pet incompatível com restrições do cuidador ou dados desatualizados. | Bloqueio preventivo explicando cada restrição (`RF-38`, `compat_block_attempts`) e aviso automático no chat se a ficha mudar. |
+| **4. Termos e Execução** | Lê e aceita termos de responsabilidade; combina pagamento direto no chat; acompanha o serviço. | Lê e aceita termos; consulta endereço (com log LGPD); recebe o pet e envia retorno estruturado (`RF-47`). | Leitura apressada dos termos e exposição indevida de endereço. | Exigência de leitura até o fim (`read_completed_at`), registro imutável (`service_term_acceptances`) e auditoria em `address_access_logs`. |
+| **5. Conclusão e Avaliação** | Confirma conclusão e avalia o cuidador com nota e marcadores (`RF-43`). | Marca conclusão e avalia tutor e pet em 2 passos (`RF-44`, `RF-45`). | Falta de feedback para futuros atendimentos ou conflitos graves. | Avaliação mútua com tags validadas por trigger, denúncia com protocolo/evidências (`RF-51`) e bloqueio/banimento por CPF (`RF-52`). |

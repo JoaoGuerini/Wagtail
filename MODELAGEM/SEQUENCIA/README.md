@@ -1,79 +1,85 @@
-# Diagramas de sequência
+# Diagramas de Sequência — Wagtail (Petsitter de Bairro)
 
-Milestone 2 · Modelagem UML (Engenharia de Software, Fábrica de Software I)
+Fábrica de Software I · Modelagem Comportamental · Interações cronológicas alinhadas ao protótipo `ML3 - FLUXO - SD` e ao banco [petssiter.sql](../../arquivos/petssiter.sql) (sem fluxo de pagamentos no aplicativo).
 
-Seis diagramas de sequência cobrem os cenários principais do Hospedagem Familiar. Cada um mostra como os objetos do sistema conversam para realizar um caso de uso: o ator, a tela, os objetos de domínio e os serviços externos, com os caminhos alternativos e de erro.
+## 1. Solicitar Serviço via Chat, Aceitar Termos e Concluir
 
-## Cenários e diagramas
+Fluxo completo entre Tutor, Cuidador, Aplicação Wagtail e Banco de Dados (`petssiter`), contemplando verificação de compatibilidade, aceite mútuo imutável dos termos, liberação auditada de endereço e pagamento combinado externamente no chat.
 
-| Cenário | UC | RF | US | Diagrama |
-|---|---|---|---|---|
-| Autenticar e recuperar senha | UC-03, UC-04 | RF02, RF03 | a definir | [seq-autenticar.svg](seq-autenticar.svg) |
-| Pesquisar hospedagem | UC-12 | RF10 | a definir | [seq-pesquisar-hospedagem.svg](seq-pesquisar-hospedagem.svg) |
-| Solicitar reserva com cupom e pagamento | UC-13, UC-14, UC-15 | RF11, RF12, RF13 | a definir | [seq-solicitar-reserva.svg](seq-solicitar-reserva.svg) |
-| Cancelar reserva | UC-16 | sem RF (D1) | a definir | [seq-cancelar-reserva.svg](seq-cancelar-reserva.svg) |
-| Cadastrar, definir preços e publicar hospedagem | UC-06, UC-07, UC-08 | RF05, RF06, RF07 | a definir | [seq-cadastrar-publicar-hospedagem.svg](seq-cadastrar-publicar-hospedagem.svg) |
-| Avaliar hospedagem | UC-17 | RF14 | a definir | [seq-avaliar-hospedagem.svg](seq-avaliar-hospedagem.svg) |
+```mermaid
+sequenceDiagram
+    actor Tutor
+    actor Cuidador
+    participant App as App Wagtail
+    participant DB as Banco petssiter
 
-A coluna US fica "a definir" porque os IDs das histórias de usuário ainda não foram mapeados nos casos de uso. Quando existirem, cada linha recebe os IDs US-xxx dos UC correspondentes.
+    Tutor->>App: Envia mensagem e preenche solicitação (pet, período, serviço)
+    App->>DB: Verifica compatibilidade (caregiver_species, caregiver_sizes, medicação)
+    alt Pet incompatível
+        App->>DB: INSERT compat_block_attempts
+        App-->>Tutor: Exibe restrições incompatíveis (RF-38)
+    else Pet compatível
+        App->>DB: INSERT services (status='pending') + service_pets (pet_snapshot)
+        Note over DB: Trigger grava 'pending' em service_status_history
+        App->>DB: INSERT messages (kind='service_request')
+        Note over DB: Trigger atualiza conversations.last_message_at
+        App-->>Cuidador: Notifica nova solicitação (notifications)
+    end
 
-## Convenções de leitura
+    Cuidador->>App: Aceita solicitação (RF-37)
+    App->>DB: UPDATE services SET status='accepted', accepted_at=NOW()
+    Note over DB: Trigger grava pending -> accepted
 
-- **Participantes:** o ator aparece à esquerda (Cliente, Proprietário ou Usuário). Os demais são a tela, objetos de domínio (`:Reserva`, `:Hospedagem`, `:Cupom`, `:Pagamento`, `:Avaliação`) e serviços fora da fronteira, como `:E-mail (externo)`. Como o projeto ainda não tem código, não há rotas nem camadas de implementação. Quando a arquitetura for definida, os participantes podem ser trocados pelas camadas reais.
-- **Mensagens:** os nomes seguem o formato `operação(parâmetros)`, no estilo das operações dos diagramas de classes.
-- **Setas:** seta cheia é chamada síncrona. Seta tracejada é retorno. Seta que volta ao próprio participante é autochamada.
-- **Fragmentos:** `alt` tem uma guarda por ramo, entre colchetes, e vale um ramo só por execução. `opt` é trecho opcional.
-- **Erros:** a resposta de erro volta pela cadeia até o ator, com a mensagem exibida na tela.
-- **Fora dos diagramas:** para manter cada um enxuto, alguns erros ficam só na especificação dos casos de uso. Exemplos: cupom recusado, soma do pagamento diferente do total e capacidade de hóspedes excedida.
+    par Aceite do Tutor
+        Tutor->>App: Lê termos até o final e aceita (RF-40)
+        App->>DB: INSERT service_term_acceptances (party='tutor')
+    and Aceite do Cuidador
+        Cuidador->>App: Lê termos até o final e aceita (RF-40)
+        App->>DB: INSERT service_term_acceptances (party='caregiver')
+    end
+    Note over DB: Triggers validam kind='service' e bloqueiam UPDATE/DELETE
 
-## Diagramas
+    App->>DB: UPDATE services SET status='confirmed', confirmed_at=NOW()
+    App-->>Tutor: Serviço confirmado · combinar pagamento direto no chat
+    App-->>Cuidador: Serviço confirmado · libera visualização de endereço
 
-### Autenticar e recuperar senha (UC-03, UC-04)
-![Diagrama de sequência de autenticar e recuperar senha](seq-autenticar.svg)
+    Cuidador->>App: Consulta endereço completo para atendimento
+    App->>DB: INSERT address_access_logs (imutável · RF-53)
 
-O usuário informa e-mail e senha. A autenticação busca a conta e, se as credenciais forem válidas, cria a sessão e abre a área do tipo de conta. Credenciais inválidas voltam como erro, sem dizer qual campo está errado. No ramo "esqueceu a senha", o sistema gera um código, envia por e-mail e, com o código e a nova senha, atualiza a conta.
+    Cuidador->>App: Confirma recebimento do pet
+    App->>DB: UPDATE services SET status='in_progress', pet_received_at=NOW()
 
-### Pesquisar hospedagem (UC-12)
-![Diagrama de sequência de pesquisar hospedagem](seq-pesquisar-hospedagem.svg)
+    Cuidador->>App: Envia retorno do pet (RF-47) e marca conclusão
+    App->>DB: INSERT service_pet_reports + UPDATE caregiver_completed_at
+    Tutor->>App: Confirma conclusão do serviço
+    App->>DB: UPDATE services SET status='completed', tutor_completed_at=NOW(), completed_at=NOW()
 
-A busca lista só hospedagens publicadas pelo destino e pelo número de hóspedes, e depois filtra pelas datas. Se há resultados, o cliente vê a lista com preço e nota e pode abrir o detalhe de uma hospedagem, que traz fotos, regras, política de cancelamento e a nota média. Sem resultados, a tela mostra a lista vazia.
+    Tutor->>App: Avalia cuidador (nota 1..5 + tags caregiver_highlight)
+    App->>DB: INSERT caregiver_reviews + caregiver_review_tags
+    Cuidador->>App: Avalia tutor e pet (notas 1..5 + tags tutor_issue / pet_behavior)
+    App->>DB: INSERT tutor_reviews + pet_reviews + tags
+```
 
-### Solicitar reserva com cupom e pagamento (UC-13, UC-14, UC-15)
-![Diagrama de sequência de solicitar reserva](seq-solicitar-reserva.svg)
+## 2. Cadastro de Pet e Busca Geolocalizada Compatível
 
-A reserva começa pela verificação de disponibilidade das datas. Com datas livres, o sistema calcula o valor (noites multiplicadas pelo preço de cada período) e mostra o resumo. O cupom é opcional: se o cliente o informar, o sistema valida e recalcula o total. Depois de aceitar o contrato, o cliente registra as formas de pagamento, e o sistema confere se a soma é igual ao total, marca a reserva como confirmada e envia o e-mail de confirmação.
+```mermaid
+sequenceDiagram
+    actor Tutor
+    participant App as App Wagtail
+    participant DB as Banco petssiter
 
-### Cancelar reserva (UC-16)
-![Diagrama de sequência de cancelar reserva](seq-cancelar-reserva.svg)
+    Tutor->>App: Preenche cadastro do pet em 7 passos (RF-14)
+    App->>DB: INSERT pets + pet_temperaments + pet_allergies + pet_medications
+    App-->>Tutor: Exibe ficha na grade Meus Pets (RF-15)
 
-O sistema confere o status e o prazo. Reserva em estadia ou finalizada não pode ser cancelada. Dentro do prazo de 48 horas, o reembolso é integral, a reserva vira cancelada e o cliente é avisado por e-mail. Fora do prazo, a regra de reembolso ainda não está definida (D1).
-
-### Cadastrar, definir preços e publicar hospedagem (UC-06, UC-07, UC-08)
-![Diagrama de sequência de cadastrar e publicar hospedagem](seq-cadastrar-publicar-hospedagem.svg)
-
-O proprietário preenche fotos, informações, comodidades e regras. A hospedagem valida os campos obrigatórios e é gravada como rascunho. Em seguida, o proprietário define os preços por período, que não podem se sobrepor. Ao publicar, o sistema confere os dados mínimos: se estiverem completos, a hospedagem fica publicada, e se não, a tela indica o que falta.
-
-### Avaliar hospedagem (UC-17)
-![Diagrama de sequência de avaliar hospedagem](seq-avaliar-hospedagem.svg)
-
-A avaliação só é aceita de quem tem uma estadia concluída na hospedagem, e uma única vez por estadia. Ao gravar, o sistema atualiza a nota média da hospedagem. A nota geral é dada pelo próprio cliente, junto com os critérios e o comentário.
-
-## Divergências
-
-Diferenças entre os diagramas, os requisitos e o protótipo. Nada foi corrigido aqui: os itens são para decisão do grupo.
-
-1. **Cancelamento sem requisito (D1).** O UC-16 não tem RF na lista de 18. A regra de reembolso fora do prazo de 48 horas também não está definida, e o diagrama só indica "regra a definir".
-2. **Regras marcadas como "a confirmar".** Os diagramas assumem que avaliação exige estadia concluída, que só há uma avaliação por estadia e que a publicação exige dados mínimos. Essas regras vêm das telas e dos casos de uso, e não dos requisitos escritos.
-3. **Login com Google.** O RF02 pode prever entrar com conta Google, mas não há detalhes. O diagrama de autenticação mostra só e-mail e senha.
-4. **Arquitetura não definida.** Os participantes são objetos de domínio e a tela. Sem API definida, não há nomes de rotas nem de classes de serviço.
-5. **Cenários que ficaram de fora.** Informar disponibilidade (UC-09), gerenciar cupons (UC-10), registrar preferências (UC-11), consultar reservas (UC-18) e gerar relatórios (UC-19) não têm diagrama. Se o professor pedir cobertura total, acrescentar.
-6. **Ator Administrador.** Não aparece em nenhum diagrama, porque nenhum requisito define as funções dele.
-
-## Veja também
-
-- [Casos de uso](../casos-de-uso/README.md)
-- [Classes](../classes/README.md)
-- [Atividades](../atividades/README.md)
-- [Estados](../estados/README.md)
-- [Requisitos funcionais](../../requisitos-funcionais.md)
-- [Modelagem](../README.md)
+    Tutor->>App: Informa tipo de serviço, período, localização/raio e pet
+    App->>DB: Consulta caregiver_profiles ativos + user_addresses (lat/lng)
+    App->>DB: Filtra por caregiver_services, species, sizes, agenda e user_blocks
+    alt Nenhum cuidador compatível no raio
+        App-->>Tutor: Sugere ampliar raio ou criar alerta
+        Tutor->>App: Ativa alerta de busca
+        App->>DB: INSERT search_alerts
+    else Cuidadores encontrados
+        App-->>Tutor: Lista cuidadores por distância (bairro aproximado, nota, preço e selo)
+    end
+```

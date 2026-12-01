@@ -1,15 +1,26 @@
-# Wireframes
+# Wireframes e Protótipo — Wagtail (Petsitter de Bairro)
 
-Índice dos wireframes de média fidelidade do Hospedagem Familiar (Fábrica de Software I). Cada pasta tem um README com a tabela de telas, caso de uso e requisito funcional.
+O design do aplicativo **Wagtail** (393×852 px, mobile-first) parte de **30 componentes reutilizáveis no Figma** com variantes por papel (`Tutor`, `Cuidador` e `Neutro`) e cobre **159 telas** no fluxo final sem processamento de pagamentos (`ML3 - FLUXO - SD`).
 
-| Perfil | Pasta | Telas (SVG) | Formato |
-|---|---|---|---|
-| cliente | [cliente/](cliente/) | 16 | 1024x640 desktop |
-| proprietario | [proprietario/](proprietario/) | 6 | 1024x640 desktop |
+## Site Map
 
-Convenção: telas numeradas na ordem do fluxo (T-CLI, T-PRO), cinza com um único acento azul, ação principal em botão azul preenchido e ao menos um estado de exceção por perfil. Textos entre colchetes, como `[ valor ]` e `[ IMG ]`, são marcadores a trocar pelos dados reais.
+![Site Map — Wagtail](../../img/wireframes/site_map.png)
 
-## Veja também
+## Componentes Reutilizáveis
 
-- [Requisitos funcionais](../requisitos-funcionais.md)
-- [Casos de uso](../casos-de-uso/README.md)
+![Componentes do Wireframe — Wagtail](../../img/wireframes/componentes.png)
+
+## Fluxo Principal do Aplicativo
+
+Do abrir o aplicativo até o pedido confirmado, com pagamento combinado diretamente no chat (fora da plataforma):
+
+![Fluxo principal do aplicativo — Wagtail](../../img/wireframes/fluxo_principal.png)
+
+## Wireframes de Média Fidelidade — Cadastro do Pet (7 passos)
+
+![Cadastro do pet em 7 passos](../../img/wireframes/cadastro_pet_7_passos.png)
+
+## Catálogo de Telas por Perfil
+
+* [Telas do Tutor](tutor/README.md)
+* [Telas do Cuidador](cuidador/README.md)

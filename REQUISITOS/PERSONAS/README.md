@@ -1,25 +1,21 @@
-## Personas
+# Personas — Wagtail (Petsitter de Bairro)
 
-As personas representam os perfis de usuário do sistema e suas necessidades, dores e expectativas. São hipóteses do grupo, baseadas no protótipo e nos requisitos.
+As personas representam os dois perfis principais de usuários finais da plataforma **Wagtail** em Vilhena (RO), alinhados ao problema levantado com o cliente (Matheus) e aos fluxos do protótipo `ML3 - FLUXO - SD`.
 
-### Persona do cliente (hóspede)
+## Persona 1 — Tutora
 
-![Persona do cliente](img/persona-cliente.png)
+**Marina Silva**, 32 anos, moradora de Vilhena (RO), trabalha em horário comercial e viaja com frequência em feriados e compromissos de trabalho. É tutora do **Rex** (cão dócil, 3 anos, com alergia alimentar e medicação diária).
 
-**Marina Costa**, 34 anos, analista administrativa. É casada, tem um filho pequeno e viaja em feriados e nas férias. Usa o celular com facilidade e compara preços antes de comprar.
+* **Objetivos:** Encontrar rapidamente um cuidador próximo e confiável para hospedagem, passeio ou visita, garantindo que o profissional aceite as condições de saúde do Rex.
+* **Necessidades:** Cadastrar a ficha completa do pet (saúde, alergias, medicações e temperamento), filtrar cuidadores por proximidade e compatibilidade, verificar selo profissional e avaliações reais, conversar pelo chat sem expor seu telefone pessoal e formalizar termos de responsabilidade.
+* **Dores:** Depender de indicações informais em grupos de bairro no WhatsApp/Facebook, sem saber quem está disponível, sem avaliações confiáveis, sem termo de responsabilidade e com receio de deixar seu pet medicado com alguém despreparado.
+* **Expectativas:** Acompanhar cada fase do serviço, receber retorno com foto/alimentação/medicação durante o cuidado, combinar o pagamento diretamente no chat com transparência e avaliar o atendimento ao final.
 
-- **Objetivos:** reservar uma hospedagem familiar com segurança, conseguir um bom preço e fechar a reserva em poucos passos.
-- **Necessidades:** buscar por destino, datas e número de hóspedes; ver fotos, regras e avaliações; saber o valor total e a política de cancelamento; pagar de forma flexível; aplicar cupom.
-- **Dores:** preço diferente de uma tela para outra, contrato longo e difícil de ler, medo de o imóvel não ser como nas fotos e incerteza sobre o cancelamento.
-- **Expectativas:** receber a confirmação por e-mail, acompanhar a reserva até o check-out e poder avaliar a hospedagem.
+## Persona 2 — Cuidadora
 
-### Persona do proprietário
+**Marina Rocha / Priya Almeida**, 26 anos, estudante de Medicina Veterinária / cuidadora experiente em Vilhena (RO), busca renda extra prestando serviços de passeio, visita e hospedagem domiciliar no bairro.
 
-![Persona do proprietário](img/persona-proprietario.png)
-
-**Carlos Almeida**, 52 anos, comerciante com renda extra de aluguel de temporada. Tem dois imóveis em cidade turística e hospeda famílias em feriados e na alta temporada. Usa celular e computador no básico e tem pouca paciência com telas longas.
-
-- **Objetivos:** anunciar os imóveis, ocupar as datas vazias e ter uma renda extra previsível.
-- **Necessidades:** cadastrar fotos, comodidades e regras com facilidade; definir preços por período; controlar a disponibilidade; criar cupons; ver reservas, ganhos e relatórios.
-- **Dores:** cadastro longo em cinco abas, falta de tela para cupons e para reservas, relatório limitado e medo de conflito de datas.
-- **Expectativas:** painel simples com os números do mês, calendário confiável e acesso às avaliações recebidas.
+* **Objetivos:** Ganhar visibilidade local, organizar sua agenda sem conflitos de horário, atender apenas pets compatíveis com sua casa e rotina, e destacar sua capacitação por meio do selo profissional.
+* **Necessidades:** Definir preços de referência por modalidade, configurar disponibilidade semanal e bloqueios pontuais, configurar filtros de aceite (espécies, portes, medicação e limite simultâneo de pets), receber pedidos claros e ter respaldo de termos de responsabilidade e avaliação mútua.
+* **Dores:** Combinar serviços de maneira informal e desorganizada, receber pedidos incompatíveis (ex.: cão de grande porte ou pet que exige medicação sem aviso prévio), lidar com cancelamentos de última hora e não ter histórico confiável sobre tutores e pets.
+* **Expectativas:** Gerenciar pedidos em uma agenda unificada, aceitar ou recusar com motivo, conversar pelo chat interno, enviar retorno sobre o pet e avaliar tutor e pet ao concluir cada serviço.

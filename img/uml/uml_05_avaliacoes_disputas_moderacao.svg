@@ -1,0 +1,480 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1943 1089" width="1943" height="1089" style="background:#FFFFFF;font-family:'Segoe UI',Inter,system-ui,-apple-system,sans-serif;">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrow-end" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="context-stroke" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1943" height="1089" fill="#F8FAFC"/>
+  <!-- Header Banner -->
+  <rect x="24" y="16" width="1895" height="62" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <rect x="24" y="16" width="6" height="62" rx="3" fill="#DC2626"/>
+  <text x="44" y="42" font-size="18" font-weight="700" fill="#0F172A">5. Avaliações, disputas e moderação</text>
+  <text x="44" y="64" font-size="11.5" fill="#475569">12 tabelas (+ 7 referências externas) · 30 relacionamentos FK · Avaliação mútua com tags tipadas, disputas operacionais (sem financeiro) e moderação</text>
+  <g transform="translate(1613, 29)">
+    <rect x="0" y="0" width="290" height="36" rx="7" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="10" y="10" width="14" height="14" rx="2.5" fill="#DC2626" />
+    <text x="30" y="21" font-size="10.5" fill="#334155" font-weight="600">Classe do domínio</text>
+    <rect x="148" y="10" width="14" height="14" rx="2.5" fill="#F1F5F9" stroke="#64748B" stroke-width="1.2" stroke-dasharray="3,2"/>
+    <text x="168" y="21" font-size="10.5" fill="#475569">Referência externa</text>
+  </g>
+
+  <g id="edges">
+    <path d="M 158.8 163.0 L 158.8 204.5 Q 158.8 214.5 168.8 214.5 L 353.5 214.5 Q 363.5 214.5 363.5 224.5 L 363.5 397.0" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 986.9 163.0 L 986.9 213.4 Q 986.9 223.4 976.9 223.4 L 451.5 223.4 Q 441.5 223.4 441.5 233.4 L 441.5 397.0" fill="none" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 398.8 163.0 L 398.8 230.9 Q 398.8 232.4 400.3 232.4 L 401.0 232.4 Q 402.5 232.4 402.5 233.8 L 402.5 397.0" fill="none" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 198.0 163.0 L 198.0 231.3 Q 198.0 241.3 208.0 241.3 L 576.5 241.3 Q 586.5 241.3 586.5 251.3 L 586.5 397.0" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 438.0 163.0 L 438.0 240.2 Q 438.0 250.2 448.0 250.2 L 615.5 250.2 Q 625.5 250.2 625.5 260.2 L 625.5 397.0" fill="none" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1013.7 163.0 L 1013.7 249.2 Q 1013.7 259.2 1003.7 259.2 L 674.5 259.2 Q 664.5 259.2 664.5 269.2 L 664.5 397.0" fill="none" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 717.5 182.0 L 717.5 258.1 Q 717.5 268.1 727.5 268.1 L 1089.1 268.1 Q 1099.1 268.1 1099.1 278.1 L 1099.1 397.0" fill="none" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 477.2 163.0 L 477.2 267.1 Q 477.2 277.1 487.2 277.1 L 1036.9 277.1 Q 1046.9 277.1 1046.9 287.1 L 1046.9 397.0" fill="none" stroke="#7C3AED" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 402.5 552.0 L 402.5 655.6 Q 402.5 661.6 396.5 661.6 L 393.5 661.6 Q 387.5 661.6 387.5 667.6 L 387.5 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 809.8 533.0 L 809.8 662.9 Q 809.8 672.9 799.8 672.9 L 449.5 672.9 Q 439.5 672.9 439.5 682.9 L 439.5 840.0" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 625.5 552.0 L 625.5 678.2 Q 625.5 684.2 619.5 684.2 L 616.5 684.2 Q 610.5 684.2 610.5 690.2 L 610.5 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 849.0 533.0 L 849.0 685.5 Q 849.0 695.5 839.0 695.5 L 672.5 695.5 Q 662.5 695.5 662.5 705.5 L 662.5 840.0" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1073.0 552.0 L 1073.0 696.8 Q 1073.0 706.8 1063.0 706.8 L 895.5 706.8 Q 885.5 706.8 885.5 716.8 L 885.5 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 888.2 533.0 L 888.2 708.1 Q 888.2 718.1 878.2 718.1 L 843.5 718.1 Q 833.5 718.1 833.5 728.1 L 833.5 840.0" fill="none" stroke="#059669" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 237.2 163.0 L 237.2 276.0 Q 237.2 286.0 247.2 286.0 L 1247.5 286.0 Q 1257.5 286.0 1257.5 296.0 L 1257.5 397.0" fill="none" stroke="#D97706" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1067.4 163.0 L 1067.4 285.0 Q 1067.4 295.0 1077.4 295.0 L 1286.5 295.0 Q 1296.5 295.0 1296.5 305.0 L 1296.5 397.0" fill="none" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1288.8 163.0 L 1288.8 293.9 Q 1288.8 303.9 1298.8 303.9 L 1325.5 303.9 Q 1335.5 303.9 1335.5 313.9 L 1335.5 397.0" fill="none" stroke="#9333EA" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1296.5 571.0 L 1296.5 719.4 Q 1296.5 729.4 1286.5 729.4 L 1118.5 729.4 Q 1108.5 729.4 1108.5 739.4 L 1108.5 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1040.6 163.0 L 1040.6 304.1 Q 1040.6 314.1 1030.6 314.1 L 971.0 314.1 Q 961.0 314.1 961.0 324.1 L 961.0 731.7 Q 961.0 741.7 971.0 741.7 L 1046.5 741.7 Q 1056.5 741.7 1056.5 751.7 L 1056.5 840.0" fill="none" stroke="#2563EB" stroke-width="1.45" marker-end="url(#arrow-end)" stroke-opacity="0.76"/>
+    <path d="M 1121.1 163.0 L 1121.1 311.8 Q 1121.1 321.8 1131.1 321.8 L 1476.0 321.8 Q 1486.0 321.8 1486.0 331.8 L 1486.0 397.0" fill="none" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1562.5 163.0 L 1562.5 326.1 Q 1562.5 330.8 1567.1 330.8 L 1569.4 330.8 Q 1574.0 330.8 1574.0 335.4 L 1574.0 397.0" fill="none" stroke="#0D9488" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1367.2 163.0 L 1367.2 329.7 Q 1367.2 339.7 1377.2 339.7 L 1520.0 339.7 Q 1530.0 339.7 1530.0 349.7 L 1530.0 397.0" fill="none" stroke="#9333EA" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1638.0 443.0 L 1658.0 443.0 Q 1666.0 443.0 1666.0 451.0 L 1666.0 606.0 Q 1666.0 614.0 1658.0 614.0 L 1638.0 614.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.88"/>
+    <path d="M 1500.7 628.0 L 1500.7 741.9 Q 1500.7 751.9 1490.7 751.9 L 1289.5 751.9 Q 1279.5 751.9 1279.5 761.9 L 1279.5 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1812.5 163.0 L 1812.5 340.4 Q 1812.5 350.4 1802.5 350.4 L 1418.0 350.4 Q 1408.0 350.4 1408.0 360.4 L 1408.0 754.6 Q 1408.0 764.6 1398.0 764.6 L 1341.5 764.6 Q 1331.5 764.6 1331.5 774.6 L 1331.5 840.0" fill="none" stroke="#0D9488" stroke-width="1.45" marker-end="url(#arrow-end)" stroke-opacity="0.76"/>
+    <path d="M 1094.3 163.0 L 1094.3 349.4 Q 1094.3 359.4 1104.3 359.4 L 1401.0 359.4 Q 1411.0 359.4 1411.0 369.4 L 1411.0 766.0 Q 1411.0 776.0 1421.0 776.0 L 1479.8 776.0 Q 1489.8 776.0 1489.8 786.0 L 1489.8 840.0" fill="none" stroke="#2563EB" stroke-width="1.45" marker-end="url(#arrow-end)" stroke-opacity="0.76"/>
+    <path d="M 1559.3 628.0 L 1559.3 782.2 Q 1559.3 785.8 1562.9 785.8 L 1564.7 785.8 Q 1568.2 785.8 1568.2 789.3 L 1568.2 840.0" fill="none" stroke="#DC2626" stroke-width="1.5" marker-end="url(#arrow-end)" stroke-opacity="0.82"/>
+    <path d="M 1328.0 163.0 L 1328.0 358.5 Q 1328.0 368.5 1338.0 368.5 L 1407.0 368.5 Q 1417.0 368.5 1417.0 378.5 L 1417.0 788.9 Q 1417.0 798.9 1427.0 798.9 L 1519.0 798.9 Q 1529.0 798.9 1529.0 808.9 L 1529.0 840.0" fill="none" stroke="#9333EA" stroke-width="1.45" marker-end="url(#arrow-end)" stroke-opacity="0.76"/>
+  </g>
+  <g id="classes">
+    <g filter="url(#shadow)">
+      <rect x="100.0" y="96.0" width="196.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 107.0 96.0 H 289.0 Q 296.0 96.0 296.0 103.0 V 128.0 H 100.0 V 103.0 Q 100.0 96.0 107.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="198.0" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» services</text>
+      <text x="110.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="267.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="277.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="340.0" y="96.0" width="196.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 347.0 96.0 H 529.0 Q 536.0 96.0 536.0 103.0 V 128.0 H 340.0 V 103.0 Q 340.0 96.0 347.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="438.0" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» caregiver_profiles</text>
+      <text x="350.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+user_id</text>
+      <rect x="507.0" y="137.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="517.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="483.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="493.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="620.0" y="96.0" width="195.0" height="86.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 627.0 96.0 H 808.0 Q 815.0 96.0 815.0 103.0 V 128.0 H 620.0 V 103.0 Q 620.0 96.0 627.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="717.5" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» service_pets</text>
+      <text x="630.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+service_id</text>
+      <rect x="786.0" y="137.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="796.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="762.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="772.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="630.0" y="166.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+pet_id</text>
+      <rect x="786.0" y="156.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="796.5" y="165.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="762.0" y="156.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="772.5" y="165.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="940.0" y="96.0" width="228.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 947.0 96.0 H 1161.0 Q 1168.0 96.0 1168.0 103.0 V 128.0 H 940.0 V 103.0 Q 940.0 96.0 947.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="1054.0" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» users</text>
+      <text x="950.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1139.0" y="137.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1149.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="1115.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1125.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1230.0" y="96.0" width="196.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 1237.0 96.0 H 1419.0 Q 1426.0 96.0 1426.0 103.0 V 128.0 H 1230.0 V 103.0 Q 1230.0 96.0 1237.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="1328.0" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» staff_users</text>
+      <text x="1240.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1397.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1407.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1480.0" y="96.0" width="165.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 1487.0 96.0 H 1638.0 Q 1645.0 96.0 1645.0 103.0 V 128.0 H 1480.0 V 103.0 Q 1480.0 96.0 1487.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="1562.5" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» conversations</text>
+      <text x="1490.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1616.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1626.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1730.0" y="96.0" width="165.0" height="67.0" rx="7" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.35" stroke-dasharray="5,3"/>
+      <path d="M 1737.0 96.0 H 1888.0 Q 1895.0 96.0 1895.0 103.0 V 128.0 H 1730.0 V 103.0 Q 1730.0 96.0 1737.0 96.0 Z" fill="#E2E8F0"/>
+      <text x="1812.5" y="116.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#334155" font-family="'Cascadia Code',Consolas,'Courier New',monospace">«ref» messages</text>
+      <text x="1740.0" y="147.0" font-size="10.4" font-weight="700" fill="#475569" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1866.0" y="137.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1876.5" y="146.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="305.0" y="397.0" width="195.0" height="155.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 312.0 397.0 H 493.0 Q 500.0 397.0 500.0 404.0 V 429.0 H 305.0 V 404.0 Q 305.0 397.0 312.0 397.0 Z" fill="#DC2626"/>
+      <text x="402.5" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">caregiver_reviews</text>
+      <text x="315.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="471.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="481.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="466.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="315.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+service_id</text>
+      <rect x="471.0" y="457.0" width="21" height="13" rx="3" fill="#E0E7FF"/>
+      <text x="481.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#4338CA">UK</text>
+      <rect x="447.0" y="457.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="457.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="442.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="315.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+tutor_id</text>
+      <rect x="471.0" y="476.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="481.5" y="485.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="466.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="315.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+caregiver_id</text>
+      <rect x="471.0" y="495.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="481.5" y="504.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="466.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="315.0" y="524.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+rating</text>
+      <text x="490.0" y="524.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+      <line x1="313.0" y1="532.0" x2="492.0" y2="532.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="402.5" y="545.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +2 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="528.0" y="397.0" width="195.0" height="155.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 535.0 397.0 H 716.0 Q 723.0 397.0 723.0 404.0 V 429.0 H 528.0 V 404.0 Q 528.0 397.0 535.0 397.0 Z" fill="#DC2626"/>
+      <text x="625.5" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">tutor_reviews</text>
+      <text x="538.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="694.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="704.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="689.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="538.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+service_id</text>
+      <rect x="694.0" y="457.0" width="21" height="13" rx="3" fill="#E0E7FF"/>
+      <text x="704.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#4338CA">UK</text>
+      <rect x="670.0" y="457.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="680.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="665.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="538.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+caregiver_id</text>
+      <rect x="694.0" y="476.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="704.5" y="485.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="689.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="538.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+tutor_id</text>
+      <rect x="694.0" y="495.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="704.5" y="504.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="689.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="538.0" y="524.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+rating</text>
+      <text x="713.0" y="524.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+      <line x1="536.0" y1="532.0" x2="715.0" y2="532.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="625.5" y="545.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +2 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="751.0" y="397.0" width="196.0" height="136.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 758.0 397.0 H 940.0 Q 947.0 397.0 947.0 404.0 V 429.0 H 751.0 V 404.0 Q 751.0 397.0 758.0 397.0 Z" fill="#DC2626"/>
+      <text x="849.0" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">review_tags</text>
+      <text x="761.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="918.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="928.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="913.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+      <text x="761.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+scope</text>
+      <text x="937.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <text x="761.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+code</text>
+      <text x="937.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">VARCHAR</text>
+      <text x="761.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+requires_text</text>
+      <text x="937.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">BOOL</text>
+      <line x1="759.0" y1="513.0" x2="939.0" y2="513.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="849.0" y="526.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +3 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="975.0" y="397.0" width="196.0" height="155.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 982.0 397.0 H 1164.0 Q 1171.0 397.0 1171.0 404.0 V 429.0 H 975.0 V 404.0 Q 975.0 397.0 982.0 397.0 Z" fill="#DC2626"/>
+      <text x="1073.0" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">pet_reviews</text>
+      <text x="985.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1142.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1152.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1137.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="985.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+service_id</text>
+      <rect x="1142.0" y="457.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1152.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1137.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="985.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+pet_id</text>
+      <rect x="1142.0" y="476.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1152.5" y="485.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1137.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="985.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+caregiver_id</text>
+      <rect x="1142.0" y="495.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1152.5" y="504.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1137.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="985.0" y="524.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+rating</text>
+      <text x="1161.0" y="524.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+      <line x1="983.0" y1="532.0" x2="1163.0" y2="532.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1073.0" y="545.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +2 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1199.0" y="397.0" width="195.0" height="174.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 1206.0 397.0 H 1387.0 Q 1394.0 397.0 1394.0 404.0 V 429.0 H 1199.0 V 404.0 Q 1199.0 397.0 1206.0 397.0 Z" fill="#DC2626"/>
+      <text x="1296.5" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">disputes</text>
+      <text x="1209.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1365.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1375.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1360.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1209.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+service_id</text>
+      <rect x="1365.0" y="457.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1375.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1360.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1209.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+opened_by</text>
+      <rect x="1365.0" y="476.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1375.5" y="485.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1360.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1209.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+resolved_by</text>
+      <rect x="1365.0" y="495.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1375.5" y="504.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1360.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1209.0" y="524.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+origin</text>
+      <text x="1384.0" y="524.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <text x="1209.0" y="543.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+status</text>
+      <text x="1384.0" y="543.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <line x1="1207.0" y1="551.0" x2="1386.0" y2="551.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1296.5" y="564.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +5 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1422.0" y="397.0" width="216.0" height="231.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 1429.0 397.0 H 1631.0 Q 1638.0 397.0 1638.0 404.0 V 429.0 H 1422.0 V 404.0 Q 1422.0 397.0 1429.0 397.0 Z" fill="#DC2626"/>
+      <text x="1530.0" y="417.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">reports</text>
+      <text x="1432.0" y="448.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1609.0" y="438.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1619.5" y="447.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1604.0" y="448.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="467.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+protocol</text>
+      <rect x="1609.0" y="457.0" width="21" height="13" rx="3" fill="#E0E7FF"/>
+      <text x="1619.5" y="466.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#4338CA">UK</text>
+      <text x="1604.0" y="467.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">VARCHAR</text>
+      <text x="1432.0" y="486.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+reporter_id</text>
+      <rect x="1609.0" y="476.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1619.5" y="485.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1604.0" y="486.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="505.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+reported_id</text>
+      <rect x="1609.0" y="495.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1619.5" y="504.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1604.0" y="505.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="524.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+conversation_id</text>
+      <rect x="1609.0" y="514.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1619.5" y="523.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1604.0" y="524.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="543.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+parent_report_id</text>
+      <rect x="1609.0" y="533.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1619.5" y="542.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1604.0" y="543.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="562.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+handled_by</text>
+      <rect x="1609.0" y="552.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1619.5" y="561.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1604.0" y="562.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1432.0" y="581.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+reason</text>
+      <text x="1628.0" y="581.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <text x="1432.0" y="600.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+status</text>
+      <text x="1628.0" y="600.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <line x1="1430.0" y1="608.0" x2="1630.0" y2="608.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1530.0" y="621.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +4 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="316.0" y="840.0" width="195.0" height="86.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 323.0 840.0 H 504.0 Q 511.0 840.0 511.0 847.0 V 872.0 H 316.0 V 847.0 Q 316.0 840.0 323.0 840.0 Z" fill="#DC2626"/>
+      <text x="413.5" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">caregiver_review_tags</text>
+      <text x="326.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+review_id</text>
+      <rect x="482.0" y="881.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="492.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="458.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="468.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="453.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="326.0" y="910.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+tag_id</text>
+      <rect x="482.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="492.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="458.0" y="900.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="468.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="453.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="539.0" y="840.0" width="195.0" height="105.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 546.0 840.0 H 727.0 Q 734.0 840.0 734.0 847.0 V 872.0 H 539.0 V 847.0 Q 539.0 840.0 546.0 840.0 Z" fill="#DC2626"/>
+      <text x="636.5" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">tutor_review_tags</text>
+      <text x="549.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+review_id</text>
+      <rect x="705.0" y="881.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="715.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="681.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="691.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="676.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="549.0" y="910.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+tag_id</text>
+      <rect x="705.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="715.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="681.0" y="900.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="691.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="676.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+      <text x="549.0" y="929.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+free_text</text>
+      <text x="724.0" y="929.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">TEXT</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="762.0" y="840.0" width="195.0" height="86.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 769.0 840.0 H 950.0 Q 957.0 840.0 957.0 847.0 V 872.0 H 762.0 V 847.0 Q 762.0 840.0 769.0 840.0 Z" fill="#DC2626"/>
+      <text x="859.5" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">pet_review_tags</text>
+      <text x="772.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+review_id</text>
+      <rect x="928.0" y="881.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="938.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="904.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="914.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="899.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="772.0" y="910.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+tag_id</text>
+      <rect x="928.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="938.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <rect x="904.0" y="900.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="914.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="899.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">SMALLINT</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="985.0" y="840.0" width="195.0" height="136.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 992.0 840.0 H 1173.0 Q 1180.0 840.0 1180.0 847.0 V 872.0 H 985.0 V 847.0 Q 985.0 840.0 992.0 840.0 Z" fill="#DC2626"/>
+      <text x="1082.5" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">dispute_entries</text>
+      <text x="995.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1151.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1161.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1146.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="995.0" y="910.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+dispute_id</text>
+      <rect x="1151.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1161.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1146.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="995.0" y="929.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+author_id</text>
+      <rect x="1151.0" y="919.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1161.5" y="928.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1146.0" y="929.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="995.0" y="948.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+kind</text>
+      <text x="1170.0" y="948.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">ENUM</text>
+      <line x1="993.0" y1="956.0" x2="1172.0" y2="956.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1082.5" y="969.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +3 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1208.0" y="840.0" width="195.0" height="136.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 1215.0 840.0 H 1396.0 Q 1403.0 840.0 1403.0 847.0 V 872.0 H 1208.0 V 847.0 Q 1208.0 840.0 1215.0 840.0 Z" fill="#DC2626"/>
+      <text x="1305.5" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">report_evidence</text>
+      <text x="1218.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1374.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1384.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1369.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1218.0" y="910.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+report_id</text>
+      <rect x="1374.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1384.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1369.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1218.0" y="929.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+message_id</text>
+      <rect x="1374.0" y="919.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1384.5" y="928.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1369.0" y="929.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1218.0" y="948.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+file_key</text>
+      <text x="1393.0" y="948.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">VARCHAR</text>
+      <line x1="1216.0" y1="956.0" x2="1395.0" y2="956.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1305.5" y="969.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +3 colunas no SQL</text>
+    </g>
+    <g filter="url(#shadow)">
+      <rect x="1431.0" y="840.0" width="196.0" height="193.0" rx="7" fill="#FFFFFF" stroke="#FCA5A5" stroke-width="1.35"/>
+      <path d="M 1438.0 840.0 H 1620.0 Q 1627.0 840.0 1627.0 847.0 V 872.0 H 1431.0 V 847.0 Q 1431.0 840.0 1438.0 840.0 Z" fill="#DC2626"/>
+      <text x="1529.0" y="860.5" text-anchor="middle" font-size="11.8" font-weight="700" fill="#FFFFFF" font-family="'Cascadia Code',Consolas,'Courier New',monospace">account_blocks</text>
+      <text x="1441.0" y="891.0" font-size="10.4" font-weight="700" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+id</text>
+      <rect x="1598.0" y="881.0" width="21" height="13" rx="3" fill="#DBEAFE"/>
+      <text x="1608.5" y="890.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#1D4ED8">PK</text>
+      <text x="1593.0" y="891.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1441.0" y="910.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+user_id</text>
+      <rect x="1598.0" y="900.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1608.5" y="909.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1593.0" y="910.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1441.0" y="929.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+report_id</text>
+      <rect x="1598.0" y="919.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1608.5" y="928.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1593.0" y="929.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1441.0" y="948.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+applied_by</text>
+      <rect x="1598.0" y="938.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1608.5" y="947.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1593.0" y="948.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1441.0" y="967.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+lifted_by</text>
+      <rect x="1598.0" y="957.0" width="21" height="13" rx="3" fill="#FEF3C7"/>
+      <text x="1608.5" y="966.5" text-anchor="middle" font-size="8.2" font-weight="700" fill="#B45309">FK</text>
+      <text x="1593.0" y="967.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">UUID</text>
+      <text x="1441.0" y="986.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+applied_at</text>
+      <text x="1617.0" y="986.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">DATETIME</text>
+      <text x="1441.0" y="1005.0" font-size="10.4" font-weight="400" fill="#0F172A" font-family="'Cascadia Code',Consolas,'Courier New',monospace">+lifted_at</text>
+      <text x="1617.0" y="1005.0" text-anchor="end" font-size="8.8" fill="#64748B" font-family="'Cascadia Code',Consolas,'Courier New',monospace">DATETIME</text>
+      <line x1="1439.0" y1="1013.0" x2="1619.0" y2="1013.0" stroke="#E2E8F0" stroke-width="0.9"/>
+      <text x="1529.0" y="1026.0" text-anchor="middle" font-size="9.2" font-style="italic" fill="#64748B">… +2 colunas no SQL</text>
+    </g>
+  </g>
+  <g id="labels">
+    <g><rect x="148.8" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="158.8" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">1</text></g>
+    <g><rect x="347.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="363.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">0..1</text></g>
+    <g><rect x="976.9" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="986.9" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="425.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="441.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="693.4" y="214.9" width="41.5" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="714.2" y="226.4" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">tutor</text></g>
+    <g><rect x="388.8" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="398.8" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">1</text></g>
+    <g><rect x="386.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="402.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">0..*</text></g>
+    <g><rect x="188.0" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="198.0" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">1</text></g>
+    <g><rect x="570.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="586.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">0..1</text></g>
+    <g><rect x="428.0" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="438.0" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">1</text></g>
+    <g><rect x="609.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="625.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">0..*</text></g>
+    <g><rect x="1003.7" y="178.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1013.7" y="189.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="648.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="664.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="818.4" y="250.7" width="41.5" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="839.1" y="262.2" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">tutor</text></g>
+    <g><rect x="707.5" y="186.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="717.5" y="197.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">1</text></g>
+    <g><rect x="1082.7" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1099.1" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">0..1</text></g>
+    <g><rect x="467.2" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="477.2" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">1</text></g>
+    <g><rect x="1030.5" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1046.9" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7C3AED">0..*</text></g>
+    <g><rect x="392.5" y="556.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="402.5" y="567.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">1</text></g>
+    <g><rect x="371.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="387.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="799.8" y="537.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="809.8" y="548.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">1</text></g>
+    <g><rect x="423.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="439.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">0..*</text></g>
+    <g><rect x="615.5" y="556.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="625.5" y="567.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">1</text></g>
+    <g><rect x="594.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="610.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="839.0" y="537.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="849.0" y="548.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">1</text></g>
+    <g><rect x="646.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="662.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">0..*</text></g>
+    <g><rect x="1063.0" y="556.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1073.0" y="567.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">1</text></g>
+    <g><rect x="869.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="885.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="878.2" y="537.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="888.2" y="548.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">1</text></g>
+    <g><rect x="817.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="833.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#059669">0..*</text></g>
+    <g><rect x="227.2" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="237.2" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">1</text></g>
+    <g><rect x="1241.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1257.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#D97706">0..*</text></g>
+    <g><rect x="1057.4" y="178.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1067.4" y="189.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="1280.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1296.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="1164.2" y="286.5" width="35.6" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="1182.0" y="298.0" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">abre</text></g>
+    <g><rect x="1272.4" y="167.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1288.8" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">0..1</text></g>
+    <g><rect x="1319.1" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1335.5" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">0..*</text></g>
+    <g><rect x="1279.0" y="295.4" width="53.3" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#9333EA" stroke-width="0.9"/><text x="1305.6" y="306.9" text-anchor="middle" font-size="9.2" font-weight="600" fill="#9333EA">resolve</text></g>
+    <g><rect x="1286.5" y="575.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1296.5" y="586.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">1</text></g>
+    <g><rect x="1092.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1108.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="1030.6" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1040.6" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="1040.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1056.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="988.0" y="733.2" width="41.5" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="1008.8" y="744.7" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">autor</text></g>
+    <g><rect x="1111.1" y="178.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1121.1" y="189.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="1469.6" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1486.0" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="1212.0" y="313.3" width="183.1" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="1303.6" y="324.8" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">denunciante / denunciado (2x)</text></g>
+    <g><rect x="1546.1" y="167.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1562.5" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">0..1</text></g>
+    <g><rect x="1557.6" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1574.0" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">0..*</text></g>
+    <g><rect x="1350.8" y="167.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1367.2" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">0..1</text></g>
+    <g><rect x="1513.6" y="377.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1530.0" y="388.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">0..*</text></g>
+    <g><rect x="1427.8" y="331.2" width="41.5" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#9333EA" stroke-width="0.9"/><text x="1448.6" y="342.7" text-anchor="middle" font-size="9.2" font-weight="600" fill="#9333EA">trata</text></g>
+    <g><rect x="1635.6" y="425.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1652.0" y="436.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..1</text></g>
+    <g><rect x="1635.6" y="616.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1652.0" y="627.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="1629.5" y="520.0" width="76.9" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#DC2626" stroke-width="0.9"/><text x="1668.0" y="531.5" text-anchor="middle" font-size="9.2" font-weight="600" fill="#DC2626">relacionada</text></g>
+    <g><rect x="1490.7" y="632.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1500.7" y="643.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">1</text></g>
+    <g><rect x="1263.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1279.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="1796.1" y="167.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1812.5" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">0..1</text></g>
+    <g><rect x="1315.1" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1331.5" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0D9488">0..*</text></g>
+    <g><rect x="1084.3" y="167.0" width="20.0" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1094.3" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">1</text></g>
+    <g><rect x="1473.4" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1489.8" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#2563EB">0..*</text></g>
+    <g><rect x="1220.1" y="350.9" width="65.1" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#2563EB" stroke-width="0.9"/><text x="1252.6" y="362.4" text-anchor="middle" font-size="9.2" font-weight="600" fill="#2563EB">bloqueado</text></g>
+    <g><rect x="1542.9" y="632.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1559.3" y="643.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..1</text></g>
+    <g><rect x="1551.8" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1568.2" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#DC2626">0..*</text></g>
+    <g><rect x="1299.2" y="167.0" width="57.6" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1328.0" y="178.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">1 / 0..1</text></g>
+    <g><rect x="1512.6" y="820.0" width="32.8" height="15" rx="4" fill="#FFFFFF" fill-opacity="0.93" stroke="#E2E8F0" stroke-width="0.7"/><text x="1529.0" y="831.0" text-anchor="middle" font-size="9.5" font-weight="700" fill="#9333EA">0..*</text></g>
+    <g><rect x="1405.0" y="790.4" width="135.9" height="16" rx="8" fill="#FFFFFF" fill-opacity="0.96" stroke="#9333EA" stroke-width="0.9"/><text x="1473.0" y="801.9" text-anchor="middle" font-size="9.2" font-weight="600" fill="#9333EA">aplica / levanta (2x)</text></g>
+  </g>
+  <text x="28" y="1073" font-size="10" fill="#64748B">Wagtail — Petsitter de Bairro · Modelo de Classes UML gerado automaticamente de arquivos/petssiter.sql (v5 · 54 tabelas · 99 FKs · 21 triggers · sem pagamentos in-app)</text>
+</svg>

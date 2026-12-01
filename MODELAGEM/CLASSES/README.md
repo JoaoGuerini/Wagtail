@@ -1,152 +1,197 @@
-# Diagrama de classes de domínio
+# Diagrama de Classes (UML) — Wagtail (Petsitter de Bairro)
 
-Fábrica de Software I · Modelagem UML · Classes de domínio
+Fábrica de Software I · Modelagem UML · Modelo estrutural completo do sistema **Wagtail — Petsitter de Bairro**, gerado diretamente a partir do esquema vigente [petssiter.sql](../../arquivos/petssiter.sql) (`v5`: **54 tabelas/classes**, **398 atributos**, **99 relacionamentos FK** e **21 triggers**).
 
-O diagrama modela o domínio do **Hi HERA (Gestão de Hospedagem)**: as classes que o negócio reconhece, seus atributos, operações e associações. Não é diagrama de tabelas nem de telas. O mapeamento para o banco está no dicionário de dados e no script `GESTAO_HOSPEDAGEM.sql`.
+> **Versões completas para visualização e impressão:**
+> * **Documento interativo (SVG vetorial):** [arquivos/diagrama_uml_classes.html](../../arquivos/diagrama_uml_classes.html)
+> * **Documento em PDF (8 páginas A4 paisagem, sem cortes):** [arquivos/diagrama_uml_classes.pdf](../../arquivos/diagrama_uml_classes.pdf)
 
-**Fontes usadas:** minimundo, regras de negócio e requisitos (`GESTÃO DE HOSPEDAGEM.docx`), script do banco (`GESTAO_HOSPEDAGEM.sql`, dump de 12/10/2026) e protótipo de telas (`Fabrica I.pdf`, Figma). Não há código-fonte da aplicação nesta etapa.
+> **Nota de integridade de escopo (`v2 → v5`):** O fluxo de processamento de pagamentos dentro do aplicativo foi **removido** (9 tabelas financeiras da v2 removidas: `payment_methods`, `payments`, `payout_accounts`, `payouts`, `payment_provider_events`, `cancellation_policies`, `refunds`, `extra_charges` e `service_fee_changes`, além das FKs obsoletas em `disputes` e da trigger antiga de `payouts`). Permanecem mantidas as colunas de valor de referência definidas pelo prestador em `caregiver_services` (`price_cents`, `price_unit`) e `services` (`price_unit`, `unit_price_cents`, `units`, `total_amount_cents`), pois o preço é definido pelo cuidador e o pagamento é combinado diretamente no chat. A tabela `platform_settings` foi realocada para o Domínio 6.
 
-## Arquivos
+---
 
-- `classes.svg`: diagrama completo do domínio (18 classes e 2 enumerações).
+## Visão Geral da Arquitetura (6 Domínios · 54 Classes)
 
-## Perfis citados nas telas
+![Visão Geral do Modelo de Classes UML — Wagtail (54 tabelas em 6 domínios)](../../img/diagrama_classes.png)
 
-| Sigla | Perfil |
-| --- | --- |
-| VIS | Visitante (não logado) |
-| CLI | Cliente (hóspede) |
-| PRO | Proprietário |
+* Vetorial: [uml_00_visao_geral.svg](../../img/uml/uml_00_visao_geral.svg)
 
-O protótipo não tem telas para o administrador do sistema (ver divergências). "pág." refere-se à página do PDF do protótipo.
+---
 
-## Lista oficial de classes
+## Diagramas Detalhados por Domínio
 
-Nomes oficiais. Casos de uso, estados e sequência devem usar estes mesmos nomes.
+Cada diagrama apresenta PKs, FKs, UKs, tipos resumidos, atributos principais, multiplicidades UML e referências externas (`«ref»`) sem duplicação de escopo.
 
-| Classe | Responsabilidade | Telas (perfil) | Tabela |
-| --- | --- | --- | --- |
-| Usuario | Conta de acesso ao sistema, por e-mail e senha ou conta Google. Pode ter perfil de cliente, de proprietário ou ambos. | VIS (login, pág. 16; cadastro, pág. 32 a 35), CLI e PRO (minha conta, pág. 20 e 21) | USUARIOS |
-| RecuperacaoSenha | Solicitação de recuperação de senha, com código, prazo de validade e controle de uso. | VIS (pág. 17 a 19) | RECUPERACAO_SENHA |
-| Cliente | Perfil do hóspede: dados pessoais, endereço e preferências. | VIS (cadastro, pág. 32 e 33), CLI (minha conta, pág. 20 e 21; personalização, pág. 4) | CLIENTE |
-| Proprietario | Perfil de quem anuncia imóveis. Informa CPF ou CNPJ. | VIS (cadastro, pág. 34 e 35), PRO (painel, pág. 12 e 25 a 27) | PROPRIETARIO |
-| Preferencia | Gosto que o cliente pode escolher (ex.: ilhas, montanhas, cidade). | CLI (pág. 4) | PREFERENCIA (vínculo em CLIENTE_PREFERENCIA) |
-| Cidade | Cidade e estado de um CEP. | VIS, CLI e PRO (cadastros, pág. 33 e 35) | ENDERECO_CIDADE |
-| Cep | CEP único, pertencente a uma cidade. | VIS, CLI e PRO (cadastros, pág. 33 e 35) | ENDERECO_CEP |
-| Endereco | Localização de um cliente, proprietário ou hospedagem. | VIS (cadastros, pág. 33 e 35), PRO (pág. 28 e 40) | ENDERECO |
-| Hospedagem | Imóvel anunciado. Nasce como rascunho até o proprietário publicar. Define regras de uso e preço base. | VIS e CLI (busca, pág. 2 a 5; detalhe, pág. 23, 39, 42 e 43), PRO (cadastro, pág. 40; edição, pág. 41; gerenciamento, pág. 15) | CADASTRO_HOSPEDAGEM |
-| Foto | Imagem da hospedagem, exibida em ordem definida. | PRO (pág. 40 e 41, aba Fotos) | FOTO_HOSPEDAGEM |
-| Comodidade | Item oferecido por hospedagens (Wi-Fi, piscina etc.). | PRO (pág. 40 e 41, aba Comodidades), filtros da busca (pág. 2) | COMODIDADES (vínculo em HOSPEDAGEM_COMODIDADES) |
-| PrecoPeriodo | Período com preço diferenciado por noite (ex.: alta temporada). | PRO (pág. 40 e 41, aba Preços) | PRECO_PERIODO |
-| Cupom | Desconto com código único, que pode ser ativado ou desativado. | Sem tela no protótipo; aplicado na reserva (pág. 8) | CUPOM |
-| Reserva | Estadia de um cliente em uma hospedagem, com período, valor total e desconto. | CLI (pág. 7 a 11 e 36 a 38), PRO (pág. 12 e 13) | RESERVA |
-| FormaPagamento | Meio de pagamento disponível (ex.: cartão, Pix). | CLI (pág. 10) | PAGAMENTO |
-| PagamentoReserva | Classe de associação: valor pago em uma forma de pagamento para uma reserva, com data e status. | CLI (pág. 10 e 11) | RESERVA_PAGAMENTO |
-| AvaliacaoHospedagem | Nota geral e por critério que o cliente dá à hospedagem, com comentário opcional. | CLI (avaliar, pág. 22), VIS, CLI e PRO (listagem, pág. 14) | AVALIACAO_HOSPEDAGEM |
-| AvaliacaoCliente | Nota geral e por critério sobre o comportamento do hóspede na reserva (ver divergências). | Sem tela no protótipo | AVALIACAO_CLIENTE |
+### 1. Identidade, acesso e termos (`12 classes · 13 FKs`)
+Conta única com múltiplos papéis (`users` ↔ `user_roles`), endereços com criptografia LGPD, sessões, códigos de verificação, bloqueios entre usuários, termos versionados com aceites imutáveis, solicitações de exclusão de dados e controle de reincidência por hash de CPF.
 
-## Atributos e operações por classe
+![UML Domínio 1 — Identidade, acesso e termos](../../img/uml/uml_01_identidade_acesso_termos.png)
 
-Tipos de domínio: String, Integer, Decimal, Boolean, Date, DateTime, Time. Identificadores e chaves estrangeiras ficam fora.
+* Vetorial: [uml_01_identidade_acesso_termos.svg](../../img/uml/uml_01_identidade_acesso_termos.svg)
 
-| Classe | Atributos | Operações |
-| --- | --- | --- |
-| Usuario | email, senha, idGoogle, tipo | autenticar, solicitarRecuperacao, redefinirSenha |
-| RecuperacaoSenha | codigo, dataExpiracao, usado | validar, marcarComoUsada |
-| Cliente | nomeCompleto, cpf, dataNascimento, celular | escolherPreferencias |
-| Proprietario | nomeCompleto, cpf, cnpj, celular | cadastrarHospedagem |
-| Preferencia | nome | |
-| Cidade | nome, uf | |
-| Cep | numero | |
-| Endereco | logradouro, numero, complemento, bairro | |
-| Hospedagem | nome, descricao, tipoImovel, capacidade, area, horaCheckin, horaCheckout, antecedencia, estadiaMinima, permiteFumantes, permiteFestas, valorDiaria, valorFimSemana, valorLimpeza, status | publicar, estaDisponivel(periodo), calcularPrecoNoite(data) |
-| Foto | caminho, ordem | |
-| Comodidade | nome | |
-| PrecoPeriodo | dataInicio, dataFim, tipo, valorNoite | cobre(data) |
-| Cupom | codigo, tipo, valorDesconto, dataValidade, ativo | ativar, desativar, estaValido |
-| Reserva | dataCheckin, dataCheckout, numHospedes, contratoAceito, codigo, valorTotal, valorDesconto | calcularValor, aplicarCupom, registrarPagamento, cancelar |
-| FormaPagamento | tipo | |
-| PagamentoReserva | valorPago, dataPagamento, status | |
-| AvaliacaoHospedagem | notaGeral, notaLimpeza, notaConforto, notaAtendimento, notaCustoBeneficio, comentario, dataAvaliacao | registrar |
-| AvaliacaoCliente | notaGeral, notaComunicacao, notaPontualidade, notaRespeitoRegra, notaCuidadoImovel, comentario, dataAvaliacao | registrar |
+### 2. Pets, busca e favoritos (`8 classes · 14 FKs`)
+Catálogo de espécies, cadastro de pets (alergias, medicações, temperamentos, exclusão lógica e memorial), alertas de busca geolocalizados, registro de bloqueios por incompatibilidade e cuidadores favoritos.
 
-## Associações e multiplicidades
+![UML Domínio 2 — Pets, busca e favoritos](../../img/uml/uml_02_pets_busca_favoritos.png)
 
-Leitura: o número junto a uma classe indica quantas instâncias dela se ligam a uma instância da outra. Losango preenchido indica composição.
+* Vetorial: [uml_02_pets_busca_favoritos.svg](../../img/uml/uml_02_pets_busca_favoritos.svg)
 
-| Associação | Multiplicidade (A e B) | Tipo | Observação |
-| --- | --- | --- | --- |
-| Usuario e Cliente | 1 e 0..1 | Associação | Perfil opcional. Um usuário pode ter cliente e proprietário ao mesmo tempo |
-| Usuario e Proprietario | 1 e 0..1 | Associação | Idem |
-| Usuario e RecuperacaoSenha | 1 e 0..* | Composição | Cada solicitação tem código, validade e controle de uso próprios |
-| Cliente e Endereco | 1 e 1 | Associação | Regra de negócio. O banco não impede dois clientes no mesmo endereço (ver divergências) |
-| Proprietario e Endereco | 1 e 1 | Associação | Idem |
-| Hospedagem e Endereco | 1 e 1 | Associação | O banco garante com chave única |
-| Endereco e Cep | 0..* e 1 | Associação | Um endereço tem um CEP |
-| Cep e Cidade | 0..* e 1 | Associação | Uma cidade pode ter vários CEPs |
-| Proprietario e Hospedagem | 1 e 0..* | Associação | Hospedagem tem histórico próprio de reservas, não é parte do proprietário |
-| Hospedagem e Foto | 1 e 0..* | Composição | Foto não existe sem a hospedagem |
-| Hospedagem e PrecoPeriodo | 1 e 0..* | Composição | Período de preço pertence a uma hospedagem |
-| Hospedagem e Comodidade | 0..* e 0..* | Associação | Tabela de junção sem atributos, por isso não vira classe |
-| Cliente e Preferencia | 0..* e 0..* | Associação | Idem |
-| Cliente e Reserva | 1 e 0..* | Associação | |
-| Hospedagem e Reserva | 1 e 0..* | Associação | Reservas não podem se sobrepor na mesma hospedagem (RNF06) |
-| Cupom e Reserva | 0..1 e 0..* | Associação | Reserva usa no máximo um cupom |
-| Reserva e FormaPagamento | 0..* e 0..* | Associação | Pagamento combinado. A classe de associação é PagamentoReserva |
-| Reserva e AvaliacaoHospedagem | 1 e 0..1 | Composição | Uma avaliação por reserva (chave única no banco) |
-| Reserva e AvaliacaoCliente | 1 e 0..1 | Composição | Idem |
+### 3. Cuidador: oferta, disponibilidade e selo (`9 classes · 12 FKs`)
+Perfil de cuidador vinculado à role `caregiver`, catálogo de modalidades (`service_types`), oferta de serviços com **preço indicativo definido pelo prestador** (`caregiver_services.price_cents`, `price_unit`), espécies e portes aceitos, disponibilidade semanal, indisponibilidades pontuais e solicitação de selo profissional decidida por `staff_users`.
 
-## Enumerações
+![UML Domínio 3 — Cuidador: oferta, disponibilidade e selo](../../img/uml/uml_03_cuidador_oferta_selo.png)
 
-| Enumeração | Literais | Usada em | Situação |
-| --- | --- | --- | --- |
-| TipoUsuario | CLIENTE, PROPRIETARIO | Usuario.tipo | Literais inferidos do dicionário ("cliente ou proprietário"). O banco guarda texto livre |
-| StatusHospedagem | RASCUNHO, PUBLICADA | Hospedagem.status | RASCUNHO está no banco como valor padrão. PUBLICADA é proposta a partir do RF07 e precisa ser confirmada |
+* Vetorial: [uml_03_cuidador_oferta_selo.svg](../../img/uml/uml_03_cuidador_oferta_selo.svg)
 
-Atributos que o banco guarda como texto e cujos literais ainda não foram definidos permanecem como String: `Hospedagem.tipoImovel`, `Cupom.tipo`, `PrecoPeriodo.tipo`, `PagamentoReserva.status` e `FormaPagamento.tipo`. Quando a equipe fechar os valores, viram enumerações.
+### 4. Serviço, conversas e mensagens (`8 classes · 23 FKs`)
+Conversas 1:1 entre tutor e cuidador, mensagens criptografadas, ciclo de vida do serviço em 8 estados (`services`, mantendo valores indicativos de referência sem fluxo de cobrança/pagamento no app), snapshot imutável dos pets (`service_pets`), aceite bilateral de termos, histórico de transições de status, retorno sobre o pet e log imutável de acesso a endereço exato.
 
-## Decisões de modelagem
+![UML Domínio 4 — Serviço, conversas e mensagens](../../img/uml/uml_04_servico_conversas_mensagens.png)
 
-- **Cliente e Proprietario como classes ligadas a Usuario, sem herança.** Os dois perfis têm dados próprios (cliente tem data de nascimento, proprietário aceita CNPJ) e a regra de negócio permite que o mesmo usuário tenha os dois. Subclasses de Usuario estariam erradas, porque um objeto não pode ser Cliente e Proprietario ao mesmo tempo por herança simples.
-- **Escopo do domínio.** Ficaram fora as chaves primárias e estrangeiras, que são do modelo lógico. As tabelas de junção sem atributos (CLIENTE_PREFERENCIA, HOSPEDAGEM_COMODIDADES) viram associações muitos-para-muitos. RESERVA_PAGAMENTO virou a classe de associação PagamentoReserva porque carrega valor, data e status.
-- **Endereço em três classes.** Endereco, Cep e Cidade seguem a regra "um endereço tem um CEP e um CEP pertence a uma cidade", coerente com a 3ª Forma Normal (RNF07). Endereco não é composição de Cliente, Proprietario ou Hospedagem porque é compartilhado como estrutura pelos três.
-- **Composição onde a parte não tem sentido sozinha.** Recuperações de senha, fotos, períodos de preço e as duas avaliações. Reserva e Hospedagem não são composição de Cliente e Proprietario: têm ciclo próprio e histórico.
-- **Duas avaliações separadas.** AvaliacaoHospedagem e AvaliacaoCliente têm critérios diferentes e ficam em classes distintas, ambas ligadas à Reserva.
-- **Operações de domínio, não endpoints.** Os nomes seguem as regras de negócio e os requisitos (ex.: `Hospedagem.publicar` do RF07, `Reserva.aplicarCupom` do RF12), não rotas HTTP. Como ainda não há código, elas vêm do documento de requisitos.
-- **Estados ficam no diagrama de estados.** `StatusHospedagem` aparece como atributo. As transições e guardas (ex.: só publicar a partir de RASCUNHO) são do diagrama de estados.
-- **Valores gravados na reserva.** `Reserva.valorTotal` e `valorDesconto` são gravados no momento da reserva, para que mudanças futuras de preço ou de cupom não alterem reservas já feitas.
-- **Contrato como aceite.** `Reserva.contratoAceito` (RESE_LG_CONTRATO) foi interpretado como o aceite do contrato de locação temporária mostrado no passo 3 da reserva (pág. 9).
+* Vetorial: [uml_04_servico_conversas_mensagens.svg](../../img/uml/uml_04_servico_conversas_mensagens.svg)
 
-## Divergências
+### 5. Avaliações, disputas e moderação (`12 classes · 30 FKs`)
+Avaliação mútua com notas de 1 a 5 (cuidador, tutor e pet) e marcadores tipados por escopo (`review_tags`), disputas operacionais (sem `extra_charges`/`refunds`), denúncias com protocolo único e evidências, e bloqueios/suspensões administrativas de conta.
 
-Divergências entre o banco, o documento e o protótipo. Quando divergem, o script SQL é a referência, por ser o mais recente e o que de fato está implementado. O modelo segue o SQL.
+![UML Domínio 5 — Avaliações, disputas e moderação](../../img/uml/uml_05_avaliacoes_disputas_moderacao.png)
 
-**Entre o SQL e as regras de negócio**
+* Vetorial: [uml_05_avaliacoes_disputas_moderacao.svg](../../img/uml/uml_05_avaliacoes_disputas_moderacao.svg)
 
-- **Perfil único em Usuario.tipo.** A regra diz que o usuário pode ter perfil de cliente e/ou de proprietário, mas `USUA_DS_TIPO` guarda um único texto. Os perfis acumulados são representados pelas tabelas CLIENTE e PROPRIETARIO, cada uma com chave única para o usuário. O modelo mantém `tipo` por estar no banco.
-- **Administrador sem representação.** O documento lista "Administrador do sistema" entre os usuários, mas não há tabela, tipo ou tela para ele. Fica fora do modelo.
-- **CPF ou CNPJ não é obrigatório no banco.** A regra exige um dos dois no proprietário, mas as duas colunas aceitam nulo e não há restrição de verificação.
-- **Endereço único só na hospedagem.** A regra diz que cliente, proprietário e hospedagem têm um endereço cada. Só CADASTRO_HOSPEDAGEM tem chave única no endereço. Em CLIENTE e PROPRIETARIO o banco permitiria compartilhar o mesmo endereço.
-- **Sobreposição de reservas sem garantia no banco.** O RNF06 pede impedir reservas em datas ocupadas, mas o dump não tem restrição nem gatilho para isso. A regra fica para a aplicação.
-- **Pagamento por forma, uma vez por reserva.** A chave primária de RESERVA_PAGAMENTO é (reserva, forma de pagamento). Na prática, uma reserva não pode ter dois pagamentos na mesma forma (ex.: duas parcelas em Pix).
-- **Preço por período e regras de cálculo.** A regra diz que o total usa o preço por noite de cada período, mas não define a precedência entre `valorDiaria`, `valorFimSemana` e `PrecoPeriodo.valorNoite`. Ponto em aberto para a cliente.
+### 6. Notificações e configurações da plataforma (`5 classes · 7 FKs`)
+Catálogo de tipos de notificação (com proteção de notificações essenciais), preferências por canal, fila/histórico de notificações, tokens de dispositivos push e parâmetros gerais da plataforma (`platform_settings`).
 
-**Entre o protótipo e o SQL**
+![UML Domínio 6 — Notificações e configurações da plataforma](../../img/uml/uml_06_notificacoes_plataforma.png)
 
-- **Reserva sem status.** O protótipo mostra o ciclo da reserva (confirmada, check-in, estadia em andamento, check-out, pág. 36 a 38) e o documento tem RF06 (ciclo) e RF09 (cancelamento), mas RESERVA não tem coluna de status. `Reserva.cancelar` está no modelo pelo requisito. O enum de status da reserva ainda não existe.
-- **Valores do protótipo sem coluna.** Taxa HERA (8%), seguro ocupacional e parcelamento em até 12x (pág. 8 e 10) não têm campo no banco. A taxa de limpeza existe só em `Hospedagem.valorLimpeza`.
-- **Bloqueio de datas e favoritos.** O calendário do proprietário permite bloquear período (pág. 13) e o menu tem "Favoritos" (pág. 20). Nenhum dos dois tem tabela.
-- **Cupom e AvaliacaoCliente sem tela.** O RF08 (gerenciar cupons) e a avaliação do cliente não aparecem no protótipo.
+* Vetorial: [uml_06_notificacoes_plataforma.svg](../../img/uml/uml_06_notificacoes_plataforma.svg)
 
-**Entre o documento e o SQL**
+---
 
-- **AvaliacaoCliente não está no documento.** A tabela existe no banco, mas não está no dicionário de dados nem nas regras. Pelos critérios (comunicação, pontualidade, respeito às regras, cuidado com o imóvel), foi interpretada como a avaliação do hóspede feita pelo proprietário. O protótipo (pág. 38) fala em o cliente avaliar "a hospedagem e o proprietário", o que não bate com esses critérios. Confirmar com a cliente.
-- **Dicionário de dados desatualizado.** Diferenças em relação ao SQL: `CLIENTE.FK_CLIE_ENDERECO` existe só no documento; `CUPO_DS_CUPOM` no documento é `CUPO_DS_CODIGO` no banco; `COMO_NM_COMODIDADES` aparece como INT e é VARCHAR(50); `AVHO_DS_COMENTARIO` e `AVHO_DT_AVALIACAO` aparecem como INT e são VARCHAR(255) e DATETIME; `PRPE_DS_TIPO` e `CUPO_DT_VALIDADE` têm obrigatoriedade diferente; várias descrições foram copiadas de outro projeto (ex.: "Identificador da venda"). O dicionário também traz duas listas de requisitos funcionais (RF01 a RF18 e RF01 a RF10) que não coincidem.
-- **Literais de status sem lista oficial.** O documento diz que a hospedagem inicia como rascunho até ser publicada, mas não lista os demais valores de `CADASTRO_HOSPEDAGEM.CAHO_DS_STATUS`. O protótipo mostra "Ativas" e "Rascunho" (pág. 27).
+## Resumo Conceitual (Mermaid)
 
-## Veja também
+```mermaid
+classDiagram
+    class Usuario {
+        +UUID id
+        +String nome
+        +String email
+        +String telefone
+        +Binary cpfHash
+        +StatusConta status
+        +Papel activeRole
+    }
+    class PapelUsuario {
+        +UUID userId
+        +Papel role
+    }
+    class PerfilCuidador {
+        +UUID userId
+        +Boolean isActive
+        +Boolean acceptsMedicatedPets
+        +SmallInt maxSimultaneousPets
+        +Boolean offersPickupDelivery
+        +DateTime identityVerifiedAt
+    }
+    class ServicoCuidador {
+        +UUID id
+        +Int priceCents
+        +UnidadePreco priceUnit
+        +Granularidade granularity
+        +SmallInt minUnits
+    }
+    class Pet {
+        +UUID id
+        +String name
+        +Porte size
+        +Date birthDate
+        +DateTime deceasedAt
+        +DateTime deletedAt
+    }
+    class Conversa {
+        +UUID id
+        +DateTime lastMessageAt
+    }
+    class Mensagem {
+        +UUID id
+        +TipoMensagem kind
+        +DateTime sentAt
+        +DateTime readAt
+    }
+    class Servico {
+        +UUID id
+        +StatusServico status
+        +OrigemPedido requestOrigin
+        +DateTime startAt
+        +DateTime endAt
+        +ModoEntrega pickupMode
+        +UnidadePreco priceUnit
+        +Int unitPriceCents
+        +SmallInt units
+        +Int totalAmountCents
+    }
+    class AceiteTermoServico {
+        +UUID id
+        +Parte party
+        +DateTime acceptedAt
+    }
+    class RelatorioPet {
+        +UUID id
+        +String feedingNotes
+        +String behaviorNotes
+    }
+    class Avaliacao {
+        +UUID id
+        +SmallInt rating
+    }
+    class Disputa {
+        +UUID id
+        +OrigemDisputa origin
+        +StatusDisputa status
+    }
+    class Denuncia {
+        +UUID id
+        +String protocol
+        +MotivoDenuncia reason
+        +StatusDenuncia status
+    }
 
-- Dicionário de dados e minimundo (`GESTÃO DE HOSPEDAGEM.docx`)
-- Modelo lógico (diagrama do Workbench, no documento)
-- Script do banco (`GESTAO_HOSPEDAGEM.sql`)
-- Protótipo de telas (`Fabrica I.pdf`)
+    Usuario "1" *-- "1..2" PapelUsuario : possui
+    PapelUsuario "1" -- "0..1" PerfilCuidador : papel=caregiver
+    PerfilCuidador "1" *-- "0..*" ServicoCuidador : oferece
+    Usuario "1" *-- "0..*" Pet : tutor de
+    Usuario "1" -- "0..*" Conversa : tutor
+    PerfilCuidador "1" -- "0..*" Conversa : cuidador
+    Conversa "1" *-- "0..*" Mensagem : contém
+    Conversa "1" -- "0..*" Servico : formaliza
+    Servico "1" *-- "1..*" Pet : service_pets (snapshot)
+    Servico "1" -- "0..2" AceiteTermoServico : confirmado por
+    Servico "1" -- "0..1" RelatorioPet : retorno
+    Servico "1" -- "0..*" Avaliacao : avaliado em
+    Servico "1" -- "0..*" Disputa : contesta
+    Usuario "1" -- "0..*" Denuncia : registra/recebe
+```
+
+---
+
+## Mapeamento Completo por Domínio (`54 tabelas` · `petssiter.sql`)
+
+| Domínio | Qtd. | Classes / Tabelas (`petssiter.sql`) | FKs |
+| :--- | :---: | :--- | :---: |
+| **1. Identidade, acesso e termos** | 12 | `users`, `user_roles`, `user_addresses`, `user_sessions`, `verification_codes`, `user_blocks`, `terms_versions`, `terms_sections`, `user_term_acceptances`, `data_deletion_requests`, `banned_cpfs`, `banned_cpf_attempts` | 13 |
+| **2. Pets, busca e favoritos** | 8 | `species`, `pets`, `pet_allergies`, `pet_medications`, `pet_temperaments`, `search_alerts`, `compat_block_attempts`, `favorite_caregivers` | 14 |
+| **3. Cuidador: oferta, disponibilidade e selo** | 9 | `caregiver_profiles`, `service_types`, `staff_users`, `caregiver_services`, `caregiver_species`, `caregiver_sizes`, `caregiver_unavailability`, `caregiver_weekly_availability`, `badge_requests` | 12 |
+| **4. Serviço, conversas e mensagens** | 8 | `conversations`, `services`, `service_pets`, `service_status_history`, `service_term_acceptances`, `service_pet_reports`, `address_access_logs`, `messages` | 23 |
+| **5. Avaliações, disputas e moderação** | 12 | `review_tags`, `caregiver_reviews`, `tutor_reviews`, `pet_reviews`, `caregiver_review_tags`, `tutor_review_tags`, `pet_review_tags`, `disputes`, `dispute_entries`, `reports`, `report_evidence`, `account_blocks` | 30 |
+| **6. Notificações e configurações da plataforma** | 5 | `notification_types`, `notification_preferences`, `notifications`, `push_devices`, `platform_settings` | 7 |
+| **Total vigente (`v5`)** | **54** | **100% aderente a `arquivos/petssiter.sql` (398 colunas)** | **99** |
+
+---
+
+## Regras de Integridade Garantidas em Triggers (`21 triggers`)
+
+* **Notas de avaliação (1 a 5):** `trg_check_caregiver_review`, `trg_check_tutor_review`, `trg_check_pet_review`.
+* **Escopo de marcadores e texto obrigatório em "outro":** `trg_check_caregiver_review_tag`, `trg_check_tutor_review_tag`, `trg_check_pet_review_tag`.
+* **Validação de tipo e imutabilidade dos aceites de termos:** `trg_check_user_term_acceptance`, `trg_user_term_acceptances_no_update`, `trg_user_term_acceptances_no_delete`, `trg_check_service_term_acceptance`, `trg_term_acceptances_no_update`, `trg_term_acceptances_no_delete`.
+* **Imutabilidade do log de acesso a endereço (LGPD):** `trg_address_access_no_update`, `trg_address_access_no_delete`.
+* **Restrição de papel em perfil de cuidador (`role = 'caregiver'`):** `trg_check_caregiver_profile_insert`, `trg_check_caregiver_profile_update`.
+* **Auditoria automática de transições de `services.status` (ator via `@app_user_id`):** `trg_services_status_history_insert`, `trg_services_status_history_update`.
+* **Proteção de notificações essenciais e atualização de conversa:** `trg_guard_essential_notifications_insert`, `trg_guard_essential_notifications_update`, `trg_messages_touch_conversation`.
