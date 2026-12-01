@@ -22,13 +22,13 @@ Uma plataforma com perfis separados de **Tutor** e **Cuidador**, para os serviç
 | Meus Pets | Cadastro de pet, Listagem de pets, Detalhes do pet, Edição de pet, Remoção de pet, Óbito do pet | RF-14, RF-15, RF-16, RF-17, RF-18, RF-19 |
 | Descoberta | Busca por período, Ordenação por proximidade, Filtro de compatibilidade, Dados do resultado da busca, Perfil público do cuidador | RF-20, RF-21, RF-22, RF-23, RF-24 |
 | Oferta de Serviço | Valor do serviço, Dias de atendimento, Filtros de aceite, Edição do perfil do cuidador, Espécies atendidas, Granularidade da disponibilidade | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 |
-| Negociação | Tipos de serviço, Chat interno, Envio da solicitação, Aceite ou recusa da solicitação, Indicação de compatibilidade, Cancelamento da solicitação e outros | RF-33, RF-35, RF-36, RF-37, RF-38, RF-39, RF-40, RF-41, RF-42 |
+| Negociação | Tipos de serviço, Taxa de busca e entrega, Chat interno, Envio da solicitação, Aceite ou recusa da solicitação, Indicação de compatibilidade e outros | RF-33, RF-34, RF-35, RF-36, RF-37, RF-38, RF-39, RF-40, RF-41, RF-42 |
 | Confiança | Solicitação do selo, Exibição do selo, Avaliação do cuidador, Avaliação do tutor e do pet, Categorias de avaliação, Reputação do cuidador e outros | RF-28, RF-29, RF-43, RF-44, RF-45, RF-46, RF-47 |
 | Acompanhamento | Tela inicial do tutor, Agenda do cuidador, Notificações | RF-48, RF-49, RF-50 |
 | Conformidade | Denúncia de usuário, Bloqueio de usuário, Proteção de dados sensíveis | RF-51, RF-52, RF-53 |
-| Pagamentos | Taxa de busca e entrega, Forma de pagamento do tutor, Pagamento do serviço, Repasse ao cuidador, Comprovante de transação, Estorno e outros | RF-34, RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 |
+| Pagamentos | Forma de pagamento do tutor, Pagamento do serviço, Repasse ao cuidador, Comprovante de transação, Estorno, Cobrança extra e outros | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 |
 
-Requisitos de qualidade pedidos: uso pelo navegador do celular (RNF-01), interface limpa com cores por papel (RNF-02), busca por geolocalização (RNF-03), chat em tempo real (RNF-04), proteção de dados conforme a LGPD (RNF-05) e segurança de pagamento (RNF-06).
+Requisitos de qualidade pedidos: uso pelo navegador do celular (RNF-01), interface limpa com cores por papel (RNF-02), busca por geolocalização (RNF-03), chat em tempo real (RNF-04) e proteção de dados conforme a LGPD (RNF-05). A segurança de pagamento (RNF-06) saiu do escopo com a ADR-002.
 
 ## 4. Regras que o cliente definiu
 

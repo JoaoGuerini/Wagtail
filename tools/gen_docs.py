@@ -36,6 +36,21 @@ S1 = gm.stats(M1)
 S2, S3 = gm.S2, gm.S3
 
 
+STATUS_CICLOS = [
+    ("badge_requests", "Cuidador envia o comprovante (`under_review`); a equipe aprova (`approved`, o selo passa a aparecer) ou recusa (`rejected`, com `decision_detail`)."),
+    ("reports", "Usuário registra a denúncia (`under_review`); a equipe acolhe (`upheld`, podendo gerar `account_blocks` e `banned_cpfs`) ou arquiva (`dismissed`)."),
+    ("disputes", "Contestação aberta (`open`), em análise pela equipe (`under_review`) e encerrada por decisão ou acordo (`resolved_for_*`, `settled`) ou cancelada. Sem RF nem tela no fluxo final (lacuna L-06)."),
+    ("users", "Conta criada (`active`), bloqueada pela moderação (`blocked`, via `account_blocks`) ou encerrada por exclusão LGPD (`deleted`, via `data_deletion_requests`)."),
+    ("data_deletion_requests", "Pedido de exclusão aberto (`pending`), concluído depois do tratamento (`completed`) ou cancelado pelo usuário (`cancelled`)."),
+]
+
+
+def status_enum(table):
+    t = next(x for x in w.SCHEMA["tables"] if x["name"] == table)
+    col = next(c for c in t["columns"] if c["name"] == "status")
+    return re.findall(r"'([^']+)'", col["type"])
+
+
 def origem(rf):
     return "GitLab (Milestone 2)" if rf in ORIGEM_GITLAB else "PM Canvas (Milestone 1)"
 
@@ -143,6 +158,12 @@ def readme():
 def changelog():
     L = [head("Histórico de versões", "Milestone 3 (Final)", "CHANGELOG"),
          "Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.\n"]
+    L.append("## 2026-12-01 · Ajustes da revisão da PR da Milestone 3\n")
+    L += ["* RF-34 passa para o épico Negociação e para o UC-08, com texto sem cobrança na plataforma; RNF-05 sem menção a dados financeiros nem ao RNF-06.",
+          "* Casos de uso de pagamento (UC-09 a UC-11) saem dos diagramas; `casos-de-uso-pagamento.svg` removido. Mapeamentos das 31 telas de pagamento removidos de `telas_ml3.py`.",
+          "* Guia de uso alinhado à conta única por CPF (ADR-001) e sem \"repasse\" no título do cuidador; sequência de criar conta termina na tela A08; estado `confirmed → cancelled` sem política inexistente.",
+          "* PM Canvas (`.md` e `.svg`) com RNF-01 a RNF-05 ativos. Registro de verificações das monitorias, diagrama de classes para impressão e ciclos de status de outras 5 entidades trazidos da `_v01_guerini`.",
+          "* Removidos `PROXIMOS-PASSOS.md` (notas internas) e o `LICENSE` vazio.\n"]
     L.append("## 2026-12-01 · Conteúdo da branch _v01_guerini incorporado\n")
     L += ["* Design Thinking: personas, mapas de empatia, mapa de experiência e jornadas, com as telas do protótipo final.",
           "* Características dos requisitos (IEEE 830), catálogo dos cards TP-001 a TP-080 ligados às telas finais e cards DC-02 e DI-006 a DI-010 no backlog.",
@@ -266,7 +287,7 @@ def visao():
             rows.append([ep, ", ".join(REQS[r]["name"] for r in rs[:6]) + (" e outros" if len(rs) > 6 else ""), rfs_of_range(rs) if len(rs) < 3 else ", ".join(rs)])
     R.append(table(["Épico", "O que cobre", "Requisitos"], rows))
     R += ["\nRequisitos de qualidade pedidos: uso pelo navegador do celular (RNF-01), interface limpa com cores por papel (RNF-02), busca por geolocalização (RNF-03), "
-          "chat em tempo real (RNF-04), proteção de dados conforme a LGPD (RNF-05) e segurança de pagamento (RNF-06).\n",
+          "chat em tempo real (RNF-04) e proteção de dados conforme a LGPD (RNF-05). A segurança de pagamento (RNF-06) saiu do escopo com a ADR-002.\n",
           "## 4. Regras que o cliente definiu\n",
           table(["Regra", "Descrição"], [[r[0], f"**{r[1]}.** {r[2]}"] for r in RNS]),
           "\n## 5. Restrições\n",
@@ -300,7 +321,7 @@ def visao():
          "* Segurança: termos, CPF, avaliação mútua e selo profissional.\n",
          "## O quê\n",
          "**Produto:** plataforma com perfis separados de Tutor e Cuidador. Serviços: hospedagem, passeio e busca/entrega. Formato em aberto: app nativo ou site responsivo.\n",
-         f"**Requisitos:** RF-01 a RF-53 e RNF-01 a RNF-06 (lista completa em [03-requisitos](../03-requisitos/README.md)).\n",
+         f"**Requisitos:** RF-01 a RF-53 e RNF-01 a RNF-05 (lista completa em [03-requisitos](../03-requisitos/README.md)). RNF-06 (segurança de pagamento) saiu do escopo pela [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md).\n",
          "## Quem\n",
          "**Stakeholders e fatores externos:** cliente (Matheus), orientação da disciplina, usuários finais (tutores e cuidadores de Vilhena) e o próximo grupo que pode herdar o projeto. "
          "Concorrentes: DogHero, PetBacker, hotéis para pets e grupos informais.\n",
@@ -878,7 +899,7 @@ def prototipo():
     G = [head("Guia de uso", "Milestone 3 (Final)", "Protótipo"),
          "Fluxos principais do Wagtail narrados em passos, com as telas da página ML3 - FLUXO - SD do Figma.\n",
          "## Tutor: do cadastro à avaliação\n",
-         "1. " + step("Abra o Wagtail, passe pelas boas-vindas e escolha começar como tutor. Cada perfil é uma conta separada.", ["A01", "A02", "A03", "A04"]),
+         "1. " + step("Abra o Wagtail, passe pelas boas-vindas e escolha começar como tutor. Tutor e cuidador são papéis da mesma conta (uma por CPF, ADR-001); o papel de cuidador pode ser ativado depois.", ["A01", "A02", "A03", "A04"]),
          "2. " + step("Crie a conta em três passos: dados, CPF e senha.", ["A05", "A06", "A07", "A08"]),
          "3. " + step("Cadastre o pet em sete passos: foto e nome, idade e espécie, raça e porte, temperamento, alergias, medicações e revisão.", ["P01", "P03", "P09", "P10"]),
          "4. " + step("No início, toque em buscar: escolha o tipo de serviço, o período e a localização (atual ou endereço de referência).", ["T01", "B00", "B01", "B02"]),
@@ -896,7 +917,7 @@ def prototipo():
          "* " + step("Denunciar ou bloquear um usuário pelo chat.", ["SEC01", "SEC02", "SEC_BLK"]),
          "* " + step("Gerenciar a conta: dados, foto, endereço, senha, aparelhos conectados, notificações e exclusão.", ["T_CONTA", "T_END", "T_DEV1", "T_NOTIF_PREF", "T_EXCL1"]),
          "* " + step("Cadastro recusado quando o CPF está impedido.", ["BLK05"]),
-         "\n## Cuidador: da configuração ao repasse\n",
+         "\n## Cuidador: da configuração à avaliação\n",
          "1. " + step("Crie a conta escolhendo começar como cuidador.", ["A04", "A08c"]),
          "2. " + step("Configure o perfil de oferta: preços de referência, agenda semanal, granularidade por serviço, espécies e filtros de aceite.", ["C04", "CO01", "CO02", "CO03", "CO04", "CO05"]),
          "3. " + step("Acompanhe a agenda de hoje e a do mês.", ["C01", "C02"]),
@@ -920,16 +941,17 @@ def modelagem():
          "Especificação de cada caso em [casos-de-uso.md](casos-de-uso.md).\n",
          "![Visão geral dos casos de uso](casos-de-uso.svg)\n",
          table(["Diagrama", "Casos de uso"], [
-             ["[casos-de-uso.svg](casos-de-uso.svg)", "Visão geral, UC-01 a UC-17"],
+             ["[casos-de-uso.svg](casos-de-uso.svg)", "Visão geral, UC-01 a UC-17 (UC-09 a UC-11 ficam fora: pagamento fora do escopo, ADR-002)"],
              ["[casos-de-uso-conta-e-pets.svg](casos-de-uso-conta-e-pets.svg)", "UC-12, UC-13, UC-01"],
              ["[casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg)", "UC-02, UC-03, UC-05, UC-06, UC-08, UC-14"],
              ["[casos-de-uso-pos-servico-e-moderacao.svg](casos-de-uso-pos-servico-e-moderacao.svg)", "UC-04, UC-07, UC-15, UC-16, UC-17"],
-             ["[casos-de-uso-pagamento.svg](casos-de-uso-pagamento.svg)", "UC-09, UC-10, UC-11 (fora do banco v5)"],
          ]),
          "\n## Classes\n",
          "Classes de domínio derivadas do banco v5, uma figura por área. Os atributos usam os nomes das colunas; as chaves estrangeiras viraram associações com multiplicidade (`1`, `0..1`, `*`). "
          "Classes de outras áreas aparecem só com o nome, à esquerda.\n",
          table(["Área", "Diagrama"], [[AREA_TITLE[k], f"[classes-{k}.svg](classes-{k}.svg)"] for k, _, _ in AREAS]),
+         "\nVersão consolidada para impressão e banca, com as 54 classes nos 6 domínios: [diagrama-uml-classes.html](diagrama-uml-classes.html) "
+         "e [diagrama-uml-classes.pdf](diagrama-uml-classes.pdf) (feitos à mão na branch `_v01_guerini`, fora do `build_docs.sh`).\n",
          "\n## Sequência\n",
          table(["Cenário", "Casos de uso", "Requisitos", "Diagrama"], [
              ["Criar conta com CPF", "UC-12", "RF-01, RF-02, RF-07", "[seq-criar-conta.svg](seq-criar-conta.svg)"],
@@ -944,6 +966,11 @@ def modelagem():
              ["Estados do serviço", "`services.status` (cada transição gravada em `service_status_history` por trigger)", "[estado-servico.svg](estado-servico.svg)"],
          ]),
          "\n![Estados do serviço](estado-servico.svg)\n",
+         "### Outras entidades com ciclo de status\n",
+         "Valores lidos das colunas `status` do [schema.sql](../06-banco-de-dados/schema.sql) (tabela trazida da branch `_v01_guerini`).\n",
+         table(["Entidade", "Valores de `status`", "Ciclo resumido"], [
+             [f"`{t}`", ", ".join(f"`{v}`" for v in status_enum(t)), ciclo] for t, ciclo in STATUS_CICLOS]),
+         "",
          "## Restrições\n",
          "As regras que o diagrama de classes não mostra estão em OCL em [ocl/README.md](ocl/README.md). "
          "As mudanças de modelo desde a Milestone 2 estão em [ocl/divergencias-m2.md](ocl/divergencias-m2.md)."]
@@ -975,7 +1002,7 @@ def modelagem():
         C.append(table([f"{code} · {name}"], rows))
         C.append("")
         C.append(f"**Telas:** {', '.join(f'[{t}](../04-prototipo/wireframes/{TEL[t][1]})' for t in telas) or '—'} · "
-                 f"**Diagramas:** {', '.join(f'[{d}]({d})' for d in diagrams_of_uc(code))} · "
+                 f"**Diagramas:** {', '.join(f'[{d}]({d})' for d in diagrams_of_uc(code)) or '— (fora do escopo, ADR-002)'} · "
                  f"**Tabelas:** {', '.join(f'`{t}`' for t in tables_of_uc(code)) or '—'}\n")
     wr("05-modelagem/casos-de-uso.md", "\n".join(C))
 
@@ -1189,12 +1216,27 @@ def qualidade():
     wr("08-qualidade/README.md", "\n".join(L))
 
     Mo = [head("Monitorias", "Milestones 1 a 3", "Qualidade"),
-          "Registro das monitorias previstas nos templates de milestone do GitLab. As datas e o conteúdo não estão no export do board e "
-          "precisam ser preenchidos pela equipe; nada aqui foi inventado.\n",
+          "Registro das monitorias previstas nos templates de milestone do GitLab. O que não está no export do board nem nos registros da equipe "
+          "fica como _a preencher_; nada aqui foi inventado.\n",
           table(["Milestone", "Semana prevista", "Data", "Participantes", "Orientações recebidas", "O que virou card"], [
-              ["Milestone 1", "5ª semana", "_a preencher_", "_a preencher_", "_a preencher_", "_a preencher_"],
-              ["Milestone 2", "10ª semana", "_a preencher_", "_a preencher_", "_a preencher_", "_a preencher_"],
+              ["Milestone 1", "5ª semana", "_a preencher_", "_a preencher_", "Priorização e padronização do board (ver registro abaixo)", "_a preencher_"],
+              ["Milestone 2", "10ª semana", "_a preencher_", "_a preencher_", "Alinhar Figma e banco; tirar o pagamento (ver registro abaixo)", "_a preencher_"],
               ["Milestone 3 (Final)", "16ª semana", "_a preencher_", "_a preencher_", "_a preencher_", "_a preencher_"],
+          ]),
+          "\n## Registro de verificações\n",
+          "Verificações de qualidade feitas no fechamento de cada milestone (trazidas da branch `_v01_guerini`). Uma linha nova por medição; os registros anteriores não são apagados.\n",
+          table(["Data", "Verificação", "Resultado observado", "Encaminhamento"], [
+              ["15/09/2026", "Revisão de fechamento da Milestone 1",
+               "PM Canvas, RFP, requisitos iniciais, histórias e métricas entregues (196 entregas no board, lead time médio de 15,8 dias). Pendências de priorização e padronização do board.",
+               "Atualizar todo dia as labels `workflow::` e manter a rastreabilidade RF → US → card."],
+              ["20/10/2026", "Revisão de fechamento da Milestone 2",
+               "Wireframes, site map, UML e EER entregues (147 entregas, lead time médio de 10,7 dias). Telas do Figma e banco evoluindo em paralelo; EER visual ainda com 56 tabelas.",
+               "Consolidar a página única ML3 - FLUXO - SD no Figma e alinhar o banco à saída do pagamento ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md))."],
+              ["01/12/2026", "Auditoria estrutural da Milestone 3 (`schema.sql` × dicionário × UML × documentação)",
+               f"`schema.sql` com {len(w.SCHEMA['tables'])} tabelas e {len(w.SCHEMA['triggers'])} triggers, sem tabelas financeiras; dicionário e classes alinhados ao script.",
+               "Lacunas em [lacunas.md](../07-rastreabilidade/lacunas.md) e divergências em [divergencias-m2.md](../05-modelagem/ocl/divergencias-m2.md)."],
+              ["_a preencher_", "Monitoria presencial da Milestone 3 com a orientação da disciplina", "_a preencher_ (parecer e ajustes pedidos)",
+               "Registrar antes do fechamento de [milestone-3.md](../09-entregas/milestone-3.md)."],
           ]),
           "\n## Orientações já registradas em outros artefatos\n",
           table(["Orientação", "Onde está registrada", "Encaminhamento"], [

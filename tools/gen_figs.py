@@ -82,7 +82,7 @@ def pm_canvas():
                          "Formato em aberto: app nativo ou site responsivo."], 250),
             ("Requisitos", ["Conta e acesso com CPF (RF-01 a RF-13)", "Pets (RF-14 a RF-19)", "Busca por período, raio e compatibilidade (RF-20 a RF-24)",
                             "Oferta do cuidador e selo (RF-25 a RF-34)", "Chat, solicitação e termo (RF-35 a RF-42)", "Avaliações e acompanhamento (RF-43 a RF-50)",
-                            "Denúncia, bloqueio e LGPD (RF-51 a RF-53)", "RNF-01 a RNF-06"], 350)]),
+                            "Denúncia, bloqueio e LGPD (RF-51 a RF-53)", "RNF-01 a RNF-05 (RNF-06 fora do escopo)"], 350)]),
         ("QUEM?", "#E7F6EF", [
             ("Stakeholders e fatores externos", ["Cliente: Matheus.", "Orientação da disciplina.", "Tutores e cuidadores de Vilhena.", "Próximo grupo que pode herdar o projeto.",
                                                  "Concorrentes: DogHero, PetBacker, hotéis para pets e grupos informais."], 330),

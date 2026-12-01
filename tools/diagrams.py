@@ -169,7 +169,7 @@ save("modelo_logico_bd", overview())
 
 # ---------------------------------------------------------------- casos de uso
 # Catálogo do grupo (tools/wdata.py): UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento
-# (fora do banco v5, pendência P1) e UC-12 a UC-17 acrescentados na M3.
+# (fora do escopo pela ADR-002, sem diagrama) e UC-12 a UC-17 acrescentados na M3.
 UCS = {
     "UC-01": "UC-01 Cadastrar pet\n(RF-14 a RF-19)", "UC-02": "UC-02 Buscar cuidadores\n(RF-20 a RF-24)",
     "UC-03": "UC-03 Solicitar serviço\nvia chat (RF-33, RF-35,\nRF-36, RF-38, RF-39)",
@@ -177,8 +177,8 @@ UCS = {
     "UC-05": "UC-05 Configurar perfil\ne agenda (RF-25 a RF-27,\nRF-30 a RF-32)",
     "UC-06": "UC-06 Gerenciar\nsolicitações (RF-37, RF-49)",
     "UC-07": "UC-07 Avaliar tutor e pet\n(RF-44, RF-45, RF-47)",
-    "UC-08": "UC-08 Assinar termos de\nresponsabilidade\n(RF-40 a RF-42, RF-53)",
-    "UC-09": "UC-09 Cadastrar forma\nde pagamento (RF-54)", "UC-10": "UC-10 Pagar serviço\nconfirmado (RF-55 a RF-60)",
+    "UC-08": "UC-08 Assinar termos de\nresponsabilidade (RF-34,\nRF-40 a RF-42, RF-53)",
+    "UC-09": "UC-09 Cadastrar forma\nde pagamento (RF-54)", "UC-10": "UC-10 Pagar serviço\nconfirmado (RF-55, RF-57 a RF-60)",
     "UC-11": "UC-11 Liquidar e repassar\nao cuidador (RF-56, RF-61)",
     "UC-12": "UC-12 Criar conta\ne acessar (RF-01 a RF-07)", "UC-13": "UC-13 Gerenciar a própria\nconta (RF-08 a RF-13)",
     "UC-14": "UC-14 Pedir selo de\nprofissional (RF-28, RF-29)",
@@ -186,17 +186,6 @@ UCS = {
     "UC-16": "UC-16 Denunciar ou\nbloquear usuário (RF-51)",
     "UC-17": "UC-17 Moderar denúncias,\nselos e disputas (RF-52)",
 }
-PAY = {"UC-09", "UC-10", "UC-11"}
-
-def payment_zone(svg, boxes):
-    """Moldura tracejada em volta dos casos de pagamento (fora do banco v5)."""
-    bs = [boxes[c] for c in PAY if c in boxes]
-    if not bs:
-        return
-    x0 = min(b[0] for b in bs) - 16; y0 = min(b[1] for b in bs) - 30
-    x1 = max(b[0] + b[2] for b in bs) + 16; y1 = max(b[1] + b[3] for b in bs) + 12
-    svg.rect(x0, y0, x1 - x0, y1 - y0, fill="none", dash="6,4")
-    svg.text(x1 - 8, y0 + 16, "Pagamento · fora do banco v5 (pendência P1)", 11, anchor="end", italic=True, color="#555555")
 
 def rel(svg, boxes, a, b, st):
     A, B = boxes[a], boxes[b]
@@ -215,7 +204,6 @@ def uc_diagram(name, title, left, right, bottom, cases, links, incl):
     maxy = max(b[1] + b[3] for b in boxes.values()) + 30
     svg.parts.insert(0, f'<rect x="{bx}" y="{by}" width="{maxx - bx:.1f}" height="{maxy - by:.1f}" fill="#FFFFFF" stroke="#000" stroke-width="1"/>')
     svg.grow(maxx + 90 + (70 if right or bottom else 0), maxy + 10)
-    payment_zone(svg, boxes)
     actors = {}
     ah = (maxy - by)
     for i, a in enumerate(left):
@@ -239,7 +227,7 @@ def uc_diagram(name, title, left, right, bottom, cases, links, incl):
 # geral: ator abstrato Usuário generaliza Tutor e Cuidador; casos comuns ficam embaixo
 def uc_general():
     svg = Svg()
-    BX, BY, BW, BH = 190, 150, 1080, 900
+    BX, BY, BW, BH = 190, 150, 1080, 720
     svg.rect(BX, BY, BW, BH, fill="#FFFFFF")
     svg.text(BX + 10, BY + 18, "Wagtail · Petsitter de Bairro", 12, bold=True)
     L, M, R = 390, 730, 1070
@@ -248,17 +236,15 @@ def uc_general():
         "UC-01": (L, 290), "UC-02": (L, 370), "UC-03": (L, 455), "UC-04": (L, 548),
         "UC-05": (R, 290), "UC-14": (R, 375), "UC-06": (R, 455), "UC-07": (R, 600),
         "UC-08": (M, 520),
-        "UC-09": (L, 785), "UC-10": (640, 735), "UC-11": (R, 760),
-        "UC-12": (380, 960), "UC-13": (600, 960), "UC-15": (860, 960), "UC-16": (1080, 960),
+        "UC-12": (380, 780), "UC-13": (600, 780), "UC-15": (860, 780), "UC-16": (1080, 780),
     }
     boxes = {c: usecase(svg, *p, UCS[c]) for c, p in cases.items()}
-    payment_zone(svg, boxes)
     actors = {
         "Equipe da plataforma": actor(svg, M, 40, "Equipe da plataforma"),
         "Tutor": actor(svg, 95, 440, "Tutor"),
         "Cuidador": actor(svg, 1365, 440, "Cuidador"),
-        "Usuário": actor(svg, M, 1085, "Usuário"),
-        "Visitante": actor(svg, 95, 925, "Visitante"),
+        "Usuário": actor(svg, M, 905, "Usuário"),
+        "Visitante": actor(svg, 95, 745, "Visitante"),
     }
     def link(a, c):
         ab = actors[a]
@@ -270,18 +256,17 @@ def uc_general():
         ex, ey = ellipse_edge(boxes[c], ax, ay)
         sx = ax + (22 if ex > ax + 5 else (-22 if ex < ax - 5 else 0)) if a in ("Tutor", "Cuidador", "Visitante") else ax
         svg.line(sx, ay, ex, ey)
-    for c in ["UC-01", "UC-02", "UC-03", "UC-04", "UC-08", "UC-09", "UC-10"]: link("Tutor", c)
-    for c in ["UC-05", "UC-14", "UC-06", "UC-07", "UC-08", "UC-11"]: link("Cuidador", c)
+    for c in ["UC-01", "UC-02", "UC-03", "UC-04", "UC-08"]: link("Tutor", c)
+    for c in ["UC-05", "UC-14", "UC-06", "UC-07", "UC-08"]: link("Cuidador", c)
     link("Equipe da plataforma", "UC-17")
     link("Visitante", "UC-12")
     for c in ["UC-12", "UC-13", "UC-15", "UC-16"]: link("Usuário", c)
     rel(svg, boxes, "UC-06", "UC-08", "include")
-    rel(svg, boxes, "UC-10", "UC-08", "extend")
     # generalizações (seta de triângulo vazado) por fora da fronteira
-    svg.arrow([(95, 525), (95, 540), (45, 540), (45, 1125), (705, 1125)], "hollow")
-    svg.arrow([(1365, 525), (1365, 540), (1415, 540), (1415, 1125), (755, 1125)], "hollow")
+    svg.arrow([(95, 525), (95, 540), (45, 540), (45, 945), (705, 945)], "hollow")
+    svg.arrow([(1365, 525), (1365, 540), (1415, 540), (1415, 945), (755, 945)], "hollow")
     W, H = svg.w + 20, svg.h + 20
-    svg.frame(10, 10, W - 10, H - 10, "uc", "Wagtail · visão geral (UC-01 a UC-17)")
+    svg.frame(10, 10, W - 10, H - 10, "uc", "Wagtail · visão geral (UC-01 a UC-17, sem UC-09 a UC-11 fora do escopo)")
     save("casos-de-uso", svg)
 
 uc_general()
@@ -305,11 +290,6 @@ uc_diagram("casos-de-uso-pos-servico-e-moderacao", "Pós-serviço e moderação"
            [("Tutor", "UC-15"), ("Tutor", "UC-04"), ("Tutor", "UC-16"),
             ("Cuidador", "UC-15"), ("Cuidador", "UC-07"), ("Cuidador", "UC-16"),
             ("Equipe da plataforma", "UC-17")], [])
-uc_diagram("casos-de-uso-pagamento", "Pagamento (fora do banco v5)",
-           ["Tutor"], [], ["Cuidador"],
-           {"UC-09": (430, 150), "UC-10": (430, 270), "UC-11": (430, 390), "UC-08": (780, 210)},
-           [("Tutor", "UC-09"), ("Tutor", "UC-10"), ("Cuidador", "UC-11")],
-           [("UC-10", "UC-08", "extend"), ("UC-11", "UC-10", "include")])
 
 # ---------------------------------------------------------------- sequência
 def sequence(name, title, parts, steps):
@@ -426,7 +406,7 @@ sequence("seq-criar-conta", "Criar conta com CPF (UC-12)",
           ("m", ":ControleConta", ":Usuario", "criar(dados, cpf_encrypted, papel)"),
           ("m", ":ControleConta", ":AceiteTermosUso", "registrar(versão vigente)"),
           ("r", ":ControleConta", ":TelaCadastro", "conta criada"),
-          ("r", ":TelaCadastro", "Visitante", "boas-vindas (RF-06)"),
+          ("r", ":TelaCadastro", "Visitante", "conta criada (tela A08)"),
           ])
 
 sequence("seq-solicitar-servico", "Solicitar serviço pelo chat (UC-03)",
@@ -634,7 +614,7 @@ def states():
     tr("pending", "cancelled", "", via=[(260, 250), (700, 250)])
     svg.text(500, 244, "cancelar antes da confirmação (RF-39)", 11, anchor="middle")
     tr("accepted", "cancelled", "cancelar", off=(30, 0))
-    tr("confirmed", "cancelled", "cancelar [política]", off=(40, 10))
+    tr("confirmed", "cancelled", "cancelar [motivo]", off=(40, 10))
     for k in ("refused", "expired", "cancelled", "completed"):
         cx, cy = box[k][0] + 65, box[k][1] + 50
         svg.arrow([(cx, cy), (cx, cy + 45)], "open")

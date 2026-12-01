@@ -41,7 +41,7 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | **RF-31** | Espécies atendidas | UC-05 | US-023, US-024 | T-CUI-15 | TP-014 | `caregiver_species`, `species` | casos-de-uso-busca-e-contratacao.svg, classes-cuidador.svg, classes-pets.svg |
 | **RF-32** | Granularidade da disponibilidade | UC-05 | US-025, US-026 | T-CUI-13, T-CUI-14 | TP-013 | `caregiver_services`, `caregiver_unavailability` | casos-de-uso-busca-e-contratacao.svg, classes-cuidador.svg |
 | **RF-33** | Tipos de serviço | UC-03 | US-027, US-028 | T-TUT-40, T-TUT-41, T-TUT-61 | TP-017 | `service_types`, `services` | casos-de-uso-busca-e-contratacao.svg, seq-solicitar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-cuidador.svg, classes-servico.svg |
-| **RF-34** | Taxa de busca e entrega | UC-10 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 | `caregiver_profiles`, `services` | casos-de-uso-pagamento.svg, classes-cuidador.svg, classes-servico.svg |
+| **RF-34** | Taxa de busca e entrega | UC-08 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 | `caregiver_profiles`, `services` | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-cuidador.svg, classes-servico.svg |
 | **RF-35** | Chat interno | UC-03 | US-039, US-040, US-041 | T-TUT-03, T-TUT-34, T-TUT-58, T-TUT-59, T-TUT-60, T-CUI-06, T-CUI-07, T-CUI-08 | TP-024, TP-025 | `conversations`, `messages` | casos-de-uso-busca-e-contratacao.svg, seq-solicitar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-servico.svg |
 | **RF-36** | Envio da solicitação | UC-03 | US-042, US-043 | T-TUT-61, T-TUT-64, T-TUT-65, T-TUT-68, T-TUT-69 | TP-026, TP-027 | `services`, `service_pets`, `messages` | casos-de-uso-busca-e-contratacao.svg, seq-solicitar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-servico.svg |
 | **RF-37** | Aceite ou recusa da solicitação | UC-06 | US-044, US-045 | T-TUT-70, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29 | TP-029 | `services`, `service_status_history` | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-servico.svg |
@@ -61,14 +61,14 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | **RF-51** | Denúncia de usuário | UC-16 | US-126, US-127 | T-TUT-87, T-TUT-88, T-TUT-89, T-TUT-90, T-TUT-99, T-TUT-100 | TP-076, TP-077 | `reports`, `report_evidence`, `user_blocks` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-denuncia.svg, classes-moderacao.svg, classes-conta.svg |
 | **RF-52** | Bloqueio de usuário | UC-17 | US-128, US-129 | T-PUB-15, T-TUT-94, T-TUT-95, T-TUT-96, T-TUT-97, T-CUI-08 | TP-078 | `account_blocks`, `banned_cpfs`, `reports` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-denuncia.svg, classes-moderacao.svg, classes-conta.svg |
 | **RF-53** | Proteção de dados sensíveis | UC-08 | US-130, US-131 | T-TUT-12, T-TUT-91, T-TUT-92, T-TUT-93 | TP-079 | `user_addresses`, `address_access_logs`, `messages`, `users` | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-conta.svg, classes-servico.svg |
-| **RF-54** | Forma de pagamento do tutor | UC-09 | US-031, US-032 | — | TP-019 | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-55** | Pagamento do serviço | UC-10 | US-056, US-057 | — | — | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-56** | Repasse ao cuidador | UC-11 | US-058, US-059 | — | TP-038 | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-57** | Comprovante de transação | UC-10 | US-060, US-061 | — | — | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-58** | Estorno | UC-10 | US-062, US-063 | — | TP-039 | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-59** | Cobrança extra | UC-10 | US-064, US-065 | — | TP-040 | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-60** | Histórico financeiro | UC-10 | US-066, US-067 | — | — | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
-| **RF-61** | Dados de recebimento | UC-11 | US-033, US-034 | — | TP-020 | **sem tabela (P1)** | casos-de-uso-pagamento.svg |
+| **RF-54** | Forma de pagamento do tutor | UC-09 | US-031, US-032 | — | TP-019 | **sem tabela (P1)** | — |
+| **RF-55** | Pagamento do serviço | UC-10 | US-056, US-057 | — | — | **sem tabela (P1)** | — |
+| **RF-56** | Repasse ao cuidador | UC-11 | US-058, US-059 | — | TP-038 | **sem tabela (P1)** | — |
+| **RF-57** | Comprovante de transação | UC-10 | US-060, US-061 | — | — | **sem tabela (P1)** | — |
+| **RF-58** | Estorno | UC-10 | US-062, US-063 | — | TP-039 | **sem tabela (P1)** | — |
+| **RF-59** | Cobrança extra | UC-10 | US-064, US-065 | — | TP-040 | **sem tabela (P1)** | — |
+| **RF-60** | Histórico financeiro | UC-10 | US-066, US-067 | — | — | **sem tabela (P1)** | — |
+| **RF-61** | Dados de recebimento | UC-11 | US-033, US-034 | — | TP-020 | **sem tabela (P1)** | — |
 | **RNF-01** | Usabilidade mobile-first | — | US-098, US-099 | — | — | — | — |
 | **RNF-02** | Identidade visual | — | US-100, US-101 | — | — | — | — |
 | **RNF-03** | Geolocalização | — | US-132, US-133 | T-TUT-43, T-TUT-44, T-TUT-45, T-TUT-57 | TP-069 | — | — |
@@ -87,10 +87,10 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | **UC-05** | Configurar perfil e agenda | Cuidador | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 | 12 | T-CUI-10, T-CUI-11, T-CUI-12, T-CUI-13, T-CUI-14, T-CUI-15, T-CUI-16, T-CUI-17 | 7 | casos-de-uso-busca-e-contratacao.svg |
 | **UC-06** | Gerenciar solicitações | Cuidador | RF-37, RF-49 | 4 | T-CUI-01, T-CUI-02, T-CUI-03, T-CUI-04, T-CUI-05, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29, T-CUI-34, T-CUI-35, T-TUT-70 | 2 | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg |
 | **UC-07** | Avaliar tutor e pet | Cuidador | RF-44, RF-45, RF-47 | 6 | T-CUI-36, T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | 5 | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg |
-| **UC-08** | Assinar termos de responsabilidade | Tutor, Cuidador | RF-40, RF-41, RF-42, RF-53 | 8 | T-CUI-30, T-CUI-31, T-CUI-32, T-CUI-33, T-TUT-12, T-TUT-72, T-TUT-73, T-TUT-74, T-TUT-75, T-TUT-76, T-TUT-85, T-TUT-86, T-TUT-91, T-TUT-92, T-TUT-93 | 8 | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg |
-| **UC-09** | Cadastrar forma de pagamento | Tutor | RF-54 | 2 | — | 0 | casos-de-uso-pagamento.svg |
-| **UC-10** | Pagar serviço confirmado | Tutor | RF-34, RF-55, RF-57, RF-58, RF-59, RF-60 | 12 | T-TUT-76, T-TUT-77, T-TUT-78 | 2 | casos-de-uso-pagamento.svg |
-| **UC-11** | Liquidar e repassar ao cuidador | Cuidador | RF-56, RF-61 | 4 | — | 0 | casos-de-uso-pagamento.svg |
+| **UC-08** | Assinar termos de responsabilidade | Tutor, Cuidador | RF-34, RF-40, RF-41, RF-42, RF-53 | 10 | T-CUI-30, T-CUI-31, T-CUI-32, T-CUI-33, T-TUT-12, T-TUT-72, T-TUT-73, T-TUT-74, T-TUT-75, T-TUT-76, T-TUT-77, T-TUT-78, T-TUT-85, T-TUT-86, T-TUT-91, T-TUT-92, T-TUT-93 | 9 | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg |
+| **UC-09** | Cadastrar forma de pagamento | Tutor | RF-54 | 2 | — | 0 |  |
+| **UC-10** | Pagar serviço confirmado | Tutor | RF-55, RF-57, RF-58, RF-59, RF-60 | 10 | — | 0 |  |
+| **UC-11** | Liquidar e repassar ao cuidador | Cuidador | RF-56, RF-61 | 4 | — | 0 |  |
 | **UC-12** | Criar conta e acessar | Visitante, Tutor, Cuidador | RF-01 a RF-07 | 14 | T-CUI-18, T-PUB-01, T-PUB-02, T-PUB-03, T-PUB-04, T-PUB-05, T-PUB-06, T-PUB-07, T-PUB-08, T-PUB-09, T-PUB-10, T-PUB-11, T-PUB-12, T-PUB-13, T-PUB-14, T-PUB-15, T-PUB-16, T-PUB-17, T-TUT-15, T-TUT-16, T-TUT-17 | 7 | casos-de-uso-conta-e-pets.svg, seq-criar-conta.svg |
 | **UC-13** | Gerenciar a própria conta | Tutor, Cuidador | RF-08 a RF-13 | 12 | T-TUT-04, T-TUT-08, T-TUT-09, T-TUT-10, T-TUT-11, T-TUT-13, T-TUT-14, T-TUT-18, T-TUT-19, T-TUT-20, T-TUT-44, T-TUT-60 | 5 | casos-de-uso-conta-e-pets.svg |
 | **UC-14** | Pedir selo de profissional | Cuidador | RF-28, RF-29 | 4 | T-CUI-19, T-CUI-20, T-CUI-21, T-CUI-22, T-CUI-23, T-CUI-24, T-CUI-26, T-TUT-47, T-TUT-52, T-TUT-53 | 1 | casos-de-uso-busca-e-contratacao.svg |

@@ -127,8 +127,7 @@ IDX = [
 UC_AREA_DIAGRAM = {}
 for _f, _ucs in (("casos-de-uso-conta-e-pets.svg", ["UC-12", "UC-13", "UC-01"]),
                  ("casos-de-uso-busca-e-contratacao.svg", ["UC-02", "UC-03", "UC-05", "UC-06", "UC-08", "UC-14"]),
-                 ("casos-de-uso-pos-servico-e-moderacao.svg", ["UC-04", "UC-07", "UC-15", "UC-16", "UC-17"]),
-                 ("casos-de-uso-pagamento.svg", ["UC-09", "UC-10", "UC-11"])):
+                 ("casos-de-uso-pos-servico-e-moderacao.svg", ["UC-04", "UC-07", "UC-15", "UC-16", "UC-17"])):
     for _u in _ucs:
         UC_AREA_DIAGRAM[_u] = _f
 
@@ -197,6 +196,8 @@ def actor_names(s):
 
 def diagrams_of_uc(uc):
     """Diagramas UML (arquivos em 05-modelagem) ligados ao caso de uso."""
+    if uc in w.PAYMENT_UCS:  # fora do escopo (ADR-002): sem diagrama
+        return []
     d = ["casos-de-uso.svg", UC_AREA_DIAGRAM[uc]]
     for m in (w.SEQ_OF_UC, w.ATIV_OF_UC, w.EST_OF_UC):
         if uc in m and m[uc] not in d:

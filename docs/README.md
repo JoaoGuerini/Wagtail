@@ -48,9 +48,9 @@ UC-01 a UC-08 vêm do PM Canvas, UC-09 a UC-11 são de pagamento (fora do banco 
 | [UC-05](05-modelagem/casos-de-uso.md#uc-05--configurar-perfil-e-agenda) | Configurar perfil e agenda | Cuidador | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 | Grupo (PM Canvas) |
 | [UC-06](05-modelagem/casos-de-uso.md#uc-06--gerenciar-solicitações) | Gerenciar solicitações | Cuidador | RF-37, RF-49 | Grupo (PM Canvas) |
 | [UC-07](05-modelagem/casos-de-uso.md#uc-07--avaliar-tutor-e-pet) | Avaliar tutor e pet | Cuidador | RF-44, RF-45, RF-47 | Grupo (PM Canvas) |
-| [UC-08](05-modelagem/casos-de-uso.md#uc-08--assinar-termos-de-responsabilidade) | Assinar termos de responsabilidade | Tutor, Cuidador | RF-40, RF-41, RF-42, RF-53 | Grupo (PM Canvas) |
+| [UC-08](05-modelagem/casos-de-uso.md#uc-08--assinar-termos-de-responsabilidade) | Assinar termos de responsabilidade | Tutor, Cuidador | RF-34, RF-40, RF-41, RF-42, RF-53 | Grupo (PM Canvas) |
 | [UC-09](05-modelagem/casos-de-uso.md#uc-09--cadastrar-forma-de-pagamento) | Cadastrar forma de pagamento | Tutor | RF-54 | Grupo (issues RF de pagamento) |
-| [UC-10](05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) | Pagar serviço confirmado | Tutor | RF-34, RF-55, RF-57, RF-58, RF-59, RF-60 | Grupo (issues RF de pagamento) |
+| [UC-10](05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) | Pagar serviço confirmado | Tutor | RF-55, RF-57, RF-58, RF-59, RF-60 | Grupo (issues RF de pagamento) |
 | [UC-11](05-modelagem/casos-de-uso.md#uc-11--liquidar-e-repassar-ao-cuidador) | Liquidar e repassar ao cuidador | Cuidador | RF-56, RF-61 | Grupo (issues RF de pagamento) |
 | [UC-12](05-modelagem/casos-de-uso.md#uc-12--criar-conta-e-acessar) | Criar conta e acessar | Visitante, Tutor, Cuidador | RF-01 a RF-07 | Acrescentado na M3 |
 | [UC-13](05-modelagem/casos-de-uso.md#uc-13--gerenciar-a-própria-conta) | Gerenciar a própria conta | Tutor, Cuidador | RF-08 a RF-13 | Acrescentado na M3 |

@@ -38,11 +38,11 @@ Qualquer usuário pode denunciar outro. A equipe analisa a denúncia e pode bloq
 | Meus Pets | RF-14, RF-15, RF-16, RF-17, RF-18, RF-19 | 12 | UC-01 |
 | Descoberta | RF-20, RF-21, RF-22, RF-23, RF-24 | 10 | UC-02 |
 | Oferta de Serviço | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 | 12 | UC-05 |
-| Negociação | RF-33, RF-35, RF-36, RF-37, RF-38, RF-39, RF-40, RF-41, RF-42 | 19 | UC-03, UC-06, UC-08 |
+| Negociação | RF-33, RF-34, RF-35, RF-36, RF-37, RF-38, RF-39, RF-40, RF-41, RF-42 | 21 | UC-03, UC-06, UC-08 |
 | Confiança | RF-28, RF-29, RF-43, RF-44, RF-45, RF-46, RF-47 | 14 | UC-04, UC-07, UC-14 |
 | Acompanhamento | RF-48, RF-49, RF-50 | 6 | UC-06, UC-15 |
 | Conformidade | RF-51, RF-52, RF-53 | 6 | UC-08, UC-16, UC-17 |
-| Pagamentos | RF-34, RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | 18 | UC-09, UC-10, UC-11 |
+| Pagamentos | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | 16 | UC-09, UC-10, UC-11 |
 
 ## Rastreabilidade dos requisitos
 

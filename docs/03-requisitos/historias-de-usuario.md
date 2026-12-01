@@ -1202,6 +1202,39 @@ Quando abro a conversa com ele
 Então  o tipo não aparece entre as opções
 ```
 
+### US-029 · Saber o custo total antes de confirmar
+
+**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Situação:** Adaptado (ADR-002) · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png)
+
+**Como** tutor que não pode levar o pet até o cuidador, **quero** ver a taxa de busca/entrega somada ao valor do serviço, **para** não ser surpreendido com um valor diferente do que combinei.
+
+```gherkin
+Dado   uma solicitação com busca/entrega do pet
+Quando o cuidador informa a taxa adicional
+Então  vejo o valor do serviço e a taxa somados na tela de confirmação
+
+Dado   que a taxa é alterada após a minha confirmação
+Quando a alteração é enviada
+Então  ela não é aplicada automaticamente
+E      preciso confirmar novamente o novo valor
+```
+
+### US-030 · Recusar a busca/entrega e levar eu mesmo
+
+**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Situação:** Adaptado (ADR-002) · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv10t-tutor-sem-busca-e-entrega.png)
+
+**Como** tutor que quer economizar a taxa, **quero** optar por levar e buscar o pet por conta própria, **para** pagar apenas pelo serviço principal.
+
+```gherkin
+Dado   uma solicitação com busca/entrega disponível
+Quando escolho levar o pet eu mesmo
+Então  a taxa adicional não é somada ao valor
+
+Dado   que mudo de ideia antes de confirmar
+Quando ativo a busca/entrega
+Então  a taxa volta a compor o valor total
+```
+
 ### US-039 · Conversar com o cuidador pelo chat interno
 
 **Requisito:** [RF-35](../03-requisitos/requisitos-funcionais.md#rf-35--chat-interno) Chat interno · **Situação:** Ativo · **Prioridade:** Essencial · **Tamanho:** M · **Telas:** [T-TUT-58](../04-prototipo/wireframes/tutor/58-ch01-chat-com-marina-rocha.png), [T-CUI-07](../04-prototipo/wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png)
@@ -2031,39 +2064,6 @@ Então  sou orientada a cadastrar a forma novamente
 ```
 
 ## Pagamentos
-
-### US-029 · Saber o custo total antes de confirmar
-
-**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Situação:** Adaptado (ADR-002) · **Prioridade:** Importante · **Tamanho:** M · **Telas:** [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png)
-
-**Como** tutor que não pode levar o pet até o cuidador, **quero** ver a taxa de busca/entrega somada ao valor do serviço, **para** não ser surpreendido com um valor diferente do que combinei.
-
-```gherkin
-Dado   uma solicitação com busca/entrega do pet
-Quando o cuidador informa a taxa adicional
-Então  vejo o valor do serviço e a taxa somados na tela de confirmação
-
-Dado   que a taxa é alterada após a minha confirmação
-Quando a alteração é enviada
-Então  ela não é aplicada automaticamente
-E      preciso confirmar novamente o novo valor
-```
-
-### US-030 · Recusar a busca/entrega e levar eu mesmo
-
-**Requisito:** [RF-34](../03-requisitos/requisitos-funcionais.md#rf-34--taxa-de-busca-e-entrega) Taxa de busca e entrega · **Situação:** Adaptado (ADR-002) · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv10t-tutor-sem-busca-e-entrega.png)
-
-**Como** tutor que quer economizar a taxa, **quero** optar por levar e buscar o pet por conta própria, **para** pagar apenas pelo serviço principal.
-
-```gherkin
-Dado   uma solicitação com busca/entrega disponível
-Quando escolho levar o pet eu mesmo
-Então  a taxa adicional não é somada ao valor
-
-Dado   que mudo de ideia antes de confirmar
-Quando ativo a busca/entrega
-Então  a taxa volta a compor o valor total
-```
 
 ### US-031 · Cadastrar minha forma de pagamento
 

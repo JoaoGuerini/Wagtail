@@ -28,7 +28,7 @@ Versão publicada: [pm-canvas.png](pm-canvas.png) (captura) e [pm-canvas.html](p
 
 **Produto:** plataforma com perfis separados de Tutor e Cuidador. Serviços: hospedagem, passeio e busca/entrega. Formato em aberto: app nativo ou site responsivo.
 
-**Requisitos:** RF-01 a RF-53 e RNF-01 a RNF-06 (lista completa em [03-requisitos](../03-requisitos/README.md)).
+**Requisitos:** RF-01 a RF-53 e RNF-01 a RNF-05 (lista completa em [03-requisitos](../03-requisitos/README.md)). RNF-06 (segurança de pagamento) saiu do escopo pela [ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md).
 
 ## Quem
 

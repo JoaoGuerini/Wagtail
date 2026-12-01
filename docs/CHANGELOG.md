@@ -4,6 +4,14 @@ Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
 
 Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
 
+## 2026-12-01 · Ajustes da revisão da PR da Milestone 3
+
+* RF-34 passa para o épico Negociação e para o UC-08, com texto sem cobrança na plataforma; RNF-05 sem menção a dados financeiros nem ao RNF-06.
+* Casos de uso de pagamento (UC-09 a UC-11) saem dos diagramas; `casos-de-uso-pagamento.svg` removido. Mapeamentos das 31 telas de pagamento removidos de `telas_ml3.py`.
+* Guia de uso alinhado à conta única por CPF (ADR-001) e sem "repasse" no título do cuidador; sequência de criar conta termina na tela A08; estado `confirmed → cancelled` sem política inexistente.
+* PM Canvas (`.md` e `.svg`) com RNF-01 a RNF-05 ativos. Registro de verificações das monitorias, diagrama de classes para impressão e ciclos de status de outras 5 entidades trazidos da `_v01_guerini`.
+* Removidos `PROXIMOS-PASSOS.md` (notas internas) e o `LICENSE` vazio.
+
 ## 2026-12-01 · Conteúdo da branch _v01_guerini incorporado
 
 * Design Thinking: personas, mapas de empatia, mapa de experiência e jornadas, com as telas do protótipo final.

@@ -75,7 +75,7 @@ O chat deve entregar mensagens em tempo real, por WebSockets ou polling otimizad
 
 ## RNF-05 · Privacidade e LGPD
 
-Dados pessoais sensíveis — CPF, endereço exato, histórico de conversas e dados financeiros — devem ser armazenados criptografados e expostos apenas mediante autorização decorrente de serviço confirmado, conforme a LGPD. Dados de cartão seguem o RNF-06 e não são armazenados.
+Dados pessoais sensíveis — CPF, endereço exato e histórico de conversas — devem ser armazenados criptografados e expostos apenas mediante autorização decorrente de serviço confirmado, conforme a LGPD.
 
 | Campo | Valor |
 |:---|:---|

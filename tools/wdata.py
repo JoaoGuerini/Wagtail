@@ -22,9 +22,9 @@ UCS = [
     ("UC-05", "Configurar perfil e agenda", "ACT-02", ["RF-25", "RF-26", "RF-27", "RF-30", "RF-31", "RF-32"], "Grupo (PM Canvas)"),
     ("UC-06", "Gerenciar solicitações", "ACT-02", ["RF-37", "RF-49"], "Grupo (PM Canvas)"),
     ("UC-07", "Avaliar tutor e pet", "ACT-02", ["RF-44", "RF-45", "RF-47"], "Grupo (PM Canvas)"),
-    ("UC-08", "Assinar termos de responsabilidade", "ACT-01, ACT-02", ["RF-40", "RF-41", "RF-42", "RF-53"], "Grupo (PM Canvas)"),
+    ("UC-08", "Assinar termos de responsabilidade", "ACT-01, ACT-02", ["RF-34", "RF-40", "RF-41", "RF-42", "RF-53"], "Grupo (PM Canvas)"),
     ("UC-09", "Cadastrar forma de pagamento", "ACT-01", ["RF-54"], "Grupo (issues RF de pagamento)"),
-    ("UC-10", "Pagar serviço confirmado", "ACT-01", ["RF-34", "RF-55", "RF-57", "RF-58", "RF-59", "RF-60"], "Grupo (issues RF de pagamento)"),
+    ("UC-10", "Pagar serviço confirmado", "ACT-01", ["RF-55", "RF-57", "RF-58", "RF-59", "RF-60"], "Grupo (issues RF de pagamento)"),
     ("UC-11", "Liquidar e repassar ao cuidador", "ACT-02", ["RF-56", "RF-61"], "Grupo (issues RF de pagamento)"),
     ("UC-12", "Criar conta e acessar", "ACT-04, ACT-01, ACT-02", ["RF-01", "RF-02", "RF-03", "RF-04", "RF-05", "RF-06", "RF-07"], "Acrescentado na M3"),
     ("UC-13", "Gerenciar a própria conta", "ACT-01, ACT-02", ["RF-08", "RF-09", "RF-10", "RF-11", "RF-12", "RF-13"], "Acrescentado na M3"),
@@ -156,6 +156,18 @@ REQS = {}
 for i in issue(r"RN?F-\d+ ·"):
     r = parse_req(i)
     REQS[r["code"]] = r
+
+# Ajustes ao texto do board depois da ADR-002 (pagamento combinado no chat). O board continua com o texto original.
+REQ_AJUSTES = {
+    "RF-34": {"epico": "Negociação",
+              "desc": "A solicitação com busca/entrega do pet deve mostrar a taxa de busca e entrega como valor de referência, "
+                      "informada antes da confirmação e somada ao valor total combinado do serviço. O pagamento é combinado no chat (ADR-002).",
+              "prova": "Solicitar um serviço com busca/entrega e conferir que a taxa aparece no resumo da confirmação e compõe o valor total de referência."},
+    "RNF-05": {"desc": "Dados pessoais sensíveis — CPF, endereço exato e histórico de conversas — devem ser armazenados criptografados "
+                       "e expostos apenas mediante autorização decorrente de serviço confirmado, conforme a LGPD."},
+}
+for _c, _a in REQ_AJUSTES.items():
+    REQS[_c].update(_a)
 
 
 def parse_us(i):

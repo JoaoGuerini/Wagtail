@@ -13,9 +13,9 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | [UC-05](#uc-05--configurar-perfil-e-agenda) | Configurar perfil e agenda | Cuidador | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 | Grupo (PM Canvas) |
 | [UC-06](#uc-06--gerenciar-solicitações) | Gerenciar solicitações | Cuidador | RF-37, RF-49 | Grupo (PM Canvas) |
 | [UC-07](#uc-07--avaliar-tutor-e-pet) | Avaliar tutor e pet | Cuidador | RF-44, RF-45, RF-47 | Grupo (PM Canvas) |
-| [UC-08](#uc-08--assinar-termos-de-responsabilidade) | Assinar termos de responsabilidade | Tutor, Cuidador | RF-40, RF-41, RF-42, RF-53 | Grupo (PM Canvas) |
+| [UC-08](#uc-08--assinar-termos-de-responsabilidade) | Assinar termos de responsabilidade | Tutor, Cuidador | RF-34, RF-40, RF-41, RF-42, RF-53 | Grupo (PM Canvas) |
 | [UC-09](#uc-09--cadastrar-forma-de-pagamento) | Cadastrar forma de pagamento | Tutor | RF-54 | Grupo (issues RF de pagamento) |
-| [UC-10](#uc-10--pagar-serviço-confirmado) | Pagar serviço confirmado | Tutor | RF-34, RF-55, RF-57, RF-58, RF-59, RF-60 | Grupo (issues RF de pagamento) |
+| [UC-10](#uc-10--pagar-serviço-confirmado) | Pagar serviço confirmado | Tutor | RF-55, RF-57, RF-58, RF-59, RF-60 | Grupo (issues RF de pagamento) |
 | [UC-11](#uc-11--liquidar-e-repassar-ao-cuidador) | Liquidar e repassar ao cuidador | Cuidador | RF-56, RF-61 | Grupo (issues RF de pagamento) |
 | [UC-12](#uc-12--criar-conta-e-acessar) | Criar conta e acessar | Visitante, Tutor, Cuidador | RF-01 a RF-07 | Acrescentado na M3 |
 | [UC-13](#uc-13--gerenciar-a-própria-conta) | Gerenciar a própria conta | Tutor, Cuidador | RF-08 a RF-13 | Acrescentado na M3 |
@@ -199,22 +199,24 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | UC-08 · Assinar termos de responsabilidade |
 |:---|
 | *Atores:* Tutor, Cuidador |
-| *Requisitos:* RF-40, RF-41, RF-42, RF-53 |
+| *Requisitos:* RF-34, RF-40, RF-41, RF-42, RF-53 |
 | *Pré-condições:* Serviço com status `accepted`. |
 | *Pós-condições:* Serviço `confirmed` depois dos dois aceites. |
 | *FLUXO PRINCIPAL:* |
 | 1. Cada parte abre o termo de serviço vigente (`terms_versions.kind = service`) e rola o texto até o fim. |
 | 2. A parte marca o aceite (RF-40, RN02). |
 | 3. O sistema registra o aceite com a versão do termo, a hora da leitura e o IP. O registro não pode ser alterado nem apagado (trigger). |
-| 4. Quando as duas partes aceitam, o sistema confirma o serviço (RF-41) e mostra a tela de confirmação com data e valor (RF-42). |
+| 4. Quando as duas partes aceitam, o sistema confirma o serviço (RF-41) e mostra a tela de confirmação com data e valor de referência, incluindo a taxa de busca e entrega quando houver (RF-42, RF-34). |
 | 5. O endereço exato passa a ser visível só para a outra parte do serviço, e cada acesso fica em `address_access_logs` (RF-53). |
 | *FLUXOS ALTERNATIVOS / EXCEÇÕES:* |
 | *A1: Só uma parte aceitou:* |
 | 1. O serviço continua `accepted` e a tela mostra o que falta para confirmar (US-053). |
 | *A2: Aceite duplicado:* |
 | 1. O índice único `service_term_acceptances (service_id, party)` impede um segundo aceite da mesma parte. |
+| *A3: Tutor dispensa a busca e entrega:* |
+| 1. O tutor leva o pet; a taxa sai do valor de referência (`services.pickup_mode`, US-030). |
 
-**Telas:** [T-CUI-30](../04-prototipo/wireframes/cuidador/30-sv05c-cuidador-aceita-falta-seu-aceite.png), [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv06c-cuidador-termos-leitura-incompleta.png), [T-CUI-32](../04-prototipo/wireframes/cuidador/32-sv07c-cuidador-termos-aceitos-consulta.png), [T-CUI-33](../04-prototipo/wireframes/cuidador/33-sv08c-cuidador-confirmado-combinar-no-chat.png), [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-acessos-quem-acessou-meu-endereco.png), [T-TUT-72](../04-prototipo/wireframes/tutor/72-sv04t-tutor-aceita-falta-seu-aceite.png), [T-TUT-73](../04-prototipo/wireframes/tutor/73-sv06t-tutor-termos-leitura-incompleta.png), [T-TUT-74](../04-prototipo/wireframes/tutor/74-term-ok-termos-lidos-ate-o-fim.png), [T-TUT-75](../04-prototipo/wireframes/tutor/75-sv07t-tutor-termos-aceitos-consulta.png), [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-85](../04-prototipo/wireframes/tutor/85-share-res-resumo-compartilhavel.png), [T-TUT-86](../04-prototipo/wireframes/tutor/86-term-full-texto-completo-dos-termos-aceitos.png), [T-TUT-91](../04-prototipo/wireframes/tutor/91-sec-addr01-perfil-tutor-endereco-oculto.png), [T-TUT-92](../04-prototipo/wireframes/tutor/92-sec-addr-exc-excecao-endereco-oculto.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-sec-addr02-endereco-liberado-log.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `service_term_acceptances`, `terms_versions`, `terms_sections`, `services`, `user_addresses`, `address_access_logs`, `messages`, `users`
+**Telas:** [T-CUI-30](../04-prototipo/wireframes/cuidador/30-sv05c-cuidador-aceita-falta-seu-aceite.png), [T-CUI-31](../04-prototipo/wireframes/cuidador/31-sv06c-cuidador-termos-leitura-incompleta.png), [T-CUI-32](../04-prototipo/wireframes/cuidador/32-sv07c-cuidador-termos-aceitos-consulta.png), [T-CUI-33](../04-prototipo/wireframes/cuidador/33-sv08c-cuidador-confirmado-combinar-no-chat.png), [T-TUT-12](../04-prototipo/wireframes/tutor/12-t-acessos-quem-acessou-meu-endereco.png), [T-TUT-72](../04-prototipo/wireframes/tutor/72-sv04t-tutor-aceita-falta-seu-aceite.png), [T-TUT-73](../04-prototipo/wireframes/tutor/73-sv06t-tutor-termos-leitura-incompleta.png), [T-TUT-74](../04-prototipo/wireframes/tutor/74-term-ok-termos-lidos-ate-o-fim.png), [T-TUT-75](../04-prototipo/wireframes/tutor/75-sv07t-tutor-termos-aceitos-consulta.png), [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png), [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv10t-tutor-sem-busca-e-entrega.png), [T-TUT-85](../04-prototipo/wireframes/tutor/85-share-res-resumo-compartilhavel.png), [T-TUT-86](../04-prototipo/wireframes/tutor/86-term-full-texto-completo-dos-termos-aceitos.png), [T-TUT-91](../04-prototipo/wireframes/tutor/91-sec-addr01-perfil-tutor-endereco-oculto.png), [T-TUT-92](../04-prototipo/wireframes/tutor/92-sec-addr-exc-excecao-endereco-oculto.png), [T-TUT-93](../04-prototipo/wireframes/tutor/93-sec-addr02-endereco-liberado-log.png) · **Diagramas:** [casos-de-uso.svg](casos-de-uso.svg), [casos-de-uso-busca-e-contratacao.svg](casos-de-uso-busca-e-contratacao.svg), [seq-confirmar-servico.svg](seq-confirmar-servico.svg), [ativ-ciclo-do-servico.svg](ativ-ciclo-do-servico.svg), [estado-servico.svg](estado-servico.svg) · **Tabelas:** `caregiver_profiles`, `services`, `service_term_acceptances`, `terms_versions`, `terms_sections`, `user_addresses`, `address_access_logs`, `messages`, `users`
 
 ## UC-09 · Cadastrar forma de pagamento
 
@@ -229,7 +231,7 @@ Catálogo do grupo: UC-01 a UC-08 do PM Canvas, UC-09 a UC-11 de pagamento (fora
 | UC-10 · Pagar serviço confirmado |
 |:---|
 | *Atores:* Tutor |
-| *Requisitos:* RF-34, RF-55, RF-57, RF-58, RF-59, RF-60 |
+| *Requisitos:* RF-55, RF-57, RF-58, RF-59, RF-60 |
 | *Situação:* Fora do escopo. O pagamento é combinado direto no chat entre tutor e cuidador ([ADR-002](../adr/ADR-002-pagamento-fora-da-plataforma.md)); o banco v5 não tem tabelas de pagamento e o protótipo final (página ML3 - FLUXO - SD) não tem telas de pagamento. O caso de uso fica registrado para manter a numeração do catálogo do grupo. |
 
 ## UC-11 · Liquidar e repassar ao cuidador

@@ -12,7 +12,7 @@ Lista gerada a partir da matriz: o que falta ligar e o que precisa de decisão. 
 | L-02 | Requisito sem tela na ML3 (8) | RF-54, RF-55, RF-56, RF-57, RF-58, RF-59, RF-60, RF-61 | Desenhar no Figma ou registrar como fora do escopo |
 | L-03 | Requisito sem tela planejada na M2 (5) | RF-01, RF-07, RF-55, RF-57, RF-60 | Conferir no Figma (página TODAS AQUI) |
 | L-04 | Caso de uso sem diagrama de sequência (10) | UC-01, UC-02, UC-04, UC-05, UC-07, UC-13, UC-14, UC-15, UC-16, UC-17 | Prioridade sugerida: UC-02 (busca) e UC-17 (moderação) |
-| L-05 | Caso de uso sem tela exportada (2) | UC-09, UC-11 | UC de pagamento ficam fora (P1); os demais dependem de L-02 |
+| L-05 | Caso de uso sem tela exportada (3) | UC-09, UC-10, UC-11 | UC de pagamento ficam fora (P1); os demais dependem de L-02 |
 | L-06 | Tabela do banco que nenhum RF cita (6) | `favorite_caregivers`, `staff_users`, `pet_review_tags`, `disputes`, `dispute_entries`, `platform_settings` | Disputas, favoritos e parâmetros existem só no banco, sem requisito nem tela: criar RF ou registrar como suporte |
 | L-10 | Tela do protótipo sem requisito | T-TUT-98 (SUP01) | Criar RF de suporte ou registrar como fora do escopo |
 | L-07 | História sem tela exportada (28 de 135) | ver matriz | Mesma ação de L-02 |

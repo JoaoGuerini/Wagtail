@@ -41,7 +41,7 @@ RF-01 a RF-53 estão no PM Canvas (Milestone 1). RF-34 e RF-54 a RF-61 foram inc
 | [RF-31](#rf-31--espécies-atendidas) | Espécies atendidas | Ativo | Oferta de Serviço | Essencial | UC-05 | US-023, US-024 | T-CUI-15 | TP-014 |
 | [RF-32](#rf-32--granularidade-da-disponibilidade) | Granularidade da disponibilidade | Ativo | Oferta de Serviço | Essencial | UC-05 | US-025, US-026 | T-CUI-13, T-CUI-14 | TP-013 |
 | [RF-33](#rf-33--tipos-de-serviço) | Tipos de serviço | Ativo | Negociação | Essencial | UC-03 | US-027, US-028 | T-TUT-40, T-TUT-41, T-TUT-61 | TP-017 |
-| [RF-34](#rf-34--taxa-de-busca-e-entrega) | Taxa de busca e entrega | Adaptado (ADR-002) | Pagamentos | Importante | UC-10 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 |
+| [RF-34](#rf-34--taxa-de-busca-e-entrega) | Taxa de busca e entrega | Adaptado (ADR-002) | Negociação | Importante | UC-08 | US-029, US-030 | T-TUT-76, T-TUT-77, T-TUT-78 | TP-018 |
 | [RF-35](#rf-35--chat-interno) | Chat interno | Ativo | Negociação | Essencial | UC-03 | US-039, US-040, US-041 | T-TUT-03, T-TUT-34, T-TUT-58, T-TUT-59, T-TUT-60, T-CUI-06, T-CUI-07, T-CUI-08 | TP-024, TP-025 |
 | [RF-36](#rf-36--envio-da-solicitação) | Envio da solicitação | Ativo | Negociação | Essencial | UC-03 | US-042, US-043 | T-TUT-61, T-TUT-64, T-TUT-65, T-TUT-68, T-TUT-69 | TP-026, TP-027 |
 | [RF-37](#rf-37--aceite-ou-recusa-da-solicitação) | Aceite ou recusa da solicitação | Ativo | Negociação | Essencial | UC-06 | US-044, US-045 | T-TUT-70, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29 | TP-029 |
@@ -602,19 +602,19 @@ O sistema deve tratar separadamente os tipos de serviço — hospedagem, passeio
 
 ### RF-34 · Taxa de busca e entrega
 
-A solicitação de busca/entrega do pet deve poder incluir uma taxa adicional, informada antes da confirmação e cobrada no mesmo pagamento do serviço.
+A solicitação com busca/entrega do pet deve mostrar a taxa de busca e entrega como valor de referência, informada antes da confirmação e somada ao valor total combinado do serviço. O pagamento é combinado no chat (ADR-002).
 
 | Campo | Valor |
 |:---|:---|
 | Situação | Adaptado (ADR-002): a taxa de busca e entrega aparece só como valor de referência combinado no chat |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
-| Épico | Pagamentos |
-| Casos de uso | [UC-10](../05-modelagem/casos-de-uso.md#uc-10--pagar-serviço-confirmado) |
+| Épico | Negociação |
+| Casos de uso | [UC-08](../05-modelagem/casos-de-uso.md#uc-08--assinar-termos-de-responsabilidade) |
 | Histórias | [US-029](../03-requisitos/historias-de-usuario.md#us-029--saber-o-custo-total-antes-de-confirmar), [US-030](../03-requisitos/historias-de-usuario.md#us-030--recusar-a-buscaentrega-e-levar-eu-mesmo) |
 | Telas | [T-TUT-76](../04-prototipo/wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77](../04-prototipo/wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png), [T-TUT-78](../04-prototipo/wireframes/tutor/78-sv10t-tutor-sem-busca-e-entrega.png) |
 | Tabelas do banco | `caregiver_profiles`, `services` |
-| Como se prova | Solicitar um serviço com busca/entrega e conferir que a taxa aparece na confirmação e compõe o valor total cobrado. |
+| Como se prova | Solicitar um serviço com busca/entrega e conferir que a taxa aparece no resumo da confirmação e compõe o valor total de referência. |
 
 ### RF-35 · Chat interno
 
