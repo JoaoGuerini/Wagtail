@@ -128,7 +128,7 @@ O Project Model Canvas foi elaborado no Milestone 1 para organizar a concepção
 
 ![PM Canvas do projeto Wagtail (Petsitter)](img/pm_canvas.png)
 
-Versão interativa: [arquivos/pm_canvas.html](arquivos/pm_canvas.html)
+Versão interativa: [arquivos/pm_canvas.html](01-visao/pm-canvas.html)
 
 ## Justificativas
 
@@ -250,7 +250,7 @@ Entregas por responsável no Milestone 2:
 
 # Requisitos do Software
 
-A especificação dos requisitos segue as recomendações da norma **IEEE Std-830-1998** e o documento de [características dos requisitos](caracteristicas_requisitos.md).
+A especificação dos requisitos segue as recomendações da norma **IEEE Std-830-1998** e o documento de [características dos requisitos](03-requisitos/caracteristicas-requisitos.md).
 
 ## Minimundo
 
@@ -369,7 +369,7 @@ Principais histórias de usuário representativas do fluxo do **Wagtail** (de um
 
 ## Alinhamento com o banco de dados
 
-O banco de dados **`petssiter`** ([arquivos/petssiter.sql](arquivos/petssiter.sql), **54 tabelas** e **21 triggers**) está 100% alinhado ao fluxo final sem processamento de pagamentos no app (`ML3 - FLUXO - SD`):
+O banco de dados **`petssiter`** ([arquivos/petssiter.sql](06-banco-de-dados/schema.sql), **54 tabelas** e **21 triggers**) está 100% alinhado ao fluxo final sem processamento de pagamentos no app (`ML3 - FLUXO - SD`):
 
 * Todas as tabelas de pagamento dentro do app (`payments`, `payouts`, `refunds`, `payment_methods`, `payout_accounts`, `extra_charges` e `service_fee_changes`) foram removidas do script final `petssiter.sql`.
 * As 21 triggers garantem no próprio MySQL as regras críticas de negócio: imutabilidade de `address_access_logs`, `service_term_acceptances` e `user_term_acceptances`; validação de papel `caregiver`; notas de 1 a 5; escopos de `review_tags`; bloqueio de desativação de notificações essenciais; atualização de `conversations.last_message_at`; e histórico automático em `service_status_history`.
@@ -404,7 +404,7 @@ Fluxo principal do aplicativo (da busca ao pedido confirmado com pagamento combi
 
 ## Fluxo Completo do Protótipo (`ML3 - FLUXO - SD`)
 
-A página **`ML3 - FLUXO - SD`** consolida **159 telas** em 9 seções já adaptadas à remoção do fluxo de pagamentos dentro do aplicativo (ciclo de serviço em 5 fases com pagamento combinado diretamente pelo chat). A catalogação completa por perfil está em [PROTOTIPO/wireframes/tutor/README.md](PROTOTIPO/wireframes/tutor/README.md) e [PROTOTIPO/wireframes/cuidador/README.md](PROTOTIPO/wireframes/cuidador/README.md).
+A página **`ML3 - FLUXO - SD`** consolida **159 telas** em 9 seções já adaptadas à remoção do fluxo de pagamentos dentro do aplicativo (ciclo de serviço em 5 fases com pagamento combinado diretamente pelo chat). A catalogação completa por perfil está em [04-prototipo/wireframes/tutor/README.md](04-prototipo/wireframes/tutor/README.md) e [04-prototipo/wireframes/cuidador/README.md](04-prototipo/wireframes/cuidador/README.md).
 
 ### 01 · Boas-vindas, Cadastro e Login (`RF-01` a `RF-07` · 16 telas)
 
@@ -474,9 +474,9 @@ O banco de dados **`petssiter`** (MySQL 8+, InnoDB, `utf8mb4`, `utf8mb4_0900_ai_
 * **Segurança, Denúncias, Bloqueios e Disputas (6):** `user_blocks`, `reports`, `report_evidence`, `account_blocks`, `disputes`, `dispute_entries`.
 * **Notificações e Configurações da Plataforma (5):** `notification_types`, `notification_preferences`, `notifications`, `push_devices`, `platform_settings`.
 
-Script de criação do banco (tabelas, índices, chaves estrangeiras e triggers): [petssiter.sql](arquivos/petssiter.sql)
+Script de criação do banco (tabelas, índices, chaves estrangeiras e triggers): [petssiter.sql](06-banco-de-dados/schema.sql)
 
-Dicionário de dados completo (tipo, nulidade, valor padrão, chaves e detalhamento das 21 triggers): [dicionario_de_dados.md](banco_de_dados/dicionario_de_dados.md)
+Dicionário de dados completo (tipo, nulidade, valor padrão, chaves e detalhamento das 21 triggers): [dicionario_de_dados.md](06-banco-de-dados/dicionario-de-dados.md)
 
 ## Convenções de nomenclatura do banco
 
@@ -492,7 +492,7 @@ Dicionário de dados completo (tipo, nulidade, valor padrão, chaves e detalhame
 
 ## Diagrama EER Geral e Visões por Módulo
 
-> **Nota sobre o diagrama visual do Milestone 2:** O diagrama EER completo e o módulo *Serviço e chat* exportados dos slides do Milestone 2 (`56 tabelas`) antecederam a remoção final das tabelas `extra_charges` e `service_fee_changes`. O esquema oficial vigente é o script [petssiter.sql](arquivos/petssiter.sql) (**54 tabelas** e **21 triggers**), documentado integralmente no Dicionário de Dados abaixo.
+> **Nota sobre o diagrama visual do Milestone 2:** O diagrama EER completo e o módulo *Serviço e chat* exportados dos slides do Milestone 2 (`56 tabelas`) antecederam a remoção final das tabelas `extra_charges` e `service_fee_changes`. O esquema oficial vigente é o script [petssiter.sql](06-banco-de-dados/schema.sql) (**54 tabelas** e **21 triggers**), documentado integralmente no Dicionário de Dados abaixo.
 
 ![Modelo lógico EER do banco petssiter](img/modelo_logico_bd.png)
 
@@ -1339,7 +1339,7 @@ Parâmetros globais configuráveis da plataforma no formato chave-valor numéric
 
 # Diagrama de Estados e Atividades
 
-Documentação detalhada em [MODELAGEM/ATIVIDADES/README.md](MODELAGEM/ATIVIDADES/README.md).
+Documentação detalhada em [05-modelagem/atividades/README.md](05-modelagem/atividades/README.md).
 
 ## Máquina de Estados do Serviço (`services.status`)
 
@@ -1360,7 +1360,7 @@ Documentação detalhada em [MODELAGEM/ATIVIDADES/README.md](MODELAGEM/ATIVIDADE
 
 # Diagrama de Sequência
 
-Documentação completa em [MODELAGEM/SEQUENCIA/README.md](MODELAGEM/SEQUENCIA/README.md).
+Documentação completa em [05-modelagem/sequencia/README.md](05-modelagem/sequencia/README.md).
 
 ### Solicitar Serviço via Chat, Aceitar Termos e Concluir
 
@@ -1423,11 +1423,11 @@ sequenceDiagram
 
 # Diagrama de Classes
 
-Modelo UML completo gerado diretamente do esquema vigente [petssiter.sql](arquivos/petssiter.sql) (**54 classes/tabelas**, **398 atributos**, **99 relacionamentos FK** e **21 triggers** organizados em **6 domínios**), sem fluxo de pagamento no app e mantendo os campos de preço de referência definidos pelo prestador em `caregiver_services` e `services`.
+Modelo UML completo gerado diretamente do esquema vigente [petssiter.sql](06-banco-de-dados/schema.sql) (**54 classes/tabelas**, **398 atributos**, **99 relacionamentos FK** e **21 triggers** organizados em **6 domínios**), sem fluxo de pagamento no app e mantendo os campos de preço de referência definidos pelo prestador em `caregiver_services` e `services`.
 
-* Documentação completa e diagramas detalhados dos 6 domínios: [MODELAGEM/CLASSES/README.md](MODELAGEM/CLASSES/README.md)
-* Versão interativa (SVG vetorial): [arquivos/diagrama_uml_classes.html](arquivos/diagrama_uml_classes.html)
-* Versão para impressão (PDF A4 paisagem, 8 páginas): [arquivos/diagrama_uml_classes.pdf](arquivos/diagrama_uml_classes.pdf)
+* Documentação completa e diagramas detalhados dos 6 domínios: [05-modelagem/classes/README.md](05-modelagem/classes/README.md)
+* Versão interativa (SVG vetorial): [05-modelagem/classes/diagrama-uml-classes.html](05-modelagem/classes/diagrama-uml-classes.html)
+* Versão para impressão (PDF A4 paisagem, 8 páginas): [05-modelagem/classes/diagrama-uml-classes.pdf](05-modelagem/classes/diagrama-uml-classes.pdf)
 
 ![Visão Geral do Modelo de Classes UML — Wagtail](img/diagrama_classes.png)
 
@@ -1445,7 +1445,7 @@ Modelo UML completo gerado diretamente do esquema vigente [petssiter.sql](arquiv
 
 # Diagrama de Casos de Uso
 
-Documentação completa em [MODELAGEM/CASOS DE USO/README.md](MODELAGEM/CASOS%20DE%20USO/README.md).
+Documentação completa em [05-modelagem/casos-de-uso/README.md](05-modelagem/casos-de-uso/README.md).
 
 ![Diagrama de Casos de Uso — Wagtail](img/diagrama_casos_de_uso.png)
 

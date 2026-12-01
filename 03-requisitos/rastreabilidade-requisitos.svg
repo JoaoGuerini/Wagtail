@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 390" width="980" height="390" role="img" aria-label="Diagrama de rastreabilidade de requisitos do projeto Wagtail">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <style>
+      .title { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
+      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .hdr { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .item { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .meta { font: 400 10.5px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="980" height="390" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="26" y="34" class="title">Rastreabilidade de Requisitos — Wagtail (Petsitter de Bairro)</text>
+  <text x="26" y="54" class="sub">Cadeia de derivação: Necessidades (RFP) → Atores → Casos de Uso → Requisitos e Regras → Histórias de Usuário → Telas e Banco</text>
+
+  <!-- Col 1: Atores -->
+  <rect x="24" y="76" width="165" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="24" y="76" width="165" height="32" rx="10" fill="#3c0576" />
+  <rect x="24" y="96" width="165" height="12" fill="#3c0576" />
+  <text x="106" y="97" text-anchor="middle" class="hdr">Atores</text>
+  <text x="38" y="132" class="item">• Tutor (roxo)</text>
+  <text x="38" y="152" class="meta">Pets, busca, pedido, termo</text>
+  <text x="38" y="186" class="item">• Cuidador (verde)</text>
+  <text x="38" y="206" class="meta">Oferta, agenda, selo, retorno</text>
+  <text x="38" y="240" class="item">• Visitante</text>
+  <text x="38" y="260" class="meta">Onboarding e cadastro CPF</text>
+  <text x="38" y="294" class="item">• Staff (Interno)</text>
+  <text x="38" y="314" class="meta">Selo, denúncias, disputas</text>
+
+  <!-- Col 2: Casos de Uso -->
+  <rect x="218" y="76" width="215" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="218" y="76" width="215" height="32" rx="10" fill="#5b21b6" />
+  <rect x="218" y="96" width="215" height="12" fill="#5b21b6" />
+  <text x="325" y="97" text-anchor="middle" class="hdr">Casos de Uso (UC01–UC08)</text>
+  <text x="232" y="132" class="item">UC01 · Cadastrar pet</text>
+  <text x="232" y="158" class="item">UC02 · Buscar cuidadores</text>
+  <text x="232" y="184" class="item">UC03 · Solicitar serviço via chat</text>
+  <text x="232" y="210" class="item">UC04 · Avaliar cuidador</text>
+  <text x="232" y="236" class="item">UC05 · Configurar perfil/agenda</text>
+  <text x="232" y="262" class="item">UC06 · Gerenciar solicitações</text>
+  <text x="232" y="288" class="item">UC07 · Avaliar tutor e pet</text>
+  <text x="232" y="314" class="item">UC08 · Assinar termos</text>
+  <text x="232" y="342" class="meta">+ Fluxos de Conta, Segurança e LGPD</text>
+
+  <!-- Col 3: Requisitos & Regras -->
+  <rect x="462" y="76" width="235" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="462" y="76" width="235" height="32" rx="10" fill="#0f766e" />
+  <rect x="462" y="96" width="235" height="12" fill="#0f766e" />
+  <text x="579" y="97" text-anchor="middle" class="hdr">Requisitos e Regras</text>
+  <text x="476" y="132" class="item">RF-01 a RF-09 · Conta e CPF</text>
+  <text x="476" y="158" class="item">RF-10 a RF-24 · Local e Busca</text>
+  <text x="476" y="184" class="item">RF-25 a RF-34 · Oferta e Selo</text>
+  <text x="476" y="210" class="item">RF-35 a RF-42 · Chat e Termos</text>
+  <text x="476" y="236" class="item">RF-43 a RF-49 · Retorno e Aval.</text>
+  <text x="476" y="262" class="item">RF-50 a RF-53 · Notif. e LGPD</text>
+  <text x="476" y="294" class="item">RNF-01 a RNF-05 · Qualidade</text>
+  <text x="476" y="320" class="item">RN-01 a RN-10 · Regras de Negócio</text>
+  <text x="476" y="344" class="meta">(RF-54–61 pagamentos removidos)</text>
+
+  <!-- Col 4: Histórias, Telas e Banco -->
+  <rect x="726" y="76" width="230" height="284" rx="10" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="726" y="76" width="230" height="32" rx="10" fill="#1f3029" />
+  <rect x="726" y="96" width="230" height="12" fill="#1f3029" />
+  <text x="841" y="97" text-anchor="middle" class="hdr">US · Protótipo · Banco</text>
+  <text x="740" y="132" class="item">Histórias de Usuário (US)</text>
+  <text x="740" y="150" class="meta">Critérios Dado / Quando / Então</text>
+  <text x="740" y="186" class="item">Figma ML3 - FLUXO - SD</text>
+  <text x="740" y="204" class="meta">159 telas em 9 seções (393×852)</text>
+  <text x="740" y="240" class="item">Modelagem UML e OCL</text>
+  <text x="740" y="258" class="meta">6 domínios · estados · sequência</text>
+  <text x="740" y="294" class="item">MySQL (schema.sql)</text>
+  <text x="740" y="312" class="meta">54 tabelas · 99 FKs · 21 triggers</text>
+
+  <line x1="189" y1="218" x2="216" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="433" y1="218" x2="460" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="697" y1="218" x2="724" y2="218" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+</svg>

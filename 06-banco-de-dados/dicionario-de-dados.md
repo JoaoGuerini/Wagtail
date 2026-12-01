@@ -1,7 +1,7 @@
 # Dicionário de Dados — Wagtail (Petsitter)
 
 Banco: `petssiter` (MySQL 8+, InnoDB, `utf8mb4`, `utf8mb4_0900_ai_ci`) — **54 tabelas** e **21 triggers**.
-Script de criação: [petssiter.sql](../arquivos/petssiter.sql)
+Script de criação: [schema.sql](schema.sql)
 
 **Legenda**
 

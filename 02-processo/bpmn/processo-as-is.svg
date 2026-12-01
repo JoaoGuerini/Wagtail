@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-label="Diagrama BPMN do processo atual as-is antes do Wagtail">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155" />
+    </marker>
+    <marker id="msgArr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309" />
+    </marker>
+    <style>
+      .title { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #0f172a; }
+      .lane { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .task { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .small { font: 400 10.5px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .msg { font: 600 10.5px 'Segoe UI', Arial, sans-serif; fill: #92400e; }
+      .pain { font: 600 11px 'Segoe UI', Arial, sans-serif; fill: #991b1b; }
+    </style>
+  </defs>
+
+  <rect width="980" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="24" y="32" class="title">Processo Atual (As-Is) — Contratação Informal de Petsitter via Conhecidos / Grupos</text>
+
+  <!-- Pool 1: Tutor -->
+  <rect x="24" y="50" width="932" height="145" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <rect x="24" y="50" width="38" height="145" rx="8" fill="#3c0576" />
+  <text x="47" y="122" text-anchor="middle" transform="rotate(-90 47 122)" class="lane">Tutor</text>
+
+  <circle cx="92" cy="122" r="15" fill="#dcfce7" stroke="#16a34a" stroke-width="2" />
+  <text x="92" y="154" text-anchor="middle" class="small">Precisa viajar</text>
+
+  <rect x="135" y="88" width="155" height="68" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" />
+  <text x="212" y="114" text-anchor="middle" class="task">Pedir indicação em</text>
+  <text x="212" y="130" text-anchor="middle" class="task">WhatsApp / Facebook</text>
+
+  <rect x="330" y="88" width="175" height="68" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" />
+  <text x="417" y="114" text-anchor="middle" class="task">Enviar dados do pet</text>
+  <text x="417" y="130" text-anchor="middle" class="task">em mensagens soltas</text>
+
+  <rect x="545" y="88" width="175" height="68" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" />
+  <text x="632" y="114" text-anchor="middle" class="task">Combinar valor e local</text>
+  <text x="632" y="130" text-anchor="middle" class="task">sem termo formal</text>
+
+  <rect x="755" y="88" width="135" height="68" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.5" />
+  <text x="822" y="114" text-anchor="middle" class="task">Entregar pet sem</text>
+  <text x="822" y="130" text-anchor="middle" class="task">garantia ou histórico</text>
+
+  <circle cx="926" cy="122" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="3" />
+
+  <line x1="107" y1="122" x2="133" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="290" y1="122" x2="328" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="505" y1="122" x2="543" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="720" y1="122" x2="753" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="890" y1="122" x2="909" y2="122" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+
+  <!-- Pool 2: Cuidador Informal -->
+  <rect x="24" y="235" width="932" height="160" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" />
+  <rect x="24" y="235" width="38" height="160" rx="8" fill="#1f3029" />
+  <text x="47" y="315" text-anchor="middle" transform="rotate(-90 47 315)" class="lane">Cuidador Informal</text>
+
+  <circle cx="212" cy="295" r="15" fill="#fef3c7" stroke="#d97706" stroke-width="2" />
+  <text x="212" y="328" text-anchor="middle" class="small">Recebe mensagem</text>
+
+  <rect x="285" y="262" width="165" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="367" y="288" text-anchor="middle" class="task">Checar agenda manual</text>
+  <text x="367" y="304" text-anchor="middle" class="task">e perguntar restrições</text>
+
+  <!-- Gateway -->
+  <polygon points="510,270 535,295 510,320 485,295" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.8" />
+  <text x="510" y="299" text-anchor="middle" class="task">X</text>
+  <text x="510" y="335" text-anchor="middle" class="small">Aceita?</text>
+
+  <rect x="595" y="262" width="170" height="66" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" />
+  <text x="680" y="288" text-anchor="middle" class="task">Cuidar do pet sem</text>
+  <text x="680" y="304" text-anchor="middle" class="task">ficha padrão / termo</text>
+
+  <circle cx="825" cy="295" r="15" fill="#fee2e2" stroke="#dc2626" stroke-width="3" />
+  <text x="825" y="328" text-anchor="middle" class="small">Sem reputação</text>
+
+  <circle cx="510" cy="368" r="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5" />
+  <text x="580" y="372" class="pain">Não: tutor recomeça busca do zero</text>
+
+  <line x1="227" y1="295" x2="283" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="450" y1="295" x2="483" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="535" y1="295" x2="593" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="510" y1="320" x2="510" y2="354" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+  <line x1="765" y1="295" x2="808" y2="295" stroke="#334155" stroke-width="1.8" marker-end="url(#arr)" />
+
+  <!-- Message flows -->
+  <line x1="212" y1="156" x2="212" y2="278" stroke="#b45309" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#msgArr)" />
+  <text x="218" y="218" class="msg">Pedido informal</text>
+
+  <line x1="395" y1="262" x2="395" y2="158" stroke="#b45309" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#msgArr)" />
+  <text x="401" y="218" class="msg">Troca de mensagens sem filtro</text>
+
+  <line x1="650" y1="156" x2="650" y2="260" stroke="#b45309" stroke-width="1.6" stroke-dasharray="5,4" marker-end="url(#msgArr)" />
+  <text x="656" y="218" class="msg">Telefone e endereço expostos</text>
+</svg>

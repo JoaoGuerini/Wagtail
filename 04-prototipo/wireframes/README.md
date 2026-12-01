@@ -22,5 +22,7 @@ Do abrir o aplicativo até o pedido confirmado, com pagamento combinado diretame
 
 ## Catálogo de Telas por Perfil
 
-* [Telas do Tutor](tutor/README.md)
-* [Telas do Cuidador](cuidador/README.md)
+* [Telas Públicas e Onboarding (16 telas — seção 01)](pub/README.md)
+* [Telas do Tutor e Segurança (seções 02 a 06 e 09)](tutor/README.md)
+* [Telas do Cuidador (seções 07 e 08)](cuidador/README.md)
+* [Site Map detalhado](../site-map.md) · [Modelos IFML](../ifml/README.md)

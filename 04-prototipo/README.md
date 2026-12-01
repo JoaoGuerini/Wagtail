@@ -14,6 +14,9 @@ A cor identifica imediatamente em qual papel o usuário está atuando dentro do 
 
 ## Documentação de Telas
 
-* [Visão geral dos wireframes, Site Map e componentes](wireframes/README.MD)
+* [Visão geral dos wireframes, Site Map e componentes](wireframes/README.md)
+* [Telas públicas, boas-vindas, cadastro e login](wireframes/pub/README.md)
 * [Fluxo do Tutor (103 telas — seções 01 a 06 e 09)](wireframes/tutor/README.md)
 * [Fluxo do Cuidador (56 telas — seções 07, 08 e partes compartilhadas)](wireframes/cuidador/README.md)
+* [Site Map detalhado](site-map.md)
+* [Modelos IFML (Interaction Flow Modeling Language)](ifml/README.md)

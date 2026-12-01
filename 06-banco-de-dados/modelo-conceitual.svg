@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="Modelo Conceitual do Domínio Wagtail">
+  <defs>
+    <style>
+      .title { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
+      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .ent { font: 700 12.5px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .attr { font: 400 10.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .card { font: 700 10.5px 'Segoe UI', Arial, sans-serif; fill: #334155; }
+      .rel { font: 600 10px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="1000" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="26" y="34" class="title">Modelo Conceitual — Wagtail (Entidades Principais e Relacionamentos)</text>
+  <text x="26" y="54" class="sub">Visão conceitual das 8 áreas que originam as 54 tabelas físicas de schema.sql (sem fluxo de pagamento no app)</text>
+
+  <!-- Linhas de relacionamento -->
+  <line x1="205" y1="145" x2="295" y2="145" stroke="#64748b" stroke-width="1.6" />
+  <text x="250" y="138" text-anchor="middle" class="card">1 : N</text>
+
+  <line x1="120" y1="200" x2="120" y2="275" stroke="#64748b" stroke-width="1.6" />
+  <text x="138" y="242" class="card">1 : N</text>
+
+  <line x1="205" y1="175" x2="295" y2="310" stroke="#64748b" stroke-width="1.6" />
+  <text x="242" y="255" class="card">1 : 0..1</text>
+
+  <line x1="465" y1="320" x2="545" y2="320" stroke="#64748b" stroke-width="1.6" />
+  <text x="505" y="312" text-anchor="middle" class="card">1 : N</text>
+
+  <line x1="465" y1="145" x2="545" y2="145" stroke="#64748b" stroke-width="1.6" />
+  <text x="505" y="138" text-anchor="middle" class="card">N : M</text>
+
+  <line x1="630" y1="200" x2="630" y2="275" stroke="#64748b" stroke-width="1.6" />
+  <text x="648" y="242" class="card">1 : N</text>
+
+  <line x1="715" y1="145" x2="795" y2="145" stroke="#64748b" stroke-width="1.6" />
+  <text x="755" y="138" text-anchor="middle" class="card">1 : N</text>
+
+  <line x1="715" y1="320" x2="795" y2="320" stroke="#64748b" stroke-width="1.6" />
+  <text x="755" y="312" text-anchor="middle" class="card">1 : N</text>
+
+  <line x1="205" y1="350" x2="295" y2="430" stroke="#64748b" stroke-width="1.6" />
+  <text x="235" y="405" class="card">1 : N</text>
+
+  <line x1="630" y1="370" x2="630" y2="420" stroke="#64748b" stroke-width="1.6" />
+  <text x="648" y="400" class="card">1 : N</text>
+
+  <!-- Entidade: Usuario -->
+  <rect x="35" y="90" width="170" height="110" rx="8" fill="#ffffff" stroke="#3c0576" stroke-width="1.8" />
+  <rect x="35" y="90" width="170" height="28" rx="8" fill="#3c0576" />
+  <rect x="35" y="108" width="170" height="10" fill="#3c0576" />
+  <text x="120" y="109" text-anchor="middle" class="ent">Usuário &amp; Papéis</text>
+  <text x="45" y="136" class="attr">• CPF criptografado / hash</text>
+  <text x="45" y="153" class="attr">• Papéis: tutor / caregiver</text>
+  <text x="45" y="170" class="attr">• Sessões e Termos de Uso</text>
+  <text x="45" y="187" class="attr">• Endereço LGPD + Logs</text>
+
+  <!-- Entidade: Pet -->
+  <rect x="295" y="90" width="170" height="110" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.8" />
+  <rect x="295" y="90" width="170" height="28" rx="8" fill="#6d28d9" />
+  <rect x="295" y="108" width="170" height="10" fill="#6d28d9" />
+  <text x="380" y="109" text-anchor="middle" class="ent">Pet &amp; Saúde</text>
+  <text x="305" y="136" class="attr">• Espécie, raça e porte</text>
+  <text x="305" y="153" class="attr">• Temperamento</text>
+  <text x="305" y="170" class="attr">• Alergias e medicações</text>
+  <text x="305" y="187" class="attr">• Memorial (deceased_at)</text>
+
+  <!-- Entidade: Cuidador -->
+  <rect x="295" y="275" width="170" height="105" rx="8" fill="#ffffff" stroke="#1f3029" stroke-width="1.8" />
+  <rect x="295" y="275" width="170" height="28" rx="8" fill="#1f3029" />
+  <rect x="295" y="293" width="170" height="10" fill="#1f3029" />
+  <text x="380" y="294" text-anchor="middle" class="ent">Perfil do Cuidador</text>
+  <text x="305" y="321" class="attr">• Serviços e preço ref.</text>
+  <text x="305" y="338" class="attr">• Agenda semanal e bloqueios</text>
+  <text x="305" y="355" class="attr">• Filtros (espécie/porte/med.)</text>
+  <text x="305" y="372" class="attr">• Selo Profissional (Staff)</text>
+
+  <!-- Entidade: Servico -->
+  <rect x="545" y="90" width="170" height="110" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" />
+  <rect x="545" y="90" width="170" height="28" rx="8" fill="#0f766e" />
+  <rect x="545" y="108" width="170" height="10" fill="#0f766e" />
+  <text x="630" y="109" text-anchor="middle" class="ent">Serviço &amp; Termos</text>
+  <text x="555" y="136" class="attr">• Status + histórico automático</text>
+  <text x="555" y="153" class="attr">• Snapshot JSON do Pet</text>
+  <text x="555" y="170" class="attr">• Aceite bilateral imutável</text>
+  <text x="555" y="187" class="attr">• Retorno sobre o Pet</text>
+
+  <!-- Entidade: Conversa / Chat -->
+  <rect x="545" y="275" width="170" height="95" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.8" />
+  <rect x="545" y="275" width="170" height="28" rx="8" fill="#0f766e" />
+  <rect x="545" y="293" width="170" height="10" fill="#0f766e" />
+  <text x="630" y="294" text-anchor="middle" class="ent">Conversa &amp; Mensagem</text>
+  <text x="555" y="321" class="attr">• Mensagens criptografadas</text>
+  <text x="555" y="338" class="attr">• Solicitação via chat</text>
+  <text x="555" y="355" class="attr">• Pagamento combinado aqui</text>
+
+  <!-- Entidade: Avaliacao -->
+  <rect x="795" y="90" width="170" height="110" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.8" />
+  <rect x="795" y="90" width="170" height="28" rx="8" fill="#b45309" />
+  <rect x="795" y="108" width="170" height="10" fill="#b45309" />
+  <text x="880" y="109" text-anchor="middle" class="ent">Avaliação Mútua</text>
+  <text x="805" y="136" class="attr">• Tutor avalia Cuidador</text>
+  <text x="805" y="153" class="attr">• Cuidador avalia Tutor e Pet</text>
+  <text x="805" y="170" class="attr">• Notas 1–5 (triggers)</text>
+  <text x="805" y="187" class="attr">• Tags por escopo</text>
+
+  <!-- Entidade: Notificacoes -->
+  <rect x="795" y="275" width="170" height="95" rx="8" fill="#ffffff" stroke="#475569" stroke-width="1.8" />
+  <rect x="795" y="275" width="170" height="28" rx="8" fill="#475569" />
+  <rect x="795" y="293" width="170" height="10" fill="#475569" />
+  <text x="880" y="294" text-anchor="middle" class="ent">Notificações &amp; Config</text>
+  <text x="805" y="321" class="attr">• Push devices</text>
+  <text x="805" y="338" class="attr">• Preferências protegidas</text>
+  <text x="805" y="355" class="attr">• Alertas de busca</text>
+
+  <!-- Entidade: Seguranca / Moderacao -->
+  <rect x="35" y="275" width="170" height="105" rx="8" fill="#ffffff" stroke="#991b1b" stroke-width="1.8" />
+  <rect x="35" y="275" width="170" height="28" rx="8" fill="#991b1b" />
+  <rect x="35" y="293" width="170" height="10" fill="#991b1b" />
+  <text x="120" y="294" text-anchor="middle" class="ent">Segurança &amp; LGPD</text>
+  <text x="45" y="321" class="attr">• Denúncias + evidências</text>
+  <text x="45" y="338" class="attr">• Bloqueios e CPFs banidos</text>
+  <text x="45" y="355" class="attr">• Disputas (Staff)</text>
+  <text x="45" y="372" class="attr">• Exclusão de dados</text>
+
+  <!-- Rodape informativo -->
+  <rect x="295" y="420" width="420" height="70" rx="8" fill="#eff6ff" stroke="#93c5fd" />
+  <text x="505" y="444" text-anchor="middle" class="card">Esquema Físico: schema.sql (MySQL 8+ · InnoDB · utf8mb4)</text>
+  <text x="505" y="464" text-anchor="middle" class="attr">54 tabelas · 398 colunas · 99 chaves estrangeiras · 21 triggers de integridade e auditoria</text>
+  <text x="505" y="480" text-anchor="middle" class="rel">Compatível com o fluxo ML3 - FLUXO - SD (pagamento combinado diretamente no chat)</text>
+</svg>

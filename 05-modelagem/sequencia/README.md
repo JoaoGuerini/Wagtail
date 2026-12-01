@@ -1,6 +1,6 @@
 # Diagramas de Sequência — Wagtail (Petsitter de Bairro)
 
-Fábrica de Software I · Modelagem Comportamental · Interações cronológicas alinhadas ao protótipo `ML3 - FLUXO - SD` e ao banco [petssiter.sql](../../arquivos/petssiter.sql) (sem fluxo de pagamentos no aplicativo).
+Fábrica de Software I · Modelagem Comportamental · Interações cronológicas alinhadas ao protótipo `ML3 - FLUXO - SD` e ao banco [schema.sql](../../06-banco-de-dados/schema.sql) (sem fluxo de pagamentos no aplicativo).
 
 ## 1. Solicitar Serviço via Chat, Aceitar Termos e Concluir
 

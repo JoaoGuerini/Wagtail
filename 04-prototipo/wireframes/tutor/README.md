@@ -4,6 +4,8 @@ Documentação das telas da página **`ML3 - FLUXO - SD`** no Figma corresponden
 
 ## 01 · Boas-vindas, Cadastro e Login (`RF-01` a `RF-07`) — 16 telas
 
+> Catálogo dedicado em [wireframes públicos e onboarding](../pub/README.md).
+
 Telas: `A01` a `A13`, `A06_ERR` (CPF inválido), `A07_ERR` (senha não confere) e `A08c` (conta de cuidador criada).
 
 | Boas-vindas | Escolha de perfil | Cadastro (CPF) | Login |

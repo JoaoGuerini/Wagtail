@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 320" width="980" height="320" role="img" aria-label="Malha de rastreabilidade completa do Wagtail">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <style>
+      .title { font: 700 17px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
+      .sub { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .node-title { font: 700 13px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .node-body { font: 600 11.5px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .node-count { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #3c0576; }
+      .note { font: 400 11px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+    </style>
+  </defs>
+
+  <rect width="980" height="320" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="26" y="34" class="title">Malha de Rastreabilidade — Wagtail (Petsitter de Bairro)</text>
+  <text x="26" y="54" class="sub">Elo completo entre visão de negócio, requisitos, protótipo Figma, modelagem UML/OCL e esquema físico MySQL</text>
+
+  <!-- Node 1 -->
+  <rect x="24" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#3c0576" stroke-width="1.5" />
+  <rect x="24" y="84" width="135" height="30" rx="8" fill="#3c0576" />
+  <rect x="24" y="104" width="135" height="10" fill="#3c0576" />
+  <text x="91" y="104" text-anchor="middle" class="node-title">1. Visão &amp; Atores</text>
+  <text x="91" y="146" text-anchor="middle" class="node-count">4</text>
+  <text x="91" y="168" text-anchor="middle" class="node-body">Perfis</text>
+  <text x="91" y="186" text-anchor="middle" class="note">Tutor, Cuidador,</text>
+  <text x="91" y="201" text-anchor="middle" class="note">Visitante, Staff</text>
+
+  <!-- Node 2 -->
+  <rect x="184" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#5b21b6" stroke-width="1.5" />
+  <rect x="184" y="84" width="135" height="30" rx="8" fill="#5b21b6" />
+  <rect x="184" y="104" width="135" height="10" fill="#5b21b6" />
+  <text x="251" y="104" text-anchor="middle" class="node-title">2. Requisitos</text>
+  <text x="251" y="146" text-anchor="middle" class="node-count">53 + 5 + 10</text>
+  <text x="251" y="168" text-anchor="middle" class="node-body">RF · RNF · RN</text>
+  <text x="251" y="186" text-anchor="middle" class="note">Escopo ativo</text>
+  <text x="251" y="201" text-anchor="middle" class="note">(sem pagamentos)</text>
+
+  <!-- Node 3 -->
+  <rect x="344" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#0f766e" stroke-width="1.5" />
+  <rect x="344" y="84" width="135" height="30" rx="8" fill="#0f766e" />
+  <rect x="344" y="104" width="135" height="10" fill="#0f766e" />
+  <text x="411" y="104" text-anchor="middle" class="node-title">3. Casos de Uso</text>
+  <text x="411" y="146" text-anchor="middle" class="node-count">8</text>
+  <text x="411" y="168" text-anchor="middle" class="node-body">UC01 – UC08</text>
+  <text x="411" y="186" text-anchor="middle" class="note">+ Lacuna L-01</text>
+  <text x="411" y="201" text-anchor="middle" class="note">(Conta / Staff)</text>
+
+  <!-- Node 4 -->
+  <rect x="504" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#b45309" stroke-width="1.5" />
+  <rect x="504" y="84" width="135" height="30" rx="8" fill="#b45309" />
+  <rect x="504" y="104" width="135" height="10" fill="#b45309" />
+  <text x="571" y="104" text-anchor="middle" class="node-title">4. Protótipo</text>
+  <text x="571" y="146" text-anchor="middle" class="node-count">159</text>
+  <text x="571" y="168" text-anchor="middle" class="node-body">Telas Figma</text>
+  <text x="571" y="186" text-anchor="middle" class="note">ML3 - FLUXO - SD</text>
+  <text x="571" y="201" text-anchor="middle" class="note">9 seções + IFML</text>
+
+  <!-- Node 5 -->
+  <rect x="664" y="84" width="135" height="142" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.5" />
+  <rect x="664" y="84" width="135" height="30" rx="8" fill="#1d4ed8" />
+  <rect x="664" y="104" width="135" height="10" fill="#1d4ed8" />
+  <text x="731" y="104" text-anchor="middle" class="node-title">5. UML &amp; OCL</text>
+  <text x="731" y="146" text-anchor="middle" class="node-count">6 + 8</text>
+  <text x="731" y="168" text-anchor="middle" class="node-body">Domínios / INV</text>
+  <text x="731" y="186" text-anchor="middle" class="note">Classes, Estados,</text>
+  <text x="731" y="201" text-anchor="middle" class="note">Atividades, Seq.</text>
+
+  <!-- Node 6 -->
+  <rect x="824" y="84" width="132" height="142" rx="8" fill="#ffffff" stroke="#1f3029" stroke-width="1.5" />
+  <rect x="824" y="84" width="132" height="30" rx="8" fill="#1f3029" />
+  <rect x="824" y="104" width="132" height="10" fill="#1f3029" />
+  <text x="890" y="104" text-anchor="middle" class="node-title">6. Banco MySQL</text>
+  <text x="890" y="146" text-anchor="middle" class="node-count">54 / 21</text>
+  <text x="890" y="168" text-anchor="middle" class="node-body">Tabelas / Triggers</text>
+  <text x="890" y="186" text-anchor="middle" class="note">99 FKs · 398 col.</text>
+  <text x="890" y="201" text-anchor="middle" class="note">schema.sql (v5)</text>
+
+  <line x1="159" y1="155" x2="182" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="319" y1="155" x2="342" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="479" y1="155" x2="502" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="639" y1="155" x2="662" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="799" y1="155" x2="822" y2="155" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+
+  <rect x="24" y="246" width="932" height="54" rx="8" fill="#fefce8" stroke="#fde047" />
+  <text x="40" y="268" class="node-body">Auditoria de lacunas aberta em 07-rastreabilidade/lacunas.md:</text>
+  <text x="40" y="286" class="note">L-01 (UCs de Conta/Staff) · L-02 (PNGs EER 56→54 tabelas) · L-03 (Sequências extras) · L-04 (Estados extras) · L-05 (Métricas M3) · L-06 (US completas) · L-07 (LICENSE)</text>
+</svg>

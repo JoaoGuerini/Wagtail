@@ -1,10 +1,10 @@
 # Diagrama de Classes (UML) — Wagtail (Petsitter de Bairro)
 
-Fábrica de Software I · Modelagem UML · Modelo estrutural completo do sistema **Wagtail — Petsitter de Bairro**, gerado diretamente a partir do esquema vigente [petssiter.sql](../../arquivos/petssiter.sql) (`v5`: **54 tabelas/classes**, **398 atributos**, **99 relacionamentos FK** e **21 triggers**).
+Fábrica de Software I · Modelagem UML · Modelo estrutural completo do sistema **Wagtail — Petsitter de Bairro**, gerado diretamente a partir do esquema vigente [schema.sql](../../06-banco-de-dados/schema.sql) (`v5`: **54 tabelas/classes**, **398 atributos**, **99 relacionamentos FK** e **21 triggers**).
 
 > **Versões completas para visualização e impressão:**
-> * **Documento interativo (SVG vetorial):** [arquivos/diagrama_uml_classes.html](../../arquivos/diagrama_uml_classes.html)
-> * **Documento em PDF (8 páginas A4 paisagem, sem cortes):** [arquivos/diagrama_uml_classes.pdf](../../arquivos/diagrama_uml_classes.pdf)
+> * **Documento interativo (SVG vetorial):** [diagrama-uml-classes.html](diagrama-uml-classes.html)
+> * **Documento em PDF (8 páginas A4 paisagem, sem cortes):** [diagrama-uml-classes.pdf](diagrama-uml-classes.pdf)
 
 > **Nota de integridade de escopo (`v2 → v5`):** O fluxo de processamento de pagamentos dentro do aplicativo foi **removido** (9 tabelas financeiras da v2 removidas: `payment_methods`, `payments`, `payout_accounts`, `payouts`, `payment_provider_events`, `cancellation_policies`, `refunds`, `extra_charges` e `service_fee_changes`, além das FKs obsoletas em `disputes` e da trigger antiga de `payouts`). Permanecem mantidas as colunas de valor de referência definidas pelo prestador em `caregiver_services` (`price_cents`, `price_unit`) e `services` (`price_unit`, `unit_price_cents`, `units`, `total_amount_cents`), pois o preço é definido pelo cuidador e o pagamento é combinado diretamente no chat. A tabela `platform_settings` foi realocada para o Domínio 6.
 
@@ -182,7 +182,7 @@ classDiagram
 | **4. Serviço, conversas e mensagens** | 8 | `conversations`, `services`, `service_pets`, `service_status_history`, `service_term_acceptances`, `service_pet_reports`, `address_access_logs`, `messages` | 23 |
 | **5. Avaliações, disputas e moderação** | 12 | `review_tags`, `caregiver_reviews`, `tutor_reviews`, `pet_reviews`, `caregiver_review_tags`, `tutor_review_tags`, `pet_review_tags`, `disputes`, `dispute_entries`, `reports`, `report_evidence`, `account_blocks` | 30 |
 | **6. Notificações e configurações da plataforma** | 5 | `notification_types`, `notification_preferences`, `notifications`, `push_devices`, `platform_settings` | 7 |
-| **Total vigente (`v5`)** | **54** | **100% aderente a `arquivos/petssiter.sql` (398 colunas)** | **99** |
+| **Total vigente (`v5`)** | **54** | **100% aderente a `06-banco-de-dados/schema.sql` (398 colunas)** | **99** |
 
 ---
 

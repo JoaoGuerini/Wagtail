@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 340" width="980" height="340" role="img" aria-label="Fluxo do processo Kanban no projeto Wagtail">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569" />
+    </marker>
+    <style>
+      .title { font: 700 18px 'Segoe UI', Arial, sans-serif; fill: #1e1b4b; }
+      .subtitle { font: 400 12px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .col-title { font: 700 14px 'Segoe UI', Arial, sans-serif; fill: #ffffff; }
+      .box-text { font: 600 12px 'Segoe UI', Arial, sans-serif; fill: #1e293b; }
+      .box-sub { font: 400 11px 'Segoe UI', Arial, sans-serif; fill: #475569; }
+      .label-pill { font: 600 11px 'Consolas', monospace; fill: #3c0576; }
+      .milestone { font: 700 12px 'Segoe UI', Arial, sans-serif; fill: #1f3029; }
+    </style>
+  </defs>
+
+  <rect width="980" height="340" rx="12" fill="#f8fafc" stroke="#cbd5e1" />
+  <text x="28" y="34" class="title">Fluxo do Processo de Desenvolvimento — Wagtail (Kanban + Figma + MySQL)</text>
+  <text x="28" y="54" class="subtitle">Disciplina Fábrica de Software I · Rastreabilidade de Requisitos (RF/US) até Protótipo (ML3 - FLUXO - SD) e Banco (schema.sql)</text>
+
+  <!-- Coluna 1: Backlog / To Do -->
+  <rect x="28" y="76" width="205" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="28" y="76" width="205" height="34" rx="10" fill="#3c0576" />
+  <rect x="28" y="96" width="205" height="14" fill="#3c0576" />
+  <text x="130" y="98" text-anchor="middle" class="col-title">1. Backlog / To Do</text>
+  <text x="42" y="132" class="label-pill">workflow::Backlog</text>
+  <text x="42" y="148" class="label-pill">workflow::Opened</text>
+  <text x="42" y="176" class="box-text">• Elicitação com cliente</text>
+  <text x="42" y="196" class="box-sub">• RF, RNF, RN e US</text>
+  <text x="42" y="216" class="box-sub">• Priorização no marco</text>
+
+  <!-- Coluna 2: Doing -->
+  <rect x="268" y="76" width="205" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="268" y="76" width="205" height="34" rx="10" fill="#6d28d9" />
+  <rect x="268" y="96" width="205" height="14" fill="#6d28d9" />
+  <text x="370" y="98" text-anchor="middle" class="col-title">2. Em Andamento</text>
+  <text x="282" y="132" class="label-pill">workflow::Doing</text>
+  <text x="282" y="160" class="box-text">• Wireframes no Figma</text>
+  <text x="282" y="180" class="box-sub">• Diagramas UML e IFML</text>
+  <text x="282" y="200" class="box-sub">• Modelagem SQL / Triggers</text>
+  <text x="282" y="220" class="box-sub">• Documentação técnica</text>
+
+  <!-- Coluna 3: Review / QA -->
+  <rect x="508" y="76" width="205" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="508" y="76" width="205" height="34" rx="10" fill="#0f766e" />
+  <rect x="508" y="96" width="205" height="14" fill="#0f766e" />
+  <text x="610" y="98" text-anchor="middle" class="col-title">3. Revisão / QA</text>
+  <text x="522" y="132" class="label-pill">workflow::Review</text>
+  <text x="522" y="148" class="label-pill">workflow::QA</text>
+  <text x="522" y="176" class="box-text">• Conferência tela × banco</text>
+  <text x="522" y="196" class="box-sub">• Validação sem pagamentos</text>
+  <text x="522" y="216" class="box-sub">• Monitoria e rastreio</text>
+
+  <!-- Coluna 4: Done -->
+  <rect x="748" y="76" width="204" height="170" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" />
+  <rect x="748" y="76" width="204" height="34" rx="10" fill="#1f3029" />
+  <rect x="748" y="96" width="204" height="14" fill="#1f3029" />
+  <text x="850" y="98" text-anchor="middle" class="col-title">4. Concluído</text>
+  <text x="762" y="132" class="label-pill">workflow::Closed</text>
+  <text x="762" y="160" class="box-text">• Issue fechada no GitLab</text>
+  <text x="762" y="180" class="box-sub">• Painel FSQA / FSLab</text>
+  <text x="762" y="200" class="box-sub">• Throughput / Lead Time</text>
+  <text x="762" y="220" class="box-sub">• Entrega no Milestone</text>
+
+  <!-- Setas entre colunas -->
+  <line x1="233" y1="160" x2="266" y2="160" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="473" y1="160" x2="506" y2="160" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+  <line x1="713" y1="160" x2="746" y2="160" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+
+  <!-- Linha do tempo de Marcos -->
+  <rect x="28" y="266" width="924" height="54" rx="8" fill="#f0fdf4" stroke="#86efac" />
+  <text x="44" y="288" class="milestone">Marcos de Entrega (2026/2):</text>
+  <text x="235" y="288" class="box-text">M1 (15/09): Visão + Requisitos (196 entregues)</text>
+  <text x="530" y="288" class="box-text">M2 (20/10): Protótipo + UML + Banco (147 entregues)</text>
+  <text x="44" y="308" class="box-sub">M3 (08/12): Banco final 54 tabelas / 21 triggers + ML3 - FLUXO - SD (159 telas) + Rastreabilidade · Avaliação da Fábrica (15/12)</text>
+</svg>
