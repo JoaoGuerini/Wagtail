@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="340" viewBox="0 0 940 340">
+<rect width="940" height="340" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1" height="1" fill="#FFFFFF"/>
+<text x="30.0" y="34.0" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="start" fill="#191919" style="font-weight:bold">Métricas do Kanban · Wagtail</text>
+<text x="30.0" y="54.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#666666" style="">Fonte: export das issues do board (eventos de label), calculado por tools/gen_metrics.py</text>
+<text x="40.0" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#191919" style="font-weight:bold">Cards fechados por semana · Milestone 3</text>
+<line x1="70.0" y1="320.0" x2="460.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="62.0" y="324.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#666666" style="">0</text>
+<line x1="70.0" y1="246.7" x2="460.0" y2="246.7" stroke="#E5E5E5" stroke-width="1"/>
+<text x="62.0" y="250.7" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#666666" style="">2</text>
+<line x1="70.0" y1="173.3" x2="460.0" y2="173.3" stroke="#E5E5E5" stroke-width="1"/>
+<text x="62.0" y="177.3" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#666666" style="">4</text>
+<line x1="70.0" y1="100.0" x2="460.0" y2="100.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="62.0" y="104.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#666666" style="">6</text>
+<path d="M99.7,320.0 V287.3 Q99.7,283.3 103.7,283.3 H119.7 Q123.7,283.3 123.7,287.3 V320.0 Z" fill="#257de0"/>
+<text x="111.7" y="277.3" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">1</text>
+<text x="111.7" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S44</text>
+<text x="111.7" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">26/10</text>
+<text x="175.0" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">0</text>
+<text x="175.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S45</text>
+<text x="175.0" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">02/11</text>
+<text x="238.3" y="314.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">0</text>
+<text x="238.3" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S46</text>
+<text x="238.3" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">09/11</text>
+<path d="M289.7,320.0 V250.7 Q289.7,246.7 293.7,246.7 H309.7 Q313.7,246.7 313.7,250.7 V320.0 Z" fill="#257de0"/>
+<text x="301.7" y="240.7" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">2</text>
+<text x="301.7" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S47</text>
+<text x="301.7" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">16/11</text>
+<path d="M353.0,320.0 V140.7 Q353.0,136.7 357.0,136.7 H373.0 Q377.0,136.7 377.0,140.7 V320.0 Z" fill="#257de0"/>
+<text x="365.0" y="130.7" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">5</text>
+<text x="365.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S48</text>
+<text x="365.0" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">23/11</text>
+<path d="M416.3,320.0 V287.3 Q416.3,283.3 420.3,283.3 H436.3 Q440.3,283.3 440.3,287.3 V320.0 Z" fill="#257de0"/>
+<text x="428.3" y="277.3" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#191919" style="font-weight:bold">1</text>
+<text x="428.3" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">S49</text>
+<text x="428.3" y="349.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="middle" fill="#666666" style="">30/11</text>
+<line x1="70.0" y1="320.0" x2="460.0" y2="320.0" stroke="#999999" stroke-width="1"/>
+<text x="70.0" y="368.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#666666" style="">9 de 15 cards DC/DI fechados; semana ISO (segunda-feira de início).</text>
+<text x="520.0" y="84.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="start" fill="#191919" style="font-weight:bold">Lead time e cycle time médios (dias)</text>
+<rect x="770.0" y="70.0" width="10.0" height="10.0" rx="2" fill="#257de0" stroke="#257de0" stroke-width="1"/>
+<text x="785.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#191919" style="">Lead time</text>
+<rect x="855.0" y="70.0" width="10.0" height="10.0" rx="2" fill="#f47230" stroke="#f47230" stroke-width="1"/>
+<text x="870.0" y="79.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#191919" style="">Cycle time</text>
+<line x1="620.0" y1="100.0" x2="620.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="620.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">0</text>
+<line x1="695.0" y1="100.0" x2="695.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="695.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">5</text>
+<line x1="770.0" y1="100.0" x2="770.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="770.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">10</text>
+<line x1="845.0" y1="100.0" x2="845.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="845.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">15</text>
+<line x1="920.0" y1="100.0" x2="920.0" y2="320.0" stroke="#E5E5E5" stroke-width="1"/>
+<text x="920.0" y="336.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#666666" style="">20</text>
+<text x="610.0" y="142.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" fill="#191919" style="">Milestone 1</text>
+<path d="M620.0,130.0 H859.0 Q863.0,130.0 863.0,134.0 V140.0 Q863.0,144.0 859.0,144.0 H620.0 Z" fill="#257de0"/>
+<text x="869.0" y="141.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">16,2</text>
+<path d="M620.0,146.0 H644.5 Q648.5,146.0 648.5,150.0 V156.0 Q648.5,160.0 644.5,160.0 H620.0 Z" fill="#f47230"/>
+<text x="654.5" y="157.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">1,9</text>
+<text x="610.0" y="212.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" fill="#191919" style="">Milestone 2*</text>
+<path d="M620.0,200.0 H622.0 Q626.0,200.0 626.0,204.0 V210.0 Q626.0,214.0 622.0,214.0 H620.0 Z" fill="#257de0"/>
+<text x="632.0" y="211.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">0,4</text>
+<path d="M620.0,216.0 H618.0 Q622.0,216.0 622.0,220.0 V226.0 Q622.0,230.0 618.0,230.0 H620.0 Z" fill="#f47230"/>
+<text x="628.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">0,1</text>
+<text x="610.0" y="282.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" fill="#191919" style="">Milestone 3</text>
+<path d="M620.0,270.0 H848.5 Q852.5,270.0 852.5,274.0 V280.0 Q852.5,284.0 848.5,284.0 H620.0 Z" fill="#257de0"/>
+<text x="858.5" y="281.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">15,5</text>
+<path d="M620.0,286.0 H725.5 Q729.5,286.0 729.5,290.0 V296.0 Q729.5,300.0 725.5,300.0 H620.0 Z" fill="#f47230"/>
+<text x="735.5" y="297.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#191919" style="">7,3</text>
+<line x1="620.0" y1="100.0" x2="620.0" y2="320.0" stroke="#999999" stroke-width="1"/>
+<text x="520.0" y="368.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#666666" style="">* Milestone 2: cards de protótipo registrados em lote (12 e 13/10), depois do trabalho.</text>
+<text x="520.0" y="382.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#666666" style="">Os slides usaram o painel do FSLab: lead time médio de 10,7 dias.</text>
+</svg>

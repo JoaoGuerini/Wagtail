@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1261" height="818" viewBox="0 0 1261 818">
+<rect width="1261" height="818" fill="#FFFFFF"/>
+<circle cx="90.0" cy="69.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="78.0" x2="90.0" y2="102.0" stroke="#000000" stroke-width="1"/>
+<line x1="74.0" y1="86.0" x2="106.0" y2="86.0" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="102.0" x2="77.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<line x1="90.0" y1="102.0" x2="103.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<text x="90.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Cuidador</text>
+<circle cx="265.0" cy="69.0" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="265.0" y1="78.0" x2="265.0" y2="102.0" stroke="#000000" stroke-width="1"/>
+<line x1="249.0" y1="86.0" x2="281.0" y2="86.0" stroke="#000000" stroke-width="1"/>
+<line x1="265.0" y1="102.0" x2="252.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<line x1="265.0" y1="102.0" x2="278.0" y2="122.0" stroke="#000000" stroke-width="1"/>
+<text x="265.0" y="138.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Tutor</text>
+<rect x="388.4" y="80.0" width="103.2" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="440.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:TelaServico</text>
+<rect x="550.2" y="80.0" width="129.6" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="615.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:ControleServico</text>
+<rect x="751.6" y="80.0" width="76.8" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="790.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:Servico</text>
+<rect x="890.3" y="80.0" width="149.4" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="965.0" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:AceiteTermoServico</text>
+<rect x="1088.8" y="80.0" width="103.2" height="34.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1140.4" y="102.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">:Notificacao</text>
+<line x1="90.0" y1="142.0" x2="90.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="265.0" y1="142.0" x2="265.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="440.0" y1="114.0" x2="440.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="615.0" y1="114.0" x2="615.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="790.0" y1="114.0" x2="790.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="965.0" y1="114.0" x2="965.0" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<line x1="1140.4" y1="114.0" x2="1140.4" y2="778.0" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<rect x="435.0" y="166.0" width="10.0" height="556.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="610.0" y="204.0" width="10.0" height="480.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="785.0" y="242.0" width="10.0" height="404.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="960.0" y="446.0" width="10.0" height="136.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<rect x="1135.4" y="332.0" width="10.0" height="352.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polyline points="90.0,170.0 435.0,170.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="426.3,175.0 435.0,170.0 426.3,165.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="262.5" y="165.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">1: aceitar(servico)</text>
+<polyline points="445.0,208.0 610.0,208.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="601.3,213.0 610.0,208.0 601.3,203.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="203.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">2: aceitar(id)</text>
+<polyline points="620.0,246.0 785.0,246.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="776.3,251.0 785.0,246.0 776.3,241.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="702.5" y="241.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">3: status = accepted</text>
+<polyline points="795.0,284.0 835.0,284.0 835.0,302.0 797.0,302.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="805.7,297.0 797.0,302.0 805.7,307.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="841.0" y="290.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">4: trigger grava histórico</text>
+<polyline points="620.0,336.0 1135.4,336.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1126.7,341.0 1135.4,336.0 1126.7,331.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="877.7" y="331.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">5: notificar(tutor)</text>
+<polyline points="265.0,374.0 435.0,374.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="426.3,379.0 435.0,374.0 426.3,369.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="350.0" y="369.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">6: lerTermo() e aceitar()</text>
+<polyline points="445.0,412.0 610.0,412.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="601.3,417.0 610.0,412.0 601.3,407.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="407.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">7: aceitarTermo(tutor, versão)</text>
+<polyline points="620.0,450.0 960.0,450.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="951.3,455.0 960.0,450.0 951.3,445.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="790.0" y="445.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">8: registrar(party = tutor)</text>
+<polyline points="90.0,488.0 435.0,488.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="426.3,493.0 435.0,488.0 426.3,483.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="262.5" y="483.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">9: lerTermo() e aceitar()</text>
+<polyline points="445.0,526.0 610.0,526.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="601.3,531.0 610.0,526.0 601.3,521.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="527.5" y="521.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">10: aceitarTermo(cuidador, versão)</text>
+<polyline points="620.0,564.0 960.0,564.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="951.3,569.0 960.0,564.0 951.3,559.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="790.0" y="559.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">11: registrar(party = caregiver)</text>
+<polyline points="620.0,628.0 785.0,628.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="776.3,633.0 785.0,628.0 776.3,623.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="702.5" y="623.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">12: status = confirmed, confirmed_at</text>
+<polyline points="620.0,666.0 1135.4,666.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1126.7,671.0 1135.4,666.0 1126.7,661.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="877.7" y="661.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">13: notificar(tutor e cuidador)</text>
+<polyline points="435.0,704.0 270.0,704.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="278.7,699.0 270.0,704.0 278.7,709.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="352.5" y="699.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">tela de confirmação com data e valor (RF-42)</text>
+<rect x="400.0" y="588.0" width="820.4" height="132.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="400,588 437.6,588 437.6,598 429.6,606 400,606" fill="#FFFFFF" stroke="#000"/>
+<text x="405.0" y="601.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">opt</text>
+<text x="445.6" y="616.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">[os dois aceites registrados]</text>
+<rect x="10.0" y="10.0" width="1230.4" height="788.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 446.8,32.0 456.8,22.0 456.8,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 456.8,10 456.8,22 446.8,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">sd</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Aceitar solicitação e confirmar serviço (UC-06, UC-08)]</text>
+</svg>

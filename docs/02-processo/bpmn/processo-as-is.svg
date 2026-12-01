@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1580" height="510" viewBox="0 0 1580 510">
+<rect width="1580" height="510" fill="#FFFFFF"/>
+<rect x="40.0" y="40.0" width="1520.0" height="450.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<line x1="70.0" y1="40.0" x2="70.0" y2="490.0" stroke="#000000" stroke-width="1"/>
+<text x="59" y="265.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" text-anchor="middle" transform="rotate(-90 59 265.0)">Combinação informal (as-is)</text>
+<rect x="70.0" y="40.0" width="1490.0" height="150.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="86" y="115.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 86 115.0)">Tutor</text>
+<line x1="100.0" y1="40.0" x2="100.0" y2="190.0" stroke="#BBBBBB" stroke-width="1"/>
+<rect x="70.0" y="190.0" width="1490.0" height="150.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="86" y="265.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 86 265.0)">Grupo do bairro</text>
+<line x1="100.0" y1="190.0" x2="100.0" y2="340.0" stroke="#BBBBBB" stroke-width="1"/>
+<rect x="70.0" y="340.0" width="1490.0" height="150.0" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="86" y="415.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" transform="rotate(-90 86 415.0)">Cuidador (vizinho)</text>
+<line x1="100.0" y1="340.0" x2="100.0" y2="490.0" stroke="#BBBBBB" stroke-width="1"/>
+<circle cx="150.0" cy="115.0" r="18" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="150.0" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Precisa deixar o pet</text>
+<rect x="210.0" y="83.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="270.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Postar pedido no</text>
+<text x="270.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">grupo do bairro</text>
+<rect x="340.0" y="233.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="400.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Indicar</text>
+<text x="400.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">conhecidos</text>
+<rect x="500.0" y="83.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="560.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Chamar indicados</text>
+<text x="560.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">no privado</text>
+<rect x="660.0" y="383.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="720.0" y="405.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Responder</text>
+<text x="720.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">disponibilidade e</text>
+<text x="720.0" y="433.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">preço</text>
+<polygon points="870.0,90.0 895.0,115.0 870.0,140.0 845.0,115.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<line x1="861.0" y1="106.0" x2="879.0" y2="124.0" stroke="#000000" stroke-width="3"/>
+<line x1="861.0" y1="124.0" x2="879.0" y2="106.0" stroke="#000000" stroke-width="3"/>
+<text x="840.0" y="97.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="end" fill="#000000" style="">Encontrou alguém?</text>
+<rect x="950.0" y="83.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1010.0" y="105.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Combinar datas e</text>
+<text x="1010.0" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">valor</text>
+<text x="1010.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">(verbalmente)</text>
+<rect x="1110.0" y="83.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1170.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Levar o pet ao</text>
+<text x="1170.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">cuidador</text>
+<rect x="1110.0" y="383.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1170.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Cuidar do pet</text>
+<rect x="1270.0" y="383.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1330.0" y="419.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Devolver o pet</text>
+<rect x="1270.0" y="83.0" width="120.0" height="64.0" rx="10" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1330.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Pagar em dinheiro</text>
+<text x="1330.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">ou Pix</text>
+<circle cx="1470.0" cy="115.0" r="18" fill="#FFFFFF" stroke="#000000" stroke-width="4"/>
+<text x="1470.0" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Pet de volta</text>
+<polyline points="168.0,115.0 210.0,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="201.3,120.0 210.0,115.0 201.3,110.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="330.0,115.0 400.0,115.0 400.0,233.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="395.0,224.3 400.0,233.0 405.0,224.3" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="460.0,265.0 560.0,265.0 560.0,147.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="565.0,155.7 560.0,147.0 555.0,155.7" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="620.0,115.0 720.0,115.0 720.0,383.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="715.0,374.3 720.0,383.0 725.0,374.3" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="780.0,415.0 870.0,415.0 870.0,140.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="875.0,148.7 870.0,140.0 865.0,148.7" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="895.0,115.0 950.0,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="941.3,120.0 950.0,115.0 941.3,110.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="901.0" y="109.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">sim</text>
+<polyline points="870.0,90.0 870.0,54.0 270.0,54.0 270.0,83.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="265.0,74.3 270.0,83.0 275.0,74.3" fill="#000000" stroke="#000000" stroke-width="1"/>
+<text x="876.0" y="50.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">não</text>
+<polyline points="1070.0,115.0 1110.0,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1101.3,120.0 1110.0,115.0 1101.3,110.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="1170.0,147.0 1170.0,383.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1165.0,374.3 1170.0,383.0 1175.0,374.3" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="1230.0,415.0 1270.0,415.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1261.3,420.0 1270.0,415.0 1261.3,410.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="1330.0,383.0 1330.0,147.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1335.0,155.7 1330.0,147.0 1325.0,155.7" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="1390.0,115.0 1452.0,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polygon points="1443.3,120.0 1452.0,115.0 1443.3,110.0" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="962.0,230.0 950.0,230.0 950.0,300.0 962.0,300.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="958.0" y="244.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Sem avaliação de quem cuida, sem filtro</text>
+<text x="958.0" y="257.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">de compatibilidade, sem registro do</text>
+<text x="958.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">combinado e sem termo de</text>
+<text x="958.0" y="283.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">responsabilidade.</text>
+<line x1="1010.0" y1="147.0" x2="1010.0" y2="230.0" stroke="#000000" stroke-width="1" stroke-dasharray="3,3"/>
+</svg>

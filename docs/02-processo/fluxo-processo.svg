@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="750" viewBox="0 0 1040 750">
+<rect width="1040" height="750" fill="#FFFFFF"/>
+<rect x="30.0" y="60.0" width="330.0" height="640.0" rx="0" fill="#F2F2F2" stroke="#999999" stroke-width="1"/>
+<rect x="30.0" y="60.0" width="330.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="195.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">workflow::Opened</text>
+<rect x="360.0" y="60.0" width="330.0" height="640.0" rx="0" fill="#E8F0FB" stroke="#999999" stroke-width="1"/>
+<rect x="360.0" y="60.0" width="330.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="525.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">workflow::Doing</text>
+<rect x="690.0" y="60.0" width="330.0" height="640.0" rx="0" fill="#E7F6EF" stroke="#999999" stroke-width="1"/>
+<rect x="690.0" y="60.0" width="330.0" height="30.0" rx="0" fill="#FFFFFF" stroke="#999999" stroke-width="1"/>
+<text x="855.0" y="80.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">workflow::Closed</text>
+<circle cx="195.0" cy="120.0" r="10" fill="#000000" stroke="#000000" stroke-width="1"/>
+<rect x="92.2" y="165.0" width="205.5" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="195.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Abrir o card de entrega da</text>
+<text x="195.0" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">milestone (template do GitLab)</text>
+<rect x="101.3" y="245.0" width="187.4" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="195.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Quebrar em cards DC</text>
+<text x="195.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">(guarda-chuva) e DI (itens)</text>
+<rect x="113.4" y="325.0" width="163.2" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="195.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Definir prio:: e size::</text>
+<text x="195.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">e o responsável</text>
+<rect x="437.4" y="165.0" width="175.2" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="525.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Mover para Doing quando</text>
+<text x="525.0" y="196.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">o trabalho começa (WIP 1)</text>
+<rect x="443.4" y="245.0" width="163.2" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="525.0" y="262.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Produzir o artefato</text>
+<text x="525.0" y="276.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">(docs/, Figma ou banco)</text>
+<rect x="449.5" y="325.0" width="151.1" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="525.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Pedir revisão a outro</text>
+<text x="525.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">integrante do grupo</text>
+<polygon points="525.0,404.0 545.0,420.0 525.0,436.0 505.0,420.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="525.0" y="452.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Definition of Done completo?</text>
+<rect x="791.6" y="407.0" width="126.9" height="26.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="855.0" y="424.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Mover para Closed</text>
+<rect x="758.3" y="480.0" width="193.4" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="855.0" y="497.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Fechar o DC quando todas</text>
+<text x="855.0" y="511.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">as filhas estiverem fechadas</text>
+<rect x="764.4" y="560.0" width="181.3" height="40.0" rx="8" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="855.0" y="577.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">Entregar na milestone</text>
+<text x="855.0" y="591.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">(monitoria e apresentação)</text>
+<circle cx="855.0" cy="650.0" r="12" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<circle cx="855.0" cy="650.0" r="7" fill="#000000" stroke="#000000" stroke-width="1"/>
+<polyline points="195.0,130.0 195.0,165.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="190.0,156.3 195.0,165.0 200.0,156.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="195.0,205.0 195.0,245.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="190.0,236.3 195.0,245.0 200.0,236.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="195.0,285.0 195.0,325.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="190.0,316.3 195.0,325.0 200.0,316.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="195.0,365.0 195.0,400.0 360.0,400.0 360.0,185.0 437.4,185.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="428.7,190.0 437.4,185.0 428.7,180.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="525.0,205.0 525.0,245.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="520.0,236.3 525.0,245.0 530.0,236.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="525.0,285.0 525.0,325.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="520.0,316.3 525.0,325.0 530.0,316.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="525.0,365.0 525.0,404.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="520.0,395.3 525.0,404.0 530.0,395.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="505.0,420.0 405.0,420.0 405.0,265.0 443.4,265.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="434.8,270.0 443.4,265.0 434.8,260.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="465.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">[não]</text>
+<polyline points="545.0,420.0 791.6,420.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="782.9,425.0 791.6,420.0 782.9,415.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">[sim]</text>
+<polyline points="855.0,433.0 855.0,480.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="850.0,471.3 855.0,480.0 860.0,471.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="855.0,520.0 855.0,560.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="850.0,551.3 855.0,560.0 860.0,551.3" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="855.0,600.0 855.0,638.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="850.0,629.3 855.0,638.0 860.0,629.3" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="30.0" y="30.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">Fluxo de um card no board (Kanban no GitLab)</text>
+<text x="30.0" y="724.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#555555" style="">Cards DC (guarda-chuva) não contam no limite de WIP. Famílias de card: RF/RNF e US (M1), PT e TP (M2), DC e DI (M3).</text>
+</svg>
