@@ -42,6 +42,8 @@ O Wagtail liga tutores de pets a cuidadores do bairro, do primeiro contato ao fi
 | WIP (pico diário) | 7 |
 | Rework rate | 1 de 15 cards voltaram para Doing (7%) |
 
+Números apresentados nos slides (painel do FSLab, 27/10 a 08/12/2026): throughput de 11 entregas, lead time médio de 15,1 dias e WIP de 3 (João 2, Mariana 1; idade média de 24 dias). Entregas por pessoa: Amara Liz 6, Mariana Zorzi 3 e João Guerini 2.
+
 Fonte e definições: [02-processo/metricas](../02-processo/metricas/README.md).
 
 ## Dificuldades encontradas e aprendizagem com o processo

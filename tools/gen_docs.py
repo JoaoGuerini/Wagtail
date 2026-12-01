@@ -446,16 +446,16 @@ def processo():
          "\n## Números apresentados nos slides\n",
          "Os slides de cada milestone usaram a leitura das colunas do board e o painel FSLab da disciplina. Esses são os números oficiais das apresentações; "
          "as tabelas mais abaixo recalculam as métricas a partir do export das issues.\n",
-         table(["Métrica", "Milestone 1", "Milestone 2"], [
-             ["Período", "Board lido desde 22/06/2026 (203 issues)", "15/09 a 20/10/2026"],
-             ["Throughput", "196 issues entregues", "147 entregas"],
-             ["Lead time (média, criação até Closed)", "15,8 dias", "10,7 dias"],
-             ["Lead time no FSLab", "Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09", "—"],
-             ["Cycle time (mediana, FSLab)", "1 h", "Menos de 1 h"],
-             ["WIP", "0", "6 (todas com o Erik, há 0,7 dia)"],
-             ["Retrabalho (FSLab)", "1% voltou ao quadro", "—"],
-             ["Entregas por pessoa (issues · peso)", "Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78", "Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18"],
-         ], [":---", ":---", ":---"]),
+         table(["Métrica", "Milestone 1", "Milestone 2", "Milestone 3"], [
+             ["Período", "Board lido desde 22/06/2026 (203 issues)", "15/09 a 20/10/2026", "27/10 a 08/12/2026 (monitoria em 01/12)"],
+             ["Throughput", "196 issues entregues", "147 entregas", "11 entregas"],
+             ["Lead time (média, criação até Closed)", "15,8 dias", "10,7 dias", "15,1 dias"],
+             ["Lead time no FSLab", "Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09", "—", "—"],
+             ["Cycle time (mediana, FSLab)", "1 h", "Menos de 1 h", "—"],
+             ["WIP", "0", "6 (todas com o Erik, há 0,7 dia)", "3 (João 2, Mariana 1; idade média de 24 dias)"],
+             ["Retrabalho (FSLab)", "1% voltou ao quadro", "—", "—"],
+             ["Entregas por pessoa (issues · peso)", "Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78", "Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18", "Amara 6 · 18; Mariana 3 · 9; João 2 · 6"],
+         ], [":---", ":---", ":---", ":---"]),
          "\nO painel FSQA da M1 marcou só 1 entrega porque conta o fechamento da issue, e a equipe registrava o andamento movendo os cards entre colunas. "
          "Na M2 o cycle time ficou abaixo de 1 h porque as labels de conclusão foram aplicadas em lote no fim.\n",
          "![Slide de métricas da Milestone 1](slides-m1.png)\n",
@@ -1335,6 +1335,9 @@ def entregas():
             out.append("\nNúmeros apresentados nos slides (painel do FSLab): throughput de 147 entregas, lead time médio de 10,7 dias, WIP de 6 no dia da apresentação e "
                        "cycle time mediano abaixo de 1 hora. Entregas por pessoa: Amara Liz 59, João Guerini 56, Mariana Zorzi 26 e Erik Vinícius 6. "
                        "O export mostra que os 96 cards de protótipo foram criados e fechados em lote em 12 e 13/10.")
+        if n == 3:
+            out.append("\nNúmeros apresentados nos slides (painel do FSLab, 27/10 a 08/12/2026): throughput de 11 entregas, lead time médio de 15,1 dias "
+                       "e WIP de 3 (João 2, Mariana 1; idade média de 24 dias). Entregas por pessoa: Amara Liz 6, Mariana Zorzi 3 e João Guerini 2.")
         out.append("\nFonte e definições: [02-processo/metricas](../02-processo/metricas/README.md).")
         return "\n".join(out)
 

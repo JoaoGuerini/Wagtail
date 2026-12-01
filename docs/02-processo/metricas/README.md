@@ -20,16 +20,16 @@ Métricas do Kanban calculadas a partir do export das issues do board (`tools/gi
 
 Os slides de cada milestone usaram a leitura das colunas do board e o painel FSLab da disciplina. Esses são os números oficiais das apresentações; as tabelas mais abaixo recalculam as métricas a partir do export das issues.
 
-| Métrica | Milestone 1 | Milestone 2 |
-|:---|:---|:---|
-| Período | Board lido desde 22/06/2026 (203 issues) | 15/09 a 20/10/2026 |
-| Throughput | 196 issues entregues | 147 entregas |
-| Lead time (média, criação até Closed) | 15,8 dias | 10,7 dias |
-| Lead time no FSLab | Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09 | — |
-| Cycle time (mediana, FSLab) | 1 h | Menos de 1 h |
-| WIP | 0 | 6 (todas com o Erik, há 0,7 dia) |
-| Retrabalho (FSLab) | 1% voltou ao quadro | — |
-| Entregas por pessoa (issues · peso) | Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78 | Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18 |
+| Métrica | Milestone 1 | Milestone 2 | Milestone 3 |
+|:---|:---|:---|:---|
+| Período | Board lido desde 22/06/2026 (203 issues) | 15/09 a 20/10/2026 | 27/10 a 08/12/2026 (monitoria em 01/12) |
+| Throughput | 196 issues entregues | 147 entregas | 11 entregas |
+| Lead time (média, criação até Closed) | 15,8 dias | 10,7 dias | 15,1 dias |
+| Lead time no FSLab | Mediana de 10 dias (p50 9,9 · p85 10,9), 72 issues de 09/07 a 08/09 | — | — |
+| Cycle time (mediana, FSLab) | 1 h | Menos de 1 h | — |
+| WIP | 0 | 6 (todas com o Erik, há 0,7 dia) | 3 (João 2, Mariana 1; idade média de 24 dias) |
+| Retrabalho (FSLab) | 1% voltou ao quadro | — | — |
+| Entregas por pessoa (issues · peso) | Erik 52 · 121; Amara 51 · 110; Mariana 48 · 104; João 45 · 78 | Amara 59 · 145; João 56 · 150; Mariana 26 · 74; Erik 6 · 18 | Amara 6 · 18; Mariana 3 · 9; João 2 · 6 |
 
 O painel FSQA da M1 marcou só 1 entrega porque conta o fechamento da issue, e a equipe registrava o andamento movendo os cards entre colunas. Na M2 o cycle time ficou abaixo de 1 h porque as labels de conclusão foram aplicadas em lote no fim.
 
