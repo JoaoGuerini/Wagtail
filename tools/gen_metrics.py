@@ -8,7 +8,7 @@ BRT = timezone(timedelta(hours=-3))
 def dt(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(BRT) if s else None
 
-NAME = {"amara-liz": "Amara Liz", "joao-pasquali": "João Guerini", "mariana-zorzi": "Mariana Zorzi", "erik-beatto": "Erik Vinícius"}
+NAME = {"amara-liz": "Amara Liz", "joao-pasquali": "João G.", "mariana-zorzi": "Mariana", "erik-beatto": "Erick"}
 
 def rows_for(pred):
     out = []

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="930" height="704" viewBox="0 0 930 704">
+<rect width="930" height="704" fill="#FFFFFF"/>
+<text x="30.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">IFML · Tutor solicita serviço (UC-02, UC-03)</text>
+<rect x="40.0" y="70.0" width="220.0" height="80.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="48.0" y="88.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-02 Definir período</text>
+<rect x="50.0" y="100.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="58.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Form»</text>
+<text x="58.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Pet, serviço e período</text>
+<rect x="340.0" y="70.0" width="220.0" height="120.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="348.0" y="88.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-03 Cuidadores por perto</text>
+<rect x="350.0" y="100.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="358.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«List»</text>
+<text x="358.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Cuidadores compatíveis</text>
+<rect x="350.0" y="140.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="358.0" y="153.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="358.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Distância, preço, nota, selo</text>
+<rect x="640.0" y="70.0" width="220.0" height="120.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="648.0" y="88.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-04 Perfil do cuidador</text>
+<rect x="650.0" y="100.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="658.0" y="113.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="658.0" y="126.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Perfil e restrições de aceite</text>
+<rect x="650.0" y="140.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="658.0" y="153.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«List»</text>
+<text x="658.0" y="166.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Avaliações com comentários</text>
+<rect x="640.0" y="300.0" width="220.0" height="120.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="648.0" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-09 Chat</text>
+<rect x="650.0" y="330.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="658.0" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«List»</text>
+<text x="658.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Mensagens da conversa</text>
+<rect x="650.0" y="370.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="658.0" y="383.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Form»</text>
+<text x="658.0" y="396.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Nova mensagem</text>
+<rect x="340.0" y="300.0" width="220.0" height="80.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="348.0" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-10 Montar solicitação</text>
+<rect x="350.0" y="330.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="358.0" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Form»</text>
+<text x="358.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Tipo, período, pets, quem leva</text>
+<rect x="40.0" y="300.0" width="220.0" height="80.0" rx="2" fill="#EFEAFD" stroke="#6a4ce2" stroke-width="1.5"/>
+<text x="48.0" y="318.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-TUT-11 Revisar antes de enviar</text>
+<rect x="50.0" y="330.0" width="200.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="58.0" y="343.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="58.0" y="356.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Resumo e valor</text>
+<polygon points="195.0,500.0 207.0,483.0 393.0,483.0 405.0,500.0 393.0,517.0 207.0,517.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="300.0" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Verificar compatibilidade (RN04)</text>
+<polygon points="508.8,595.0 520.8,578.0 679.2,578.0 691.2,595.0 679.2,612.0 520.8,612.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="600.0" y="599.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Criar solicitação (pending)</text>
+<circle cx="260.0" cy="120.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="269.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Buscar</text>
+<polyline points="266.0,120.0 340.0,120.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="331.3,125.0 340.0,120.0 331.3,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<circle cx="560.0" cy="120.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="569.0" y="112.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Ver perfil</text>
+<polyline points="566.0,120.0 640.0,120.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="631.3,125.0 640.0,120.0 631.3,115.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="530.0,142.0 640.0,162.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="630.6,165.4 640.0,162.0 632.4,155.5" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="570.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">cuidador</text>
+<circle cx="750.0" cy="190.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="759.0" y="182.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Conversar</text>
+<polyline points="750.0,196.0 750.0,300.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="745.0,291.3 750.0,300.0 755.0,291.3" fill="none" stroke="#000000" stroke-width="1"/>
+<circle cx="640.0" cy="350.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="631.0" y="342.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="font-style:italic">Solicitar</text>
+<polyline points="634.0,350.0 560.0,350.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="568.7,345.0 560.0,350.0 568.7,355.0" fill="none" stroke="#000000" stroke-width="1"/>
+<circle cx="450.0" cy="380.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="459.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Revisar</text>
+<polyline points="450.0,386.0 450.0,500.0 405.0,500.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="413.7,495.0 405.0,500.0 413.7,505.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="195.0,500.0 150.0,500.0 150.0,380.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="155.0,388.7 150.0,380.0 145.0,388.7" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="125.0" y="495.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">[compatível]</text>
+<polyline points="300.0,517.0 300.0,547.0 540.0,547.0 540.0,380.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="545.0,388.7 540.0,380.0 535.0,388.7" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="306.0" y="541.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">[incompatível: mostra o motivo e registra a tentativa]</text>
+<circle cx="70.0" cy="380.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="61.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="font-style:italic">Enviar</text>
+<polyline points="70.0,386.0 70.0,595.0 508.8,595.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="500.1,600.0 508.8,595.0 500.1,590.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="691.2,595.0 750.0,595.0 750.0,420.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="755.0,428.7 750.0,420.0 745.0,428.7" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="756.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">cartão da solicitação no chat</text>
+<text x="40.0" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-weight:bold">Legenda:</text>
+<rect x="100.0" y="660.0" width="22.0" height="14.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="128.0" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">ViewContainer (tela)</text>
+<circle cx="255.0" cy="667.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="266.0" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Event</text>
+<polygon points="306.5,667.0 318.5,650.0 361.5,650.0 373.5,667.0 361.5,684.0 318.5,684.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="340.0" y="671.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Action</text>
+<polyline points="385.0,667.0 425.0,667.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="416.3,672.0 425.0,667.0 416.3,662.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="430.0" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">NavigationFlow</text>
+<polyline points="520.0,667.0 560.0,667.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="551.3,672.0 560.0,667.0 551.3,662.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="670.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">DataFlow (parâmetro)</text>
+</svg>

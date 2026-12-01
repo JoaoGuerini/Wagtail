@@ -155,7 +155,7 @@ def parse_us(i):
     g = re.search(r"```gherkin\n(.+?)```", ds, re.S)
     m = lambda r: (re.search(r, ds).group(1).strip() if re.search(r, ds) else "")
     return {"code": code, "req": req, "title": title, "story": story, "gherkin": g.group(1).rstrip() if g else "",
-            "prio": m(r"\*\*Prioridade:\*\*\s*([^*\n]+)"), "tam": m(r"\*\*Tamanho:\*\*\s*([^*\n]+)"),
+            "prio": m(r"\*\*Prioridade:\*\*\s*([^*\n]+)").replace(" (a acordar com o cliente)", "").rstrip("\\ "), "tam": m(r"\*\*Tamanho:\*\*\s*([^*\n]+)"),
             "labels": i["labels"], "milestone": i["milestone"], "state": i["state"], "iid": i["iid"]}
 
 

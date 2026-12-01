@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1108" height="614" viewBox="0 0 1108 614">
+<rect width="1108" height="614" fill="#FFFFFF"/>
+<rect x="200" y="60" width="707.1" height="503.5" fill="#FFFFFF" stroke="#000" stroke-width="1"/>
+<text x="210.0" y="78.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · Petsitter de Bairro</text>
+<ellipse cx="420.0" cy="150.0" rx="93.9" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="146.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-02 Buscar cuidadores</text>
+<text x="420.0" y="161.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF-20 a RF-24)</text>
+<ellipse cx="420.0" cy="290.0" rx="93.9" ry="33.5" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="279.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-03 Solicitar serviço</text>
+<text x="420.0" y="294.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">via chat (RF-33, RF-35,</text>
+<text x="420.0" y="309.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">RF-36, RF-38, RF-39)</text>
+<ellipse cx="760.0" cy="130.0" rx="97.2" ry="33.5" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="760.0" y="119.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-05 Configurar perfil</text>
+<text x="760.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">e agenda (RF-25 a RF-27,</text>
+<text x="760.0" y="149.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">RF-30 a RF-32)</text>
+<ellipse cx="760.0" cy="230.0" rx="107.1" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="760.0" y="226.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-14 Pedir selo de</text>
+<text x="760.0" y="241.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">profissional (RF-28, RF-29)</text>
+<ellipse cx="760.0" cy="330.0" rx="107.1" ry="26.0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="760.0" y="326.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-06 Gerenciar</text>
+<text x="760.0" y="341.5" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">solicitações (RF-37, RF-49)</text>
+<ellipse cx="590.0" cy="500.0" rx="93.9" ry="33.5" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="590.0" y="489.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">UC-08 Assinar termos de</text>
+<text x="590.0" y="504.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">responsabilidade</text>
+<text x="590.0" y="519.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">(RF-40 a RF-42, RF-53)</text>
+<circle cx="110.0" cy="280.8" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="289.8" x2="110.0" y2="313.8" stroke="#000000" stroke-width="1"/>
+<line x1="94.0" y1="297.8" x2="126.0" y2="297.8" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="313.8" x2="97.0" y2="333.8" stroke="#000000" stroke-width="1"/>
+<line x1="110.0" y1="313.8" x2="123.0" y2="333.8" stroke="#000000" stroke-width="1"/>
+<text x="110.0" y="349.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Tutor</text>
+<circle cx="997.1" cy="280.8" r="9" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<line x1="997.1" y1="289.8" x2="997.1" y2="313.8" stroke="#000000" stroke-width="1"/>
+<line x1="981.1" y1="297.8" x2="1013.1" y2="297.8" stroke="#000000" stroke-width="1"/>
+<line x1="997.1" y1="313.8" x2="984.1" y2="333.8" stroke="#000000" stroke-width="1"/>
+<line x1="997.1" y1="313.8" x2="1010.1" y2="333.8" stroke="#000000" stroke-width="1"/>
+<text x="997.1" y="349.8" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="">Cuidador</text>
+<line x1="132.0" y1="306.8" x2="374.9" y2="172.8" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="306.8" x2="327.2" y2="295.0" stroke="#000000" stroke-width="1"/>
+<line x1="132.0" y1="306.8" x2="527.7" y2="474.9" stroke="#000000" stroke-width="1"/>
+<line x1="975.1" y1="306.8" x2="800.8" y2="160.4" stroke="#000000" stroke-width="1"/>
+<line x1="975.1" y1="306.8" x2="824.3" y2="250.8" stroke="#000000" stroke-width="1"/>
+<line x1="975.1" y1="306.8" x2="859.3" y2="320.3" stroke="#000000" stroke-width="1"/>
+<line x1="975.1" y1="306.8" x2="646.4" y2="473.2" stroke="#000000" stroke-width="1"/>
+<polyline points="734.7,355.3 621.6,468.4" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="6,4"/>
+<polyline points="624.1,458.8 621.6,468.4 631.2,465.9" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="684.1" y="405.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">«include»</text>
+<rect x="10.0" y="10.0" width="1077.1" height="583.5" rx="0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="10.0,32.0 238.0,32.0 248.0,22.0 248.0,10.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<polygon points="10,10 248.0,10 248.0,22 238.0,32 10,32" fill="#FFFFFF" stroke="#000000"/>
+<text x="16.0" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">uc</text>
+<text x="34.4" y="25.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="">[Busca, chat e contratação]</text>
+</svg>

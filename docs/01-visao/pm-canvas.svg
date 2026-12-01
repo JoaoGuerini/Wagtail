@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1490" height="770" viewBox="0 0 1490 770">
+<rect width="1490" height="770" fill="#FFFFFF"/>
+<text x="30.0" y="40.0" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="start" fill="#000000" style="font-weight:bold">Wagtail · Petsitter de Bairro · Project Model Canvas</text>
+<text x="30.0" y="62.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#555555" style="">Fábrica de Software I · Milestone 1 · IFRO Campus Vilhena · 2026/2</text>
+<rect x="30.0" y="90.0" width="280.0" height="30.0" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="170.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000000" style="font-weight:bold">POR QUÊ?</text>
+<rect x="30.0" y="130.0" width="280.0" height="230.0" rx="6" fill="#E8F0FB" stroke="#000000" stroke-width="1"/>
+<text x="42.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Justificativas</text>
+<text x="42.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Tutores não têm com quem deixar o pet ao</text>
+<text x="54.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">viajar ou trabalhar.</text>
+<text x="42.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">A combinação atual é informal</text>
+<text x="54.0" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">(conhecidos, grupos de bairro).</text>
+<text x="42.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Não há avaliação, filtro de</text>
+<text x="54.0" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">compatibilidade nem termo de</text>
+<text x="54.0" y="268.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">responsabilidade.</text>
+<rect x="30.0" y="370.0" width="280.0" height="140.0" rx="6" fill="#E8F0FB" stroke="#000000" stroke-width="1"/>
+<text x="42.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Objetivo SMART</text>
+<text x="42.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Entregar até 08/12/2026 o protótipo do</text>
+<text x="54.0" y="425.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">sistema que permita ao tutor cadastrar</text>
+<text x="54.0" y="440.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">pets e solicitar serviços.</text>
+<rect x="30.0" y="520.0" width="280.0" height="230.0" rx="6" fill="#E8F0FB" stroke="#000000" stroke-width="1"/>
+<text x="42.0" y="540.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Benefícios</text>
+<text x="42.0" y="560.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="560.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Busca ágil por profissionais</text>
+<text x="54.0" y="575.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">capacitados, para os tutores.</text>
+<text x="42.0" y="594.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="594.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Visibilidade e renda extra para os</text>
+<text x="54.0" y="609.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">cuidadores.</text>
+<text x="42.0" y="628.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="54.0" y="628.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Segurança: termos, CPF, avaliação mútua</text>
+<text x="54.0" y="643.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">e selo profissional.</text>
+<rect x="320.0" y="90.0" width="280.0" height="30.0" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="460.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000000" style="font-weight:bold">O QUÊ?</text>
+<rect x="320.0" y="130.0" width="280.0" height="250.0" rx="6" fill="#FDF1E7" stroke="#000000" stroke-width="1"/>
+<text x="332.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Produto</text>
+<text x="332.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Plataforma com perfis separados de Tutor</text>
+<text x="344.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">e Cuidador.</text>
+<text x="332.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Serviços: hospedagem, passeio e</text>
+<text x="344.0" y="219.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">busca/entrega.</text>
+<text x="332.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Formato em aberto: app nativo ou site</text>
+<text x="344.0" y="253.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">responsivo.</text>
+<rect x="320.0" y="390.0" width="280.0" height="350.0" rx="6" fill="#FDF1E7" stroke="#000000" stroke-width="1"/>
+<text x="332.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Requisitos</text>
+<text x="332.0" y="430.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="430.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Conta e acesso com CPF (RF-01 a RF-13)</text>
+<text x="332.0" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="449.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Pets (RF-14 a RF-19)</text>
+<text x="332.0" y="468.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="468.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Busca por período, raio e</text>
+<text x="344.0" y="483.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">compatibilidade (RF-20 a RF-24)</text>
+<text x="332.0" y="502.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="502.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Oferta do cuidador e selo (RF-25 a</text>
+<text x="344.0" y="517.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">RF-34)</text>
+<text x="332.0" y="536.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="536.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Chat, solicitação e termo (RF-35 a</text>
+<text x="344.0" y="551.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">RF-42)</text>
+<text x="332.0" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Avaliações e acompanhamento (RF-43 a</text>
+<text x="344.0" y="585.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">RF-50)</text>
+<text x="332.0" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Denúncia, bloqueio e LGPD (RF-51 a</text>
+<text x="344.0" y="619.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">RF-53)</text>
+<text x="332.0" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="344.0" y="638.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">RNF-01 a RNF-06</text>
+<rect x="610.0" y="90.0" width="280.0" height="30.0" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="750.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000000" style="font-weight:bold">QUEM?</text>
+<rect x="610.0" y="130.0" width="280.0" height="330.0" rx="6" fill="#E7F6EF" stroke="#000000" stroke-width="1"/>
+<text x="622.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Stakeholders e fatores externos</text>
+<text x="622.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Cliente: Matheus.</text>
+<text x="622.0" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Orientação da disciplina.</text>
+<text x="622.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="208.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Tutores e cuidadores de Vilhena.</text>
+<text x="622.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="227.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Próximo grupo que pode herdar o projeto.</text>
+<text x="622.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="246.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Concorrentes: DogHero, PetBacker, hotéis</text>
+<text x="634.0" y="261.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">para pets e grupos informais.</text>
+<rect x="610.0" y="470.0" width="280.0" height="270.0" rx="6" fill="#E7F6EF" stroke="#000000" stroke-width="1"/>
+<text x="622.0" y="490.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Equipe</text>
+<text x="622.0" y="510.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="510.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Amara Liz</text>
+<text x="622.0" y="529.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="529.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Erick</text>
+<text x="622.0" y="548.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="548.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">João G.</text>
+<text x="622.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="567.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Mariana</text>
+<text x="622.0" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="634.0" y="586.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Todos na elicitação de requisitos, na</text>
+<text x="634.0" y="601.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">modelagem de dados e nos wireframes.</text>
+<rect x="900.0" y="90.0" width="280.0" height="30.0" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1040.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000000" style="font-weight:bold">COMO?</text>
+<rect x="900.0" y="130.0" width="280.0" height="200.0" rx="6" fill="#FDF6E0" stroke="#000000" stroke-width="1"/>
+<text x="912.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Premissas</text>
+<text x="912.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Cliente disponível para validar</text>
+<text x="924.0" y="185.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">decisões.</text>
+<text x="912.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Demanda real em Vilhena.</text>
+<text x="912.0" y="223.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="223.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Usuários com smartphone, navegador</text>
+<text x="924.0" y="238.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">atualizado e GPS.</text>
+<rect x="900.0" y="340.0" width="280.0" height="210.0" rx="6" fill="#FDF6E0" stroke="#000000" stroke-width="1"/>
+<text x="912.0" y="360.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Grupo de entregas</text>
+<text x="912.0" y="380.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="380.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">E1 (15/09): PM Canvas, requisitos e</text>
+<text x="924.0" y="395.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">métricas.</text>
+<text x="912.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="414.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">E2 (20/10): wireframes, protótipos e</text>
+<text x="924.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">site map.</text>
+<text x="912.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">E3 (08/12): modelagem do banco de dados.</text>
+<rect x="900.0" y="560.0" width="280.0" height="190.0" rx="6" fill="#FDF6E0" stroke="#000000" stroke-width="1"/>
+<text x="912.0" y="580.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Restrições</text>
+<text x="912.0" y="600.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="600.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Prazo do calendário da disciplina.</text>
+<text x="912.0" y="619.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="924.0" y="619.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Orçamento fixo de R$ 12.613,20.</text>
+<rect x="1190.0" y="90.0" width="280.0" height="30.0" rx="4" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1330.0" y="110.0" font-family="Arial, Helvetica, sans-serif" font-size="13" text-anchor="middle" fill="#000000" style="font-weight:bold">QUANDO? QUANTO?</text>
+<rect x="1190.0" y="130.0" width="280.0" height="230.0" rx="6" fill="#F3EEFC" stroke="#000000" stroke-width="1"/>
+<text x="1202.0" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Riscos</text>
+<text x="1202.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="170.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Complexidade do chat em tempo real.</text>
+<text x="1202.0" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="189.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Banimento por CPF contornado com</text>
+<text x="1214.0" y="204.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">documento de terceiro.</text>
+<text x="1202.0" y="223.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="223.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Perda de contexto na troca de grupo.</text>
+<text x="1202.0" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="242.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Exposição de dados sensíveis (LGPD).</text>
+<rect x="1190.0" y="370.0" width="280.0" height="170.0" rx="6" fill="#F3EEFC" stroke="#000000" stroke-width="1"/>
+<text x="1202.0" y="390.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Linha do tempo</text>
+<text x="1202.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="410.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">21 encontros às terças, de 4 h.</text>
+<text x="1202.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="429.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">M1 15/09 · M2 20/10 · M3 08/12/2026.</text>
+<text x="1202.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="448.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Avaliação da Fábrica: 15/12/2026.</text>
+<rect x="1190.0" y="550.0" width="280.0" height="200.0" rx="6" fill="#F3EEFC" stroke="#000000" stroke-width="1"/>
+<text x="1202.0" y="570.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="start" fill="#000000" style="font-weight:bold">Custos</text>
+<text x="1202.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="590.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Equipe: 4 × 150 h × R$ 20,00 = R$</text>
+<text x="1214.0" y="605.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">12.000,00.</text>
+<text x="1202.0" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="624.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Ferramenta de IA: 6 × US$ 20,00 = R$</text>
+<text x="1214.0" y="639.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">613,20.</text>
+<text x="1202.0" y="658.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">•</text>
+<text x="1214.0" y="658.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="">Total: R$ 12.613,20.</text>
+</svg>

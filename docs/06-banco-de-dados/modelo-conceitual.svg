@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1387" height="746" viewBox="0 0 1387 746">
+<rect width="1387" height="746" fill="#FFFFFF"/>
+<text x="30.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">Modelo conceitual · Wagtail (notação de Chen, sem atributos)</text>
+<text x="30.0" y="52.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#555555" style="">Entidades principais do banco v5 e seus relacionamentos. Detalhes de cada tabela no modelo lógico e no dicionário de dados.</text>
+<line x1="315.1" y1="120.0" x2="365.0" y2="120.0" stroke="#000000" stroke-width="1"/>
+<text x="349.0" y="115.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="234.8" y1="120.0" x2="185.0" y2="120.0" stroke="#000000" stroke-width="1"/>
+<text x="201.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="592.4" y1="227.0" x2="681.0" y2="282.0" stroke="#000000" stroke-width="1"/>
+<text x="672.2" y="269.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">2</text>
+<line x1="537.6" y1="193.0" x2="449.0" y2="138.0" stroke="#000000" stroke-width="1"/>
+<text x="457.8" y="158.1" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="710.0" y1="227.0" x2="710.0" y2="282.0" stroke="#000000" stroke-width="1"/>
+<text x="719.0" y="270.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="710.0" y1="193.0" x2="710.0" y2="138.0" stroke="#000000" stroke-width="1"/>
+<text x="701.0" y="158.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1..2</text>
+<line x1="827.6" y1="227.0" x2="739.0" y2="282.0" stroke="#000000" stroke-width="1"/>
+<text x="757.3" y="285.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="882.4" y1="193.0" x2="971.0" y2="138.0" stroke="#000000" stroke-width="1"/>
+<text x="952.7" y="142.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="1185.2" y1="120.0" x2="1235.0" y2="120.0" stroke="#000000" stroke-width="1"/>
+<text x="1219.0" y="115.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="1104.8" y1="120.0" x2="1055.0" y2="120.0" stroke="#000000" stroke-width="1"/>
+<text x="1071.0" y="133.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="605.1" y1="300.0" x2="655.0" y2="300.0" stroke="#000000" stroke-width="1"/>
+<text x="639.0" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="524.9" y1="300.0" x2="475.0" y2="300.0" stroke="#000000" stroke-width="1"/>
+<text x="491.0" y="313.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="130.0" y1="373.0" x2="130.0" y2="318.0" stroke="#000000" stroke-width="1"/>
+<text x="121.0" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="130.0" y1="407.0" x2="130.0" y2="462.0" stroke="#000000" stroke-width="1"/>
+<text x="139.0" y="450.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="466.2" y1="375.7" x2="655.0" y2="317.1" stroke="#000000" stroke-width="1"/>
+<text x="637.1" y="317.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="373.8" y1="404.3" x2="185.0" y2="462.9" stroke="#000000" stroke-width="1"/>
+<text x="202.9" y="470.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="950.8" y1="300.0" x2="765.0" y2="300.0" stroke="#000000" stroke-width="1"/>
+<text x="781.0" y="313.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="1049.2" y1="300.0" x2="1213.2" y2="300.0" stroke="#000000" stroke-width="1"/>
+<text x="1197.2" y="295.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">0..1</text>
+<line x1="1290.0" y1="373.0" x2="1290.0" y2="318.0" stroke="#000000" stroke-width="1"/>
+<text x="1281.0" y="338.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="1290.0" y1="407.0" x2="1290.0" y2="462.0" stroke="#000000" stroke-width="1"/>
+<text x="1299.0" y="450.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="1158.7" y1="463.0" x2="1275.5" y2="318.0" stroke="#000000" stroke-width="1"/>
+<text x="1258.5" y="328.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="1131.3" y1="497.0" x2="1014.5" y2="642.0" stroke="#000000" stroke-width="1"/>
+<text x="1031.5" y="639.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="653.2" y1="373.0" x2="696.0" y2="318.0" stroke="#000000" stroke-width="1"/>
+<text x="679.1" y="329.1" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="653.2" y1="407.0" x2="696.0" y2="462.0" stroke="#000000" stroke-width="1"/>
+<text x="693.3" y="447.8" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="766.8" y1="373.0" x2="724.0" y2="318.0" stroke="#000000" stroke-width="1"/>
+<text x="726.7" y="340.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="766.8" y1="407.0" x2="724.0" y2="462.0" stroke="#000000" stroke-width="1"/>
+<text x="740.9" y="458.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="460.1" y1="480.0" x2="655.0" y2="480.0" stroke="#000000" stroke-width="1"/>
+<text x="639.0" y="475.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="379.9" y1="480.0" x2="185.0" y2="480.0" stroke="#000000" stroke-width="1"/>
+<text x="201.0" y="493.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="827.6" y1="553.0" x2="739.0" y2="498.0" stroke="#000000" stroke-width="1"/>
+<text x="747.8" y="518.1" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="882.4" y1="587.0" x2="971.0" y2="642.0" stroke="#000000" stroke-width="1"/>
+<text x="962.2" y="629.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="460.1" y1="557.5" x2="655.0" y2="497.1" stroke="#000000" stroke-width="1"/>
+<text x="637.1" y="497.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="379.9" y1="582.5" x2="188.0" y2="642.0" stroke="#000000" stroke-width="1"/>
+<text x="205.9" y="649.9" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="585.5" y1="583.0" x2="688.2" y2="498.0" stroke="#000000" stroke-width="1"/>
+<text x="670.2" y="505.3" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="523.9" y1="617.0" x2="463.5" y2="642.0" stroke="#000000" stroke-width="1"/>
+<text x="481.7" y="648.2" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<line x1="710.0" y1="553.0" x2="710.0" y2="498.0" stroke="#000000" stroke-width="1"/>
+<text x="701.0" y="518.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">1</text>
+<line x1="710.0" y1="587.0" x2="710.0" y2="642.0" stroke="#000000" stroke-width="1"/>
+<text x="719.0" y="630.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="font-weight:bold">N</text>
+<rect x="75.0" y="102.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="130.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Mensagem</text>
+<rect x="365.0" y="102.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Conversa</text>
+<rect x="655.0" y="102.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Papel</text>
+<rect x="945.0" y="102.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1000.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Denúncia</text>
+<rect x="1235.0" y="102.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1290.0" y="125.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Equipe</text>
+<rect x="75.0" y="282.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="130.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Espécie</text>
+<rect x="365.0" y="282.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Notificação</text>
+<rect x="655.0" y="282.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Usuário</text>
+<rect x="1213.2" y="282.0" width="153.6" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1290.0" y="305.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Perfil de cuidador</text>
+<rect x="75.0" y="462.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="130.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Pet</text>
+<rect x="655.0" y="462.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Serviço</text>
+<rect x="1227.6" y="462.0" width="124.8" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1290.0" y="485.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Pedido de selo</text>
+<rect x="60.4" y="642.0" width="139.2" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="130.0" y="665.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Termo de serviço</text>
+<rect x="365.0" y="642.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="665.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Disputa</text>
+<rect x="655.0" y="642.0" width="110.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="665.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Avaliação</text>
+<rect x="934.0" y="642.0" width="132.0" height="36.0" rx="0" fill="#FFFFCC" stroke="#000000" stroke-width="1"/>
+<text x="1000.0" y="665.0" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#000000" style="font-weight:bold">Tipo de serviço</text>
+<polygon points="275.0,103.0 315.1,120.0 275.0,137.0 234.8,120.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="275.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">contém</text>
+<polygon points="565.0,193.0 614.2,210.0 565.0,227.0 515.8,210.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">participa</text>
+<polygon points="710.0,193.0 750.2,210.0 710.0,227.0 669.9,210.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">possui</text>
+<polygon points="855.0,193.0 901.2,210.0 855.0,227.0 808.8,210.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="855.0" y="214.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">denuncia</text>
+<polygon points="1145.0,103.0 1185.1,120.0 1145.0,137.0 1104.8,120.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1145.0" y="124.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">modera</text>
+<polygon points="565.0,283.0 605.2,300.0 565.0,317.0 524.9,300.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">recebe</text>
+<polygon points="130.0,373.0 182.2,390.0 130.0,407.0 77.8,390.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="130.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">classifica</text>
+<polygon points="420.0,373.0 466.2,390.0 420.0,407.0 373.8,390.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">cadastra</text>
+<polygon points="1000.0,283.0 1049.2,300.0 1000.0,317.0 950.8,300.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1000.0" y="304.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">atua como</text>
+<polygon points="1290.0,373.0 1324.1,390.0 1290.0,407.0 1255.9,390.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1290.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">pede</text>
+<polygon points="1145.0,463.0 1188.2,480.0 1145.0,497.0 1101.8,480.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="1145.0" y="484.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">oferece</text>
+<polygon points="640.0,373.0 686.2,390.0 640.0,407.0 593.8,390.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="640.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">solicita</text>
+<polygon points="780.0,373.0 820.2,390.0 780.0,407.0 739.9,390.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="780.0" y="394.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">presta</text>
+<polygon points="420.0,463.0 460.2,480.0 420.0,497.0 379.9,480.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="484.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">inclui</text>
+<polygon points="855.0,553.0 904.2,570.0 855.0,587.0 805.8,570.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="855.0" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">é do tipo</text>
+<polygon points="420.0,553.0 460.2,570.0 420.0,587.0 379.9,570.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="420.0" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">aceite</text>
+<polygon points="565.0,583.0 608.2,600.0 565.0,617.0 521.8,600.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="604.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">origina</text>
+<polygon points="710.0,553.0 744.1,570.0 710.0,587.0 675.9,570.0" fill="#FFFFFF" stroke="#000000" stroke-width="1"/>
+<text x="710.0" y="574.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="middle" fill="#000000" style="">gera</text>
+<text x="30.0" y="720.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#555555" style="">Usuário participa de conversas e serviços como tutor ou como cuidador (papel em user_roles). A equipe também decide pedidos de selo e media disputas (UC-17).</text>
+</svg>

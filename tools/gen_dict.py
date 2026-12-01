@@ -112,9 +112,10 @@ def fmt_type(s):
     return s.replace("TINYINT(1)", "BOOLEAN (TINYINT(1))")
 
 L = []
-L.append("# Dicionário de Dados — Wagtail (Petsitter de Bairro)\n")
+L.append("# Dicionário de dados\n")
+L.append("Fábrica de Software I · Milestone 3 (Final) · Banco de dados\n")
 L.append("Banco: `petssiter` (MySQL 8.0+, InnoDB, `utf8mb4`). Versão do modelo: **v5**.  ")
-L.append("Script de criação: [petssiter_v5.sql](../arquivos/petssiter_v5.sql)\n")
+L.append("Script de criação: [schema.sql](schema.sql)\n")
 nt = len(T); nc = sum(len(t["columns"]) for t in T.values()); nf = sum(len(t["fks"]) for t in T.values())
 L.append(f"**Resumo:** {nt} tabelas · {nc} colunas · {nf} chaves estrangeiras · {len(TRIG)} triggers.\n")
 L.append("**Legenda**\n")
@@ -122,7 +123,7 @@ L.append("* **Nulo:** \"Não\" = `NOT NULL`; \"Sim\" = aceita `NULL`.")
 L.append("* **Padrão:** valor `DEFAULT` do SQL. \"—\" = sem valor padrão.")
 L.append("* **Chave:** PK = chave primária; FK = chave estrangeira; UK = valor único (`UNIQUE`); UK* = faz parte de um `UNIQUE` composto.")
 L.append("* Os identificadores são UUID (`CHAR(36)`, gerados com `uuid()`), exceto nas tabelas de catálogo, que usam `SMALLINT` autoincremento.")
-L.append("* Dados sensíveis (CPF, endereço exato, texto do chat) ficam em colunas `*_encrypted` (RNF05 / LGPD).\n")
+L.append("* Dados sensíveis (CPF, endereço exato, texto do chat) ficam em colunas `*_encrypted` (RNF-05 / LGPD).\n")
 L.append("As tabelas estão agrupadas por área do sistema.\n")
 L.append("## Sumário\n")
 for _, title, tabs in AREAS:

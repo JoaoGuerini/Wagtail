@@ -1,0 +1,97 @@
+id,titulo,label,criado,iniciado,fechado,responsavel
+241,PT-13 - Minha conta,P2;M,2026-10-12,,2026-10-12,Mariana
+242,TP-061 - Ver os dados da conta,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+243,TP-062 - Editar os dados da conta,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+244,TP-063 - Foto de perfil,P2;M,2026-10-12,,2026-10-12,Mariana
+245,TP-064 - Trocar a senha,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+246,TP-065 - Excluir a conta,P2;M,2026-10-12,,2026-10-12,Mariana
+247,PT-14 - Endereço e busca,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+248,TP-066 - Endereço de referência,P2;M,2026-10-12,,2026-10-12,Mariana
+249,TP-067 - Busca por período,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+250,TP-068 - Ordenação por proximidade e raio,P2;M,2026-10-12,,2026-10-12,Mariana
+251,TP-069 - Permissão de localização negada,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+252,TP-070 - Escolher posição atual ou endereço cadastrado,P2;M,2026-10-12,,2026-10-12,Mariana
+253,PT-15 - Resultados e perfil público do cuidador,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+254,TP-071 - Filtro de compatibilidade com o pet,P2;M,2026-10-12,,2026-10-12,Mariana
+255,TP-072 - Busca sem resultado com explicação,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+256,TP-073 - Card de resultado da busca,P2;M,2026-10-12,,2026-10-12,Mariana
+257,TP-074 - Perfil completo do cuidador,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+258,TP-075 - Avaliações com comentários no perfil,P2;M,2026-10-12,,2026-10-12,Mariana
+259,PT-16 - Segurança e chat em tempo real,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+260,TP-076 - Denunciar usuário,P2;M,2026-10-12,,2026-10-12,Mariana
+261,TP-077 - Anexar evidência à denúncia,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+262,TP-078 - Aviso de conta bloqueada,P2;M,2026-10-12,,2026-10-12,Mariana
+263,TP-079 - Endereço protegido e registro de acessos,P2;M,2026-10-12,2026-10-12,2026-10-12,Mariana
+264,TP-080 - Chat em tempo real,P2;M,2026-10-12,,2026-10-12,Mariana
+265,PT-05 - Selo e chat,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+266,TP-021 - Solicitar o selo,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+267,TP-022 - Acompanhar a análise do selo,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+268,TP-023 - Selo no perfil e na busca,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+269,TP-024 - Lista de conversas,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+270,TP-025 - Conversa do chat,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+271,PT-06 - Solicitação de serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+272,TP-026 - Montar e enviar a solicitação,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+273,TP-027 - Resumo antes de enviar,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+274,TP-028 - Pet incompatível bloqueia o envio,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+275,TP-029 - Cuidador aceita ou recusa,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+276,TP-030 - Cancelar solicitação,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+277,PT-07 - Termos e confirmação do serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+278,TP-031 - Ler e aceitar os termos,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+279,TP-032 - Consultar os termos aceitos,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+280,TP-033 - Aguardando aceite da outra parte,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+281,TP-034 - Tela de confirmação do serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+282,TP-035 - Compartilhar o resumo da confirmação,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+283,PT-08 - Pagamentos e financeiro,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+284,TP-036 - Pagar o serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+285,TP-037 - Comprovante e histórico financeiro,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+286,TP-038 - Repasse ao cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+287,TP-039 - Estorno do serviço cancelado,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+288,TP-040 - Cobrança extra,P2;M,2026-10-13,2026-10-13,2026-10-13,Erick
+289,PT-09 - Cadastro de pet em 7 passos,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+291,TP-041 - Foto e nome do pet (passo 1 de 7),P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+292,"TP-042 - Idade, espécie, raça e porte (passos 2 e 3)",P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+293,TP-043 - Temperamento (passo 4 de 7),P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+294,TP-044 - Alergias e necessidades médicas (passos 5 e 6),P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+295,TP-045 - Revisão e sucesso (passo 7 de 7),P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+296,PT-10 - Meus pets,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+297,TP-046 - Lista dos pets em grade,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+298,TP-047 - Painel de detalhes do pet,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+299,TP-048 - Editar os dados do pet,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+300,TP-049 - Remover pet,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+301,TP-050 - Declarar óbito e arquivar,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+302,PT-11 - Avaliações e retorno,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+303,TP-051 - Avaliar o cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+304,TP-052 - Avaliar o tutor e o pet,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+305,TP-053 - Categorias de avaliação,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+306,TP-054 - Reputação no perfil do cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+307,TP-055 - Retorno sobre o pet,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+308,"PT-12 - Acompanhamento, mobile e privacidade",P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+309,TP-056 - Tela inicial do tutor,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+310,TP-057 - Agenda do cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+311,TP-058 - Central de notificações,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+312,TP-059 - Padrão mobile-first e identidade visual,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+313,TP-060 - Privacidade e exclusão de dados,P2;M,2026-10-13,2026-10-13,2026-10-13,João G.
+314,"PT-01 - Cadastro, boas-vindas e login",P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+315,TP-001 - Tela de boas-vindas,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+316,TP-002 - Escolha do tipo de conta,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+317,TP-003 - Cadastro com dados e CPF,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+318,TP-004 - Estados de erro do cadastro,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+319,TP-005 - Login,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+320,PT-02 - Recuperação de senha e sessão,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+321,TP-006 - Solicitar redefinição de senha,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+322,TP-007 - Confirmação de envio do link,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+323,TP-008 - Definir nova senha pelo link,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+324,TP-009 - Sair da conta,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+325,TP-010 - Sair de todos os aparelhos,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+326,PT-03 - Perfil de oferta do cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+327,TP-011 - Valor do serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+328,TP-012 - Dias de atendimento,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+329,TP-013 - Granularidade da disponibilidade,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+330,TP-014 - Espécies atendidas,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+331,TP-015 - Filtros de aceite,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+332,"PT-04 - Serviços, pagamento e recebimento",P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+333,TP-016 - Editar e desativar perfil do cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+334,TP-017 - Tipos de serviço,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+335,TP-018 - Taxa de busca e entrega,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+336,TP-019 - Forma de pagamento do tutor,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz
+337,TP-020 - Dados de recebimento do cuidador,P2;M,2026-10-13,2026-10-13,2026-10-13,Amara Liz

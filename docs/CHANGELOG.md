@@ -1,0 +1,37 @@
+# Histórico de versões
+
+Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
+
+Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
+
+## 2026-12-01 · Documentação reorganizada em `docs/`
+
+* Toda a documentação passa a seguir a estrutura de pastas `docs/01-visao` a `docs/09-entregas`, com `adr/` e `templates/`.
+* Diagramas de casos de uso refeitos com o catálogo do grupo (UC-01 a UC-17); a numeração antiga (UC01 a UC21) foi aposentada.
+* Novos artefatos: RFP reconstruído, glossário, BPMN do processo atual, fluxo do processo, gráfico de métricas, site map, modelos IFML, modelo conceitual, restrições OCL, matriz e malha de rastreabilidade, lacunas, ADRs e checklists de entrega.
+* Requisitos e histórias de usuário passam a ser gerados do export do board, com os critérios de aceite em Gherkin.
+* Saem as pastas antigas `MODELAGEM/`, `img/`, `arquivos/`, `banco_de_dados/`, `PROTOTIPO/`, `REQUISITOS/` e o `projeto.md`; o conteúdo foi distribuído nas pastas novas.
+
+## 2026-11-30 · Índices do banco e wireframes
+
+* Seção de índices de performance do banco v5 (26 índices compostos) e índices de cada tabela no dicionário de dados.
+* 35 telas do fluxo padrão exportadas do Figma para `04-prototipo/wireframes` (T-PUB, T-TUT, T-CUI).
+* Projeto renomeado de HERA para WAGTAIL.
+
+## Milestone 3 (Final) · banco v5 e UML
+
+* Banco `petssiter` v5 (MySQL 8.0+): 54 tabelas, 99 chaves estrangeiras e 21 triggers.
+* Saem `service_fee_changes` e `extra_charges`, porque o pagamento passou a ser combinado fora da plataforma (P1).
+* Diagramas de classes, modelo lógico, sequência, atividades e estados gerados a partir do banco.
+* Casos de uso UC-12 a UC-17 acrescentados ao catálogo do grupo para cobrir requisitos que não tinham caso de uso.
+
+## Milestone 2 · 20/10/2026
+
+* 16 fluxos de protótipo (PT-01 a PT-16) e 80 telas planejadas (TP-001 a TP-080) no Figma.
+* Site map, primeira versão do banco (56 tabelas e 104 chaves estrangeiras) e slides da apresentação.
+* RF-34 e RF-54 a RF-61 incluídos no board.
+
+## Milestone 1 · 15/09/2026
+
+* PM Canvas publicado, RF-01 a RF-53, RNF-01 a RNF-06, regras de negócio e 135 histórias de usuário com critérios de aceite.
+* Board Kanban montado no GitLab com as colunas `workflow::Opened`, `workflow::Doing` e `workflow::Closed`.

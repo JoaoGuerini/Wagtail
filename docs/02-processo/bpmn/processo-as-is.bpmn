@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bpmn:definitions xmlns:bpmn="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/DD/20100524/DI" id="defs_wagtail_as_is" targetNamespace="https://github.com/JoaoGuerini/Wagtail">
+  <bpmn:collaboration id="collab_as_is">
+    <bpmn:participant id="pool_as_is" name="Combinação informal do cuidado com o pet (as-is)" processRef="proc_as_is" />
+    <bpmn:textAnnotation id="note"><bpmn:text>Sem avaliação de quem cuida, sem filtro de compatibilidade, sem registro do combinado e sem termo de responsabilidade.</bpmn:text></bpmn:textAnnotation>
+    <bpmn:association id="assoc_note" sourceRef="t_combinar" targetRef="note" />
+  </bpmn:collaboration>
+  <bpmn:process id="proc_as_is" isExecutable="false">
+    <bpmn:laneSet id="lanes_as_is">
+      <bpmn:lane id="lane_tutor" name="Tutor">
+        <bpmn:flowNodeRef>start</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_postar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_chamar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>g_achou</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_combinar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_levar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_pagar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>end</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_grupo" name="Grupo do bairro">
+        <bpmn:flowNodeRef>t_indicar</bpmn:flowNodeRef>
+      </bpmn:lane>
+      <bpmn:lane id="lane_cuidador" name="Cuidador (vizinho)">
+        <bpmn:flowNodeRef>t_responder</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_cuidar</bpmn:flowNodeRef>
+        <bpmn:flowNodeRef>t_devolver</bpmn:flowNodeRef>
+      </bpmn:lane>
+    </bpmn:laneSet>
+    <bpmn:startEvent id="start" name="Precisa deixar o pet">
+      <bpmn:outgoing>f1</bpmn:outgoing>
+    </bpmn:startEvent>
+    <bpmn:task id="t_postar" name="Postar pedido no grupo do bairro">
+      <bpmn:incoming>f1</bpmn:incoming>
+      <bpmn:incoming>f7</bpmn:incoming>
+      <bpmn:outgoing>f2</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_indicar" name="Indicar conhecidos">
+      <bpmn:incoming>f2</bpmn:incoming>
+      <bpmn:outgoing>f3</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_chamar" name="Chamar indicados no privado">
+      <bpmn:incoming>f3</bpmn:incoming>
+      <bpmn:outgoing>f4</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_responder" name="Responder disponibilidade e preço">
+      <bpmn:incoming>f4</bpmn:incoming>
+      <bpmn:outgoing>f5</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:exclusiveGateway id="g_achou" name="Encontrou alguém?">
+      <bpmn:incoming>f5</bpmn:incoming>
+      <bpmn:outgoing>f6</bpmn:outgoing>
+      <bpmn:outgoing>f7</bpmn:outgoing>
+    </bpmn:exclusiveGateway>
+    <bpmn:task id="t_combinar" name="Combinar datas e valor (verbalmente)">
+      <bpmn:incoming>f6</bpmn:incoming>
+      <bpmn:outgoing>f8</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_levar" name="Levar o pet ao cuidador">
+      <bpmn:incoming>f8</bpmn:incoming>
+      <bpmn:outgoing>f9</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_cuidar" name="Cuidar do pet">
+      <bpmn:incoming>f9</bpmn:incoming>
+      <bpmn:outgoing>f10</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_devolver" name="Devolver o pet">
+      <bpmn:incoming>f10</bpmn:incoming>
+      <bpmn:outgoing>f11</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:task id="t_pagar" name="Pagar em dinheiro ou Pix">
+      <bpmn:incoming>f11</bpmn:incoming>
+      <bpmn:outgoing>f12</bpmn:outgoing>
+    </bpmn:task>
+    <bpmn:endEvent id="end" name="Pet de volta">
+      <bpmn:incoming>f12</bpmn:incoming>
+    </bpmn:endEvent>
+    <bpmn:sequenceFlow id="f1" sourceRef="start" targetRef="t_postar" />
+    <bpmn:sequenceFlow id="f2" sourceRef="t_postar" targetRef="t_indicar" />
+    <bpmn:sequenceFlow id="f3" sourceRef="t_indicar" targetRef="t_chamar" />
+    <bpmn:sequenceFlow id="f4" sourceRef="t_chamar" targetRef="t_responder" />
+    <bpmn:sequenceFlow id="f5" sourceRef="t_responder" targetRef="g_achou" />
+    <bpmn:sequenceFlow id="f6" sourceRef="g_achou" targetRef="t_combinar" name="sim" />
+    <bpmn:sequenceFlow id="f7" sourceRef="g_achou" targetRef="t_postar" name="não" />
+    <bpmn:sequenceFlow id="f8" sourceRef="t_combinar" targetRef="t_levar" />
+    <bpmn:sequenceFlow id="f9" sourceRef="t_levar" targetRef="t_cuidar" />
+    <bpmn:sequenceFlow id="f10" sourceRef="t_cuidar" targetRef="t_devolver" />
+    <bpmn:sequenceFlow id="f11" sourceRef="t_devolver" targetRef="t_pagar" />
+    <bpmn:sequenceFlow id="f12" sourceRef="t_pagar" targetRef="end" />
+  </bpmn:process>
+  <bpmndi:BPMNDiagram id="diagram_as_is">
+    <bpmndi:BPMNPlane id="plane_as_is" bpmnElement="collab_as_is">
+      <bpmndi:BPMNShape id="pool_as_is_di" bpmnElement="pool_as_is" isHorizontal="true"><dc:Bounds x="40" y="40" width="1520" height="450" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_tutor_di" bpmnElement="lane_tutor" isHorizontal="true"><dc:Bounds x="70" y="40" width="1490" height="150" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_grupo_di" bpmnElement="lane_grupo" isHorizontal="true"><dc:Bounds x="70" y="190" width="1490" height="150" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="lane_cuidador_di" bpmnElement="lane_cuidador" isHorizontal="true"><dc:Bounds x="70" y="340" width="1490" height="150" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="start_di" bpmnElement="start"><dc:Bounds x="132" y="97" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_postar_di" bpmnElement="t_postar"><dc:Bounds x="210" y="83" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_indicar_di" bpmnElement="t_indicar"><dc:Bounds x="340" y="233" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_chamar_di" bpmnElement="t_chamar"><dc:Bounds x="500" y="83" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_responder_di" bpmnElement="t_responder"><dc:Bounds x="660" y="383" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="g_achou_di" bpmnElement="g_achou" isMarkerVisible="true"><dc:Bounds x="845" y="90" width="50" height="50" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_combinar_di" bpmnElement="t_combinar"><dc:Bounds x="950" y="83" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_levar_di" bpmnElement="t_levar"><dc:Bounds x="1110" y="83" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_cuidar_di" bpmnElement="t_cuidar"><dc:Bounds x="1110" y="383" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_devolver_di" bpmnElement="t_devolver"><dc:Bounds x="1270" y="383" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="t_pagar_di" bpmnElement="t_pagar"><dc:Bounds x="1270" y="83" width="120" height="64" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="end_di" bpmnElement="end"><dc:Bounds x="1452" y="97" width="36" height="36" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNShape id="note_di" bpmnElement="note"><dc:Bounds x="950" y="230" width="230" height="70" /></bpmndi:BPMNShape>
+      <bpmndi:BPMNEdge id="f1_di" bpmnElement="f1"><di:waypoint x="168" y="115" /><di:waypoint x="210" y="115" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f2_di" bpmnElement="f2"><di:waypoint x="330" y="115" /><di:waypoint x="400" y="115" /><di:waypoint x="400" y="233" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f3_di" bpmnElement="f3"><di:waypoint x="460" y="265" /><di:waypoint x="560" y="265" /><di:waypoint x="560" y="147" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f4_di" bpmnElement="f4"><di:waypoint x="620" y="115" /><di:waypoint x="720" y="115" /><di:waypoint x="720" y="383" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f5_di" bpmnElement="f5"><di:waypoint x="780" y="415" /><di:waypoint x="870" y="415" /><di:waypoint x="870" y="140" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f6_di" bpmnElement="f6"><di:waypoint x="895" y="115" /><di:waypoint x="950" y="115" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f7_di" bpmnElement="f7"><di:waypoint x="870" y="90" /><di:waypoint x="870" y="54" /><di:waypoint x="270" y="54" /><di:waypoint x="270" y="83" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f8_di" bpmnElement="f8"><di:waypoint x="1070" y="115" /><di:waypoint x="1110" y="115" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f9_di" bpmnElement="f9"><di:waypoint x="1170" y="147" /><di:waypoint x="1170" y="383" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f10_di" bpmnElement="f10"><di:waypoint x="1230" y="415" /><di:waypoint x="1270" y="415" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f11_di" bpmnElement="f11"><di:waypoint x="1330" y="383" /><di:waypoint x="1330" y="147" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="f12_di" bpmnElement="f12"><di:waypoint x="1390" y="115" /><di:waypoint x="1452" y="115" /></bpmndi:BPMNEdge>
+      <bpmndi:BPMNEdge id="assoc_note_di" bpmnElement="assoc_note"><di:waypoint x="1010" y="147" /><di:waypoint x="1010" y="230" /></bpmndi:BPMNEdge>
+    </bpmndi:BPMNPlane>
+  </bpmndi:BPMNDiagram>
+</bpmn:definitions>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1090" height="534" viewBox="0 0 1090 534">
+<rect width="1090" height="534" fill="#FFFFFF"/>
+<text x="30.0" y="32.0" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#000000" style="font-weight:bold">IFML · Cuidador responde ao pedido (UC-06)</text>
+<rect x="40.0" y="80.0" width="230.0" height="120.0" rx="2" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
+<text x="48.0" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-CUI-01 Início · agenda de hoje</text>
+<rect x="50.0" y="110.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="58.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«List»</text>
+<text x="58.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Serviços do dia</text>
+<rect x="50.0" y="150.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="58.0" y="163.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«List»</text>
+<text x="58.0" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Pedidos pendentes</text>
+<rect x="360.0" y="80.0" width="230.0" height="120.0" rx="2" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
+<text x="368.0" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-CUI-07 Pedido recebido</text>
+<rect x="370.0" y="110.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="378.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="378.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Pets, período e valor</text>
+<rect x="370.0" y="150.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="378.0" y="163.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="378.0" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Compatibilidade do pet</text>
+<rect x="360.0" y="330.0" width="230.0" height="80.0" rx="2" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
+<text x="368.0" y="348.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">T-CUI-08 Recusar com motivo</text>
+<rect x="370.0" y="360.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="378.0" y="373.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Form»</text>
+<text x="378.0" y="386.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Motivo da recusa</text>
+<rect x="840.0" y="80.0" width="230.0" height="120.0" rx="2" fill="#E6F4E8" stroke="#008a17" stroke-width="1.5"/>
+<text x="848.0" y="98.0" font-family="Arial, Helvetica, sans-serif" font-size="11" text-anchor="start" fill="#000000" style="font-weight:bold">Ler e aceitar os termos</text>
+<rect x="850.0" y="110.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="858.0" y="123.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Details»</text>
+<text x="858.0" y="136.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Termo de serviço vigente</text>
+<rect x="850.0" y="150.0" width="210.0" height="32.0" rx="0" fill="#FFFFFF" stroke="#555555" stroke-width="1"/>
+<text x="858.0" y="163.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">«Form»</text>
+<text x="858.0" y="176.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Aceite</text>
+<polygon points="659.5,130.0 671.5,113.0 758.5,113.0 770.5,130.0 758.5,147.0 671.5,147.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="715.0" y="134.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Aceitar pedido</text>
+<polygon points="99.5,400.0 111.5,383.0 198.5,383.0 210.5,400.0 198.5,417.0 111.5,417.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="155.0" y="404.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Recusar pedido</text>
+<circle cx="270.0" cy="170.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="279.0" y="162.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Abrir pedido</text>
+<polyline points="276.0,170.0 360.0,170.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="351.3,175.0 360.0,170.0 351.3,165.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="230.0,184.0 360.0,195.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="350.9,199.3 360.0,195.0 351.8,189.3" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="282.0" y="202.0" font-family="Arial, Helvetica, sans-serif" font-size="9" text-anchor="start" fill="#555555" style="">serviço</text>
+<circle cx="590.0" cy="130.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="599.0" y="122.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Aceitar</text>
+<polyline points="596.0,130.0 659.5,130.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="650.8,135.0 659.5,130.0 650.8,125.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="770.5,130.0 840.0,130.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="831.3,135.0 840.0,130.0 831.3,125.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="715.0" y="163.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">accepted · notifica o tutor</text>
+<circle cx="475.0" cy="200.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="484.0" y="192.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-style:italic">Recusar</text>
+<polyline points="475.0,206.0 475.0,330.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="470.0,321.3 475.0,330.0 480.0,321.3" fill="none" stroke="#000000" stroke-width="1"/>
+<circle cx="360.0" cy="380.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="351.0" y="372.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="end" fill="#000000" style="font-style:italic">Confirmar</text>
+<polyline points="354.0,380.0 210.5,380.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="219.2,375.0 210.5,380.0 219.2,385.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="155.0,383.0 155.0,200.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="160.0,208.7 155.0,200.0 150.0,208.7" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="161.0" y="363.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">refused · notifica o tutor</text>
+<text x="40.0" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="font-weight:bold">Legenda:</text>
+<rect x="100.0" y="490.0" width="22.0" height="14.0" rx="0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="128.0" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">ViewContainer (tela)</text>
+<circle cx="255.0" cy="497.0" r="6" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="266.0" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">Event</text>
+<polygon points="306.5,497.0 318.5,480.0 361.5,480.0 373.5,497.0 361.5,514.0 318.5,514.0" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+<text x="340.0" y="501.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="middle" fill="#000000" style="">Action</text>
+<polyline points="385.0,497.0 425.0,497.0" fill="none" stroke="#000000" stroke-width="1"/>
+<polyline points="416.3,502.0 425.0,497.0 416.3,492.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="430.0" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">NavigationFlow</text>
+<polyline points="520.0,497.0 560.0,497.0" fill="none" stroke="#000000" stroke-width="1" stroke-dasharray="5,4"/>
+<polyline points="551.3,502.0 560.0,497.0 551.3,492.0" fill="none" stroke="#000000" stroke-width="1"/>
+<text x="565.0" y="500.0" font-family="Arial, Helvetica, sans-serif" font-size="10" text-anchor="start" fill="#000000" style="">DataFlow (parâmetro)</text>
+</svg>
