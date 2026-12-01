@@ -38,7 +38,7 @@ Requisitos de qualidade pedidos: uso pelo navegador do celular (RNF-01), interfa
 | RN04 | **Restrição de capacidade e saúde.** Só é possível solicitar o serviço se o pet for 100% compatível com os filtros do cuidador (espécie, porte, medicação, quantidade de animais). |
 | RN05 | **Política de banimento.** Usuários (CPF) com denúncias graves ou avaliações recorrentes de inadimplência ou maus-tratos são bloqueados. |
 | RN06 | **Selo de profissional capacitado.** Cuidadores com formação técnica comprovada (ex.: Medicina Veterinária) recebem um selo, visível na busca. |
-| RN07 | **Fluxos de conta separados.** Quem se cadastra como cuidador não solicita serviço pelo mesmo cadastro; para deixar o próprio pet com alguém, precisa de uma conta de Tutor à parte. |
+| RN07 | **Papéis de tutor e cuidador na mesma conta.** Cada pessoa tem uma única conta por CPF, que pode ter os papéis de tutor e de cuidador; o papel em uso é trocado na própria conta, sem novo cadastro. Texto ajustado em 01/12/2026 pela ADR-001: no PM Canvas a RN07 pedia contas separadas. |
 | RN08 | **CPF obrigatório.** O cadastro exige CPF, para dificultar que um usuário banido volte com outra conta. |
 | RN11 | **Reputação do tutor.** Avaliação baixa recorrente do tutor pode levar cuidadores a recusarem os pedidos dele, sem bloqueio automático. O bloqueio automático é só o da RN05. |
 

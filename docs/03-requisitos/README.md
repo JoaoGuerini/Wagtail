@@ -52,12 +52,12 @@ Cada célula marca o caso de uso que realiza o requisito; as colunas da direita 
 
 ## Pendências com o banco de dados
 
-| ID | Pendência | Requisitos |
-|:---|:---|:---|
-| P1 | Pagamento pela plataforma | RF-54 a RF-61, RNF-06, UC-09 a UC-11 |
-| P2 | Contas separadas para tutor e cuidador | RN07, RF-02, US-004 |
-| P3 | Taxa de busca e entrega | RF-34, US-029 |
-| P4 | Política de cancelamento | RF-39, US-048, US-049 |
-| P5 | RF-43 duplicado no PM Canvas | RF-43 |
+| ID | Pendência | Requisitos | Situação |
+|:---|:---|:---|:---|
+| P1 | Pagamento pela plataforma | RF-54 a RF-61, RNF-06, UC-09 a UC-11 | Aberta (board e PM Canvas) |
+| P2 | Contas separadas para tutor e cuidador | RN07, RF-02, US-003, US-004 | Encerrada em 01/12/2026 |
+| P3 | Taxa de busca e entrega | RF-34, US-029, US-030 | Encerrada em 01/12/2026 |
+| P4 | Política de cancelamento | RF-39, US-048, US-049 | Aberta |
+| P5 | RF-43 duplicado no PM Canvas | RF-43 | Aberta |
 
 Detalhes e decisão esperada em [07-rastreabilidade/lacunas.md](../07-rastreabilidade/lacunas.md).

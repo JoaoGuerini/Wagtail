@@ -13,7 +13,7 @@ As histórias de RF-54 a RF-61 e RNF-06 (18) estão fora do escopo pela ADR-002 
 | [US-001](#us-001--criar-minha-conta-na-plataforma) | Criar minha conta na plataforma | RF-01 | Ativo | Essencial | M |
 | [US-002](#us-002--corrigir-o-cadastro-sem-recomeçar-do-zero) | Corrigir o cadastro sem recomeçar do zero | RF-01 | Ativo | Importante | P |
 | [US-003](#us-003--escolher-meu-perfil-já-no-cadastro) | Escolher meu perfil já no cadastro | RF-02 | Ativo | Essencial | M |
-| [US-004](#us-004--atuar-nos-dois-papéis-com-contas-separadas) | Atuar nos dois papéis com contas separadas | RF-02 | Ativo | Importante | P |
+| [US-004](#us-004--atuar-nos-dois-papéis-com-a-mesma-conta) | Atuar nos dois papéis com a mesma conta | RF-02 | Ativo | Importante | P |
 | [US-005](#us-005--entrar-na-conta-com-telefone-e-senha) | Entrar na conta com telefone e senha | RF-03 | Ativo | Essencial | P |
 | [US-006](#us-006--entrar-pelo-e-mail-quando-não-lembro-qual-telefone-usei) | Entrar pelo e-mail quando não lembro qual telefone usei | RF-03 | Ativo | Importante | P |
 | [US-007](#us-007--redefinir-a-senha-esquecida) | Redefinir a senha esquecida | RF-04 | Ativo | Importante | M |
@@ -192,27 +192,27 @@ Então  a conta é criada normalmente
 ```gherkin
 Dado   que estou na tela de cadastro
 Quando escolho o perfil "Tutor" e concluo
-Então  minha conta é criada com o perfil Tutor
+Então  minha conta é criada com o papel Tutor
 E      vejo a tela inicial de quem contrata serviços
 
 Dado   que criei minha conta como Tutor
-Quando procuro no perfil uma opção para atuar como Cuidador
-Então  essa opção não existe
-E      vejo a orientação de que Cuidador é uma conta separada
+Quando ativo o papel de Cuidador no meu perfil
+Então  a mesma conta passa a ter os dois papéis
+E      não preciso fazer outro cadastro
 ```
 
-### US-004 · Atuar nos dois papéis com contas separadas
+### US-004 · Atuar nos dois papéis com a mesma conta
 
 **Requisito:** [RF-02](../03-requisitos/requisitos-funcionais.md#rf-02--tipo-de-conta-no-cadastro) Tipo de conta no cadastro · **Situação:** Ativo · **Prioridade:** Importante · **Tamanho:** P · **Telas:** [T-PUB-04](../04-prototipo/wireframes/pub/04-a04-escolha-do-perfil.png)
 
-**Como** cuidadora que também tem gatos em casa, **quero** manter uma conta de Cuidador e outra de Tutor, **para** não misturar minhas avaliações de prestadora com meus pedidos pessoais.
+**Como** cuidadora que também tem gatos em casa, **quero** usar a mesma conta como Cuidador e como Tutor, **para** não misturar minhas avaliações de prestadora com meus pedidos pessoais.
 
 ```gherkin
-Dado   que já tenho uma conta de Cuidador
-Quando crio uma segunda conta como Tutor com outro contato
-Então  as duas contas existem de forma independente
+Dado   que minha conta tem os papéis de Cuidador e de Tutor
+Quando troco o papel em uso
+Então  vejo as telas e os pedidos do papel escolhido
 
-Dado   que estou na conta de Cuidador
+Dado   que estou usando o papel de Cuidador
 Quando abro minhas avaliações
 Então  vejo apenas as avaliações recebidas como prestadora
 ```

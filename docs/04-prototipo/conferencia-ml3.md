@@ -15,13 +15,13 @@ Conferência feita em 01/12/2026 entre a documentação e as telas da página [M
 
 | # | O que o protótipo mostra | O que a documentação ou o banco diz | Encaminhamento |
 |:---|:---|:---|:---|
-| 1 | Contas separadas: "Dá para ter os dois, mas cada um é uma conta separada" ([T-PUB-04 · A04](wireframes/pub/04-a04-escolha-do-perfil.png)) | O banco v5 usa uma conta por CPF com os dois papéis (ADR-001) | Ajustar o texto da A04 ou o banco (P2) |
-| 2 | Taxa de busca e entrega como valor de referência no resumo ([T-TUT-76 · SV08t](wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77 · SV09t](wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png)) | O banco v5 não tem coluna para a taxa | P3 continua |
+| 1 | Contas separadas: "Dá para ter os dois, mas cada um é uma conta separada" ([T-PUB-04 · A04](wireframes/pub/04-a04-escolha-do-perfil.png)) | O banco v5 usa uma conta por CPF com os dois papéis (ADR-001) | Decidido: vale o banco (P2 encerrada). Ajustar o texto da A04 no Figma |
+| 2 | Taxa de busca e entrega como valor de referência no resumo ([T-TUT-76 · SV08t](wireframes/tutor/76-sv08t-tutor-confirmado-combinar-no-chat.png), [T-TUT-77 · SV09t](wireframes/tutor/77-sv09t-tutor-nova-taxa-busca-entrega.png)) | O banco v5 não tem coluna para a taxa | Decidido: a taxa entra no total do serviço, sem coluna nova (P3 encerrada) |
 | 3 | Seção 04 rotulada "RF-10, RF-11, RF-24, RF-29, RF-33, RF-38" | RF-10 e RF-11 são foto de perfil e troca de senha; as telas da seção cobrem RF-20 a RF-24, RF-29, RF-33 e RNF-03 | Corrigir o rótulo no Figma |
 | 4 | Seção 02 rotulada "RF-48, RF-50, RF-53" | A seção também cobre a conta (RF-05, RF-08 a RF-13) | Corrigir o rótulo no Figma |
 | 5 | Tela de recusa do pedido ([T-CUI-28 · REQ_RECUSAR](wireframes/cuidador/28-req-recusar-recusar-com-motivo.png)) na seção do chat do tutor | A recusa é do cuidador (RF-37) | Documentada no perfil do cuidador |
-| 6 | Central de suporte ([T-TUT-98 · SUP01](wireframes/tutor/98-sup01-central-de-suporte-wagtail.png)) | Nenhum RF cobre suporte | Lacuna L-10 |
-| 7 | Disputas | O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela no fluxo final | Lacuna L-06 |
+| 6 | Central de suporte ([T-TUT-98 · SUP01](wireframes/tutor/98-sup01-central-de-suporte-wagtail.png)) | Nenhum RF cobre suporte | Registrada como suporte operacional da mediação (UC-17); L-10 encerrada |
+| 7 | Disputas | O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela própria no fluxo final | Mantidas como suporte operacional da mediação (UC-17, SUP01); L-06 encerrada |
 | 8 | Tutor do Rex com dois nomes: João Pedro ([T-CUI-06 · C03](wireframes/cuidador/06-c03-mensagens-conversas-cuidador.png), [T-CUI-07 · CH_C01](wireframes/cuidador/07-ch-c01-chat-com-joao-pedro-cuidador.png)) e Carlos ([T-CUI-36 · RET01](wireframes/cuidador/36-ret01-enviar-retorno-sobre-o-rex.png), [T-CUI-01 · C01](wireframes/cuidador/01-c01-home-cuidador-agenda-de-hoje.png)) | Dado de exemplo inconsistente entre telas | Usar um só nome no Figma |
 | 9 | Perfil da Marina Rocha em "São Paulo, SP" ([T-TUT-52 · B07b](wireframes/tutor/52-b07b-perfil-com-selo-marina-rocha.png)) | O projeto é para Vilhena (RO) | Corrigir o texto no Figma |
 
@@ -71,7 +71,7 @@ Semelhança: proporção de textos iguais entre a tela antiga e a equivalente (1
 
 | Tela | Nome | Assunto |
 |:---|:---|:---|
-| [T-TUT-98 · SUP01](wireframes/tutor/98-sup01-central-de-suporte-wagtail.png) | Central de Suporte Wagtail | suporte |
+| [T-TUT-98 · SUP01](wireframes/tutor/98-sup01-central-de-suporte-wagtail.png) | Central de Suporte Wagtail | suporte operacional: entrada da mediação pela equipe (UC-17) |
 
 ## Como refazer a conferência
 

@@ -52,7 +52,7 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | **RF-42** | Tela de confirmação | UC-08 | US-054, US-055 | T-TUT-76, T-TUT-85, T-CUI-33 | TP-034, TP-035 | `services` | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg, classes-servico.svg |
 | **RF-43** | Avaliação do cuidador | UC-04 | US-082, US-083 | T-TUT-81, T-TUT-82, T-TUT-83, T-TUT-84 | TP-051 | `caregiver_reviews`, `caregiver_review_tags`, `review_tags` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-avaliacao.svg |
 | **RF-44** | Avaliação do tutor e do pet | UC-07 | US-084, US-085 | T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | TP-052 | `tutor_reviews`, `pet_reviews` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-avaliacao.svg |
-| **RF-45** | Categorias de avaliação | UC-07 | US-086, US-087 | T-CUI-38, T-CUI-39 | TP-053 | `tutor_review_tags`, `review_tags` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-avaliacao.svg |
+| **RF-45** | Categorias de avaliação | UC-07 | US-086, US-087 | T-CUI-38, T-CUI-39 | TP-053 | `tutor_review_tags`, `pet_review_tags`, `review_tags` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-avaliacao.svg |
 | **RF-46** | Reputação do cuidador | UC-04 | US-088, US-089 | T-TUT-51, T-TUT-54 | TP-054 | `caregiver_reviews` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-avaliacao.svg |
 | **RF-47** | Retorno sobre o pet | UC-07 | US-090, US-091 | T-CUI-36 | TP-055 | `service_pet_reports` | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg, classes-servico.svg |
 | **RF-48** | Tela inicial do tutor | UC-15 | US-092, US-093 | T-TUT-01, T-TUT-02, T-TUT-69, T-TUT-79, T-TUT-80 | TP-056 | `pets`, `services` | casos-de-uso-pos-servico-e-moderacao.svg, classes-pets.svg, classes-servico.svg |
@@ -86,7 +86,7 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | **UC-04** | Avaliar prestação de serviço | Tutor | RF-43, RF-46 | 4 | T-TUT-51, T-TUT-54, T-TUT-81, T-TUT-82, T-TUT-83, T-TUT-84 | 3 | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg |
 | **UC-05** | Configurar perfil e agenda | Cuidador | RF-25, RF-26, RF-27, RF-30, RF-31, RF-32 | 12 | T-CUI-10, T-CUI-11, T-CUI-12, T-CUI-13, T-CUI-14, T-CUI-15, T-CUI-16, T-CUI-17 | 7 | casos-de-uso-busca-e-contratacao.svg |
 | **UC-06** | Gerenciar solicitações | Cuidador | RF-37, RF-49 | 4 | T-CUI-01, T-CUI-02, T-CUI-03, T-CUI-04, T-CUI-05, T-CUI-25, T-CUI-27, T-CUI-28, T-CUI-29, T-CUI-34, T-CUI-35, T-TUT-70 | 2 | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg |
-| **UC-07** | Avaliar tutor e pet | Cuidador | RF-44, RF-45, RF-47 | 6 | T-CUI-36, T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | 5 | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg |
+| **UC-07** | Avaliar tutor e pet | Cuidador | RF-44, RF-45, RF-47 | 6 | T-CUI-36, T-CUI-37, T-CUI-38, T-CUI-39, T-CUI-40, T-CUI-41 | 6 | casos-de-uso-pos-servico-e-moderacao.svg, ativ-ciclo-do-servico.svg |
 | **UC-08** | Assinar termos de responsabilidade | Tutor, Cuidador | RF-34, RF-40, RF-41, RF-42, RF-53 | 10 | T-CUI-30, T-CUI-31, T-CUI-32, T-CUI-33, T-TUT-12, T-TUT-72, T-TUT-73, T-TUT-74, T-TUT-75, T-TUT-76, T-TUT-77, T-TUT-78, T-TUT-85, T-TUT-86, T-TUT-91, T-TUT-92, T-TUT-93 | 9 | casos-de-uso-busca-e-contratacao.svg, seq-confirmar-servico.svg, ativ-ciclo-do-servico.svg, estado-servico.svg |
 | **UC-09** | Cadastrar forma de pagamento | Tutor | RF-54 | 2 | — | 0 |  |
 | **UC-10** | Pagar serviço confirmado | Tutor | RF-55, RF-57, RF-58, RF-59, RF-60 | 10 | — | 0 |  |
@@ -106,6 +106,6 @@ Uma linha por requisito. Diagramas ficam em [05-modelagem](../05-modelagem/READM
 | RN04 Restrição de capacidade e saúde | RF-22, RF-27, RF-38 | caregiver_species, caregiver_sizes, caregiver_profiles, compat_block_attempts | OCL-09 |
 | RN05 Política de banimento | RF-07, RF-52 | reports, account_blocks, banned_cpfs | OCL-12 |
 | RN06 Selo de profissional capacitado | RF-28, RF-29 | badge_requests | — |
-| RN07 Fluxos de conta separados | RF-02 | user_roles, users.active_role (ver pendência P2) | OCL-04 |
+| RN07 Papéis de tutor e cuidador na mesma conta | RF-02 | user_roles, users.active_role (ADR-001) | OCL-04 |
 | RN08 CPF obrigatório | RF-07 | users.cpf_hash (único), banned_cpf_attempts | OCL-12 |
 | RN11 Reputação do tutor | RF-44, RF-45 | tutor_reviews, tutor_review_tags | — |

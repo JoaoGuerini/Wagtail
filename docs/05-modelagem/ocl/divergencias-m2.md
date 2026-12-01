@@ -13,7 +13,7 @@ O que mudou no modelo entre a entrega da Milestone 2 e a versão atual (banco v5
 | Triggers | — | 21 | Imutabilidade, termo certo, papel de cuidador, avaliações, notificações essenciais, histórico e chat |
 | Índices compostos | — | 26 | Documentados em [06-banco-de-dados](../../06-banco-de-dados/README.md#índices-de-performance) |
 
-**Contagens citadas nos cards da M3.** DC-01 e DI-001 a DI-004 falam do script `petssiter_v2.sql` com 63 tabelas, 116 chaves estrangeiras e 23 triggers, e dos ajustes I-01 a I-21 do arquivo `alteracoes-banco-v2.md`. DI-005 cita os ajustes P-01 a P-06 de `alteracoes-banco-v3-performance.md`. Nenhum desses arquivos está no repositório; o script versionado é a v5 ([schema.sql](../../06-banco-de-dados/schema.sql)). As contagens da v5 são as que valem.
+**Contagens citadas nos cards da M3.** DC-01 e DI-001 a DI-004 falam do script `petssiter_v2.sql` com 63 tabelas, 116 chaves estrangeiras e 23 triggers, e dos ajustes I-01 a I-21 do arquivo `alteracoes-banco-v2.md`. DI-005 cita os ajustes P-01 a P-06 de `alteracoes-banco-v3-performance.md`. Nenhum desses arquivos esteve no repositório; o script versionado é a v5 ([schema.sql](../../06-banco-de-dados/schema.sql)) e as contagens dela são as que valem. Os 21 triggers e os 26 índices da v5, documentados no [README do banco](../../06-banco-de-dados/README.md), consolidam as entregas de DI-004 e DI-005 (L-08 encerrada).
 
 ## Casos de uso
 
@@ -47,9 +47,9 @@ Os diagramas feitos no início da M3 usaram a numeração UC01 a UC21. Pela [ADR
 
 | Regra | Na M2 | Agora | Pendência |
 |:---|:---|:---|:---|
-| Contas de tutor e cuidador | Separadas (RN07) | Uma conta por CPF com dois papéis (`user_roles`, `active_role`) | P2, ADR-001 |
+| Contas de tutor e cuidador | Separadas (RN07) | Uma conta por CPF com dois papéis (`user_roles`, `active_role`) | ADR-001 (P2 encerrada) |
 | Pagamento | Pela plataforma (RF-54 a RF-61) | Combinado no chat; sem tabelas | P1, ADR-002 |
-| Taxa de busca e entrega | Valor próprio (RF-34) | Só `pickup_mode` e o total do serviço | P3 |
+| Taxa de busca e entrega | Valor próprio (RF-34) | Só `pickup_mode` e o total do serviço | P3 encerrada: a taxa entra no total |
 | Política de cancelamento | Prevista (RF-39) | Só quem cancelou, quando e o motivo | P4 |
 | Aceites e log de endereço | Tabelas comuns | Imutáveis por trigger (OCL-07) | ADR-004 |
 | Nota das avaliações | Validada na aplicação | Validada por trigger (OCL-01) | — |

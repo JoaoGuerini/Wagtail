@@ -121,7 +121,7 @@ Cards `DC` são guarda-chuvas (não contam no WIP); cards `DI` são os itens de 
 | US-001 | Criar minha conta na plataforma | RF-01 | P1 | M | Closed |
 | US-002 | Corrigir o cadastro sem recomeçar do zero | RF-01 | P2 | S | Closed |
 | US-003 | Escolher meu perfil já no cadastro | RF-02 | P1 | XS | Closed |
-| US-004 | Atuar nos dois papéis com contas separadas | RF-02 | P2 | S | Closed |
+| US-004 | Atuar nos dois papéis com a mesma conta | RF-02 | P2 | S | Closed |
 | US-005 | Entrar na conta com telefone e senha | RF-03 | P1 | XS | Closed |
 | US-006 | Entrar pelo e-mail quando não lembro qual telefone usei | RF-03 | P2 | S | Closed |
 | US-007 | Redefinir a senha esquecida | RF-04 | P2 | M | Closed |

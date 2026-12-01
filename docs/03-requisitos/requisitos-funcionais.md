@@ -90,7 +90,7 @@ O visitante deve poder criar uma conta informando nome, e-mail ou telefone, senh
 
 ### RF-02 · Tipo de conta no cadastro
 
-O visitante deve escolher o tipo de conta — Tutor ou Cuidador — no momento do cadastro. O tipo não pode ser alterado depois: para atuar nos dois papéis, o usuário cria duas contas.
+O visitante escolhe no cadastro o papel inicial — Tutor ou Cuidador. A conta é única por CPF e pode receber o outro papel depois, sem novo cadastro; o papel em uso fica na própria conta (ADR-001).
 
 | Campo | Valor |
 |:---|:---|
@@ -99,10 +99,10 @@ O visitante deve escolher o tipo de conta — Tutor ou Cuidador — no momento d
 | Origem | PM Canvas (Milestone 1) · reunião 01 com Matheus (a validar) |
 | Épico | Conta e Acesso |
 | Casos de uso | [UC-12](../05-modelagem/casos-de-uso.md#uc-12--criar-conta-e-acessar) |
-| Histórias | [US-003](../03-requisitos/historias-de-usuario.md#us-003--escolher-meu-perfil-já-no-cadastro), [US-004](../03-requisitos/historias-de-usuario.md#us-004--atuar-nos-dois-papéis-com-contas-separadas) |
+| Histórias | [US-003](../03-requisitos/historias-de-usuario.md#us-003--escolher-meu-perfil-já-no-cadastro), [US-004](../03-requisitos/historias-de-usuario.md#us-004--atuar-nos-dois-papéis-com-a-mesma-conta) |
 | Telas | [T-PUB-04](../04-prototipo/wireframes/pub/04-a04-escolha-do-perfil.png), [T-PUB-17](../04-prototipo/wireframes/pub/17-a08c-conta-de-cuidador-criada.png) |
 | Tabelas do banco | `user_roles`, `users` |
-| Como se prova | Criar uma conta de Tutor e procurar no perfil uma opção de virar Cuidador — ela não deve existir. |
+| Como se prova | Criar uma conta de Tutor, ativar o papel de Cuidador na mesma conta e conferir que não é possível criar outra conta com o mesmo CPF. |
 
 ### RF-03 · Login
 
@@ -606,7 +606,7 @@ A solicitação com busca/entrega do pet deve mostrar a taxa de busca e entrega 
 
 | Campo | Valor |
 |:---|:---|
-| Situação | Adaptado (ADR-002): a taxa de busca e entrega aparece só como valor de referência combinado no chat |
+| Situação | Adaptado (ADR-002): a taxa de busca e entrega é um valor de referência combinado no chat e entra no total do serviço (`total_amount_cents`), sem coluna própria (P3 encerrada) |
 | Tipo · prioridade | Funcional · Importante (`P2`, tamanho `M`) |
 | Origem | GitLab (Milestone 2) · decisão do grupo — a validar com Matheus |
 | Épico | Negociação |
@@ -789,7 +789,7 @@ A avaliação do tutor deve usar categorias objetivas — atrasou, não avisou, 
 | Casos de uso | [UC-07](../05-modelagem/casos-de-uso.md#uc-07--avaliar-tutor-e-pet) |
 | Histórias | [US-086](../03-requisitos/historias-de-usuario.md#us-086--sinalizar-problemas-objetivos-com-o-tutor), [US-087](../03-requisitos/historias-de-usuario.md#us-087--marcar-mais-de-um-problema-no-mesmo-atendimento) |
 | Telas | [T-CUI-38](../04-prototipo/wireframes/cuidador/38-av03-avaliar-o-tutor-passo-1-de-2-rf-44.png), [T-CUI-39](../04-prototipo/wireframes/cuidador/39-av04-avaliar-o-pet-passo-2-de-2-rf-44-45.png) |
-| Tabelas do banco | `tutor_review_tags`, `review_tags` |
+| Tabelas do banco | `tutor_review_tags`, `pet_review_tags`, `review_tags` |
 | Como se prova | Avaliar marcando “outro” sem preencher o campo livre e conferir que o envio é recusado. |
 
 ### RF-46 · Reputação do cuidador
@@ -1058,6 +1058,6 @@ Numeração original do PM Canvas, que tem saltos (RN02, RN04 a RN08 e RN11).
 | **RN04** | **Restrição de capacidade e saúde.** Só é possível solicitar o serviço se o pet for 100% compatível com os filtros do cuidador (espécie, porte, medicação, quantidade de animais). | RF-22, RF-27, RF-38 | caregiver_species, caregiver_sizes, caregiver_profiles, compat_block_attempts |
 | **RN05** | **Política de banimento.** Usuários (CPF) com denúncias graves ou avaliações recorrentes de inadimplência ou maus-tratos são bloqueados. | RF-07, RF-52 | reports, account_blocks, banned_cpfs |
 | **RN06** | **Selo de profissional capacitado.** Cuidadores com formação técnica comprovada (ex.: Medicina Veterinária) recebem um selo, visível na busca. | RF-28, RF-29 | badge_requests |
-| **RN07** | **Fluxos de conta separados.** Quem se cadastra como cuidador não solicita serviço pelo mesmo cadastro; para deixar o próprio pet com alguém, precisa de uma conta de Tutor à parte. | RF-02 | user_roles, users.active_role (ver pendência P2) |
+| **RN07** | **Papéis de tutor e cuidador na mesma conta.** Cada pessoa tem uma única conta por CPF, que pode ter os papéis de tutor e de cuidador; o papel em uso é trocado na própria conta, sem novo cadastro. Texto ajustado em 01/12/2026 pela ADR-001: no PM Canvas a RN07 pedia contas separadas. | RF-02 | user_roles, users.active_role (ADR-001) |
 | **RN08** | **CPF obrigatório.** O cadastro exige CPF, para dificultar que um usuário banido volte com outra conta. | RF-07 | users.cpf_hash (único), banned_cpf_attempts |
 | **RN11** | **Reputação do tutor.** Avaliação baixa recorrente do tutor pode levar cuidadores a recusarem os pedidos dele, sem bloqueio automático. O bloqueio automático é só o da RN05. | RF-44, RF-45 | tutor_reviews, tutor_review_tags |

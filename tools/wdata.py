@@ -109,7 +109,7 @@ TABLES_OF_RF = {
     "RF-39": ["services", "service_status_history"], "RF-40": ["service_term_acceptances", "terms_versions", "terms_sections"],
     "RF-41": ["services", "service_term_acceptances"], "RF-42": ["services"],
     "RF-43": ["caregiver_reviews", "caregiver_review_tags", "review_tags"], "RF-44": ["tutor_reviews", "pet_reviews"],
-    "RF-45": ["tutor_review_tags", "review_tags"], "RF-46": ["caregiver_reviews"], "RF-47": ["service_pet_reports"],
+    "RF-45": ["tutor_review_tags", "pet_review_tags", "review_tags"], "RF-46": ["caregiver_reviews"], "RF-47": ["service_pet_reports"],
     "RF-48": ["pets", "services"], "RF-49": ["services"], "RF-50": ["notifications", "notification_types", "notification_preferences", "push_devices"],
     "RF-51": ["reports", "report_evidence", "user_blocks"], "RF-52": ["account_blocks", "banned_cpfs", "reports"],
     "RF-53": ["user_addresses", "address_access_logs", "messages", "users"],
@@ -159,6 +159,9 @@ for i in issue(r"RN?F-\d+ ·"):
 
 # Ajustes ao texto do board depois da ADR-002 (pagamento combinado no chat). O board continua com o texto original.
 REQ_AJUSTES = {
+    "RF-02": {"desc": "O visitante escolhe no cadastro o papel inicial — Tutor ou Cuidador. A conta é única por CPF e pode receber o outro papel depois, "
+                      "sem novo cadastro; o papel em uso fica na própria conta (ADR-001).",
+              "prova": "Criar uma conta de Tutor, ativar o papel de Cuidador na mesma conta e conferir que não é possível criar outra conta com o mesmo CPF."},
     "RF-34": {"epico": "Negociação",
               "desc": "A solicitação com busca/entrega do pet deve mostrar a taxa de busca e entrega como valor de referência, "
                       "informada antes da confirmação e somada ao valor total combinado do serviço. O pagamento é combinado no chat (ADR-002).",
@@ -187,6 +190,21 @@ def parse_us(i):
 
 
 USS = sorted([parse_us(i) for i in ISSUES if re.search(r"US-\d+", i["title"])], key=lambda u: int(u["code"][3:]))
+# Histórias ajustadas pela decisão da P2 (ADR-001: uma conta por CPF com os dois papéis). O board continua com o texto original.
+US_AJUSTES = {
+    "US-003": {"gherkin": "Dado   que estou na tela de cadastro\nQuando escolho o perfil \"Tutor\" e concluo\nEntão  minha conta é criada com o papel Tutor\n"
+                          "E      vejo a tela inicial de quem contrata serviços\n\nDado   que criei minha conta como Tutor\n"
+                          "Quando ativo o papel de Cuidador no meu perfil\nEntão  a mesma conta passa a ter os dois papéis\nE      não preciso fazer outro cadastro"},
+    "US-004": {"title": "Atuar nos dois papéis com a mesma conta",
+               "story": "**Como** cuidadora que também tem gatos em casa, **quero** usar a mesma conta como Cuidador e como Tutor, "
+                        "**para** não misturar minhas avaliações de prestadora com meus pedidos pessoais.",
+               "gherkin": "Dado   que minha conta tem os papéis de Cuidador e de Tutor\nQuando troco o papel em uso\n"
+                          "Então  vejo as telas e os pedidos do papel escolhido\n\nDado   que estou usando o papel de Cuidador\n"
+                          "Quando abro minhas avaliações\nEntão  vejo apenas as avaliações recebidas como prestadora"},
+}
+for _u in USS:
+    _u.update(US_AJUSTES.get(_u["code"], {}))
+
 US_OF_REQ = {}
 for u in USS:
     US_OF_REQ.setdefault(u["req"], []).append(u["code"])

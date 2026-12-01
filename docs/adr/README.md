@@ -6,7 +6,7 @@ Cada decisão que muda o banco ou o produto tem um registro curto: contexto, dec
 
 | ID | Decisão | Status | Quando |
 |:---|:---|:---|:---|
-| [ADR-001](ADR-001-conta-unica-por-cpf.md) | Uma conta por CPF, com os papéis de tutor e cuidador | Aceita no banco v5 · em conflito com a RN07 e com o protótipo da M3 (P2) | Milestone 3 (banco v5) |
+| [ADR-001](ADR-001-conta-unica-por-cpf.md) | Uma conta por CPF, com os papéis de tutor e cuidador | Aceita · confirmada pela equipe em 01/12/2026 (P2 encerrada) | Milestone 3 (banco v5) |
 | [ADR-002](ADR-002-pagamento-fora-da-plataforma.md) | Pagamento combinado fora da plataforma | Aceita · seguida pelo protótipo final (ML3 - FLUXO - SD) e pelo banco v5 | Milestone 2 |
 | [ADR-003](ADR-003-cpf-em-hash-e-criptografado.md) | CPF guardado como hash único e cópia criptografada | Aceita | Milestone 2 |
 | [ADR-004](ADR-004-registros-imutaveis.md) | Aceites e logs de acesso imutáveis por trigger | Aceita | Milestone 3 (banco v5) |

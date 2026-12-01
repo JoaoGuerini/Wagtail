@@ -88,7 +88,7 @@ RF_US = {
 }
 
 # telas sem requisito que as cubra (funcionalidade desenhada sem RF)
-SEM_RF_MOTIVO = {"SUP01": "suporte"}
+SEM_RF_MOTIVO = {"SUP01": "suporte operacional: entrada da mediação pela equipe (UC-17)"}
 
 # Cards de tela da M2 (TP-001 a TP-080) -> telas do fluxo final (códigos do Figma).
 # Lista vazia: o card não tem tela própria no fluxo final (ver TP_SITUACAO).

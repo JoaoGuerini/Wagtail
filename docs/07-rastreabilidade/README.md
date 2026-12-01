@@ -25,5 +25,5 @@ ACT (ator) → UC (caso de uso) → RF/RNF (requisito) → US (história) → T-
 | RF ativos com tabela no banco v5 | 53 | 53 |
 | RF com tela no protótipo (T-*) | 53 | 61 |
 | RF com tela planejada na M2 (TP) | 56 | 61 |
-| Tabelas citadas por algum RF | 48 | 54 |
+| Tabelas citadas por algum RF | 49 | 54 |
 | Casos de uso com diagrama de sequência | 4 | 17 |

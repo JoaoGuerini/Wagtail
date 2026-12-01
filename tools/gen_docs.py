@@ -137,10 +137,10 @@ def readme():
     L.append(table(["Divergência", "Situação", "Detalhes"], [
         [f"Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO - SD ({len(w.TELAS)} telas, sem pagamento)", "Corrigido em 01/12/2026", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["RF-54 a RF-61 e RNF-06 (pagamento) ainda constam como ativos no board e no PM Canvas; banco e protótipo final já não têm pagamento", "Pendência P1, ADR-002", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
-        ["RN07 e o texto da tela A04 pedem contas separadas; o banco usa uma conta por CPF com dois papéis", "Pendência P2, ADR-001", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
+        ["Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis", "Decidido: uma conta por CPF (ADR-001, P2 encerrada); falta ajustar o texto da tela A04 no Figma", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
         ["Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas", "Corrigir no Figma", "[conferencia-ml3.md](04-prototipo/conferencia-ml3.md)"],
         ["Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3", "Diagramas refeitos com UC-01 a UC-17", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
-        ["Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21)", "Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
+        ["Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21)", "Contagens da v5 valem; os 21 triggers e os 26 índices da v5 consolidam DI-004 e DI-005 (L-08 encerrada); arquivos das versões v2 e v3 não estão no repositório", "[divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md)"],
         ["Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10)", "As duas leituras estão registradas", "[metricas](02-processo/metricas/README.md)"],
         ["RF-43 aparece duas vezes no PM Canvas", "Pendência P5", "[lacunas.md](07-rastreabilidade/lacunas.md)"],
         ["O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido", "Incluídos no backlog, sem datas (fora das métricas)", "[backlog.md](03-requisitos/backlog.md#cards-da-milestone-3)"],
@@ -158,6 +158,11 @@ def readme():
 def changelog():
     L = [head("Histórico de versões", "Milestone 3 (Final)", "CHANGELOG"),
          "Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.\n"]
+    L.append("## 2026-12-01 · Decisões finais da revisão da Milestone 3\n")
+    L += ["* P2 encerrada: vale uma conta por CPF com os dois papéis (ADR-001). RN07, RF-02, US-003 e US-004 reescritos com a troca de papel na mesma conta.",
+          "* P3 encerrada: a taxa de busca e entrega entra no total do serviço, sem coluna nova (RF-34).",
+          "* L-06 e L-10 encerradas: `disputes`, `dispute_entries` e outras tabelas sem RF ficam como suporte operacional (UC-17, SUP01); `pet_review_tags` ligada ao RF-45.",
+          "* L-08 encerrada: triggers e índices da v5 consolidam DI-004 e DI-005, sem benchmark medido.\n"]
     L.append("## 2026-12-01 · Ajustes da revisão da PR da Milestone 3\n")
     L += ["* RF-34 passa para o épico Negociação e para o UC-08, com texto sem cobrança na plataforma; RNF-05 sem menção a dados financeiros nem ao RNF-06.",
           "* Casos de uso de pagamento (UC-09 a UC-11) saem dos diagramas; `casos-de-uso-pagamento.svg` removido. Mapeamentos das 31 telas de pagamento removidos de `telas_ml3.py`.",
@@ -540,7 +545,7 @@ def requisitos():
          "A matriz completa, com IDs, está em [07-rastreabilidade/matriz.md](../07-rastreabilidade/matriz.md).\n",
          "![Rastreabilidade dos requisitos](rastreabilidade-requisitos.svg)\n",
          "## Pendências com o banco de dados\n",
-         table(["ID", "Pendência", "Requisitos"], [[p[0], p[1], p[2]] for p in PENDENCIAS]),
+         table(["ID", "Pendência", "Requisitos", "Situação"], [[p[0], p[1], p[2], p[5]] for p in PENDENCIAS]),
          "\nDetalhes e decisão esperada em [07-rastreabilidade/lacunas.md](../07-rastreabilidade/lacunas.md)."]
     wr("03-requisitos/README.md", "\n".join(L))
 
@@ -757,14 +762,14 @@ def prototipo():
          "## Divergências de conteúdo encontradas\n",
          table(["#", "O que o protótipo mostra", "O que a documentação ou o banco diz", "Encaminhamento"], [
              ["1", f"Contas separadas: \"Dá para ter os dois, mas cada um é uma conta separada\" ({tel('A04')})",
-              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "Ajustar o texto da A04 ou o banco (P2)"],
-             ["2", f"Taxa de busca e entrega como valor de referência no resumo ({tel('SV08t')}, {tel('SV09t')})", "O banco v5 não tem coluna para a taxa", "P3 continua"],
+              "O banco v5 usa uma conta por CPF com os dois papéis (ADR-001)", "Decidido: vale o banco (P2 encerrada). Ajustar o texto da A04 no Figma"],
+             ["2", f"Taxa de busca e entrega como valor de referência no resumo ({tel('SV08t')}, {tel('SV09t')})", "O banco v5 não tem coluna para a taxa", "Decidido: a taxa entra no total do serviço, sem coluna nova (P3 encerrada)"],
              ["3", "Seção 04 rotulada \"RF-10, RF-11, RF-24, RF-29, RF-33, RF-38\"", "RF-10 e RF-11 são foto de perfil e troca de senha; as telas da seção cobrem RF-20 a RF-24, RF-29, RF-33 e RNF-03",
               "Corrigir o rótulo no Figma"],
              ["4", "Seção 02 rotulada \"RF-48, RF-50, RF-53\"", "A seção também cobre a conta (RF-05, RF-08 a RF-13)", "Corrigir o rótulo no Figma"],
              ["5", f"Tela de recusa do pedido ({tel('REQ_RECUSAR')}) na seção do chat do tutor", "A recusa é do cuidador (RF-37)", "Documentada no perfil do cuidador"],
-             ["6", f"Central de suporte ({tel('SUP01')})", "Nenhum RF cobre suporte", "Lacuna L-10"],
-             ["7", "Disputas", "O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela no fluxo final", "Lacuna L-06"],
+             ["6", f"Central de suporte ({tel('SUP01')})", "Nenhum RF cobre suporte", "Registrada como suporte operacional da mediação (UC-17); L-10 encerrada"],
+             ["7", "Disputas", "O banco tem `disputes` e `dispute_entries`, mas não há RF nem tela própria no fluxo final", "Mantidas como suporte operacional da mediação (UC-17, SUP01); L-06 encerrada"],
              ["8", f"Tutor do Rex com dois nomes: João Pedro ({tel('C03')}, {tel('CH_C01')}) e Carlos ({tel('RET01')}, {tel('C01')})", "Dado de exemplo inconsistente entre telas", "Usar um só nome no Figma"],
              ["9", f"Perfil da Marina Rocha em \"São Paulo, SP\" ({tel('B07b')})", "O projeto é para Vilhena (RO)", "Corrigir o texto no Figma"],
          ]),
@@ -1032,15 +1037,16 @@ def modelagem():
          ]),
          "\n**Contagens citadas nos cards da M3.** DC-01 e DI-001 a DI-004 falam do script `petssiter_v2.sql` com 63 tabelas, 116 chaves estrangeiras e 23 triggers, "
          "e dos ajustes I-01 a I-21 do arquivo `alteracoes-banco-v2.md`. DI-005 cita os ajustes P-01 a P-06 de `alteracoes-banco-v3-performance.md`. "
-         "Nenhum desses arquivos está no repositório; o script versionado é a v5 ([schema.sql](../../06-banco-de-dados/schema.sql)). As contagens da v5 são as que valem.\n",
+         "Nenhum desses arquivos esteve no repositório; o script versionado é a v5 ([schema.sql](../../06-banco-de-dados/schema.sql)) e as contagens dela são as que valem. "
+         "Os 21 triggers e os 26 índices da v5, documentados no [README do banco](../../06-banco-de-dados/README.md), consolidam as entregas de DI-004 e DI-005 (L-08 encerrada).\n",
          "## Casos de uso\n",
          "Os diagramas feitos no início da M3 usaram a numeração UC01 a UC21. Pela [ADR-009](../../adr/ADR-009-catalogo-de-casos-de-uso.md), vale o catálogo do grupo:\n",
          table(["Antigo", "Nome antigo", "Agora"], [[a, b, c] for a, b, c in UC_OLD_TO_NEW]),
          "\n## Regras do modelo\n",
          table(["Regra", "Na M2", "Agora", "Pendência"], [
-             ["Contas de tutor e cuidador", "Separadas (RN07)", "Uma conta por CPF com dois papéis (`user_roles`, `active_role`)", "P2, ADR-001"],
+             ["Contas de tutor e cuidador", "Separadas (RN07)", "Uma conta por CPF com dois papéis (`user_roles`, `active_role`)", "ADR-001 (P2 encerrada)"],
              ["Pagamento", "Pela plataforma (RF-54 a RF-61)", "Combinado no chat; sem tabelas", "P1, ADR-002"],
-             ["Taxa de busca e entrega", "Valor próprio (RF-34)", "Só `pickup_mode` e o total do serviço", "P3"],
+             ["Taxa de busca e entrega", "Valor próprio (RF-34)", "Só `pickup_mode` e o total do serviço", "P3 encerrada: a taxa entra no total"],
              ["Política de cancelamento", "Prevista (RF-39)", "Só quem cancelou, quando e o motivo", "P4"],
              ["Aceites e log de endereço", "Tabelas comuns", "Imutáveis por trigger (OCL-07)", "ADR-004"],
              ["Nota das avaliações", "Validada na aplicação", "Validada por trigger (OCL-01)", "—"],
@@ -1104,9 +1110,11 @@ def banco():
          "* `users (cpf_hash)`: um cadastro por CPF (RN08).\n",
          "Os índices `caregiver_profiles (user_id, role)` e `users (id, active_role)` sustentam as chaves estrangeiras compostas que garantem o papel do usuário.\n",
          "## Pendências\n",
-         "* **DI-005:** os ajustes P-01 a P-06 e os tempos medidos antes e depois (em ms) estão em `alteracoes-banco-v3-performance.md`, que ainda não está no repositório. "
+         "* **DI-004 e DI-005:** `alteracoes-banco-v2.md` e `alteracoes-banco-v3-performance.md` nunca estiveram no repositório. As seções [Triggers](#triggers) (21) e "
+         "[Índices de performance](#índices-de-performance) (26) acima consolidam essas entregas para a v5 (L-08 encerrada). Não houve medição de tempo antes e depois (ver retrospectiva SWEBOK). "
          "Ficam para decidir: guardar o UUID como `BINARY(16)` em vez de `CHAR(36)` ([ADR-007](../adr/ADR-007-uuid-char36.md)) e manter a nota média do cuidador já calculada em uma coluna (`rating_avg`).",
-         "* **P1 a P4:** pagamento, contas separadas, taxa de busca e entrega e política de cancelamento (ver [lacunas](../07-rastreabilidade/lacunas.md))."]
+         "* **P1 e P4:** pagamento fora do escopo e política de cancelamento seguem abertas. P2 (uma conta por CPF) e P3 (taxa no total do serviço) foram encerradas mantendo o banco como está "
+         "(ver [lacunas](../07-rastreabilidade/lacunas.md))."]
     wr("06-banco-de-dados/README.md", "\n".join(L))
 
 
@@ -1188,19 +1196,25 @@ def rastreabilidade():
               ["L-03", f"Requisito sem tela planejada na M2 ({len(sem_tp)})", ", ".join(sem_tp) or "—", "Conferir no Figma (página TODAS AQUI)"],
               ["L-04", f"Caso de uso sem diagrama de sequência ({len(sem_seq)})", ", ".join(sem_seq), "Prioridade sugerida: UC-02 (busca) e UC-17 (moderação)"],
               ["L-05", f"Caso de uso sem tela exportada ({len(uc_sem_tela)})", ", ".join(uc_sem_tela) or "—", "UC de pagamento ficam fora (P1); os demais dependem de L-02"],
-              ["L-06", f"Tabela do banco que nenhum RF cita ({len(tab_sem_rf)})", ", ".join(f"`{t}`" for t in tab_sem_rf), "Disputas, favoritos e parâmetros existem só no banco, sem requisito nem tela: criar RF ou registrar como suporte"],
-              ["L-10", "Tela do protótipo sem requisito", ", ".join(f"{t[0]} ({t[6]})" for t in w.TELAS if not t[3]), "Criar RF de suporte ou registrar como fora do escopo"],
+              ["L-06", f"Tabela do banco que nenhum RF cita ({len(tab_sem_rf)})", ", ".join(f"`{t}`" for t in tab_sem_rf) or "—",
+               "**Encerrada.** " + ("Todas registradas como suporte operacional (ver abaixo)" if all(t in SUP_OP for t in tab_sem_rf) else "Faltam: " + ", ".join(t for t in tab_sem_rf if t not in SUP_OP))],
+              ["L-10", "Tela do protótipo sem requisito", ", ".join(f"{t[0]} ({t[6]})" for t in w.TELAS if not t[3]), "**Encerrada.** SUP01 é a entrada da mediação operacional (UC-17, `disputes`), sem RF próprio"],
               ["L-07", f"História sem tela exportada ({len(us_sem_tela)} de {len(USS)})", "ver matriz", "Mesma ação de L-02"],
-              ["L-08", "Artefato citado em card e ausente no repositório", "`alteracoes-banco-v2.md` (DI-004), `alteracoes-banco-v3-performance.md` (DI-005)", "Publicar em 06-banco-de-dados ou registrar o conteúdo no README do banco"],
+              ["L-08", "Artefato citado em card e ausente no repositório", "`alteracoes-banco-v2.md` (DI-004), `alteracoes-banco-v3-performance.md` (DI-005)",
+               "**Encerrada.** Os arquivos nunca estiveram no repositório; os 21 triggers e 26 índices da v5 no [README do banco](../06-banco-de-dados/README.md) consolidam as entregas. Sem benchmark medido"],
               ["L-09", "Monitorias, autoavaliação e nota do cliente sem registro", "[monitorias.md](../08-qualidade/monitorias.md), [09-entregas](../09-entregas/README.md)", "Preencher com as datas e notas reais"],
           ]),
+          "\n## Tabelas de suporte operacional\n",
+          "Tabelas sem RF próprio que ficam no banco v5 para a operação da plataforma (decisão da equipe em 01/12/2026, sem mudar o `schema.sql`).\n",
+          table(["Tabela", "Uso", "Ligada a"], [[f"`{t}`", u, l] for t, u, l in SUPORTE_OPERACIONAL]),
           "\n## Pendências de consistência com o banco\n",
-          "Pontos em que requisitos e banco v5 não dizem a mesma coisa. Precisam de decisão do grupo com o cliente.\n",
-          table(["ID", "Pendência", "Requisitos", "O que o banco v5 faz", "Decisão esperada"], [list(p) for p in PENDENCIAS])]
+          "Pontos em que requisitos e banco v5 não diziam a mesma coisa. P2 e P3 foram decididas pela equipe em 01/12/2026 mantendo o banco; P1, P4 e P5 seguem abertas.\n",
+          table(["ID", "Pendência", "Requisitos", "O que o banco v5 faz", "Decisão", "Situação"], [list(p) for p in PENDENCIAS])]
     wr("07-rastreabilidade/lacunas.md", "\n".join(Lc))
 
 
 PAYMENT_UCS_SET = set(w.PAYMENT_UCS)
+SUP_OP = {t for t, _, _ in SUPORTE_OPERACIONAL}
 
 
 # ====================================================================== 08-qualidade

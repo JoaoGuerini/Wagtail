@@ -29,7 +29,7 @@ ORIGEM_GITLAB = {"RF-34"} | {f"RF-{n}" for n in range(54, 62)}
 
 # Requisitos fora do escopo pela ADR-002 (pagamento combinado no chat) e requisito adaptado
 FORA_ESCOPO = {f"RF-{n}" for n in range(54, 62)} | {"RNF-06"}
-ADAPTADO = {"RF-34": "Adaptado (ADR-002): a taxa de busca e entrega aparece só como valor de referência combinado no chat"}
+ADAPTADO = {"RF-34": "Adaptado (ADR-002): a taxa de busca e entrega é um valor de referência combinado no chat e entra no total do serviço (`total_amount_cents`), sem coluna própria (P3 encerrada)"}
 
 
 def situacao_req(code):
@@ -67,7 +67,8 @@ RNS = [
     ("RN04", "Restrição de capacidade e saúde", "Só é possível solicitar o serviço se o pet for 100% compatível com os filtros do cuidador (espécie, porte, medicação, quantidade de animais).", "caregiver_species, caregiver_sizes, caregiver_profiles, compat_block_attempts", ["RF-22", "RF-27", "RF-38"]),
     ("RN05", "Política de banimento", "Usuários (CPF) com denúncias graves ou avaliações recorrentes de inadimplência ou maus-tratos são bloqueados.", "reports, account_blocks, banned_cpfs", ["RF-07", "RF-52"]),
     ("RN06", "Selo de profissional capacitado", "Cuidadores com formação técnica comprovada (ex.: Medicina Veterinária) recebem um selo, visível na busca.", "badge_requests", ["RF-28", "RF-29"]),
-    ("RN07", "Fluxos de conta separados", "Quem se cadastra como cuidador não solicita serviço pelo mesmo cadastro; para deixar o próprio pet com alguém, precisa de uma conta de Tutor à parte.", "user_roles, users.active_role (ver pendência P2)", ["RF-02"]),
+    ("RN07", "Papéis de tutor e cuidador na mesma conta", "Cada pessoa tem uma única conta por CPF, que pode ter os papéis de tutor e de cuidador; o papel em uso é trocado na própria conta, sem novo cadastro. "
+     "Texto ajustado em 01/12/2026 pela ADR-001: no PM Canvas a RN07 pedia contas separadas.", "user_roles, users.active_role (ADR-001)", ["RF-02"]),
     ("RN08", "CPF obrigatório", "O cadastro exige CPF, para dificultar que um usuário banido volte com outra conta.", "users.cpf_hash (único), banned_cpf_attempts", ["RF-07"]),
     ("RN11", "Reputação do tutor", "Avaliação baixa recorrente do tutor pode levar cuidadores a recusarem os pedidos dele, sem bloqueio automático. O bloqueio automático é só o da RN05.", "tutor_reviews, tutor_review_tags", ["RF-44", "RF-45"]),
 ]
@@ -76,21 +77,30 @@ PENDENCIAS = [
     ("P1", "Pagamento pela plataforma", "RF-54 a RF-61, RNF-06, UC-09 a UC-11",
      "Não há tabelas de pagamento, repasse, estorno, cobrança extra nem dados de recebimento. O pagamento é combinado direto no chat (ADR-002), "
      "e o protótipo final (página ML3 - FLUXO - SD) segue essa decisão: as telas de confirmação dizem \"Combine o pagamento direto no chat\".",
-     "Marcar RF-54 a RF-61 e RNF-06 como fora do escopo no board e no PM Canvas, com o cliente."),
-    ("P2", "Contas separadas para tutor e cuidador", "RN07, RF-02, US-004",
-     "Uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF. "
-     "O texto da tela A04 do protótipo segue a RN07 (\"cada um é uma conta separada\").",
-     "Alinhar banco e protótipo: ou o banco aceita uma conta por papel, ou a RN07 e o protótipo passam a usar a troca de papel na mesma conta (ADR-001)."),
-    ("P3", "Taxa de busca e entrega", "RF-34, US-029",
-     "`caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` existem, mas não há coluna de taxa. O valor fica só em `total_amount_cents`. "
-     "O protótipo mostra a taxa como valor de referência no resumo do serviço (telas SV08t e SV09t).",
-     "Criar a coluna da taxa ou registrar que ela entra no valor total."),
+     "Marcar RF-54 a RF-61 e RNF-06 como fora do escopo no board e no PM Canvas, com o cliente.", "Aberta (board e PM Canvas)"),
+    ("P2", "Contas separadas para tutor e cuidador", "RN07, RF-02, US-003, US-004",
+     "Uma conta por CPF (`cpf_hash` único) com os dois papéis em `user_roles` e o papel ativo em `users.active_role`. Não é possível ter duas contas com o mesmo CPF.",
+     "Decidido pela equipe: vale o modelo do banco (ADR-001). RN07, RF-02, US-003 e US-004 foram reescritos com a troca de papel na mesma conta; falta só ajustar o texto da tela A04 no Figma.",
+     "Encerrada em 01/12/2026"),
+    ("P3", "Taxa de busca e entrega", "RF-34, US-029, US-030",
+     "`caregiver_profiles.offers_pickup_delivery` e `services.pickup_mode` indicam se há busca e entrega; o valor fica só em `total_amount_cents`, sem coluna própria para a taxa.",
+     "Decidido pela equipe: o banco fica como está. A taxa é um valor de referência combinado no chat e entra no total do serviço; não haverá coluna nova.",
+     "Encerrada em 01/12/2026"),
     ("P4", "Política de cancelamento", "RF-39, US-048, US-049",
      "Guarda quem cancelou, quando e o motivo, mas não há tabela de política (prazos e percentuais).",
-     "Definir com o cliente se existe política de cancelamento."),
+     "Definir com o cliente se existe política de cancelamento.", "Aberta"),
     ("P5", "RF-43 duplicado no PM Canvas", "RF-43",
-     "O Canvas tem duas linhas RF43. O GitLab usa RF-43 só para a avaliação do cuidador; a avaliação mútua ficou em RF-43 e RF-44.",
-     "Corrigir o PM Canvas."),
+     "O Canvas publicado tem duas linhas RF43. O GitLab usa RF-43 só para a avaliação do cuidador; a avaliação mútua ficou em RF-43 e RF-44.",
+     "Corrigir o PM Canvas publicado (a cópia em `pm-canvas.html` não tem a duplicata).", "Aberta"),
+]
+
+# Tabelas do banco sem RF próprio, mantidas como suporte operacional (encerra L-06 e L-10, decisão de 01/12/2026)
+SUPORTE_OPERACIONAL = [
+    ("disputes", "Mediação operacional de conflitos entre tutor e cuidador pela equipe, aberta pela Central de Suporte (SUP01). Sem campos financeiros.", "UC-17, SUP01"),
+    ("dispute_entries", "Mensagens e evidências de cada mediação.", "UC-17, SUP01"),
+    ("staff_users", "Contas da equipe da plataforma que modera denúncias, selos e mediações.", "UC-17"),
+    ("platform_settings", "Parâmetros da plataforma, como o raio padrão da busca.", "RNF-03"),
+    ("favorite_caregivers", "Cuidadores favoritos do tutor. Sem tela no fluxo final; mantida para evolução da busca.", "UC-02"),
 ]
 
 # Índices compostos do banco v5 (mesma lista usada no projeto.md da M3)

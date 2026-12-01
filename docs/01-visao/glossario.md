@@ -34,7 +34,7 @@ Termos do domínio do Wagtail. Quando o termo tem correspondente no banco v5, a 
 | **Indisponibilidade** | Período pontual em que o cuidador não atende (férias, compromissos). | Tira o cuidador da busca naquele período. | `caregiver_unavailability` |
 | **Marcador** | Etiqueta pronta usada na avaliação (destaque do cuidador, problema com o tutor, comportamento do pet). | O marcador "Outro" exige texto (RF-45). | `review_tags` |
 | **Notificação essencial** | Aviso que o usuário não pode desligar. | Garantida por trigger (US-097). | `notification_types.is_essential` |
-| **Papel ativo** | Papel com que o usuário está usando a conta no momento. | Uma conta pode ter os dois papéis; a troca é feita sem novo cadastro (P2). | `users.active_role` |
+| **Papel ativo** | Papel com que o usuário está usando a conta no momento. | Uma conta pode ter os dois papéis; a troca é feita sem novo cadastro (ADR-001). | `users.active_role` |
 | **Pausa do perfil** | Desativação temporária do perfil do cuidador. | Some da busca até a data informada (US-022). | `caregiver_profiles.is_active`, `pause_ends_at` |
 | **Pedido** | Nome da solicitação do ponto de vista do cuidador. | Aparece na agenda e no chat para aceitar ou recusar (RF-37). | `services` |
 | **Pet** | Animal de estimação cadastrado pelo tutor. | Tem espécie, porte, nascimento, alergias, medicações e temperamento. | `pets` |
@@ -48,7 +48,7 @@ Termos do domínio do Wagtail. Quando o termo tem correspondente no banco v5, a 
 | **Selo de profissional** | Marca dada ao cuidador com formação técnica comprovada. | Aparece no perfil e na busca depois da análise da equipe (RF-28, RF-29, RN06). | `badge_requests` |
 | **Serviço** | Cuidado contratado entre um tutor e um cuidador, do pedido à conclusão. | Tem tipo, período, pets, valor e status. | `services` |
 | **Solicitação** | Pedido formal de serviço enviado pelo tutor ao cuidador. | Sai pelo chat como um cartão e cria o serviço com status pendente (RF-36). | `services.status = pending`, `messages.kind = service_request` |
-| **Taxa de busca e entrega** | Valor cobrado quando o cuidador busca e devolve o pet. | Sem coluna própria no banco v5 (P3). | `services.pickup_mode`, `total_amount_cents` |
+| **Taxa de busca e entrega** | Valor de referência combinado no chat quando o cuidador busca e devolve o pet. | Sem coluna própria: entra no total do serviço (decisão da P3). | `services.pickup_mode`, `total_amount_cents` |
 | **Temperamento** | Comportamento típico do pet (medroso, agressivo, dócil, brincalhão, agitado). | Ajuda o cuidador a decidir se aceita o pedido. | `pet_temperaments` |
 | **Tentativa barrada** | Solicitação que não saiu porque o pet não era compatível. | Fica registrada com as restrições que barraram o pedido. | `compat_block_attempts` |
 | **Termo de serviço** | Termo de responsabilidade sobre incidentes, danos ou fuga, aceito em cada contratação. | Exigido dos dois lados antes da confirmação (RF-40, RN02). | `terms_versions.kind = service`, `service_term_acceptances` |

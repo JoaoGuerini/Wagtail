@@ -88,10 +88,10 @@ Pontos em que as fontes do projeto não batem. Estão registrados para decisão 
 |:---|:---|:---|
 | Documentação montada com 35 telas de páginas antigas do Figma; a fonte atual é a página ML3 - FLUXO - SD (159 telas, sem pagamento) | Corrigido em 01/12/2026 | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | RF-54 a RF-61 e RNF-06 (pagamento) ainda constam como ativos no board e no PM Canvas; banco e protótipo final já não têm pagamento | Pendência P1, ADR-002 | [lacunas.md](07-rastreabilidade/lacunas.md) |
-| RN07 e o texto da tela A04 pedem contas separadas; o banco usa uma conta por CPF com dois papéis | Pendência P2, ADR-001 | [lacunas.md](07-rastreabilidade/lacunas.md) |
+| Contas separadas (RN07 antiga) ou uma conta por CPF com dois papéis | Decidido: uma conta por CPF (ADR-001, P2 encerrada); falta ajustar o texto da tela A04 no Figma | [lacunas.md](07-rastreabilidade/lacunas.md) |
 | Rótulos de RF das seções 02 e 04 da página ML3 - FLUXO - SD não batem com as telas | Corrigir no Figma | [conferencia-ml3.md](04-prototipo/conferencia-ml3.md) |
 | Numeração antiga dos casos de uso (UC01 a UC21) nos rascunhos da M3 | Diagramas refeitos com UC-01 a UC-17 | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
-| Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21) | Contagens da v5 valem; arquivos das versões v2 e v3 não estão no repositório | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
+| Cards DC-01 e DI-001 a DI-004 citam o banco v2 (63 tabelas, 116 FKs, 23 triggers); o repositório tem a v5 (54, 99, 21) | Contagens da v5 valem; os 21 triggers e os 26 índices da v5 consolidam DI-004 e DI-005 (L-08 encerrada); arquivos das versões v2 e v3 não estão no repositório | [divergencias-m2.md](05-modelagem/ocl/divergencias-m2.md) |
 | Métricas da M2: painel do FSLab (lead time de 10,7 dias) e export das issues (cards criados e fechados em lote em 12 e 13/10) | As duas leituras estão registradas | [metricas](02-processo/metricas/README.md) |
 | RF-43 aparece duas vezes no PM Canvas | Pendência P5 | [lacunas.md](07-rastreabilidade/lacunas.md) |
 | O export JSON das issues (`tools/gitlab.json`) não traz DC-02 e DI-006 a DI-010, que aparecem no catálogo dos painéis; DI-015 não existe e DI-019 (nota do cliente) foi removido | Incluídos no backlog, sem datas (fora das métricas) | [backlog.md](03-requisitos/backlog.md#cards-da-milestone-3) |

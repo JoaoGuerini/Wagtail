@@ -91,5 +91,5 @@ Os índices `caregiver_profiles (user_id, role)` e `users (id, active_role)` sus
 
 ## Pendências
 
-* **DI-005:** os ajustes P-01 a P-06 e os tempos medidos antes e depois (em ms) estão em `alteracoes-banco-v3-performance.md`, que ainda não está no repositório. Ficam para decidir: guardar o UUID como `BINARY(16)` em vez de `CHAR(36)` ([ADR-007](../adr/ADR-007-uuid-char36.md)) e manter a nota média do cuidador já calculada em uma coluna (`rating_avg`).
-* **P1 a P4:** pagamento, contas separadas, taxa de busca e entrega e política de cancelamento (ver [lacunas](../07-rastreabilidade/lacunas.md)).
+* **DI-004 e DI-005:** `alteracoes-banco-v2.md` e `alteracoes-banco-v3-performance.md` nunca estiveram no repositório. As seções [Triggers](#triggers) (21) e [Índices de performance](#índices-de-performance) (26) acima consolidam essas entregas para a v5 (L-08 encerrada). Não houve medição de tempo antes e depois (ver retrospectiva SWEBOK). Ficam para decidir: guardar o UUID como `BINARY(16)` em vez de `CHAR(36)` ([ADR-007](../adr/ADR-007-uuid-char36.md)) e manter a nota média do cuidador já calculada em uma coluna (`rating_avg`).
+* **P1 e P4:** pagamento fora do escopo e política de cancelamento seguem abertas. P2 (uma conta por CPF) e P3 (taxa no total do serviço) foram encerradas mantendo o banco como está (ver [lacunas](../07-rastreabilidade/lacunas.md)).

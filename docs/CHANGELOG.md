@@ -4,6 +4,13 @@ Fábrica de Software I · Milestone 3 (Final) · CHANGELOG
 
 Mudanças relevantes da documentação e dos artefatos, da mais nova para a mais antiga.
 
+## 2026-12-01 · Decisões finais da revisão da Milestone 3
+
+* P2 encerrada: vale uma conta por CPF com os dois papéis (ADR-001). RN07, RF-02, US-003 e US-004 reescritos com a troca de papel na mesma conta.
+* P3 encerrada: a taxa de busca e entrega entra no total do serviço, sem coluna nova (RF-34).
+* L-06 e L-10 encerradas: `disputes`, `dispute_entries` e outras tabelas sem RF ficam como suporte operacional (UC-17, SUP01); `pet_review_tags` ligada ao RF-45.
+* L-08 encerrada: triggers e índices da v5 consolidam DI-004 e DI-005, sem benchmark medido.
+
 ## 2026-12-01 · Ajustes da revisão da PR da Milestone 3
 
 * RF-34 passa para o épico Negociação e para o UC-08, com texto sem cobrança na plataforma; RNF-05 sem menção a dados financeiros nem ao RNF-06.
