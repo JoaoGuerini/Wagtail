@@ -1,0 +1,29 @@
+{
+  "name": "wagtail-launch-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Wagtail launch video (Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "still": "remotion still src/index.ts",
+    "render:preview": "remotion render src/index.ts WagtailLaunch out/preview.mp4 --scale=0.5 --crf=26",
+    "render:1080p": "remotion render src/index.ts WagtailLaunch out/wagtail-launch-1080p.mp4 --scale=1 --codec=h264 --video-bitrate=20M --pixel-format=yuv420p --concurrency=3 --timeout=120000",
+    "render:4k": "remotion render src/index.ts WagtailLaunch out/wagtail-launch-4k.mp4 --scale=2 --codec=h264 --video-bitrate=80M --pixel-format=yuv420p --concurrency=3 --timeout=120000",
+    "render:prores": "remotion render src/index.ts WagtailLaunch out/wagtail-launch-4k-master.mov --scale=2 --codec=prores --prores-profile=standard",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/motion-blur": "4.0.548",
+    "@remotion/paths": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
